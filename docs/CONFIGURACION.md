@@ -27,7 +27,7 @@ Si no, créalo:
    Después pulsa **Publicar app** (*En producción*). Si se queda en *Prueba*, el permiso caduca cada 7 días.
    El aviso de "app no verificada" al autorizar es normal: *Configuración avanzada → Ir a…*.
    - Página principal / privacidad / términos (los pide Google): usa las de tu panel (paso 5):
-     `https://martiroldanmunoz0-cpu.github.io/clipping/`, `…/PRIVACIDAD.md`, `…/TERMINOS.md`.
+     `https://martiroldanmunoz0-cpu.github.io/clipping/`, `…/privacidad.html`, `…/terminos.html` (activa antes el panel, paso 5).
 4. **Credenciales → Crear credenciales → ID de cliente de OAuth** → tipo **Aplicación web** →
    URI de redireccionamiento: `https://developers.google.com/oauthplayground` → copia **ID** y **secreto**.
 
