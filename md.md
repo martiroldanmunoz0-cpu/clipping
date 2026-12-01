@@ -1,6 +1,7 @@
 # md.md — Memoria del proyecto (leer esto primero en cada conversación nueva)
 
 ## Qué es este proyecto
+Repo: https://github.com/martiroldanmunoz0-cpu/clipping (público).
 Canal de YouTube en **español** con **Shorts + vídeos largos**. Animación 3D explicativa al
 estilo del **género** de Zach D Films ("¿qué pasaría si…?", "cómo funciona…"). Voz **IA** que
 genera el usuario. Claude hace investigación, guiones, ganchos, títulos/miniaturas, SEO,
@@ -54,8 +55,6 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] Subir a GitHub: el usuario crea un repo vacío privado `canal-youtube` y da su usuario
-      (la sesión de Claude no puede crear repos).
 - [ ] Diseñar el protagonista → `canal/personaje.md` (nombre, aspecto, personalidad, coletillas).
 - [ ] Biblia de estilo visual → `canal/estilo.md` (paleta, luz, tipografía, sonido de marca).
 - [ ] Rellenar `canal/voice.md` con el texto del audio de muestra.
@@ -66,3 +65,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: instalado youtube-agent-skill, análisis del algoritmo, nicho propuesto (misterios).
 - 2026-12-01: referencia cambia a Zach D Films; voz IA; docs/originalidad.md y
   herramientas/repeticion.py creados.
+- 2026-12-01: subido a GitHub en `martiroldanmunoz0-cpu/clipping`.
