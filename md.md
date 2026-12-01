@@ -127,6 +127,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Usuario: crear canal + credenciales siguiendo `docs/CONFIGURACION.md` (secrets YT_CLIENT_ID,
       YT_CLIENT_SECRET, YT_REFRESH_TOKEN en el repo; Pages con Source = GitHub Actions; token del panel).
 - [ ] Enviar formulario de auditoría de la API de YouTube.
+- [ ] Comprobar que Settings → Pages → Source = **GitHub Actions** (al crear gh-pages se activó en modo
+      rama) y relanzar «Actualizar panel». Desde la sesión de Claude no se puede abrir github.io.
       → `salida/001/voz/01.mp3…09.mp3` y se rehace el vídeo (`docs/produccion.md`).
 - [x] Estilo: **3D** (decidido por el usuario). Fondos con mucho detalle.
 - [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
