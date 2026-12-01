@@ -122,7 +122,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Puesta en marcha (guiada)
-- [ ] 1. Cuenta de Google + canal Dummy Tries It + verificación + foto/banner/descripción
+- [x] 1. Cuenta de Google + canal Dummy Tries It + verificación + foto/banner/descripción
 - [ ] 2. Proyecto de Google Cloud + YouTube Data API v3
 - [ ] 3. Pantalla de consentimiento OAuth (publicada) + ID de cliente y secreto
 - [ ] 4. Refresh token (OAuth Playground, eligiendo el canal Dummy Tries It)
