@@ -33,6 +33,11 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-01 — **Shorts = para que nos conozcan. Largos = para monetizar.**
 - 2026-12-01 — Pidió un **vídeo de prueba de 1 minuto o menos** → hecho: Short 001 "Kola Superdeep"
   (44 s, 2D, voz guía robótica). Pendiente su opinión.
+- 2026-12-01 — Opinión de la prueba 001: "está bien", pero **quiere 3D** ("estaría mucho mejor")
+  y **más detalles en los fondos**. Tenía críticas de voz y animación, pero se las guardó porque se
+  iba a rehacer → preguntarle qué cambiaría cuando vea la versión 3D.
+- 2026-12-01 — Sobre la voz: cree que con el audio de muestra (Audio_Cloud_2.mp3) ya basta. No se
+  puede clonar la voz desde aquí → hay que pedirle que genere las líneas del guion con su programa.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -102,7 +107,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
       DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
 - [ ] Usuario genera su voz IA para las 9 líneas de `guiones/shorts/001-kola-superdeep.json`
       → `salida/001/voz/01.mp3…09.mp3` y se rehace el vídeo (`docs/produccion.md`).
-- [ ] Decidir estilo final: 2D propio mejorado vs planos 3D con IA.
+- [x] Estilo: **3D** (decidido por el usuario). Fondos con mucho detalle.
 - [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
 - [ ] Comprobar en YouTube Studio si hay audio multiidioma (pista en español).
 - [ ] Usuario: qué programa de voz IA usa (la voz ya está aprobada).
