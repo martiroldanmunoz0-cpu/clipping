@@ -31,7 +31,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-01 — De las 8 ideas de `docs/identidad.md` le gustan todas **MENOS el medidor de
   peligro (HUD)**: descartado (como mucho, solo si se propone de otra forma muy distinta).
 - 2026-12-01 — **Shorts = para que nos conozcan. Largos = para monetizar.**
-- 2026-12-01 — Pidió un **vídeo de prueba de 1 minuto o menos**.
+- 2026-12-01 — Pidió un **vídeo de prueba de 1 minuto o menos** → hecho: Short 001 "Kola Superdeep"
+  (44 s, 2D, voz guía robótica). Pendiente su opinión.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -77,6 +78,9 @@ docs/nicho.md               ← nicho, referencia, ideas, qué evitar
 docs/originalidad.md        ← 10 medidas anti contenido repetitivo + checklist
 docs/interaccion.md         ← cómo interactúan los personajes + prompt por plano
 docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
+docs/produccion.md          ← pipeline guion → voz → efectos → animación → vídeo
+canal/personajes.md         ← reparto The Lab (Dummy, Prof. Hazel, Bolt)
+herramientas/voz.py, sfx.py, anim/ ← producción de vídeos
 docs/identidad.md           ← lo único nuestro en inglés: protagonista, contador de vidas, HUD, real proof
 herramientas/repeticion.py  ← compara un guion con los anteriores
 herramientas/tono.py        ← cambia el tono de la voz por tramos
@@ -94,7 +98,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] Usuario elige protagonista: A muñeco indestructible (recomendado) / B gafe / C dúo (`docs/identidad.md`).
+- [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
+      DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
+- [ ] Usuario genera su voz IA para las 9 líneas de `guiones/shorts/001-kola-superdeep.json`
+      → `salida/001/voz/01.mp3…09.mp3` y se rehace el vídeo (`docs/produccion.md`).
+- [ ] Decidir estilo final: 2D propio mejorado vs planos 3D con IA.
 - [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
 - [ ] Comprobar en YouTube Studio si hay audio multiidioma (pista en español).
 - [ ] Usuario: qué programa de voz IA usa (la voz ya está aprobada).
@@ -112,3 +120,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: herramientas/tono.py (+ demo), docs/interaccion.md, guiones/PLANTILLA.md,
   docs/idioma-y-dinero.md; sección "Instrucciones del usuario" en md.md.
 - 2026-12-01: decidido inglés; docs/identidad.md con 8 rasgos únicos y 3 conceptos de protagonista.
+- 2026-12-01: reparto The Lab, pipeline de producción (voz.py, sfx.py, anim/) y Short de prueba 001 (Kola Superdeep, 44 s).
