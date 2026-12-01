@@ -1,6 +1,22 @@
 # El nicho
 
-## Recomendación: misterios e historia real contados por un personaje animado propio
+> **Actualización (2026-12-01):** el usuario toma como referencia **Zach D Films**: animaciones
+> 3D cortas tipo "¿qué pasaría si…?" / "cómo funciona…". El nicho pasa a ser ese formato **en
+> español**, con protagonista propio y ángulo hispano. Los misterios/historia real de abajo se
+> quedan como **uno de los formatos rotatorios** (`historia-real`), no como el canal entero.
+> Cómo no caer en contenido repetitivo: `docs/originalidad.md`.
+
+## Nicho actual: animación 3D explicativa en español ("¿qué pasaría si…?")
+
+- **Referencia de género:** Zach D Films (no copiamos su estética, personajes ni títulos).
+- **Lo nuestro:** protagonista fijo con personalidad, ángulo España/Latinoamérica, fuentes y
+  "dato extra", rotación de 5 formatos, largos que profundizan (no recopilaciones).
+- **Voz:** IA, siempre la misma voz diseñada para el canal (ver `md.md`, sección Voz).
+- **Con cuidado:** temas de cuerpo/salud → minoría, con fuente, nunca como consejo médico.
+
+---
+
+## Propuesta original (ahora formato `historia-real`): misterios e historia real
 
 **Qué es:** un personaje animado original (nuestra mascota, siempre el mismo) que cuenta
 **historias reales** que parecen inventadas: misterios sin resolver, desapariciones históricas,
