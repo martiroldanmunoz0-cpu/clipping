@@ -26,6 +26,12 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-01 — **DECIDIDO: canal en INGLÉS** (paga mucho más que Latam), con características
   **únicas y nuestras** para resaltar, que no tumben el canal y poder brillar. Ver `docs/identidad.md`.
 - 2026-12-01 — El canal de YouTube aún no está creado.
+- 2026-12-01 — Le gusta el concepto de protagonista, pero quiere **VARIOS personajes que
+  interactúen entre ellos**, no solo uno.
+- 2026-12-01 — De las 8 ideas de `docs/identidad.md` le gustan todas **MENOS el medidor de
+  peligro (HUD)**: descartado (como mucho, solo si se propone de otra forma muy distinta).
+- 2026-12-01 — **Shorts = para que nos conozcan. Largos = para monetizar.**
+- 2026-12-01 — Pidió un **vídeo de prueba de 1 minuto o menos**.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e

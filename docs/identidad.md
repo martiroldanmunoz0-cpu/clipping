@@ -26,7 +26,7 @@ que el protagonista "no sobrevive". Esto da:
 - comentarios ("¿cuál fue la 12?"), ganas de ver más,
 - una broma recurrente que nadie más tiene.
 
-## 3. El medidor de peligro (HUD)
+## 3. ~~El medidor de peligro (HUD)~~ — DESCARTADO por el usuario (2026-12-01)
 Una barra de "DANGER" que va subiendo durante el vídeo y se sincroniza con la voz:
 tension → amarillo, revelacion → rojo y parpadeo. Es nuestra firma visual y ayuda a la
 retención (la gente se queda a ver si llega al máximo).
