@@ -41,6 +41,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-01 — **Crear el canal ya.** Foto de perfil y banner: **solo los 3 personajes** (Dummy, Hazel, Bolt).
 - 2026-12-01 — Quiere **una página web tipo la de Youtube-auto** y conectar la API de YouTube
   (client id, client secret, token) para subir vídeos, como en Youtube-auto.
+- 2026-12-01 — Quiere hacer la puesta en marcha **paso a paso, desde cero, creándolo todo** (cuenta, canal,
+  Google Cloud, secrets, panel). Guiarle de uno en uno y esperar su "hecho". Progreso abajo en "Puesta en marcha".
 - 2026-12-01 — **Voz: clonar la voz de su audio de muestra** ("lo más parecida posible"), **como se hizo
   en su repo Youtube-auto** (VoxCPM2 + Whisper en GitHub Actions). No quiere generar él las frases.
 
@@ -118,6 +120,15 @@ third_party/                ← licencia MIT del skill original
 ```bash
 mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ```
+
+## Puesta en marcha (guiada)
+- [ ] 1. Cuenta de Google + canal Dummy Tries It + verificación + foto/banner/descripción
+- [ ] 2. Proyecto de Google Cloud + YouTube Data API v3
+- [ ] 3. Pantalla de consentimiento OAuth (publicada) + ID de cliente y secreto
+- [ ] 4. Refresh token (OAuth Playground, eligiendo el canal Dummy Tries It)
+- [ ] 5. Secrets en GitHub (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN)
+- [ ] 6. GitHub Pages (Source: GitHub Actions) + token del panel
+- [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
