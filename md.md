@@ -85,7 +85,8 @@ docs/interaccion.md         ← cómo interactúan los personajes + prompt por p
 docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
 docs/produccion.md          ← pipeline guion → voz → efectos → animación → vídeo
 canal/personajes.md         ← reparto The Lab (Dummy, Prof. Hazel, Bolt)
-herramientas/voz.py, sfx.py, anim/ ← producción de vídeos
+herramientas/voz.py, sfx.py, anim/ ← producción de vídeos (anim/ = 2D antiguo)
+herramientas/anim3d/        ← motor 3D (Three.js): mundo.js personajes+escenarios, render.js
 docs/identidad.md           ← lo único nuestro en inglés: protagonista, contador de vidas, HUD, real proof
 herramientas/repeticion.py  ← compara un guion con los anteriores
 herramientas/tono.py        ← cambia el tono de la voz por tramos
@@ -105,7 +106,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
       DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
-- [ ] Usuario genera su voz IA para las 9 líneas de `guiones/shorts/001-kola-superdeep.json`
+- [ ] Usuario genera su voz IA para las 9 líneas (lista lista en `guiones/shorts/001-lineas-voz.md`)
       → `salida/001/voz/01.mp3…09.mp3` y se rehace el vídeo (`docs/produccion.md`).
 - [x] Estilo: **3D** (decidido por el usuario). Fondos con mucho detalle.
 - [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
@@ -126,3 +127,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
   docs/idioma-y-dinero.md; sección "Instrucciones del usuario" en md.md.
 - 2026-12-01: decidido inglés; docs/identidad.md con 8 rasgos únicos y 3 conceptos de protagonista.
 - 2026-12-01: reparto The Lab, pipeline de producción (voz.py, sfx.py, anim/) y Short de prueba 001 (Kola Superdeep, 44 s).
+- 2026-12-01: motor 3D (Three.js en Chromium) con personajes articulados y escenarios detallados; Short 001 en 3D (video3d.mp4).

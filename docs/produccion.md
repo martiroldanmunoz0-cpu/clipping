@@ -13,7 +13,10 @@ guion .json  →  voz.py  →  sfx.py  →  anim/render.js  →  video.mp4
      y escribe `voz.wav` + `timeline.json` (cuándo empieza y acaba cada línea).
 3. **Efectos**: `python3 herramientas/sfx.py salida/001` → `audio.wav` (voz + efectos
    sintetizados, sin derechos de autor, normalizado a -14 LUFS).
-4. **Animación**: `node herramientas/anim/render.js salida/001` → `video.mp4` 1080×1920, 30 fps.
+4. **Animación 3D (la buena)**: `node herramientas/anim3d/render.js salida/001` → `video3d.mp4`
+   (Three.js; ~0,5 s por fotograma → ~12 min un Short de 45 s; primera vez: `cd herramientas/anim3d && npm install`).
+   Personajes, escenarios y coreografía en `herramientas/anim3d/mundo.js`.
+   Versión 2D antigua: `node herramientas/anim/render.js salida/001` → `video.mp4`.
    Vista rápida de fotogramas sueltos: `--preview 1,5,12`.
    Personajes y escenas en `herramientas/anim/lab.js` (Canvas 2D).
 
