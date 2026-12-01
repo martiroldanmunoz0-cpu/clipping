@@ -36,6 +36,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-01 — Opinión de la prueba 001: "está bien", pero **quiere 3D** ("estaría mucho mejor")
   y **más detalles en los fondos**. Tenía críticas de voz y animación, pero se las guardó porque se
   iba a rehacer → preguntarle qué cambiaría cuando vea la versión 3D.
+- 2026-12-01 — Le parece bien el Short 001 en 3D con voz clonada.
+- 2026-12-01 — **Crear el canal ya.** Foto de perfil y banner: **solo los 3 personajes** (Dummy, Hazel, Bolt).
+- 2026-12-01 — Quiere **una página web tipo la de Youtube-auto** y conectar la API de YouTube
+  (client id, client secret, token) para subir vídeos, como en Youtube-auto.
 - 2026-12-01 — **Voz: clonar la voz de su audio de muestra** ("lo más parecida posible"), **como se hizo
   en su repo Youtube-auto** (VoxCPM2 + Whisper en GitHub Actions). No quiere generar él las frases.
 
