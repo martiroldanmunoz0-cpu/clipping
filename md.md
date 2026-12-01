@@ -36,8 +36,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-01 — Opinión de la prueba 001: "está bien", pero **quiere 3D** ("estaría mucho mejor")
   y **más detalles en los fondos**. Tenía críticas de voz y animación, pero se las guardó porque se
   iba a rehacer → preguntarle qué cambiaría cuando vea la versión 3D.
-- 2026-12-01 — Sobre la voz: cree que con el audio de muestra (Audio_Cloud_2.mp3) ya basta. No se
-  puede clonar la voz desde aquí → hay que pedirle que genere las líneas del guion con su programa.
+- 2026-12-01 — **Voz: clonar la voz de su audio de muestra** ("lo más parecida posible"), **como se hizo
+  en su repo Youtube-auto** (VoxCPM2 + Whisper en GitHub Actions). No quiere generar él las frases.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -64,6 +64,12 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   `hookscore.py` y `title.py` están calibrados en inglés.
 
 ## Voz
+- **Clonación (método Youtube-auto):** referencia `assets/voz/narrador.wav` (21,6 s de su muestra,
+  seg. 32,8–54,4 de `assets/voz/original.mp3`) + `narrador.txt` (lo transcribe Whisper la 1.ª vez).
+  `herramientas/clonar_voz.py` (VoxCPM2 + Whisper, 3 intentos por frase) corre en GitHub Actions
+  (`.github/workflows/voz.yml`) porque aquí huggingface.co está bloqueado. Se lanza subiendo
+  `pedidos/voz/<guion>.txt`; el bot sube `salida/<ep>/voz/NN.wav` + `informe.txt` al repo.
+  Después: `git pull` → `voz.py --sin-tono` → `sfx.py` → `anim3d/render.js`.
 - Muestra (2026-12-01, 89 s): voz IA, -14,4 LUFS (bien), solo 2 pausas (rápida, estilo Zach),
   rango dinámico **3 LU = monótona**.
 - `herramientas/tono.py voz.mp3 mapa.txt salida.mp3` → aplica emociones por tramo (tono,
@@ -106,7 +112,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
       DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
-- [ ] Usuario genera su voz IA para las 9 líneas (lista lista en `guiones/shorts/001-lineas-voz.md`)
+- [ ] Comprobar la voz clonada del Short 001 (workflow `Voz clonada`) y rehacer el vídeo 3D con ella.
       → `salida/001/voz/01.mp3…09.mp3` y se rehace el vídeo (`docs/produccion.md`).
 - [x] Estilo: **3D** (decidido por el usuario). Fondos con mucho detalle.
 - [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
@@ -128,3 +134,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: decidido inglés; docs/identidad.md con 8 rasgos únicos y 3 conceptos de protagonista.
 - 2026-12-01: reparto The Lab, pipeline de producción (voz.py, sfx.py, anim/) y Short de prueba 001 (Kola Superdeep, 44 s).
 - 2026-12-01: motor 3D (Three.js en Chromium) con personajes articulados y escenarios detallados; Short 001 en 3D (video3d.mp4).
+- 2026-12-01: clonación de voz como en Youtube-auto (VoxCPM2 + Whisper en GitHub Actions).
