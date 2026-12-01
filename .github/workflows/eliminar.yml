@@ -1,0 +1,44 @@
+name: Eliminar vídeo
+run-name: "Eliminar ${{ inputs.guion }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Vídeo (ej. 001-kola-superdeep)", required: true, type: string }
+      aunque_publico: { description: "Borrarlo aunque ya sea público en YouTube", required: false, default: false, type: boolean }
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: { group: calendario, cancel-in-progress: false }
+
+jobs:
+  eliminar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - name: Eliminar de YouTube y del calendario
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python herramientas/eliminar.py --guion "${{ inputs.guion }}" $([ "${{ inputs.aunque_publico }}" = "true" ] && echo --aunque_publico)
+      - name: Guardar
+        run: |
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          git add data/publicados.json data/eliminados.json && git commit -m "Eliminado: ${{ inputs.guion }}" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
+      - name: Quitar el vídeo del panel
+        run: |
+          G="${{ inputs.guion }}"
+          git fetch -q --depth 1 origin gh-pages || exit 0
+          git worktree add -q /tmp/gp origin/gh-pages && cd /tmp/gp
+          git rm -q --ignore-unmatch "videos/$G.mp4" "videos/$G.jpg"
+          git commit -qm "Quitar vídeo: $G" && git push -q origin HEAD:gh-pages || echo "no estaba en el panel"
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pagina.yml --ref main

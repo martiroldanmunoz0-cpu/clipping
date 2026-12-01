@@ -99,7 +99,8 @@ docs/originalidad.md        ← 10 medidas anti contenido repetitivo + checklist
 docs/interaccion.md         ← cómo interactúan los personajes + prompt por plano
 docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
 docs/CONFIGURACION.md       ← crear canal, credenciales de Google, secrets, panel, auditoría
-web/index.html              ← panel (GitHub Pages): ver vídeos, Producir, Publicar, En marcha
+web/index.html              ← panel (GitHub Pages): Calendario (semana/mes), Vídeos (Producir/Publicar/🗑),
+                              Programados (🇪🇸/🇺🇸), En marcha, Canal. Cambiar hora y Eliminar = reprogramar.yml / eliminar.yml
 .github/workflows/         ← producir.yml (vídeo completo), publicar.yml (YouTube), pagina.yml (panel), voz.yml
 herramientas/publicar.py    ← subida programada a YouTube (API, privado + publishAt)
 canal/marca/                ← avatar.png y banner.png (3 personajes; `node herramientas/anim3d/marca.js canal/marca`)
@@ -166,3 +167,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: clonación de voz como en Youtube-auto (VoxCPM2 + Whisper en GitHub Actions).
 - 2026-12-01: voz clonada OK en Actions (referencia en inglés); Short 001 3D con voz clonada (43 s).
 - 2026-12-01: canal "Dummy Tries It": avatar y banner 3D, panel web, workflows producir/publicar/pagina, guía de configuración, privacidad y términos.
+- 2026-12-01: panel con Calendario como Youtube-auto, cambiar día/hora (también en YouTube) y eliminar vídeos.

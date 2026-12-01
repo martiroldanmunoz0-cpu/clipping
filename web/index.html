@@ -7,9 +7,9 @@
 <link rel="icon" href="marca/avatar.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f2fb;--card:#fff;--ink:#1d1b26;--mute:#6b6880;--line:#e3dff3;--brand:#6c4fd8;--brand2:#241a4f;--yel:#ffcc1f;--ok:#1f9d55;--bad:#d64545}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45}}
-:root[data-theme="dark"]{--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45}
+:root{--bg:#f4f2fb;--card:#fff;--ink:#1d1b26;--mute:#6b6880;--line:#e3dff3;--brand:#6c4fd8;--brand2:#241a4f;--yel:#ffcc1f;--ok:#1f9d55;--bad:#d64545;--chip:#ede8ff;--chipink:#3b2a99}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45;--chip:#2e2552;--chipink:#d9d0ff}}
+:root[data-theme="dark"]{--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45;--chip:#2e2552;--chipink:#d9d0ff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
 header{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;padding:18px 16px}
 .wrap{max-width:1100px;margin:0 auto;padding:0 16px}
@@ -20,11 +20,12 @@ header p{margin:0;opacity:.85;font-size:13px}
 header .sp{flex:1}
 button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:8px 14px;cursor:pointer;background:var(--brand);color:#fff}
 button.sec{background:transparent;color:inherit;border:2px solid currentColor}
+button.del{background:transparent;color:var(--bad);border:2px solid var(--bad)}
 button:disabled{opacity:.5;cursor:default}
 nav{display:flex;gap:6px;margin:16px 0;flex-wrap:wrap}
 nav button{background:var(--card);color:var(--ink);border:1px solid var(--line)}nav button.on{background:var(--ink);color:var(--bg)}
 section{display:none}section.on{display:block}
-h2{font-size:18px;margin:8px 0 12px}
+h2{font-size:18px;margin:8px 0 12px}.hint{color:var(--mute);font-size:13px;margin:-6px 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .card video,.card .ph{width:100%;aspect-ratio:9/16;background:#0d0b14;display:block;object-fit:cover}
@@ -32,18 +33,44 @@ h2{font-size:18px;margin:8px 0 12px}
 .card .b{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{font-size:15px;margin:0}.tag{font-size:12px;color:var(--mute)}
 .pill{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px;background:var(--line)}
-.pill.ok{background:#d6f5e3;color:#11643a}.pill.wait{background:#fff1c2;color:#7a5b00}
+.pill.ok{background:#d6f5e3;color:#11643a}.pill.wait{background:#fff1c2;color:#7a5b00}.pill.busy{background:#e3e9ff;color:#2a3f99}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 input,textarea{font:inherit;width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .list{background:var(--card);border:1px solid var(--line);border-radius:14px}
-.list div{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}.list div:last-child{border:0}
+.list>div{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}.list>div:last-child{border:0}
 .banner{background:#fff1c2;color:#5a4300;border-radius:12px;padding:10px 14px;margin:12px 0}
 .brandimg{max-width:100%;border-radius:14px;border:1px solid var(--line)}
+/* calendario */
+.cal-head{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.cal-head h3{flex:1;margin:0;font-size:17px;text-transform:capitalize;min-width:140px}
+.iconbtn{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:6px 12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border-radius:0;background:var(--card);color:var(--ink);padding:6px 12px}.seg button.on{background:var(--ink);color:var(--bg)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{font-size:11px;color:var(--mute);text-align:center}
+.cal .d{min-height:84px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px;display:flex;flex-direction:column;gap:3px;overflow:hidden}
+.cal .d.out{opacity:.35}.cal .d.today{border-color:var(--brand);border-width:2px}
+.cal .num{font-size:12px;color:var(--mute)}.cal .today .num{color:var(--brand);font-weight:800}
+.week{display:flex;flex-direction:column;gap:6px}
+.wday{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;align-items:flex-start}
+.wday.today{border-color:var(--brand);border-width:2px}
+.wday .dn{width:46px;text-align:center;color:var(--mute);font-size:12px;text-transform:capitalize}.wday .dn b{display:block;font-size:20px;color:var(--ink)}
+.wday .its{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.none{color:var(--mute);padding-top:8px}
+.vchip{display:flex;min-width:0;gap:6px;align-items:center;text-align:left;background:var(--chip);color:var(--chipink);font-weight:600;font-size:13px;padding:6px 9px;border-radius:8px;width:100%}
+.vchip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vchip.past{background:#d6f5e3;color:#11643a;cursor:default}.vchip.busy{opacity:.6}
+.cal .vchip{font-size:11px;padding:3px 5px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--chip);margin-right:5px;vertical-align:-1px}
+.legend span.p::before{background:#d6f5e3}
 dialog{border:0;border-radius:16px;max-width:520px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
-#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;display:none;z-index:9}
+dialog label{font-size:13px;font-weight:700;display:block;margin:10px 0 4px}
+.warn{color:#a15c00;font-size:13px;min-height:18px}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;display:none;z-index:9;max-width:calc(100% - 32px)}
+#toast.bad{background:var(--bad);color:#fff}
 a{color:var(--brand)}
 footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
+@media(max-width:700px){.cal .d{min-height:60px}}
 </style>
 </head>
 <body>
@@ -55,27 +82,40 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
 </div></header>
 
 <div class="wrap">
-  <div class="banner" id="notoken" hidden>Para producir o publicar desde aquí, conecta tu cuenta de GitHub una vez: <button id="notoken-btn">conectar</button></div>
+  <div class="banner" id="notoken" hidden>Para producir, publicar, mover o borrar vídeos desde aquí, conecta tu cuenta de GitHub una vez: <button id="notoken-btn">conectar</button></div>
   <nav id="tabs">
-    <button data-t="videos" class="on">Vídeos</button>
+    <button data-t="calendario" class="on">Calendario</button>
+    <button data-t="videos">Vídeos</button>
+    <button data-t="programados">Programados</button>
     <button data-t="marcha">En marcha</button>
-    <button data-t="publicados">Publicados</button>
     <button data-t="canal">Canal</button>
   </nav>
 
-  <section id="videos" class="on">
+  <section id="calendario" class="on">
+    <div class="cal-head">
+      <button class="iconbtn" id="cal-prev">‹</button><h3 id="cal-title"></h3><button class="iconbtn" id="cal-next">›</button>
+      <button class="iconbtn" id="cal-today">Hoy</button>
+      <div class="seg"><button data-v="semana">Semana</button><button data-v="mes">Mes</button></div>
+    </div>
+    <div id="cal-body"></div>
+    <div class="legend"><span>Programado (tócalo para cambiar día y hora, o eliminarlo)</span><span class="p">Ya publicado</span></div>
+    <p class="hint" style="margin-top:8px">Horas de España 🇪🇸. Para programar un vídeo nuevo: pestaña <b>Vídeos</b> → <b>Publicar</b>.</p>
+  </section>
+
+  <section id="videos">
     <h2>Vídeos</h2>
     <div class="grid" id="eps"></div>
+  </section>
+
+  <section id="programados">
+    <h2>Programados y publicados</h2>
+    <p class="hint">🇪🇸 Hora de España y 🇺🇸 hora de Nueva York (el público es de EE. UU.).</p>
+    <div class="list" id="pubs"><div>Cargando…</div></div>
   </section>
 
   <section id="marcha">
     <h2>Generándose ahora</h2>
     <div class="list" id="runs"><div>Cargando…</div></div>
-  </section>
-
-  <section id="publicados">
-    <h2>Publicados y programados</h2>
-    <div class="list" id="pubs"><div>Cargando…</div></div>
   </section>
 
   <section id="canal">
@@ -99,21 +139,25 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
   </ol>
   <input id="tok" type="password" placeholder="github_pat_…" autocomplete="off">
   <div class="row" style="margin-top:12px;justify-content:flex-end">
-    <button class="sec" id="tokdel" style="color:var(--bad)">Borrar</button>
+    <button class="del" id="tokdel">Borrar</button>
     <button class="sec" id="tokcancel">Cancelar</button>
     <button id="toksave">Guardar</button>
   </div>
 </dialog>
 
-<dialog id="pubdlg">
-  <h2>Publicar en YouTube</h2>
-  <p id="pubtitle" class="tag"></p>
-  <label>Fecha y hora de publicación (hora de España)</label>
-  <input id="pubwhen" type="datetime-local">
-  <p class="tag">Se sube privado y YouTube lo publica solo a esa hora.</p>
-  <div class="row" style="justify-content:flex-end">
-    <button class="sec" id="pubcancel">Cancelar</button>
-    <button id="pubok">Programar</button>
+<dialog id="dlg-when">
+  <h2 id="w-head">Publicar en YouTube</h2>
+  <p id="w-title" class="tag"></p>
+  <p id="w-now" class="tag"></p>
+  <div class="row" style="flex-wrap:nowrap">
+    <div style="flex:1"><label for="w-date">Día</label><input id="w-date" type="date"></div>
+    <div style="flex:1"><label for="w-time">Hora (España)</label><input id="w-time" type="time" step="300"></div>
+  </div>
+  <p class="tag" id="w-ny"></p>
+  <p class="warn" id="w-warn"></p>
+  <div class="row" style="justify-content:space-between">
+    <button class="del" id="w-del">Eliminar vídeo</button>
+    <div class="row"><button class="sec" id="w-cancel">Cancelar</button><button id="w-ok">Guardar</button></div>
   </div>
 </dialog>
 <div id="toast"></div>
@@ -123,89 +167,221 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
 (() => {
   const host = location.hostname.endsWith("github.io") ? location.hostname.split(".")[0] : "martiroldanmunoz0-cpu";
   const OWNER = host, REPO = "clipping", API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+  const TZ = "Europe/Madrid", NY = "America/New_York";
   const store = { get(k) { try { return localStorage.getItem(k) || ""; } catch { return ""; } },
                   set(k, v) { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} } };
   let token = store.get("gh_token");
   const $ = s => document.querySelector(s);
-  const toast = m => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = "none", 3500); };
+  const toast = (m, bad) => { const t = $("#toast"); t.textContent = m; t.className = bad ? "bad" : ""; t.style.display = "block"; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = "none", 4500); };
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const banner = () => { $("#notoken").hidden = !!token; };
   async function gh(path, opt = {}) {
     const headers = { Accept: "application/vnd.github+json", ...(opt.headers || {}) };
     if (token) headers.Authorization = `Bearer ${token}`;
     const r = await fetch(API + path, { ...opt, headers });
-    if (r.status === 401) { toast("El token no vale: vuelve a conectarlo"); throw new Error("401"); }
+    if (r.status === 401) { toast("El token no vale: vuelve a conectarlo", true); throw new Error("401"); }
     if (!r.ok) throw new Error(`${r.status}`);
     return r.status === 204 ? null : r.json();
   }
   const need = () => { if (!token) { $("#dlg").showModal(); return true; } return false; };
   async function dispatch(wf, inputs) {
-    if (need()) return false;
-    try { await gh(`/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main", inputs }) }); toast("✓ Lanzado"); setTimeout(loadRuns, 4000); return true; }
-    catch (e) { toast("No se pudo lanzar (" + e.message + ")"); return false; }
+    if (need()) return null;
+    const t0 = Date.now();
+    try { await gh(`/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main", inputs }) }); setTimeout(loadRuns, 4000); return t0; }
+    catch (e) { toast("No se pudo lanzar (" + e.message + ")", true); return null; }
+  }
+  // espera a que termine la ejecución del workflow cuyo título contiene `id`
+  async function watch(wf, id, t0, okMsg, badMsg) {
+    for (let i = 0; i < 40; i++) {
+      await new Promise(r => setTimeout(r, 10000));
+      try {
+        const r = (await gh(`/actions/workflows/${wf}/runs?per_page=5`)).workflow_runs
+          .filter(x => new Date(x.created_at) >= new Date(t0 - 60000) && (x.display_title || "").includes(id))[0];
+        if (!r || r.status !== "completed") continue;
+        busy.delete(id);
+        if (r.conclusion === "success") { toast(okMsg); setTimeout(loadData, 45000); }
+        else { toast(badMsg, true); window.open(r.html_url, "_blank"); }
+        render(); return;
+      } catch {}
+    }
+    busy.delete(id); render();
   }
 
-  // pestañas
+  // ---------- horas ----------
+  function parts(d, tz) {
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(d).map(x => [x.type, x.value]));
+    return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
+  }
+  function madridToDate(date, time) {
+    const g = new Date(`${date}T${time}:00Z`);
+    for (let i = 0; i < 3; i++) { const p = parts(g, TZ); g.setTime(g.getTime() - (new Date(`${p.date}T${p.time}:00Z`) - new Date(`${date}T${time}:00Z`))); }
+    return g;
+  }
+  const dayKey = d => parts(d, TZ).date;
+  const fmtTime = (d, tz = TZ) => parts(d, tz).time;
+  const fmtDay = d => new Intl.DateTimeFormat("es-ES", { timeZone: TZ, weekday: "long", day: "numeric", month: "long" }).format(d);
+
+  // ---------- pestañas y token ----------
   document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
     document.querySelectorAll("#tabs button, section").forEach(x => x.classList.remove("on"));
     b.classList.add("on"); $("#" + b.dataset.t).classList.add("on"); store.set("tab", b.dataset.t);
   });
   const saved = store.get("tab"); if (saved) document.querySelector(`#tabs [data-t="${saved}"]`)?.click();
-
-  // token
   $("#cfg").onclick = $("#notoken-btn").onclick = () => { $("#tok").value = token; $("#dlg").showModal(); };
   $("#tokcancel").onclick = () => $("#dlg").close();
-  $("#toksave").onclick = () => { token = $("#tok").value.trim(); store.set("gh_token", token); $("#dlg").close(); banner(); toast("✓ Conectado"); };
+  $("#toksave").onclick = () => { token = $("#tok").value.trim(); store.set("gh_token", token); $("#dlg").close(); banner(); toast("✓ Conectado"); loadRuns(); };
   $("#tokdel").onclick = () => { token = ""; store.set("gh_token", ""); $("#dlg").close(); banner(); };
 
-  // datos
+  // ---------- datos ----------
   let DATA = { episodios: [], publicados: [] };
+  const busy = new Set();
+  const titleOf = id => (DATA.episodios.find(e => e.id === id) || {}).titulo || id;
   async function loadData() {
     try { DATA = await (await fetch("datos.json?" + Date.now())).json(); } catch { DATA = { episodios: [], publicados: [] }; }
+    render();
+  }
+  function render() { renderVideos(); renderCalendar(); renderProgramados(); }
+
+  function renderVideos() {
     const pubBy = Object.fromEntries(DATA.publicados.map(p => [p.guion, p]));
     $("#eps").innerHTML = DATA.episodios.length ? DATA.episodios.map(e => {
-      const p = pubBy[e.id];
+      const p = pubBy[e.id], b = busy.has(e.id);
       const media = e.video ? `<video src="videos/${esc(e.id)}.mp4" poster="videos/${esc(e.id)}.jpg" controls preload="none" playsinline></video>`
                             : `<div class="ph">Aún sin vídeo.<br>Pulsa «Producir» (≈ 30 min).</div>`;
-      const estado = p ? `<span class="pill ok">Programado · ${new Date(p.publica).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })}</span>`
-                       : e.video ? `<span class="pill wait">Listo para publicar</span>` : `<span class="pill">Guion</span>`;
+      const estado = b ? `<span class="pill busy">Cambiando…</span>`
+        : p ? `<span class="pill ok">${new Date(p.publica) <= new Date() ? "Publicado" : "Programado"} · ${esc(fmtDay(new Date(p.publica)))} ${esc(fmtTime(new Date(p.publica)))}</span>`
+        : e.video ? `<span class="pill wait">Listo para publicar</span>` : `<span class="pill">Solo guion</span>`;
       return `<div class="card">${media}<div class="b"><h3>${esc(e.titulo)}</h3>
-        <div class="tag">${esc(e.id)} · ${esc(e.tipo)} · ${esc(e.formato)}</div>${estado}
+        <div class="tag">${esc(e.id)} · ${esc(e.formato)}</div>${estado}
         <div class="row" style="margin-top:auto">
-          <button class="sec" data-prod="${esc(e.id)}">${e.video ? "Rehacer" : "Producir"}</button>
-          ${e.video && !p ? `<button data-pub="${esc(e.id)}" data-title="${esc(e.titulo)}">Publicar</button>` : ""}
-          ${p ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">Ver en YouTube</a>` : ""}
+          <button class="sec" data-prod="${esc(e.id)}" ${b ? "disabled" : ""}>${e.video ? "Rehacer" : "Producir"}</button>
+          ${e.video && !p ? `<button data-pub="${esc(e.id)}" ${b ? "disabled" : ""}>Publicar</button>` : ""}
+          ${p && new Date(p.publica) > new Date() ? `<button data-move="${esc(e.id)}" ${b ? "disabled" : ""}>Cambiar hora</button>` : ""}
+          ${p ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">YouTube</a>` : ""}
+          ${(e.video || p) ? `<button class="del" data-del="${esc(e.id)}" ${b ? "disabled" : ""} title="Eliminar vídeo">🗑</button>` : ""}
         </div></div></div>`;
     }).join("") : `<p class="tag">No hay guiones todavía.</p>`;
-    $("#pubs").innerHTML = DATA.publicados.length ? DATA.publicados.slice().reverse().map(p =>
-      `<div><b>${esc(p.guion)}</b><span class="tag">${new Date(p.publica).toLocaleString("es-ES")}</span><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a></div>`).join("")
-      : "<div>Nada publicado todavía.</div>";
   }
-  document.addEventListener("click", async ev => {
-    const prod = ev.target.closest("[data-prod]"), pub = ev.target.closest("[data-pub]");
-    if (prod && confirm(`¿Producir «${prod.dataset.prod}»? Tarda unos 30 minutos.`)) dispatch("producir.yml", { guion: prod.dataset.prod });
-    if (pub) {
-      if (need()) return;
-      $("#pubtitle").textContent = pub.dataset.title; $("#pubdlg").dataset.id = pub.dataset.pub;
-      const d = new Date(Date.now() + 86400000); d.setHours(19, 0, 0, 0);
-      $("#pubwhen").value = new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
-      $("#pubdlg").showModal();
-    }
-  });
-  $("#pubcancel").onclick = () => $("#pubdlg").close();
-  $("#pubok").onclick = async () => {
-    const v = $("#pubwhen").value; if (!v) return;
-    const d = new Date(v), off = -d.getTimezoneOffset(), sign = off >= 0 ? "+" : "-", pad = n => String(Math.abs(n)).padStart(2, "0");
-    const iso = `${v}:00${sign}${pad(Math.trunc(off / 60))}:${pad(off % 60)}`;
-    if (await dispatch("publicar.yml", { guion: $("#pubdlg").dataset.id, fecha: iso })) $("#pubdlg").close();
-  };
 
+  // ---------- calendario ----------
+  let calView = store.get("calView") || (matchMedia("(max-width: 700px)").matches ? "semana" : "mes"), calMonth = null, calWeek = null;
+  function byDay() {
+    const m = {};
+    for (const p of DATA.publicados) { const t = new Date(p.publica); (m[dayKey(t)] ||= []).push({ ...p, t }); }
+    Object.values(m).forEach(a => a.sort((x, y) => x.t - y.t)); return m;
+  }
+  const chip = (q, now) => { const past = q.t <= now, b = busy.has(q.guion);
+    return `<button class="vchip${past ? " past" : ""}${b ? " busy" : ""}" ${past || b ? "" : `data-move="${esc(q.guion)}"`} title="${esc(titleOf(q.guion))}"><b>${esc(fmtTime(q.t))}</b><span>${b ? "cambiando… " : ""}${esc(titleOf(q.guion))}</span></button>`; };
+  const mondayOf = k => { const d = new Date(k + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7); return d; };
+  function renderCalendar() {
+    const now = new Date(), todayK = dayKey(now), m = byDay();
+    document.querySelectorAll(".seg button").forEach(b => b.classList.toggle("on", b.dataset.v === calView));
+    if (calView === "semana") {
+      calWeek ||= mondayOf(todayK);
+      const end = new Date(calWeek); end.setUTCDate(end.getUTCDate() + 6);
+      const f = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short", timeZone: "UTC" });
+      $("#cal-title").textContent = `${f.format(calWeek)} – ${f.format(end)}`;
+      let h = `<div class="week">`;
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(calWeek); d.setUTCDate(d.getUTCDate() + i);
+        const k = d.toISOString().slice(0, 10), its = m[k] || [];
+        const wd = new Intl.DateTimeFormat("es-ES", { weekday: "short", timeZone: "UTC" }).format(d);
+        h += `<div class="wday${k === todayK ? " today" : ""}"><div class="dn">${esc(wd)}<b>${d.getUTCDate()}</b></div><div class="its">${its.length ? its.map(q => chip(q, now)).join("") : `<div class="none">—</div>`}</div></div>`;
+      }
+      $("#cal-body").innerHTML = h + "</div>"; return;
+    }
+    if (!calMonth) { const [y, mo] = todayK.split("-").map(Number); calMonth = { y, m: mo }; }
+    const { y, m: mo } = calMonth;
+    $("#cal-title").textContent = new Intl.DateTimeFormat("es-ES", { month: "long", year: "numeric", timeZone: "UTC" }).format(Date.UTC(y, mo - 1, 15));
+    const off = (new Date(Date.UTC(y, mo - 1, 1)).getUTCDay() + 6) % 7;
+    let h = ["L", "M", "X", "J", "V", "S", "D"].map(d => `<div class="dow">${d}</div>`).join("");
+    for (let i = 0; i < 42; i++) {
+      const d = new Date(Date.UTC(y, mo - 1, 1 - off + i));
+      if (i >= 35 && d.getUTCMonth() !== mo - 1) break;
+      const k = d.toISOString().slice(0, 10), its = m[k] || [];
+      h += `<div class="d${d.getUTCMonth() !== mo - 1 ? " out" : ""}${k === todayK ? " today" : ""}"><span class="num">${d.getUTCDate()}</span>${its.map(q => chip(q, now)).join("")}</div>`;
+    }
+    $("#cal-body").innerHTML = `<div class="cal">${h}</div>`;
+  }
+  document.querySelector(".seg").onclick = e => { const b = e.target.closest("button"); if (!b) return; calView = b.dataset.v; store.set("calView", calView); renderCalendar(); };
+  $("#cal-prev").onclick = () => { if (calView === "semana") calWeek.setUTCDate(calWeek.getUTCDate() - 7); else if (--calMonth.m < 1) { calMonth.m = 12; calMonth.y--; } renderCalendar(); };
+  $("#cal-next").onclick = () => { if (calView === "semana") calWeek.setUTCDate(calWeek.getUTCDate() + 7); else if (++calMonth.m > 12) { calMonth.m = 1; calMonth.y++; } renderCalendar(); };
+  $("#cal-today").onclick = () => { calMonth = null; calWeek = null; renderCalendar(); };
+
+  function renderProgramados() {
+    const L = DATA.publicados.slice().sort((a, b) => new Date(a.publica) - new Date(b.publica)), now = new Date();
+    $("#pubs").innerHTML = L.length ? L.map(p => { const t = new Date(p.publica), past = t <= now;
+      return `<div><span class="pill ${past ? "ok" : "wait"}">${past ? "Publicado" : "Programado"}</span>
+        <b style="flex:1;min-width:180px">${esc(titleOf(p.guion))}</b>
+        <span class="tag">🇪🇸 ${esc(fmtDay(t))} ${esc(fmtTime(t))} · 🇺🇸 ${esc(fmtTime(t, NY))}</span>
+        <a href="${esc(p.url)}" target="_blank" rel="noopener">YouTube</a>
+        ${past ? "" : `<button class="sec" data-move="${esc(p.guion)}" ${busy.has(p.guion) ? "disabled" : ""}>Cambiar</button>`}</div>`; }).join("")
+      : "<div>Nada programado todavía.</div>";
+  }
+
+  // ---------- publicar / cambiar hora / eliminar ----------
+  let mode = null, cur = null;
+  function openWhen(id, m) {
+    if (need()) return;
+    mode = m; cur = id;
+    const p = DATA.publicados.find(x => x.guion === id);
+    $("#w-head").textContent = m === "pub" ? "Publicar en YouTube" : "Cambiar día y hora";
+    $("#w-title").textContent = titleOf(id);
+    $("#w-now").textContent = p ? `Ahora: ${fmtDay(new Date(p.publica))} a las ${fmtTime(new Date(p.publica))}` : "Se sube privado y YouTube lo publica solo a esa hora.";
+    const base = p ? new Date(p.publica) : (() => { const d = new Date(Date.now() + 86400000); return madridToDate(parts(d, TZ).date, "19:00"); })();
+    const pp = parts(base, TZ); $("#w-date").value = pp.date; $("#w-time").value = pp.time; $("#w-date").min = parts(new Date(), TZ).date;
+    $("#w-del").hidden = m === "pub"; check(); $("#dlg-when").showModal();
+  }
+  function check() {
+    const date = $("#w-date").value, time = $("#w-time").value; $("#w-ny").textContent = ""; $("#w-warn").textContent = "";
+    if (!date || !time) return "Elige día y hora.";
+    const when = madridToDate(date, time);
+    $("#w-ny").textContent = `🇺🇸 En Nueva York: ${fmtTime(when, NY)} (${new Intl.DateTimeFormat("es-ES", { timeZone: NY, weekday: "long" }).format(when)})`;
+    if (when < new Date(Date.now() + 20 * 60000)) return "Tiene que ser al menos 20 minutos en el futuro.";
+    const same = DATA.publicados.filter(x => x.guion !== cur && dayKey(new Date(x.publica)) === date);
+    const near = same.find(x => Math.abs(new Date(x.publica) - when) < 2 * 3600000);
+    let w = ""; if (same.length >= 3) w = `Ese día ya hay ${same.length} vídeos. `;
+    if (near) w += `Queda a menos de 2 horas de «${titleOf(near.guion).slice(0, 40)}».`;
+    $("#w-warn").textContent = w; return null;
+  }
+  $("#w-date").onchange = $("#w-time").onchange = () => { const e = check(); if (e) $("#w-warn").textContent = e; };
+  $("#w-cancel").onclick = () => $("#dlg-when").close();
+  $("#w-ok").onclick = async () => {
+    const err = check(); if (err) { $("#w-warn").textContent = err; return; }
+    const date = $("#w-date").value, time = $("#w-time").value, id = cur; $("#dlg-when").close();
+    if (mode === "pub") {
+      const t0 = await dispatch("publicar.yml", { guion: id, fecha: madridToDate(date, time).toISOString() });
+      if (t0) { busy.add(id); render(); toast("Subiendo a YouTube… (2–3 min)"); watch("publicar.yml", id, t0, "✓ Subido y programado en YouTube", "✕ No se pudo subir. Mira «detalles»."); }
+    } else {
+      const p = DATA.publicados.find(x => x.guion === id), before = p.publica;
+      const t0 = await dispatch("reprogramar.yml", { guion: id, fecha: date, hora: time });
+      if (t0) { p.publica = madridToDate(date, time).toISOString(); busy.add(id); render(); toast("Cambiando la fecha en YouTube… (1–2 min)");
+        watch("reprogramar.yml", id, t0, "✓ Fecha cambiada también en YouTube", "✕ No se pudo cambiar en YouTube.").then(() => { if (busy.has(id)) p.publica = before; }); }
+    }
+  };
+  async function del(id) {
+    if (need()) return;
+    if (!confirm(`¿Eliminar «${titleOf(id)}»?\n\nSe borra de YouTube (si estaba subido), del calendario y del panel. El guion se conserva por si quieres rehacerlo. No se puede deshacer.`)) return;
+    $("#dlg-when").close();
+    const t0 = await dispatch("eliminar.yml", { guion: id });
+    if (t0) { busy.add(id); render(); toast("Eliminando… (1–2 min)"); watch("eliminar.yml", id, t0, "✓ Vídeo eliminado. Su hueco queda libre.", "✕ No se pudo eliminar (¿ya era público?). Mira «detalles»."); }
+  }
+  $("#w-del").onclick = () => del(cur);
+  document.addEventListener("click", ev => {
+    const t = ev.target.closest("[data-prod],[data-pub],[data-move],[data-del]"); if (!t) return;
+    if (t.dataset.prod) { if (confirm(`¿Producir «${titleOf(t.dataset.prod)}»? Tarda unos 30 minutos.`)) dispatch("producir.yml", { guion: t.dataset.prod }).then(t0 => t0 && toast("✓ Producción lanzada (≈ 30 min)")); }
+    else if (t.dataset.pub) openWhen(t.dataset.pub, "pub");
+    else if (t.dataset.move) openWhen(t.dataset.move, "move");
+    else if (t.dataset.del) del(t.dataset.del);
+  });
+
+  // ---------- en marcha ----------
   async function loadRuns() {
     try {
       const r = await gh("/actions/runs?per_page=12");
       const icon = x => x.status !== "completed" ? "⏳" : x.conclusion === "success" ? "✅" : "❌";
-      $("#runs").innerHTML = r.workflow_runs.map(x => `<div>${icon(x)} <b>${esc(x.name)}</b>
-        <span class="tag">${new Date(x.created_at).toLocaleString("es-ES")}</span>
+      $("#runs").innerHTML = r.workflow_runs.map(x => `<div>${icon(x)} <b>${esc(x.display_title || x.name)}</b>
+        <span class="tag">${new Date(x.created_at).toLocaleString("es-ES", { timeZone: TZ })}</span>
         <a href="${esc(x.html_url)}" target="_blank" rel="noopener">detalles</a></div>`).join("") || "<div>Nada en marcha.</div>";
     } catch { $("#runs").innerHTML = "<div>No se pudo leer (conecta el token).</div>"; }
   }

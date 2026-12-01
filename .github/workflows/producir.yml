@@ -1,4 +1,5 @@
 name: Producir vídeo
+run-name: "Producir ${{ inputs.guion }}"
 
 # Guion → voz clonada (si falta) → efectos → animación 3D → vídeo en el panel (rama gh-pages).
 on:

@@ -1,0 +1,38 @@
+name: Reprogramar vídeo
+run-name: "Reprogramar ${{ inputs.guion }} → ${{ inputs.fecha }} ${{ inputs.hora }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Vídeo (ej. 001-kola-superdeep)", required: true, type: string }
+      fecha: { description: "Nuevo día (AAAA-MM-DD, hora de España)", required: true, type: string }
+      hora: { description: "Nueva hora (HH:MM, hora de España)", required: true, type: string }
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: { group: calendario, cancel-in-progress: false }
+
+jobs:
+  reprogramar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - name: Cambiar la fecha en YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python herramientas/reprogramar.py --guion "${{ inputs.guion }}" --fecha "${{ inputs.fecha }}" --hora "${{ inputs.hora }}"
+      - name: Guardar
+        run: |
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          git add data/publicados.json && git commit -m "Reprogramado: ${{ inputs.guion }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pagina.yml --ref main

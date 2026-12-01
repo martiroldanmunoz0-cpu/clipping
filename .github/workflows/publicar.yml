@@ -1,4 +1,5 @@
 name: Publicar en YouTube
+run-name: "Publicar ${{ inputs.guion }} → ${{ inputs.fecha }}"
 
 on:
   workflow_dispatch:
