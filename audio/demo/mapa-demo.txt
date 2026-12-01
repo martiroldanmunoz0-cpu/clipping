@@ -1,0 +1,9 @@
+# Demo sobre el audio de muestra (sin saber aún el texto, cortes en pausas naturales)
+0     2.5   sorpresa      # gancho
+32.7  38.6  tension
+pausa 38.6  0.5
+38.6  54.4  misterio
+pausa 54.4  0.6
+54.4  77.1  emocion
+pausa 77.1  0.7
+77.1  fin   revelacion

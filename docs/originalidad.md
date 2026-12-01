@@ -27,7 +27,7 @@ los vídeos. Convierte vídeos sueltos en una **serie**, que es lo contrario de 
 → Hacer `canal/personaje.md` (diseño, rasgos, frases, cosas que nunca haría) y una hoja de
 referencia visual para que se vea **igual** en todas las animaciones.
 
-### 2. Ángulo hispano
+### 2. Ángulo hispano (ver `docs/idioma-y-dinero.md`: si el canal va en inglés, pasa a ser parte de la variedad)
 Historias, inventos, lugares, récords y "¿qué pasaría si…?" de **España y Latinoamérica**: el
 metro de Madrid, el desierto de Atacama, el volcán de La Palma, el Canal de Panamá, la tomatina…
 Los canales en inglés no los cubren, así que es original por definición y con menos competencia.

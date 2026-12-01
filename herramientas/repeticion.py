@@ -56,7 +56,7 @@ def todos():
     out = []
     for d, _, fs in os.walk(RAIZ):
         for f in sorted(fs):
-            if f.endswith(".md"):
+            if f.endswith(".md") and not f.startswith("PLANTILLA"):
                 out.append(os.path.join(d, f))
     return sorted(out)
 

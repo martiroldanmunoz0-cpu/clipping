@@ -1,19 +1,38 @@
 # md.md — Memoria del proyecto (leer esto primero en cada conversación nueva)
 
+> Este archivo es la memoria entre conversaciones. `CLAUDE.md` hace que Claude lo lea solo al
+> abrir este repo. Todo lo que el usuario pida o decida se apunta aquí.
+
 ## Qué es este proyecto
 Repo: https://github.com/martiroldanmunoz0-cpu/clipping (público).
-Canal de YouTube en **español** con **Shorts + vídeos largos**. Animación 3D explicativa al
-estilo del **género** de Zach D Films ("¿qué pasaría si…?", "cómo funciona…"). Voz **IA** que
-genera el usuario. Claude hace investigación, guiones, ganchos, títulos/miniaturas, SEO,
-capítulos, planificación y control de originalidad.
+Canal de YouTube con **Shorts + vídeos largos**. Animación 3D explicativa del **género** de
+Zach D Films ("¿qué pasaría si…?", "cómo funciona…"), con personajes que interactúan con el
+entorno. Voz **IA** que genera el usuario. Claude hace investigación, guiones, ganchos,
+títulos/miniaturas, SEO, capítulos, planificación, tono de voz y control de originalidad.
+
+## Instrucciones del usuario (no olvidar nunca)
+Cada vez que el usuario dé una instrucción, característica o preferencia, se añade aquí con fecha.
+- 2026-12-01 — Referencia: **Zach D Films**. "Que sean cosas así."
+- 2026-12-01 — La voz la hace el usuario **con IA**. Claude ajusta el **tono según lo que pase**
+  en el vídeo (`herramientas/tono.py` + etiquetas [emoción] en el guion).
+- 2026-12-01 — Lo más importante: tener algo **único nuestro** para que YouTube no tumbe los
+  vídeos por contenido repetitivo. Le gustan las **10 medidas** de `docs/originalidad.md`.
+- 2026-12-01 — Los **personajes interactúan con las cosas y el entorno**, como en Zach D Films.
+  Reglas en `docs/interaccion.md`.
+- 2026-12-01 — Preocupación: español = menos competencia pero **monetiza peor que EE. UU.**
+  (análisis en `docs/idioma-y-dinero.md`; decisión pendiente).
+- 2026-12-01 — Quiere que `md.md` guarde todo para poder cambiar de chat sin perder nada.
 
 ## Decisiones tomadas
-- **Nicho:** animación 3D "¿qué pasaría si…?" en español, con **protagonista propio fijo** y
-  **ángulo hispano**. Misterios/historia real = uno de los formatos. Ver `docs/nicho.md`.
-- **Originalidad (anti "contenido no auténtico"):** 10 medidas en `docs/originalidad.md`. Las 3
-  clave: protagonista fijo, ángulo hispano, rotación de 5 formatos. Antes de grabar cualquier
-  guion: `python3 herramientas/repeticion.py <guion>`.
-- **Algoritmo:** resumen en `docs/algoritmo.md`. Reglas de oro:
+- **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
+  historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
+- **Originalidad:** 10 medidas en `docs/originalidad.md`. Antes de grabar un guion:
+  `python3 herramientas/repeticion.py <guion>`.
+- **Interacción:** acción física cada 2–3 s, causa → consecuencia visible, el entorno reacciona,
+  reacción facial en cada giro, final en bucle. `docs/interaccion.md`.
+- **Guiones:** siempre con `guiones/PLANTILLA.md` (tabla por plano: voz [emoción] / acción /
+  interacción / entorno / cámara / sonido).
+- **Algoritmo** (`docs/algoritmo.md`):
   1. Shorts: los 2 primeros segundos deciden (visto vs. deslizado). Empezar en la acción, texto en
      pantalla, final que hace bucle con el inicio.
   2. Largos: título + miniatura como una unidad; la promesa se confirma en los primeros 30 s;
@@ -22,31 +41,40 @@ capítulos, planificación y control de originalidad.
      dichas en el primer minuto. Capítulos siempre.
   4. Evitar: consejo médico, crímenes recientes, política, tragedias. Salud = minoría y con fuente.
   5. Ritmo: máx. 1 Short/día + 1 largo/semana al principio.
+  6. Los Shorts sirven para crecer; el dinero lo dan los largos.
 - **Herramientas:** skills de Jake Schincariol (`youtube-agent-skill`, MIT) en
-  `.claude/skills/yt-*`. Comandos: `/yt-script`, `/yt-package`, `/yt-seo`, `/yt-shorts`,
-  `/yt-chapters`, `/yt-viral`, `/yt-retention`, `/yt-edit`, `/yt-plan`, `/yt-comment`, `/yt-audit`.
-  `hookscore.py` y `title.py` están calibrados en inglés → en español puntúan más bajo.
+  `.claude/skills/yt-*`: `/yt-script`, `/yt-package`, `/yt-seo`, `/yt-shorts`, `/yt-chapters`,
+  `/yt-viral`, `/yt-retention`, `/yt-edit`, `/yt-plan`, `/yt-comment`, `/yt-audit`.
+  `hookscore.py` y `title.py` están calibrados en inglés.
 
-## Voz (audio de muestra 2026-12-01, 89 s)
-- Voz IA generada por el usuario. Volumen **-14,4 LUFS** (perfecto para YouTube, que normaliza a -14).
-- Solo **2 pausas** > 0,25 s en 89 s → lectura continua y rápida, como Zach D Films. Bien para Shorts.
-- Rango dinámico **3 LU** (muy plano) → suena monótona. Mejorar: pausa antes de la revelación,
-  énfasis en la palabra clave, generar frase a frase en las partes importantes.
-- No se pudo transcribir (la red del entorno bloquea el modelo). Pendiente: el usuario pega el
-  texto del guion de ese audio para analizar estilo/gancho.
+## Voz
+- Muestra (2026-12-01, 89 s): voz IA, -14,4 LUFS (bien), solo 2 pausas (rápida, estilo Zach),
+  rango dinámico **3 LU = monótona**.
+- `herramientas/tono.py voz.mp3 mapa.txt salida.mp3` → aplica emociones por tramo (tono,
+  velocidad, volumen, EQ), pausas dramáticas y normaliza a -14 LUFS. Demo en `audio/demo/`:
+  rango pasó de 3 a 6,9 LU. `--pausas` encuentra los puntos de corte; `--emociones` lista las 11.
+- Mejor aún: generar cada frase con su emoción en el programa de voz IA (mismas etiquetas
+  [emoción] del guion) y usar `tono.py` para retocar.
+- Pendiente: el texto del audio de muestra (no se pudo transcribir: red bloqueada) y saber qué
+  programa de voz usa el usuario.
 
 ## Estructura
 ```
-md.md                     ← este archivo
-CLAUDE.md                 ← apunta aquí
-docs/algoritmo.md         ← cómo funciona el algoritmo
-docs/nicho.md             ← nicho, referencia, ideas, qué evitar
-docs/originalidad.md      ← 10 medidas anti contenido repetitivo + checklist de publicación
-herramientas/repeticion.py← compara un guion con los anteriores (gancho, texto, formato)
-canal/voice.md            ← perfil de voz (los skills lo leen). Copiar a ~/.claude/youtube/voice.md
-guiones/shorts/ largos/   ← un .md por vídeo, con cabecera `formato:` y `gancho:`
-.claude/skills/           ← skills yt-*
-third_party/              ← licencia MIT del skill original
+md.md                       ← este archivo (memoria)
+CLAUDE.md                   ← obliga a leer y actualizar md.md
+docs/algoritmo.md           ← cómo funciona el algoritmo
+docs/nicho.md               ← nicho, referencia, ideas, qué evitar
+docs/originalidad.md        ← 10 medidas anti contenido repetitivo + checklist
+docs/interaccion.md         ← cómo interactúan los personajes + prompt por plano
+docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
+herramientas/repeticion.py  ← compara un guion con los anteriores
+herramientas/tono.py        ← cambia el tono de la voz por tramos
+guiones/PLANTILLA.md        ← plantilla de guion por planos
+guiones/shorts/ largos/     ← un .md por vídeo
+audio/demo/                 ← demo de tono
+canal/voice.md              ← perfil de voz (los skills lo leen) → ~/.claude/youtube/voice.md
+.claude/skills/             ← skills yt-*
+third_party/                ← licencia MIT del skill original
 ```
 
 ## Al empezar una conversación nueva
@@ -55,10 +83,12 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
+- [ ] **Usuario decide idioma:** inglés + pista en español (recomendado) / solo español / dos canales.
+- [ ] Usuario: qué programa de voz IA usa + texto del audio de muestra.
 - [ ] Diseñar el protagonista → `canal/personaje.md` (nombre, aspecto, personalidad, coletillas).
 - [ ] Biblia de estilo visual → `canal/estilo.md` (paleta, luz, tipografía, sonido de marca).
-- [ ] Rellenar `canal/voice.md` con el texto del audio de muestra.
-- [ ] Lista de 20 temas (≥ 1/3 con ángulo hispano) y primer lote: 1 largo + 5 Shorts.
+- [ ] Usuario: qué herramienta usa para animar (afecta a cómo escribir los prompts por plano).
+- [ ] Lista de 20 temas y primer lote: 1 largo + 5 Shorts.
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
@@ -66,3 +96,5 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: referencia cambia a Zach D Films; voz IA; docs/originalidad.md y
   herramientas/repeticion.py creados.
 - 2026-12-01: subido a GitHub en `martiroldanmunoz0-cpu/clipping`.
+- 2026-12-01: herramientas/tono.py (+ demo), docs/interaccion.md, guiones/PLANTILLA.md,
+  docs/idioma-y-dinero.md; sección "Instrucciones del usuario" en md.md.
