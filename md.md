@@ -43,6 +43,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   (client id, client secret, token) para subir vídeos, como en Youtube-auto.
 - 2026-12-01 — Quiere hacer la puesta en marcha **paso a paso, desde cero, creándolo todo** (cuenta, canal,
   Google Cloud, secrets, panel). Guiarle de uno en uno y esperar su "hecho". Progreso abajo en "Puesta en marcha".
+- 2026-12-01 — Panel: añadir **Calendario** de publicación como el de Youtube-auto, y poder **borrar vídeos** y
+  **cambiar la hora** de publicación desde el panel (pedido antes de crear el token del panel).
 - 2026-12-01 — **Voz: clonar la voz de su audio de muestra** ("lo más parecida posible"), **como se hizo
   en su repo Youtube-auto** (VoxCPM2 + Whisper en GitHub Actions). No quiere generar él las frases.
 
