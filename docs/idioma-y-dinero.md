@@ -1,4 +1,4 @@
-# ¿Español o inglés? (decisión pendiente del usuario)
+# ¿Español o inglés? → DECIDIDO: inglés (2026-12-01)
 
 ## El problema que planteó el usuario
 En español hay menos competencia, pero se paga bastante menos que en EE. UU.

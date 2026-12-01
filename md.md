@@ -5,7 +5,7 @@
 
 ## Qué es este proyecto
 Repo: https://github.com/martiroldanmunoz0-cpu/clipping (público).
-Canal de YouTube con **Shorts + vídeos largos**. Animación 3D explicativa del **género** de
+Canal de YouTube **en inglés** (con pista de audio en español si se puede) con **Shorts + vídeos largos**. Animación 3D explicativa del **género** de
 Zach D Films ("¿qué pasaría si…?", "cómo funciona…"), con personajes que interactúan con el
 entorno. Voz **IA** que genera el usuario. Claude hace investigación, guiones, ganchos,
 títulos/miniaturas, SEO, capítulos, planificación, tono de voz y control de originalidad.
@@ -22,6 +22,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-01 — Preocupación: español = menos competencia pero **monetiza peor que EE. UU.**
   (análisis en `docs/idioma-y-dinero.md`; decisión pendiente).
 - 2026-12-01 — Quiere que `md.md` guarde todo para poder cambiar de chat sin perder nada.
+- 2026-12-01 — **La voz está perfecta** (la voz IA del usuario se queda tal cual).
+- 2026-12-01 — **DECIDIDO: canal en INGLÉS** (paga mucho más que Latam), con características
+  **únicas y nuestras** para resaltar, que no tumben el canal y poder brillar. Ver `docs/identidad.md`.
+- 2026-12-01 — El canal de YouTube aún no está creado.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -67,6 +71,7 @@ docs/nicho.md               ← nicho, referencia, ideas, qué evitar
 docs/originalidad.md        ← 10 medidas anti contenido repetitivo + checklist
 docs/interaccion.md         ← cómo interactúan los personajes + prompt por plano
 docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
+docs/identidad.md           ← lo único nuestro en inglés: protagonista, contador de vidas, HUD, real proof
 herramientas/repeticion.py  ← compara un guion con los anteriores
 herramientas/tono.py        ← cambia el tono de la voz por tramos
 guiones/PLANTILLA.md        ← plantilla de guion por planos
@@ -83,8 +88,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ```
 
 ## Pendiente
-- [ ] **Usuario decide idioma:** inglés + pista en español (recomendado) / solo español / dos canales.
-- [ ] Usuario: qué programa de voz IA usa + texto del audio de muestra.
+- [ ] Usuario elige protagonista: A muñeco indestructible (recomendado) / B gafe / C dúo (`docs/identidad.md`).
+- [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
+- [ ] Comprobar en YouTube Studio si hay audio multiidioma (pista en español).
+- [ ] Usuario: qué programa de voz IA usa (la voz ya está aprobada).
 - [ ] Diseñar el protagonista → `canal/personaje.md` (nombre, aspecto, personalidad, coletillas).
 - [ ] Biblia de estilo visual → `canal/estilo.md` (paleta, luz, tipografía, sonido de marca).
 - [ ] Usuario: qué herramienta usa para animar (afecta a cómo escribir los prompts por plano).
@@ -98,3 +105,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: subido a GitHub en `martiroldanmunoz0-cpu/clipping`.
 - 2026-12-01: herramientas/tono.py (+ demo), docs/interaccion.md, guiones/PLANTILLA.md,
   docs/idioma-y-dinero.md; sección "Instrucciones del usuario" en md.md.
+- 2026-12-01: decidido inglés; docs/identidad.md con 8 rasgos únicos y 3 conceptos de protagonista.
