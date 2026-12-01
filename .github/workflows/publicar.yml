@@ -1,0 +1,41 @@
+name: Publicar en YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Guion (ej. 001-kola-superdeep)", required: true }
+      fecha: { description: "Cuándo se publica (ej. 2026-12-05T19:00:00+01:00)", required: true }
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: { group: publicar, cancel-in-progress: false }
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: gh-pages, path: gp }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - name: Subir
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GUION: ${{ github.event.inputs.guion }}
+          FECHA: ${{ github.event.inputs.fecha }}
+        run: |
+          F=$(ls guiones/*/"$GUION".json | head -1)
+          python herramientas/publicar.py "$F" "gp/videos/$GUION.mp4" "$FECHA"
+      - name: Guardar registro
+        run: |
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          git add data/publicados.json && git commit -m "Publicado: ${{ github.event.inputs.guion }}" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pagina.yml --ref main

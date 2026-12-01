@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dummy Tries It · Panel</title>
+<link rel="icon" href="marca/avatar.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2fb;--card:#fff;--ink:#1d1b26;--mute:#6b6880;--line:#e3dff3;--brand:#6c4fd8;--brand2:#241a4f;--yel:#ffcc1f;--ok:#1f9d55;--bad:#d64545}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45}}
+:root[data-theme="dark"]{--bg:#15121f;--card:#1f1b2e;--ink:#f1effa;--mute:#a7a3bd;--line:#2f2a45}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+header{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;padding:18px 16px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header .wrap{display:flex;align-items:center;gap:14px;padding:0}
+header img{width:56px;height:56px;border-radius:50%;border:3px solid var(--yel)}
+header h1{margin:0;font-size:22px;font-weight:900}header h1 span{color:var(--yel)}
+header p{margin:0;opacity:.85;font-size:13px}
+header .sp{flex:1}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:8px 14px;cursor:pointer;background:var(--brand);color:#fff}
+button.sec{background:transparent;color:inherit;border:2px solid currentColor}
+button:disabled{opacity:.5;cursor:default}
+nav{display:flex;gap:6px;margin:16px 0;flex-wrap:wrap}
+nav button{background:var(--card);color:var(--ink);border:1px solid var(--line)}nav button.on{background:var(--ink);color:var(--bg)}
+section{display:none}section.on{display:block}
+h2{font-size:18px;margin:8px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card video,.card .ph{width:100%;aspect-ratio:9/16;background:#0d0b14;display:block;object-fit:cover}
+.card .ph{display:grid;place-items:center;color:#8d88a8;font-size:13px;text-align:center;padding:20px}
+.card .b{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:15px;margin:0}.tag{font-size:12px;color:var(--mute)}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px;background:var(--line)}
+.pill.ok{background:#d6f5e3;color:#11643a}.pill.wait{background:#fff1c2;color:#7a5b00}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,textarea{font:inherit;width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.list div{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}.list div:last-child{border:0}
+.banner{background:#fff1c2;color:#5a4300;border-radius:12px;padding:10px 14px;margin:12px 0}
+.brandimg{max-width:100%;border-radius:14px;border:1px solid var(--line)}
+dialog{border:0;border-radius:16px;max-width:520px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;display:none;z-index:9}
+a{color:var(--brand)}
+footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="marca/avatar.png" alt="">
+  <div><h1>DUMMY <span>TRIES IT</span></h1><p>Panel del canal · He tries it so you don't have to.</p></div>
+  <div class="sp"></div>
+  <button class="sec" id="cfg">⚙︎ Conectar</button>
+</div></header>
+
+<div class="wrap">
+  <div class="banner" id="notoken" hidden>Para producir o publicar desde aquí, conecta tu cuenta de GitHub una vez: <button id="notoken-btn">conectar</button></div>
+  <nav id="tabs">
+    <button data-t="videos" class="on">Vídeos</button>
+    <button data-t="marcha">En marcha</button>
+    <button data-t="publicados">Publicados</button>
+    <button data-t="canal">Canal</button>
+  </nav>
+
+  <section id="videos" class="on">
+    <h2>Vídeos</h2>
+    <div class="grid" id="eps"></div>
+  </section>
+
+  <section id="marcha">
+    <h2>Generándose ahora</h2>
+    <div class="list" id="runs"><div>Cargando…</div></div>
+  </section>
+
+  <section id="publicados">
+    <h2>Publicados y programados</h2>
+    <div class="list" id="pubs"><div>Cargando…</div></div>
+  </section>
+
+  <section id="canal">
+    <h2>Foto de perfil y banner</h2>
+    <div class="row" style="align-items:flex-start">
+      <a href="marca/avatar.png" download><img class="brandimg" src="marca/avatar.png" style="width:180px;border-radius:50%" alt="Foto de perfil"></a>
+      <a href="marca/banner.png" download style="flex:1;min-width:260px"><img class="brandimg" src="marca/banner.png" alt="Banner"></a>
+    </div>
+    <p class="tag">Pulsa una imagen para descargarla y súbela en YouTube Studio → Personalización → Imagen de marca.</p>
+  </section>
+</div>
+
+<dialog id="dlg">
+  <h2>Conectar con GitHub</h2>
+  <ol>
+    <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">esta página de GitHub</a>.</li>
+    <li><b>Token name</b>: panel-dummy. <b>Expiration</b>: 1 año.</li>
+    <li><b>Repository access</b>: Only select repositories → <b>clipping</b>.</li>
+    <li><b>Permissions</b> → Repository: <b>Actions: Read and write</b> y <b>Contents: Read and write</b>.</li>
+    <li>Pulsa <b>Generate token</b>, cópialo y pégalo aquí. Se guarda solo en este navegador.</li>
+  </ol>
+  <input id="tok" type="password" placeholder="github_pat_…" autocomplete="off">
+  <div class="row" style="margin-top:12px;justify-content:flex-end">
+    <button class="sec" id="tokdel" style="color:var(--bad)">Borrar</button>
+    <button class="sec" id="tokcancel">Cancelar</button>
+    <button id="toksave">Guardar</button>
+  </div>
+</dialog>
+
+<dialog id="pubdlg">
+  <h2>Publicar en YouTube</h2>
+  <p id="pubtitle" class="tag"></p>
+  <label>Fecha y hora de publicación (hora de España)</label>
+  <input id="pubwhen" type="datetime-local">
+  <p class="tag">Se sube privado y YouTube lo publica solo a esa hora.</p>
+  <div class="row" style="justify-content:flex-end">
+    <button class="sec" id="pubcancel">Cancelar</button>
+    <button id="pubok">Programar</button>
+  </div>
+</dialog>
+<div id="toast"></div>
+<footer><a href="PRIVACIDAD.md">Privacidad</a> · <a href="TERMINOS.md">Términos</a> · Usa los Servicios de API de YouTube</footer>
+
+<script>
+(() => {
+  const host = location.hostname.endsWith("github.io") ? location.hostname.split(".")[0] : "martiroldanmunoz0-cpu";
+  const OWNER = host, REPO = "clipping", API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+  const store = { get(k) { try { return localStorage.getItem(k) || ""; } catch { return ""; } },
+                  set(k, v) { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} } };
+  let token = store.get("gh_token");
+  const $ = s => document.querySelector(s);
+  const toast = m => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = "none", 3500); };
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const banner = () => { $("#notoken").hidden = !!token; };
+  async function gh(path, opt = {}) {
+    const headers = { Accept: "application/vnd.github+json", ...(opt.headers || {}) };
+    if (token) headers.Authorization = `Bearer ${token}`;
+    const r = await fetch(API + path, { ...opt, headers });
+    if (r.status === 401) { toast("El token no vale: vuelve a conectarlo"); throw new Error("401"); }
+    if (!r.ok) throw new Error(`${r.status}`);
+    return r.status === 204 ? null : r.json();
+  }
+  const need = () => { if (!token) { $("#dlg").showModal(); return true; } return false; };
+  async function dispatch(wf, inputs) {
+    if (need()) return false;
+    try { await gh(`/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main", inputs }) }); toast("✓ Lanzado"); setTimeout(loadRuns, 4000); return true; }
+    catch (e) { toast("No se pudo lanzar (" + e.message + ")"); return false; }
+  }
+
+  // pestañas
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+    document.querySelectorAll("#tabs button, section").forEach(x => x.classList.remove("on"));
+    b.classList.add("on"); $("#" + b.dataset.t).classList.add("on"); store.set("tab", b.dataset.t);
+  });
+  const saved = store.get("tab"); if (saved) document.querySelector(`#tabs [data-t="${saved}"]`)?.click();
+
+  // token
+  $("#cfg").onclick = $("#notoken-btn").onclick = () => { $("#tok").value = token; $("#dlg").showModal(); };
+  $("#tokcancel").onclick = () => $("#dlg").close();
+  $("#toksave").onclick = () => { token = $("#tok").value.trim(); store.set("gh_token", token); $("#dlg").close(); banner(); toast("✓ Conectado"); };
+  $("#tokdel").onclick = () => { token = ""; store.set("gh_token", ""); $("#dlg").close(); banner(); };
+
+  // datos
+  let DATA = { episodios: [], publicados: [] };
+  async function loadData() {
+    try { DATA = await (await fetch("datos.json?" + Date.now())).json(); } catch { DATA = { episodios: [], publicados: [] }; }
+    const pubBy = Object.fromEntries(DATA.publicados.map(p => [p.guion, p]));
+    $("#eps").innerHTML = DATA.episodios.length ? DATA.episodios.map(e => {
+      const p = pubBy[e.id];
+      const media = e.video ? `<video src="videos/${esc(e.id)}.mp4" poster="videos/${esc(e.id)}.jpg" controls preload="none" playsinline></video>`
+                            : `<div class="ph">Aún sin vídeo.<br>Pulsa «Producir» (≈ 30 min).</div>`;
+      const estado = p ? `<span class="pill ok">Programado · ${new Date(p.publica).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })}</span>`
+                       : e.video ? `<span class="pill wait">Listo para publicar</span>` : `<span class="pill">Guion</span>`;
+      return `<div class="card">${media}<div class="b"><h3>${esc(e.titulo)}</h3>
+        <div class="tag">${esc(e.id)} · ${esc(e.tipo)} · ${esc(e.formato)}</div>${estado}
+        <div class="row" style="margin-top:auto">
+          <button class="sec" data-prod="${esc(e.id)}">${e.video ? "Rehacer" : "Producir"}</button>
+          ${e.video && !p ? `<button data-pub="${esc(e.id)}" data-title="${esc(e.titulo)}">Publicar</button>` : ""}
+          ${p ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">Ver en YouTube</a>` : ""}
+        </div></div></div>`;
+    }).join("") : `<p class="tag">No hay guiones todavía.</p>`;
+    $("#pubs").innerHTML = DATA.publicados.length ? DATA.publicados.slice().reverse().map(p =>
+      `<div><b>${esc(p.guion)}</b><span class="tag">${new Date(p.publica).toLocaleString("es-ES")}</span><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a></div>`).join("")
+      : "<div>Nada publicado todavía.</div>";
+  }
+  document.addEventListener("click", async ev => {
+    const prod = ev.target.closest("[data-prod]"), pub = ev.target.closest("[data-pub]");
+    if (prod && confirm(`¿Producir «${prod.dataset.prod}»? Tarda unos 30 minutos.`)) dispatch("producir.yml", { guion: prod.dataset.prod });
+    if (pub) {
+      if (need()) return;
+      $("#pubtitle").textContent = pub.dataset.title; $("#pubdlg").dataset.id = pub.dataset.pub;
+      const d = new Date(Date.now() + 86400000); d.setHours(19, 0, 0, 0);
+      $("#pubwhen").value = new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+      $("#pubdlg").showModal();
+    }
+  });
+  $("#pubcancel").onclick = () => $("#pubdlg").close();
+  $("#pubok").onclick = async () => {
+    const v = $("#pubwhen").value; if (!v) return;
+    const d = new Date(v), off = -d.getTimezoneOffset(), sign = off >= 0 ? "+" : "-", pad = n => String(Math.abs(n)).padStart(2, "0");
+    const iso = `${v}:00${sign}${pad(Math.trunc(off / 60))}:${pad(off % 60)}`;
+    if (await dispatch("publicar.yml", { guion: $("#pubdlg").dataset.id, fecha: iso })) $("#pubdlg").close();
+  };
+
+  async function loadRuns() {
+    try {
+      const r = await gh("/actions/runs?per_page=12");
+      const icon = x => x.status !== "completed" ? "⏳" : x.conclusion === "success" ? "✅" : "❌";
+      $("#runs").innerHTML = r.workflow_runs.map(x => `<div>${icon(x)} <b>${esc(x.name)}</b>
+        <span class="tag">${new Date(x.created_at).toLocaleString("es-ES")}</span>
+        <a href="${esc(x.html_url)}" target="_blank" rel="noopener">detalles</a></div>`).join("") || "<div>Nada en marcha.</div>";
+    } catch { $("#runs").innerHTML = "<div>No se pudo leer (conecta el token).</div>"; }
+  }
+  banner(); loadData(); loadRuns(); setInterval(loadRuns, 30000);
+})();
+</script>
+</body>
+</html>

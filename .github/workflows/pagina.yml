@@ -1,0 +1,47 @@
+name: Actualizar panel
+
+# Publica en GitHub Pages el panel (web/ de main) + los vídeos (rama gh-pages).
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["web/**", "guiones/**", "data/**"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency: { group: pagina, cancel-in-progress: true }
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: codigo }
+      - name: Montar sitio
+        run: |
+          mkdir -p sitio/videos
+          git -C codigo fetch -q --depth 1 origin gh-pages && git -C codigo worktree add -q ../gp origin/gh-pages && cp -r gp/videos/. sitio/videos/ || echo "aún no hay vídeos"
+          cp -r codigo/web/. sitio/
+          mkdir -p sitio/marca && cp codigo/canal/marca/*.png sitio/marca/
+          cp codigo/PRIVACIDAD.md codigo/TERMINOS.md sitio/ 2>/dev/null || true
+          python3 - <<'PY'
+          import json, glob, os
+          eps = []
+          for f in sorted(glob.glob("codigo/guiones/*/*.json")):
+              d = json.load(open(f, encoding="utf-8")); n = os.path.basename(f)[:-5]
+              eps.append({"id": n, "tipo": os.path.basename(os.path.dirname(f)), "titulo": d.get("titulo"), "formato": d.get("formato"),
+                          "video": os.path.exists(f"sitio/videos/{n}.mp4"), "lineas": len(d.get("lineas", []))})
+          pub = json.load(open("codigo/data/publicados.json")) if os.path.exists("codigo/data/publicados.json") else []
+          json.dump({"episodios": eps, "publicados": pub}, open("sitio/datos.json", "w"), ensure_ascii=False)
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: sitio }
+      - id: deploy
+        uses: actions/deploy-pages@v4

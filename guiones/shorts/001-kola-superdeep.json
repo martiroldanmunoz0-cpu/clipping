@@ -1,22 +1,84 @@
 {
   "titulo": "What if you jumped into the deepest hole on Earth?",
+  "descripcion": "What would happen if you jumped into the Kola Superdeep Borehole, the deepest hole humans have ever dug (12,262 m)? Dummy finds out: microscopic fossils, 180°C at the bottom... and one tiny problem.",
+  "tags": [
+    "kola superdeep borehole",
+    "deepest hole on earth",
+    "what if",
+    "what would happen if",
+    "kola borehole",
+    "science",
+    "3d animation",
+    "dummy tries it"
+  ],
   "formato": "que-pasaria-si",
   "gancho": "This is the deepest hole humans have ever dug.",
   "idioma": "en",
-  "busquedas": ["kola superdeep borehole", "deepest hole on earth", "what if you fell into the deepest hole"],
+  "busquedas": [
+    "kola superdeep borehole",
+    "deepest hole on earth",
+    "what if you fell into the deepest hole"
+  ],
   "fuentes": [
     "Kola Superdeep Borehole — https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
     "Smithsonian Magazine, 'The Deepest Hole' — https://www.smithsonianmag.com/smart-news/what-was-found-bottom-deepest-hole-earth-180962396/"
   ],
   "lineas": [
-    {"id": "01", "emo": "sorpresa",   "escena": "reveal",   "texto": "This is the deepest hole humans have ever dug.", "pantalla": "12 KM DEEP"},
-    {"id": "02", "emo": "normal",     "escena": "drill",    "texto": "The Soviets drilled it for almost twenty years, trying to get as deep into the Earth as possible."},
-    {"id": "03", "emo": "humor",      "escena": "push",     "texto": "So naturally, the Professor sends Dummy in first."},
-    {"id": "04", "emo": "misterio",   "escena": "fossils",  "texto": "Six kilometers down, he passes tiny fossils. Plankton, millions of years old, still perfectly intact."},
-    {"id": "05", "emo": "tension",    "escena": "heat",     "texto": "But the deeper he goes, the hotter the rock gets. Way hotter than anyone expected."},
-    {"id": "06", "emo": "miedo",      "escena": "bottom",   "texto": "At the bottom, it's one hundred and eighty degrees Celsius. Hot enough to bake a cake."},
-    {"id": "07", "emo": "revelacion", "escena": "stuck",    "pausa_antes": 0.6, "texto": "But here's the thing. He never could have gotten in. The hole is only twenty three centimeters wide."},
-    {"id": "08", "emo": "normal",     "escena": "proof",    "texto": "It's real. It's on Russia's Kola Peninsula, and today it's welded shut."},
-    {"id": "09", "emo": "humor",      "escena": "loop",     "texto": "So the Professor went looking for a bigger hole."}
+    {
+      "id": "01",
+      "emo": "sorpresa",
+      "escena": "reveal",
+      "texto": "This is the deepest hole humans have ever dug.",
+      "pantalla": "12 KM DEEP"
+    },
+    {
+      "id": "02",
+      "emo": "normal",
+      "escena": "drill",
+      "texto": "The Soviets drilled it for almost twenty years, trying to get as deep into the Earth as possible."
+    },
+    {
+      "id": "03",
+      "emo": "humor",
+      "escena": "push",
+      "texto": "So naturally, the Professor sends Dummy in first."
+    },
+    {
+      "id": "04",
+      "emo": "misterio",
+      "escena": "fossils",
+      "texto": "Six kilometers down, he passes tiny fossils. Plankton, millions of years old, still perfectly intact."
+    },
+    {
+      "id": "05",
+      "emo": "tension",
+      "escena": "heat",
+      "texto": "But the deeper he goes, the hotter the rock gets. Way hotter than anyone expected."
+    },
+    {
+      "id": "06",
+      "emo": "miedo",
+      "escena": "bottom",
+      "texto": "At the bottom, it's one hundred and eighty degrees Celsius. Hot enough to bake a cake."
+    },
+    {
+      "id": "07",
+      "emo": "revelacion",
+      "escena": "stuck",
+      "pausa_antes": 0.6,
+      "texto": "But here's the thing. He never could have gotten in. The hole is only twenty three centimeters wide."
+    },
+    {
+      "id": "08",
+      "emo": "normal",
+      "escena": "proof",
+      "texto": "It's real. It's on Russia's Kola Peninsula, and today it's welded shut."
+    },
+    {
+      "id": "09",
+      "emo": "humor",
+      "escena": "loop",
+      "texto": "So the Professor went looking for a bigger hole."
+    }
   ]
 }

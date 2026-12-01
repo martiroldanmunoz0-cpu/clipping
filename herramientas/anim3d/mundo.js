@@ -490,3 +490,53 @@ window.render = function (t) {
 };
 let TL = null; window.setTimeline = tl => { TL = tl; };
 window.__ready = true;
+
+// ---------- MARCA: foto de perfil y banner ----------
+const MARCA = new THREE.Scene();
+{
+  MARCA.background = canvasTex(1024, 1024, (g, w, h) => {
+    const gr = g.createRadialGradient(w / 2, h * .45, 50, w / 2, h / 2, w * .75); gr.addColorStop(0, '#7a5cf0'); gr.addColorStop(1, '#241a4f');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    g.globalAlpha = .08; for (let r = 80; r < w; r += 90) { g.lineWidth = 34; g.strokeStyle = '#ffffff'; g.beginPath(); g.arc(w / 2, h * .45, r, 0, 7); g.stroke(); }
+  });
+  MARCA.add(new THREE.HemisphereLight('#e6e0ff', '#3a2f6b', 1.3));
+  const key = new THREE.DirectionalLight('#fff4e0', 2.6); key.position.set(3, 5, 6); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4 }); MARCA.add(key);
+  const rim = new THREE.DirectionalLight('#9fd8ff', 2.0); rim.position.set(-4, 3, -4); MARCA.add(rim);
+  const floor = mesh(new THREE.CircleGeometry(6, 64), new THREE.ShadowMaterial({ opacity: .35 }), V(0, 0, 0), MARCA, { rot: [-Math.PI / 2, 0, 0], cast: false });
+  MARCA.userData.floor = floor;
+  const capG = group(V(0, 0, 0), MARCA); MARCA.userData.cap = capG;
+  mesh(new THREE.CylinderGeometry(.24, .26, .1, 32), new THREE.MeshStandardMaterial({ map: TX.rust, roughness: .8, metalness: .3 }), V(0, .05, 0), capG);
+  mesh(new THREE.CylinderGeometry(.115, .115, .02, 32), std('#0b0806', { r: 1 }), V(0, .1, 0), capG);
+}
+window.renderStill = function (kind) {
+  const [w, h] = kind === 'avatar' ? [1024, 1024] : [2560, 1440];
+  R.setSize(w, h, false); gl.width = w; gl.height = h; out.width = w; out.height = h;
+  cam.aspect = w / h; cam.updateProjectionMatrix();
+  for (const c of [dummy.root, hazel.root, bolt.root]) MARCA.add(c); hazel.root.visible = true;
+  const t = 1.3;
+  if (kind === 'avatar') {
+    MARCA.userData.cap.visible = false;
+    poseDummy(dummy, { t, pos: [0, 0, 0], yaw: -.15, mood: 'normal', mouth: 'open', look: [.1, .1], armR: 2.4, elR: .4, armL: .3, headRoll: .08 });
+    poseHazel(hazel, { pos: [-.62, 0, -.45], yaw: .55, mood: 'excited', look: [.6, .3], armR: 1.2, fwdR: .5, s: 1.08 });
+    poseBolt(bolt, { t: .2, pos: [.55, 1.95, .25], yaw: -.5, pitch: .1, s: 1.05 });
+    camAt([.05, 1.55, 3.7], [0, 1.5, 0], 36);
+  } else {
+    MARCA.userData.cap.visible = true; MARCA.userData.cap.position.set(-1.35, 0, .7);
+    poseHazel(hazel, { pos: [-3.35, 0, .2], yaw: .7, mood: 'excited', look: [.7, .2], armR: 1.7, fwdR: .9, elR: .1 });
+    poseDummy(dummy, { t, pos: [-2.3, 0, .35], yaw: .2, mood: 'normal', mouth: 'open', look: [.4, 0], thumb: true, armR: 2.6, elR: .3, armL: .25 });
+    poseBolt(bolt, { t: .2, pos: [-1.4, 1.75, .3], yaw: -.4, s: 1.05 });
+    camAt([0, 1.3, 14], [0, 1.3, 0], 30);
+  }
+  R.render(MARCA, cam);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, w, h); ctx.drawImage(gl, 0, 0, w, h);
+  if (kind === 'banner') {
+    const tx = w / 2 + 330;
+    ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    ctx.font = '900 150px Inter'; ctx.lineWidth = 30; ctx.strokeStyle = '#1d1b26'; ctx.strokeText('DUMMY', tx, h / 2 - 105); ctx.fillStyle = '#ffcc1f'; ctx.fillText('DUMMY', tx, h / 2 - 105);
+    ctx.font = '900 112px Inter'; ctx.strokeText('TRIES IT', tx, h / 2 + 15); ctx.fillStyle = '#ffffff'; ctx.fillText('TRIES IT', tx, h / 2 + 15);
+    ctx.font = '700 44px Inter'; ctx.lineWidth = 12; ctx.strokeText("He tries it so you don't have to.", tx, h / 2 + 118); ctx.fillStyle = '#d9d0ff'; ctx.fillText("He tries it so you don't have to.", tx, h / 2 + 118);
+    ctx.restore();
+  }
+  return out.toDataURL('image/png');
+};

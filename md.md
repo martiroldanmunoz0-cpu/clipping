@@ -37,6 +37,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   y **más detalles en los fondos**. Tenía críticas de voz y animación, pero se las guardó porque se
   iba a rehacer → preguntarle qué cambiaría cuando vea la versión 3D.
 - 2026-12-01 — Le parece bien el Short 001 en 3D con voz clonada.
+- 2026-12-01 — **Nombre del canal: "Dummy Tries It"** (@dummytriesit). Ficha en `canal/canal.md`.
 - 2026-12-01 — **Crear el canal ya.** Foto de perfil y banner: **solo los 3 personajes** (Dummy, Hazel, Bolt).
 - 2026-12-01 — Quiere **una página web tipo la de Youtube-auto** y conectar la API de YouTube
   (client id, client secret, token) para subir vídeos, como en Youtube-auto.
@@ -93,6 +94,11 @@ docs/nicho.md               ← nicho, referencia, ideas, qué evitar
 docs/originalidad.md        ← 10 medidas anti contenido repetitivo + checklist
 docs/interaccion.md         ← cómo interactúan los personajes + prompt por plano
 docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
+docs/CONFIGURACION.md       ← crear canal, credenciales de Google, secrets, panel, auditoría
+web/index.html              ← panel (GitHub Pages): ver vídeos, Producir, Publicar, En marcha
+.github/workflows/         ← producir.yml (vídeo completo), publicar.yml (YouTube), pagina.yml (panel), voz.yml
+herramientas/publicar.py    ← subida programada a YouTube (API, privado + publishAt)
+canal/marca/                ← avatar.png y banner.png (3 personajes; `node herramientas/anim3d/marca.js canal/marca`)
 docs/produccion.md          ← pipeline guion → voz → efectos → animación → vídeo
 canal/personajes.md         ← reparto The Lab (Dummy, Prof. Hazel, Bolt)
 herramientas/voz.py, sfx.py, anim/ ← producción de vídeos (anim/ = 2D antiguo)
@@ -118,6 +124,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
       DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
 - [x] Voz clonada del Short 001 generada (9/9 frases, Whisper 82–100 %) y vídeo 3D rehecho con ella.
 - [ ] Usuario opina sobre cómo suena la voz clonada y la animación 3D.
+- [ ] Usuario: crear canal + credenciales siguiendo `docs/CONFIGURACION.md` (secrets YT_CLIENT_ID,
+      YT_CLIENT_SECRET, YT_REFRESH_TOKEN en el repo; Pages con Source = GitHub Actions; token del panel).
+- [ ] Enviar formulario de auditoría de la API de YouTube.
       → `salida/001/voz/01.mp3…09.mp3` y se rehace el vídeo (`docs/produccion.md`).
 - [x] Estilo: **3D** (decidido por el usuario). Fondos con mucho detalle.
 - [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
@@ -141,3 +150,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: motor 3D (Three.js en Chromium) con personajes articulados y escenarios detallados; Short 001 en 3D (video3d.mp4).
 - 2026-12-01: clonación de voz como en Youtube-auto (VoxCPM2 + Whisper en GitHub Actions).
 - 2026-12-01: voz clonada OK en Actions (referencia en inglés); Short 001 3D con voz clonada (43 s).
+- 2026-12-01: canal "Dummy Tries It": avatar y banner 3D, panel web, workflows producir/publicar/pagina, guía de configuración, privacidad y términos.
