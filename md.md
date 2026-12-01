@@ -112,7 +112,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
       DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
-- [ ] Comprobar la voz clonada del Short 001 (workflow `Voz clonada`) y rehacer el vídeo 3D con ella.
+- [x] Voz clonada del Short 001 generada (9/9 frases, Whisper 82–100 %) y vídeo 3D rehecho con ella.
+- [ ] Usuario opina sobre cómo suena la voz clonada y la animación 3D.
       → `salida/001/voz/01.mp3…09.mp3` y se rehace el vídeo (`docs/produccion.md`).
 - [x] Estilo: **3D** (decidido por el usuario). Fondos con mucho detalle.
 - [ ] Crear el canal de YouTube (nombre, logo, banner, "About") cuando esté el protagonista.
@@ -135,3 +136,4 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: reparto The Lab, pipeline de producción (voz.py, sfx.py, anim/) y Short de prueba 001 (Kola Superdeep, 44 s).
 - 2026-12-01: motor 3D (Three.js en Chromium) con personajes articulados y escenarios detallados; Short 001 en 3D (video3d.mp4).
 - 2026-12-01: clonación de voz como en Youtube-auto (VoxCPM2 + Whisper en GitHub Actions).
+- 2026-12-01: voz clonada OK en Actions (referencia en inglés); Short 001 3D con voz clonada (43 s).

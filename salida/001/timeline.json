@@ -1,6 +1,6 @@
 {
  "titulo": "What if you jumped into the deepest hole on Earth?",
- "total": 43.968,
+ "total": 43.062,
  "lineas": [
   {
    "id": "01",
@@ -9,53 +9,53 @@
    "texto": "This is the deepest hole humans have ever dug.",
    "pantalla": "12 KM DEEP",
    "inicio": 0.05,
-   "fin": 2.341,
-   "voz": "guia"
+   "fin": 2.351,
+   "voz": "propia"
   },
   {
    "id": "02",
    "emo": "normal",
    "escena": "drill",
    "texto": "The Soviets drilled it for almost twenty years, trying to get as deep into the Earth as possible.",
-   "inicio": 2.561,
-   "fin": 7.89,
-   "voz": "guia"
+   "inicio": 2.571,
+   "fin": 7.927,
+   "voz": "propia"
   },
   {
    "id": "03",
    "emo": "humor",
    "escena": "push",
    "texto": "So naturally, the Professor sends Dummy in first.",
-   "inicio": 8.11,
-   "fin": 10.781,
-   "voz": "guia"
+   "inicio": 8.147,
+   "fin": 11.036,
+   "voz": "propia"
   },
   {
    "id": "04",
    "emo": "misterio",
    "escena": "fossils",
    "texto": "Six kilometers down, he passes tiny fossils. Plankton, millions of years old, still perfectly intact.",
-   "inicio": 11.001,
-   "fin": 18.652,
-   "voz": "guia"
+   "inicio": 11.256,
+   "fin": 18.093,
+   "voz": "propia"
   },
   {
    "id": "05",
    "emo": "tension",
    "escena": "heat",
    "texto": "But the deeper he goes, the hotter the rock gets. Way hotter than anyone expected.",
-   "inicio": 18.872,
-   "fin": 23.902,
-   "voz": "guia"
+   "inicio": 18.313,
+   "fin": 22.928,
+   "voz": "propia"
   },
   {
    "id": "06",
    "emo": "miedo",
    "escena": "bottom",
    "texto": "At the bottom, it's one hundred and eighty degrees Celsius. Hot enough to bake a cake.",
-   "inicio": 24.122,
-   "fin": 28.805,
-   "voz": "guia"
+   "inicio": 23.148,
+   "fin": 28.158,
+   "voz": "propia"
   },
   {
    "id": "07",
@@ -63,27 +63,27 @@
    "escena": "stuck",
    "pausa_antes": 0.6,
    "texto": "But here's the thing. He never could have gotten in. The hole is only twenty three centimeters wide.",
-   "inicio": 29.625,
-   "fin": 36.079,
-   "voz": "guia"
+   "inicio": 28.978,
+   "fin": 34.923,
+   "voz": "propia"
   },
   {
    "id": "08",
    "emo": "normal",
    "escena": "proof",
    "texto": "It's real. It's on Russia's Kola Peninsula, and today it's welded shut.",
-   "inicio": 36.299,
-   "fin": 40.648,
-   "voz": "guia"
+   "inicio": 35.143,
+   "fin": 39.989,
+   "voz": "propia"
   },
   {
    "id": "09",
    "emo": "humor",
    "escena": "loop",
    "texto": "So the Professor went looking for a bigger hole.",
-   "inicio": 40.868,
-   "fin": 43.148,
-   "voz": "guia"
+   "inicio": 40.209,
+   "fin": 42.242,
+   "voz": "propia"
   }
  ]
 }
