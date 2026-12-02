@@ -429,6 +429,7 @@
    "resalta": "mantoinf",
    "extra": "presion",
    "texto": "The pressure down here is over two hundred thousand times what you feel at the surface.",
+   "pantalla": "200,000x PRESSURE",
    "inicio": 226.466,
    "fin": 231.84,
    "voz": "propia"
@@ -628,6 +629,7 @@
    "resalta": "nucleoint",
    "extra": "presion",
    "texto": "The reason is pressure. At the center, it's around three and a half million times what you feel at the surface. The atoms are squeezed so tightly they can't melt, no matter how hot they get.",
+   "pantalla": "3,600,000x",
    "inicio": 329.574,
    "fin": 339.505,
    "voz": "propia"
@@ -726,6 +728,7 @@
    "emo": "sorpresa",
    "escena": "centro",
    "texto": "At the very center, the whole planet pulls on him equally from every direction. It all cancels out. Down here, gravity is zero.",
+   "pantalla": "ZERO G",
    "inicio": 396.253,
    "fin": 403.319,
    "voz": "propia"
