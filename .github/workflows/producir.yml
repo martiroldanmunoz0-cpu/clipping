@@ -106,7 +106,7 @@ jobs:
         with: { name: montaje, path: "salida/${{ needs.prep.outputs.ep }}" }
       - run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter
-          cd herramientas/anim3d && npm ci && npx playwright install --with-deps chromium
+          cd herramientas/anim3d && npm ci && npm i --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
       - run: node herramientas/anim3d/render.js "salida/$EP" --trozo ${{ matrix.trozo }}/${{ strategy.job-total }}
       - uses: actions/upload-artifact@v4
         with: { name: "trozo-${{ matrix.trozo }}", path: "salida/${{ needs.prep.outputs.ep }}/trozos/", retention-days: 3 }
@@ -126,7 +126,7 @@ jobs:
         with: { pattern: "trozo-*", path: "salida/${{ needs.prep.outputs.ep }}/trozos", merge-multiple: true }
       - run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter
-          cd herramientas/anim3d && npm ci && npx playwright install --with-deps chromium
+          cd herramientas/anim3d && npm ci && npm i --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
       - name: Unir trozos + audio y portada
         run: |
           node herramientas/anim3d/render.js "salida/$EP" --unir
