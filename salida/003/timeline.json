@@ -1,6 +1,6 @@
 {
  "titulo": "What If You Visited Every Planet in the Solar System?",
- "total": 510.931,
+ "total": 511.066,
  "lineas": [
   {
    "id": "01",
@@ -492,9 +492,9 @@
    "emo": "humor",
    "escena": "banera",
    "bocadillo": "BIG TUB",
-   "texto": "The Professor does not have a bathtub big enough. She checked.",
+   "texto": "The Professor does not have a bathtub big enough. He checked.",
    "inicio": 316.537,
-   "fin": 319.822,
+   "fin": 319.796,
    "voz": "propia"
   },
   {
@@ -503,8 +503,8 @@
    "escena": "anillos",
    "accion": "surf",
    "texto": "So Dummy goes to the rings instead. They're made of billions of chunks of ice, some as small as sand, some as big as a house.",
-   "inicio": 320.042,
-   "fin": 327.75,
+   "inicio": 320.016,
+   "fin": 327.724,
    "voz": "propia"
   },
   {
@@ -513,8 +513,8 @@
    "escena": "anillos",
    "accion": "mirar",
    "texto": "The rings are about two hundred and eighty thousand kilometers wide. But in most places, they're only about ten meters thick. Thinner than a building is tall.",
-   "inicio": 327.97,
-   "fin": 335.726,
+   "inicio": 327.944,
+   "fin": 335.7,
    "voz": "propia"
   },
   {
@@ -525,8 +525,8 @@
    "accion": "mirar",
    "momento": "hexagono",
    "texto": "At Saturn's north pole, there's a storm shaped like a perfect hexagon. Each side is longer than the width of the Earth.",
-   "inicio": 335.946,
-   "fin": 342.689,
+   "inicio": 335.92,
+   "fin": 342.663,
    "voz": "propia"
   },
   {
@@ -536,8 +536,8 @@
    "planeta": "saturno",
    "accion": "caer",
    "texto": "And just like Jupiter, there's no surface. Dummy falls into the clouds, and keeps falling.",
-   "inicio": 342.909,
-   "fin": 348.214,
+   "inicio": 342.883,
+   "fin": 348.188,
    "voz": "propia"
   },
   {
@@ -546,8 +546,8 @@
    "escena": "estudio",
    "foto": "cassini",
    "texto": "In twenty seventeen, NASA's Cassini spacecraft did the same thing on purpose. After thirteen years studying Saturn, it dove into the planet and burned up, sending data until the very end.",
-   "inicio": 348.434,
-   "fin": 358.871,
+   "inicio": 348.408,
+   "fin": 358.845,
    "voz": "propia"
   },
   {
@@ -557,8 +557,8 @@
    "planeta": "titan",
    "accion": "saludar",
    "texto": "Saturn's biggest moon, Titan, is even weirder. It's the only moon with a thick atmosphere, and it has lakes and rivers. Not of water, but of liquid methane.",
-   "inicio": 359.091,
-   "fin": 366.946,
+   "inicio": 359.065,
+   "fin": 366.92,
    "voz": "propia"
   },
   {
@@ -569,8 +569,8 @@
    "accion": "volar",
    "bocadillo": "I CAN FLY!",
    "texto": "The air is thick and the gravity is so weak that, with a pair of wings strapped to your arms, you could actually fly.",
-   "inicio": 367.166,
-   "fin": 373.484,
+   "inicio": 367.14,
+   "fin": 373.458,
    "voz": "propia"
   },
   {
@@ -581,8 +581,8 @@
    "accion": "flotar",
    "capitulo": "Uranus",
    "texto": "Uranus. The planet that rolls around the Sun on its side.",
-   "inicio": 373.704,
-   "fin": 377.712,
+   "inicio": 373.678,
+   "fin": 377.686,
    "voz": "propia"
   },
   {
@@ -593,8 +593,8 @@
    "accion": "mirar",
    "momento": "inclinado",
    "texto": "It's tipped over by about ninety eight degrees. Most likely, something huge smashed into it a long time ago and knocked it over.",
-   "inicio": 377.932,
-   "fin": 384.313,
+   "inicio": 377.906,
+   "fin": 384.287,
    "voz": "propia"
   },
   {
@@ -605,8 +605,8 @@
    "accion": "mirar",
    "momento": "inclinado",
    "texto": "Because of that, each pole gets around forty two years of nonstop sunlight. Followed by forty two years of darkness.",
-   "inicio": 384.533,
-   "fin": 390.747,
+   "inicio": 384.507,
+   "fin": 390.721,
    "voz": "propia"
   },
   {
@@ -618,8 +618,8 @@
    "pantalla": "-224°C",
    "vidas": 3,
    "texto": "Uranus has recorded the coldest temperature of any planet's atmosphere. Minus two hundred and twenty four degrees. Life number three.",
-   "inicio": 390.967,
-   "fin": 398.64,
+   "inicio": 390.941,
+   "fin": 398.614,
    "voz": "propia"
   },
   {
@@ -630,8 +630,8 @@
    "accion": "oler",
    "bocadillo": "EWW",
    "texto": "And in twenty eighteen, scientists found hydrogen sulfide in its clouds. The same gas that makes rotten eggs smell. So Uranus, scientifically, stinks.",
-   "inicio": 398.86,
-   "fin": 408.313,
+   "inicio": 398.834,
+   "fin": 408.287,
    "voz": "propia"
   },
   {
@@ -642,8 +642,8 @@
    "accion": "mirar",
    "momento": "anillos",
    "texto": "Uranus has rings too. They're thin and dark, almost black, and nobody knew they existed until nineteen seventy seven.",
-   "inicio": 408.533,
-   "fin": 415.929,
+   "inicio": 408.507,
+   "fin": 415.903,
    "voz": "propia"
   },
   {
@@ -653,8 +653,8 @@
    "gesto": "escribe",
    "monitor": "urano",
    "texto": "Only one spacecraft has ever visited it. Voyager two flew past in nineteen eighty six, and nobody has been back since.",
-   "inicio": 416.149,
-   "fin": 423.586,
+   "inicio": 416.123,
+   "fin": 423.561,
    "voz": "propia"
   },
   {
@@ -665,8 +665,8 @@
    "accion": "flotar",
    "capitulo": "Neptune",
    "texto": "And finally, Neptune. The farthest planet, thirty times farther from the Sun than we are.",
-   "inicio": 423.806,
-   "fin": 428.791,
+   "inicio": 423.781,
+   "fin": 428.765,
    "voz": "propia"
   },
   {
@@ -677,8 +677,8 @@
    "accion": "viento",
    "pantalla": "2,000 KM/H",
    "texto": "It has the fastest winds in the solar system. Up to two thousand kilometers per hour. Faster than the speed of sound on Earth.",
-   "inicio": 429.011,
-   "fin": 435.816,
+   "inicio": 428.985,
+   "fin": 435.79,
    "voz": "propia"
   },
   {
@@ -689,8 +689,8 @@
    "accion": "viento",
    "vidas": 4,
    "texto": "Dummy doesn't stand a chance. Life number four.",
-   "inicio": 436.036,
-   "fin": 438.264,
+   "inicio": 436.01,
+   "fin": 438.238,
    "voz": "propia"
   },
   {
@@ -700,8 +700,8 @@
    "planeta": "triton",
    "accion": "mirar",
    "texto": "Its biggest moon, Triton, orbits backwards, and has geysers that shoot frozen nitrogen kilometers into its sky.",
-   "inicio": 438.484,
-   "fin": 446.164,
+   "inicio": 438.458,
+   "fin": 446.138,
    "voz": "propia"
   },
   {
@@ -711,8 +711,8 @@
    "gesto": "pizarra",
    "monitor": "calculo",
    "texto": "Neptune was the first planet found with math instead of a telescope. Astronomers noticed Uranus was being tugged by something invisible, calculated where it had to be, and found it in eighteen forty six.",
-   "inicio": 446.384,
-   "fin": 457.904,
+   "inicio": 446.358,
+   "fin": 457.878,
    "voz": "propia"
   },
   {
@@ -721,8 +721,8 @@
    "escena": "sistema",
    "planeta": "neptuno",
    "texto": "It's so far away that one year on Neptune lasts a hundred and sixty five Earth years. Since it was discovered, it has gone around the Sun exactly once.",
-   "inicio": 458.124,
-   "fin": 466.944,
+   "inicio": 458.098,
+   "fin": 466.918,
    "voz": "propia"
   },
   {
@@ -733,8 +733,8 @@
    "monitor": "resultado",
    "capitulo": "The results",
    "texto": "So, the final results. Seven planets. Four lives. And only one place where Dummy could survive for more than a few seconds without help. Mars, with a really good suit.",
-   "inicio": 467.164,
-   "fin": 476.145,
+   "inicio": 467.138,
+   "fin": 476.119,
    "voz": "propia"
   },
   {
@@ -745,8 +745,8 @@
    "accion": "mirar",
    "momento": "lejos",
    "texto": "But there's one planet he skipped. Out of everything we've found, it's the only one with liquid water on the surface, air you can breathe, and a temperature you can actually live in.",
-   "inicio": 476.365,
-   "fin": 487.119,
+   "inicio": 476.339,
+   "fin": 487.093,
    "voz": "propia"
   },
   {
@@ -755,8 +755,8 @@
    "escena": "estudio",
    "foto": "punto",
    "texto": "In nineteen ninety, Voyager one turned around and took a picture of it from six billion kilometers away. It's that tiny dot.",
-   "inicio": 487.339,
-   "fin": 493.869,
+   "inicio": 487.313,
+   "fin": 493.843,
    "voz": "propia"
   },
   {
@@ -765,8 +765,8 @@
    "escena": "estudio",
    "foto": "punto",
    "texto": "Everyone who has ever lived, lived on that dot.",
-   "inicio": 494.089,
-   "fin": 497.544,
+   "inicio": 494.063,
+   "fin": 497.518,
    "voz": "propia"
   },
   {
@@ -776,8 +776,8 @@
    "gesto": "presenta",
    "monitor": "comentarios",
    "texto": "Which planet should Dummy go back to? Tell us in the comments. He'd rather you didn't, but tell us anyway.",
-   "inicio": 497.764,
-   "fin": 503.411,
+   "inicio": 497.738,
+   "fin": 503.385,
    "voz": "propia"
   },
   {
@@ -786,9 +786,9 @@
    "escena": "lab",
    "gesto": "final",
    "monitor": "pluton",
-   "texto": "The Professor is already planning the next trip. Somebody told her Pluto doesn't count as a planet anymore. She wants to check in person.",
-   "inicio": 503.631,
-   "fin": 510.111,
+   "texto": "The Professor is already planning the next trip. Somebody told him Pluto doesn't count as a planet anymore. He wants to check in person.",
+   "inicio": 503.605,
+   "fin": 510.246,
    "voz": "propia"
   }
  ]

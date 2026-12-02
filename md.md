@@ -152,10 +152,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] Rehacer 001–004 con el motor nuevo (producir.yml lanzado desde la rama `claude/wizardly-maxwell-gimt88`) y que el
-      usuario los apruebe en el panel. 001, 003 y 004 los borró él de YouTube; 002 sigue subido en privado (21 dic,
-      versión vieja) — también borrado por él. Fusionar la rama en main (aprobado).
-- [ ] Publicar 002/003/004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
+- [x] 001–004 rehechos con el motor nuevo (1440p, profesor Otto con barba, sin LIVES USED, 17/169/172/24 planos).
+      Voz nueva de las 4 frases «he» OK (Whisper 100 %).
+- [ ] Usuario: revisar 001–004 en el panel → «Aprobar» y pulsar ✓ Publicar (o pedir cambios).
+- [ ] Publicar 001–004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
