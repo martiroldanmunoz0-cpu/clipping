@@ -24,6 +24,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install google-api-python-client google-auth
+      - name: Vídeo a calidad completa (Release), si existe
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          G="${{ github.event.inputs.guion }}"
+          if gh release download "video-$G" -p video3d.mp4 -D full 2>/dev/null; then mv full/video3d.mp4 "gp/videos/$G.mp4"; echo "usando la Release"; fi
+          gh release download "video-$G" -p portada.jpg -D full 2>/dev/null && mv full/portada.jpg "gp/videos/$G.jpg" || true
       - name: Subir
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

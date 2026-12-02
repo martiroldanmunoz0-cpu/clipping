@@ -131,14 +131,30 @@ jobs:
         run: |
           node herramientas/anim3d/render.js "salida/$EP" --unir
           node herramientas/anim3d/render.js "salida/$EP" --portada
+      - name: Vídeo completo en una Release (sin límite de 100 MB)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          T="video-$GUION"
+          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --title "Vídeo $GUION" --notes "Vídeo final (calidad completa) que sube publicar.yml a YouTube." --target "${{ github.sha }}"
+          gh release upload "$T" "salida/$EP/video3d.mp4" "salida/$EP/portada.jpg" --clobber
+      - name: Copia para el panel (≤ 95 MB)
+        run: |
+          V="salida/$EP/video3d.mp4"; P="salida/$EP/panel.mp4"; cp "$V" "$P"
+          if [ $(stat -c %s "$V") -gt 95000000 ]; then
+            D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V")
+            BR=$(python3 -c "print(int(90e6*8/$D/1000 - 140))")
+            ffmpeg -y -v error -i "$V" -c:v libx264 -preset medium -b:v ${BR}k -maxrate $((BR*2))k -bufsize $((BR*2))k -vf "scale=-2:720" -c:a aac -b:a 128k -movflags +faststart "$P"
+          fi
+          ls -la "$P"
       - name: Subir vídeo al panel (gh-pages)
         run: |
           mkdir -p /tmp/gp && cd /tmp/gp
           git init -q && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git fetch -q --depth 1 origin gh-pages && git checkout -q gh-pages || git checkout -q --orphan gh-pages
-          mkdir -p videos && cp "$GITHUB_WORKSPACE/salida/$EP/video3d.mp4" "videos/$GUION.mp4" && cp "$GITHUB_WORKSPACE/salida/$EP/portada.jpg" "videos/$GUION.jpg"
+          mkdir -p videos && cp "$GITHUB_WORKSPACE/salida/$EP/panel.mp4" "videos/$GUION.mp4" && cp "$GITHUB_WORKSPACE/salida/$EP/portada.jpg" "videos/$GUION.jpg"
           git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
-          git add videos && git commit -qm "Vídeo: $GUION" && for i in 1 2 3 4; do git push -q origin HEAD:gh-pages && break; git pull -q --rebase origin gh-pages; done
+          git add videos && git commit -qm "Vídeo: $GUION"
+          for i in 1 2 3 4; do git push -q origin HEAD:gh-pages && exit 0; git pull -q --rebase origin gh-pages; done; exit 1
       - name: Actualizar panel
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh workflow run pagina.yml --ref main
