@@ -70,6 +70,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-02 — Sobre la prueba de «quién habla»: **el narrador en tercera persona se queda SIEMPRE**. Los personajes solo
   hablan (voz cambiada + plano a su cara) **cuando de verdad les toca decir algo**, no en frases del narrador. Le gusta el
   primer plano y que luego cambie de plano, pero **menos tiempo apuntando a la cara**.
+- 2026-12-02 — **Aprobada la v2 de «quién habla»** («perfecto, así me gusta»): usarla así en los siguientes vídeos.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -165,7 +166,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Usuario: revisar 003 y 004 en el panel → «Aprobar» y pulsar ✓ Publicar (001 y 002 ya subidos).
 - [ ] **Usuario: verificar el canal en https://www.youtube.com/verify** (teléfono) para poder poner miniaturas propias;
       luego pulsar «🖼 Miniatura» en 002 (en el panel, pestaña Vídeos).
-- [ ] Usar `habla` en los próximos guiones (frases cortas de Bolt/Otto/Dummy en 1.ª persona, ver PLANTILLA).
+- [ ] Usar `habla` (v2 aprobada) en los próximos guiones (frases cortas de Bolt/Otto/Dummy en 1.ª persona, ver PLANTILLA).
 - [ ] Publicar 001–004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
