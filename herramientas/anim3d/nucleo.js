@@ -276,6 +276,7 @@ window.render = function (t) {
   flashes.forEach(([st, a]) => { ctx.fillStyle = st; fillRect(...a); });
   const flash = EPI.flash ? EPI.flash(line, i) : (i > 0 && L[i - 1].escena !== line.escena);
   if (i > 0 && flash && lt < .12) { ctx.fillStyle = `rgba(255,255,255,${.5 * (1 - lt / .12)})`; ctx.fillRect(0, 0, W, H); }
+  if (window.__thumb) return;
   fns.forEach(f => f());
   if (EPI.auto) {
     if (line.pantalla) bigText(line.pantalla, W / 2, HORIZ ? 170 : 330, HORIZ ? 104 : 112, line.color || C.yellow, clamp(lt * 4) * clamp((d - lt) * 4), -.03, back(lt * 2.5));

@@ -66,7 +66,7 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
   if (process.argv.includes('--portada')) {
     const m = g.miniatura;
     const t = m ? await page.evaluate(id => window.lineAt(id), m.linea) : 1.5;
-    await page.evaluate(([t, txt]) => { render(t); if (txt) window.thumbText(txt); }, [t, m ? m.texto : null]);
+    await page.evaluate(([t, txt]) => { window.__thumb = true; render(t); if (txt) window.thumbText(txt); }, [t, m ? m.texto : null]);
     const d = await page.evaluate(() => document.getElementById('o').toDataURL('image/jpeg', .9));
     fs.writeFileSync(path.join(dir, 'portada.jpg'), Buffer.from(d.split(',')[1], 'base64')); console.log('→ portada.jpg', t.toFixed(1), 's');
     return done();
