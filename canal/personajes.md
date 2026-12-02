@@ -11,7 +11,7 @@ comunican con **gestos y bocadillos cortos** (2–4 palabras), así no hace falt
 - **Gags fijos:** el contador **"LIVES USED"** (sube cuando "no sobrevive"); bocadillo "Why me?!".
 - **Lema del canal:** *"He tries it so you don't have to."*
 
-## PROF. HAZEL — el científico (HOMBRE: «he/him», nunca «she»)
+## PROF. OTTO — el científico (HOMBRE: «he/him», nunca «she»)
 - **Qué es:** científico mayor y bajito, pelo blanco alborotado, **barba blanca poblada, bigote y cejas
   gruesas**, gafas redondas enormes, bata blanca, portapapeles. En los guiones: **he / him / his**.
 - **Personalidad:** entusiasta, temeraria con la seguridad de Dummy (nunca con la suya).
@@ -25,9 +25,9 @@ comunican con **gestos y bocadillos cortos** (2–4 palabras), así no hace falt
   se congela → el entorno reacciona a través de él.
 
 ## Interacciones típicas entre ellos
-- Hazel empuja / lanza / ata a Dummy → Dummy protesta → Bolt se esconde detrás de Hazel.
+- Otto empuja / lanza / ata a Dummy → Dummy protesta → Bolt se esconde detrás de Otto.
 - Dummy saluda a la cámara de Bolt en el peor momento.
-- Final del vídeo: Hazel apunta el resultado, Dummy (o lo que queda de él) levanta el pulgar.
+- Final del vídeo: Otto apunta el resultado, Dummy (o lo que queda de él) levanta el pulgar.
 
 ## Pendiente de decidir con el usuario
 Nombres definitivos, colores, si los personajes deben tener voz propia (más trabajo de voz).

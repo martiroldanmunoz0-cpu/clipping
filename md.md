@@ -38,7 +38,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   iba a rehacer → preguntarle qué cambiaría cuando vea la versión 3D.
 - 2026-12-01 — Le parece bien el Short 001 en 3D con voz clonada.
 - 2026-12-01 — **Nombre del canal: "Dummy Tries It"** (@dummytriesit). Ficha en `canal/canal.md`.
-- 2026-12-01 — **Crear el canal ya.** Foto de perfil y banner: **solo los 3 personajes** (Dummy, Hazel, Bolt).
+- 2026-12-01 — **Crear el canal ya.** Foto de perfil y banner: **solo los 3 personajes** (Dummy, Otto, Bolt).
 - 2026-12-01 — Quiere **una página web tipo la de Youtube-auto** y conectar la API de YouTube
   (client id, client secret, token) para subir vídeos, como en Youtube-auto.
 - 2026-12-01 — Quiere hacer la puesta en marcha **paso a paso, desde cero, creándolo todo** (cuenta, canal,
@@ -58,6 +58,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   4. **Muchísimas más escenas**, sin reutilizar planos: como Youtube-auto (~150 escenas en un largo),
      con muchos más detalles. Shorts también.
   → Decidió **aplazar** 001–004 en YouTube (20–21 dic) y **rehacerlos** con estos cambios.
+- 2026-12-02 — El científico **cambia de nombre: Prof. HAZEL → Prof. OTTO** (Hazel sonaba a mujer). En el código las
+  variables siguen llamándose `hazel` (interno). La foto de perfil/banner le da igual (no hace falta volver a subirlos).
+  **Da el visto bueno** a los cambios (fusionar en main) y que se hagan ya los vídeos.
+- 2026-12-02 — Borró él mismo de YouTube 001, 002, 003 y 004 (versiones viejas) desde el panel.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -116,7 +120,7 @@ web/index.html              ← panel (GitHub Pages): Aprobar (pendientes + ✓ 
 herramientas/publicar.py    ← subida programada a YouTube (API, privado + publishAt)
 canal/marca/                ← avatar.png y banner.png (3 personajes; `node herramientas/anim3d/marca.js canal/marca`)
 docs/produccion.md          ← pipeline guion → voz → efectos → animación → vídeo
-canal/personajes.md         ← reparto The Lab (Dummy, Prof. Hazel, Bolt)
+canal/personajes.md         ← reparto The Lab (Dummy, Prof. Otto, Bolt)
 herramientas/voz.py, sfx.py, anim/ ← producción de vídeos (anim/ = 2D antiguo)
 herramientas/anim3d/        ← motor 3D (Three.js): nucleo.js (personajes, bucle, PLANOS), entornos.js (lab, estudio,
                               océano), insertos.js (12 planos intercalados), ep/<motor>.js (kola, tierra, planetas, marianas),
@@ -150,14 +154,12 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [ ] Rehacer 001–004 con el motor nuevo (producir.yml lanzado desde la rama `claude/wizardly-maxwell-gimt88`) y que el
       usuario los apruebe en el panel. 001, 003 y 004 los borró él de YouTube; 002 sigue subido en privado (21 dic,
-      versión vieja) → borrarlo y publicar el nuevo. Fusionar la rama en main.
-- [ ] Usuario: volver a subir avatar y banner (`canal/marca/`) — ahora el profesor lleva barba.
-- [ ] Opcional: ¿cambiar el nombre «Hazel» (suena a mujer) por uno de hombre? No se dice en voz, solo en docs.
+      versión vieja) — también borrado por él. Fusionar la rama en main (aprobado).
 - [ ] Publicar 002/003/004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
-      DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
+      DUMMY muñeco indestructible + PROF. OTTO científica + BOLT dron cámara).
 - [x] Voz clonada del Short 001 generada (9/9 frases, Whisper 82–100 %) y vídeo 3D rehecho con ella.
 - [ ] Usuario opina sobre cómo suena la voz clonada y la animación 3D.
 - [ ] Usuario: crear canal + credenciales siguiendo `docs/CONFIGURACION.md` (secrets YT_CLIENT_ID,

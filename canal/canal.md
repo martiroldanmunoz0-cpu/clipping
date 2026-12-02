@@ -15,7 +15,7 @@ Regenerar foto y banner (si cambian los personajes): `node herramientas/anim3d/m
 ## Descripción del canal (pegar en YouTube → Personalización → Información básica)
 
 ```
-Dummy is an indestructible crash-test dummy. Professor Hazel keeps sending him into the most extreme places and situations on Earth, and Bolt, a very nervous camera drone, films everything.
+Dummy is an indestructible crash-test dummy. Professor Otto keeps sending him into the most extreme places and situations on Earth, and Bolt, a very nervous camera drone, films everything.
 
 What happens if you jump into the deepest hole ever dug? Fall into a volcano? Get swallowed by a whale? Dummy tries it so you don't have to.
 

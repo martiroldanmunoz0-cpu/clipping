@@ -20,7 +20,7 @@ guion .json  →  voz.py  →  sfx.py  →  anim/render.js  →  video.mp4
      Campos opcionales por línea del guion: `"planos": ["main","pizarra"]`, `"insertos": false`, `"clave": "6,371 KM"`.
    - Revisar la variedad: `render.js salida/002 --planos --k .35` → `salida/002/planos/` (un fotograma por plano).
    (Three.js; ~0,5 s por fotograma → ~12 min un Short de 45 s; primera vez: `cd herramientas/anim3d && npm install`).
-   - `nucleo.js`: render, personajes (Dummy, Hazel, Bolt), bucle genérico (contador LIVES USED con `vidas`,
+   - `nucleo.js`: render, personajes (Dummy, Otto, Bolt), bucle genérico (contador LIVES USED con `vidas`,
      texto `pantalla`, `bocadillo`, tarjeta de `capitulo`, subtítulos). Vertical 1080x1920 o horizontal 1920x1080.
    - `entornos.js`: escenarios compartidos (laboratorio con pantalla, estudio "REAL PROOF", océano, casco).
    - `ep/<motor>.js`: escenas de cada episodio (`kola`, `tierra`, `planetas`, `marianas`). El guion dice
