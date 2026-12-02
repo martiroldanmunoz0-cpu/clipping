@@ -1,0 +1,127 @@
+{
+ "titulo": "PRUEBA quién habla",
+ "tipo": "largo",
+ "motor": "tierra",
+ "descripcion": "What would happen if you fell through the center of the Earth? Dummy falls 6,371 km down through the crust, the mantle, a hidden ocean locked inside rock, the liquid outer core and the solid inner core, then tries to fall all the way to the other side.",
+ "tags": [
+  "what if you fell through the earth",
+  "center of the earth",
+  "layers of the earth",
+  "journey to the center of the earth",
+  "what if",
+  "earth's core",
+  "inner core",
+  "mantle",
+  "gravity tunnel",
+  "science animation",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "que-pasaria-si",
+ "gancho": "Dummy is about to fall six thousand kilometers straight down, into the center of the Earth.",
+ "idioma": "en",
+ "busquedas": [
+  "what if you fell through the earth",
+  "journey to the center of the earth",
+  "layers of the earth explained"
+ ],
+ "fuentes": [
+  "USGS, 'The Interior of the Earth' — https://pubs.usgs.gov/gip/interior/",
+  "Kola Superdeep Borehole — https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "Pearson et al. 2014, 'Hydrous mantle transition zone indicated by ringwoodite included within diamond', Nature — https://www.nature.com/articles/nature13080",
+  "Yuan et al. 2023, 'Moon-forming impactor as a source of Earth's basal mantle anomalies', Nature — https://www.nature.com/articles/s41586-023-06589-1",
+  "Inge Lehmann and the discovery of the inner core — https://en.wikipedia.org/wiki/Inge_Lehmann",
+  "Klotz 2015, 'The gravity tunnel in a non-uniform Earth', American Journal of Physics — https://doi.org/10.1119/1.4898780"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "zoom",
+   "pantalla": "6,371 KM",
+   "texto": "Dummy is about to fall six thousand kilometers straight down, into the center of the Earth.",
+   "capitulo": "The plan"
+  },
+  {
+   "id": "02",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "kola",
+   "texto": "Last time, the Professor sent him into the deepest hole ever dug, and he didn't even fit."
+  },
+  {
+   "id": "03",
+   "emo": "emocion",
+   "escena": "lab",
+   "gesto": "taladro",
+   "texto": "So this time, he built his own drill. And he is not stopping until it comes out the other side of the planet."
+  },
+  {
+   "id": "04",
+   "emo": "emocion",
+   "escena": "lab",
+   "gesto": "taladro",
+   "habla": "otto",
+   "texto": "It's perfectly safe. Probably. Mostly."
+  },
+  {
+   "id": "05",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "giro",
+   "texto": "On the way down, he'll pass through rock that flows, an ocean hidden inside stone, and a ball of metal almost as hot as the surface of the Sun."
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "corte",
+   "prof": 3000,
+   "extra": "giro",
+   "texto": "Every layer is trying to destroy him in a different way. And the last part is the strangest of all, because once he reaches the center, he can't stop falling."
+  },
+  {
+   "id": "07",
+   "emo": "miedo",
+   "escena": "lab",
+   "gesto": "presenta",
+   "habla": "bolt",
+   "texto": "Professor? My warranty does not cover lava."
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "empuja",
+   "bocadillo": "WHY ME?!",
+   "texto": "Dummy, as usual, was not asked. Let's go."
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "empuja",
+   "habla": "dummy",
+   "texto": "Can Bolt go first this time?"
+  },
+  {
+   "id": "10",
+   "emo": "normal",
+   "escena": "tunel",
+   "capa": "suelo",
+   "accion": "caer",
+   "texto": "The first few meters are easy. Soil, roots, a few worms, and some very old pipes."
+  },
+  {
+   "id": "11",
+   "emo": "normal",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "caer",
+   "texto": "Then comes solid rock. This is the crust, the thin shell that everything we know lives on."
+  }
+ ]
+}

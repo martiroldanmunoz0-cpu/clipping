@@ -290,8 +290,14 @@ function planificar(L, total) {
     const s = i === 0 ? 0 : l.inicio - (l.pausa_antes || 0) - .05, e = i + 1 < L.length ? L[i + 1].inicio - (L[i + 1].pausa_antes || 0) - .05 : total, d = e - s;
     const lista = Array.isArray(l.planos) ? l.planos : null;
     const n = lista ? lista.length : Math.max(1, Math.round(d / SHOT)), cl = claveDe(l), shots = [];
+    if (l.habla && !lista) { // frase de un personaje: primer plano CORTO de su cara al empezar y luego la escena (otros ángulos)
+      const cu = Math.min(d * .45, HORIZ ? 1.3 : 1.1), m = Math.max(1, Math.round((d - cu) / SHOT));
+      shots.push({ a: 0, b: cu, kind: 'voz', gid: gid++, k: 0, n: m + 1, clave: cl });
+      for (let k = 0; k < m; k++) shots.push({ a: cu + (d - cu) * k / m, b: cu + (d - cu) * (k + 1) / m, kind: 'main', gid: gid++, k: k + 1, n: m + 1, clave: cl });
+      return shots;
+    }
     for (let k = 0; k < n; k++) {
-      let kind = lista ? lista[k] : l.habla ? (k % 2 === 0 ? 'voz' : 'main') : (k % 2 === 1 && kinds.length && l.insertos !== false && EPI.insertos !== false) ? null : 'main';
+      let kind = lista ? lista[k] : (k % 2 === 1 && kinds.length && l.insertos !== false && EPI.insertos !== false) ? null : 'main';
       if (kind === null || kind === 'inserto') {
         const sc = kinds.filter(x => !ult.includes(x)).map(x => { const I = INSERTOS[x];
           let v = (uso[x] || 0) + rnd(gid * 1.31 + x.length) * .9;
