@@ -77,7 +77,7 @@ jobs:
       - id: t
         run: |
           python3 -c "
-          import json, math; T = json.load(open('salida/$EP/timeline.json'))['total']; n = max(1, min(16, math.ceil(T / 40)))
+          import json, math; T = json.load(open('salida/$EP/timeline.json'))['total']; n = max(1, min(30, math.ceil(T / 20)))
           print('trozos=' + json.dumps(list(range(n))))" >> "$GITHUB_OUTPUT"
           cat "$GITHUB_OUTPUT"
       - name: Guardar voz y tiempos

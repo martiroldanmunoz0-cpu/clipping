@@ -118,8 +118,9 @@ canal/marca/                ← avatar.png y banner.png (3 personajes; `node her
 docs/produccion.md          ← pipeline guion → voz → efectos → animación → vídeo
 canal/personajes.md         ← reparto The Lab (Dummy, Prof. Hazel, Bolt)
 herramientas/voz.py, sfx.py, anim/ ← producción de vídeos (anim/ = 2D antiguo)
-herramientas/anim3d/        ← motor 3D (Three.js): nucleo.js (personajes, bucle), entornos.js (lab, estudio,
-                              océano), ep/<motor>.js (kola, tierra, planetas, marianas), render.js (--trozo/--unir/--portada)
+herramientas/anim3d/        ← motor 3D (Three.js): nucleo.js (personajes, bucle, PLANOS), entornos.js (lab, estudio,
+                              océano), insertos.js (12 planos intercalados), ep/<motor>.js (kola, tierra, planetas, marianas),
+                              render.js (--trozo/--unir/--portada/--planos = hoja de contactos; sale a 1440p)
 herramientas/guion_md.py    ← genera el guion .md (plantilla) desde el .json
 docs/identidad.md           ← lo único nuestro en inglés: protagonista, contador de vidas, HUD, real proof
 herramientas/repeticion.py  ← compara un guion con los anteriores
@@ -147,7 +148,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] Usuario: ver 002, 003 y 004 en el panel → pestaña «Aprobar» y publicar o pedir cambios (ya están en main).
+- [ ] Rehacer 001–004 con el motor nuevo (producir.yml lanzado desde la rama `claude/wizardly-maxwell-gimt88`) y que el
+      usuario los apruebe en el panel. 001, 003 y 004 los borró él de YouTube; 002 sigue subido en privado (21 dic,
+      versión vieja) → borrarlo y publicar el nuevo. Fusionar la rama en main.
+- [ ] Usuario: volver a subir avatar y banner (`canal/marca/`) — ahora el profesor lleva barba.
+- [ ] Opcional: ¿cambiar el nombre «Hazel» (suena a mujer) por uno de hombre? No se dice en voz, solo en docs.
 - [ ] Publicar 002/003/004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
@@ -172,6 +177,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-02: cambios pedidos tras ver los vídeos: render a **1440p** (2560×1440 / 1440×2560, CRF 16, JPEG 97 %),
+  profesor **hombre** (barba, bigote, cejas; he/him en 002 líneas 03/39 y 003 líneas 43/69, voz de esas 4 frases a
+  regenerar), **fuera el contador LIVES USED**, y sistema de **PLANOS**: cada frase se corta cada ~3 s (largos) / 2,3 s
+  (Shorts); los cortes impares son **insertos** (`insertos.js`: reacción, pizarra, cámara de Bolt, tarjeta, escala,
+  cuaderno, monitor, silueta, pasillo, taller, retrato, Bolt) que cambian de colores/objetos/ángulo y muestran la cifra
+  clave de la frase; los pares, la escena principal desde otro ángulo. Resultado: 002 = 169 planos, 003 = 172, 004 = 24,
+  001 = 17. En el guion se puede forzar: `"planos": ["main","pizarra"]`, `"insertos": false`, `"clave": "6,371 KM"`.
+  Render en hasta 30 trozos paralelos.
 - 2026-12-01: instalado youtube-agent-skill, análisis del algoritmo, nicho propuesto (misterios).
 - 2026-12-01: referencia cambia a Zach D Films; voz IA; docs/originalidad.md y
   herramientas/repeticion.py creados.

@@ -403,7 +403,7 @@
    "emo": "humor",
    "escena": "banera",
    "bocadillo": "BIG TUB",
-   "texto": "The Professor does not have a bathtub big enough. She checked."
+   "texto": "The Professor does not have a bathtub big enough. He checked."
   },
   {
    "id": "44",
@@ -619,7 +619,7 @@
    "escena": "lab",
    "gesto": "final",
    "monitor": "pluton",
-   "texto": "The Professor is already planning the next trip. Somebody told her Pluto doesn't count as a planet anymore. She wants to check in person."
+   "texto": "The Professor is already planning the next trip. Somebody told him Pluto doesn't count as a planet anymore. He wants to check in person."
   }
  ]
 }

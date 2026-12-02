@@ -2,6 +2,8 @@
 // Usa el canvas #o (1080x1920 Short, o 1920x1080 largo con ?w=1920&h=1080). Script clásico: deja funciones globales.
 const QS = new URLSearchParams(location.search);
 const W = +(QS.get('w') || 1080), H = +(QS.get('h') || 1920);
+// K = escala de salida (1.333 → 1440p): todo se maqueta en W×H y se dibuja K veces más grande (más nítido en YouTube)
+const K = +(QS.get('k') || 1);
 const C = { ink: '#1d1b26', yellow: '#ffcc1f' };
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -31,16 +33,6 @@ function bubble(x, y, text, a = 1, size = 64) {
   ctx.fillStyle = '#fff'; ctx.fillRect(x - 24, y - 14, 46, 16);
   ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, x, y - h / 2); ctx.restore();
 }
-function lives(val, pop, rewinding) {
-  ctx.save(); if (W > H) { ctx.translate(36, 36); ctx.scale(.8, .8); } else ctx.translate(40, 120);
-  ctx.fillStyle = 'rgba(20,18,30,.82)'; rr(0, 0, 330, 120, 26); ctx.fill();
-  ctx.fillStyle = C.yellow; ctx.font = '800 30px Inter'; ctx.textBaseline = 'top'; ctx.fillText('LIVES USED', 26, 18);
-  target2d(290, 34, 18);
-  const sc = 1 + pop * .5; ctx.save(); ctx.translate(26, 56); ctx.scale(sc, sc);
-  ctx.font = '900 54px Inter'; ctx.fillStyle = rewinding ? '#7fd3ff' : '#fff'; ctx.fillText(String(val), 0, 0); ctx.restore();
-  if (rewinding) { ctx.font = '900 40px Inter'; ctx.fillStyle = '#7fd3ff'; ctx.fillText('⏪', 110, 66); }
-  ctx.restore();
-}
 function captions(line, t, capY = 1660) {
   if (!line) return;
   const words = line.texto.split(' '), lt = (t - line.inicio) / Math.max(.1, line.fin - line.inicio);
@@ -65,7 +57,7 @@ function captions(line, t, capY = 1660) {
 }
 // Texto de miniatura (portada de los largos): grande, a la izquierda, con degradado detrás.
 window.thumbText = function (text) {
-  const hz = W > H; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  const hz = W > H; ctx.save(); ctx.setTransform(K, 0, 0, K, 0, 0);
   // tapa subtítulos/contador: la portada no los lleva
   const gr = ctx.createLinearGradient(0, 0, hz ? W * .6 : 0, hz ? 0 : H * .4);
   gr.addColorStop(0, 'rgba(20,18,30,.75)'); gr.addColorStop(1, 'rgba(20,18,30,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);

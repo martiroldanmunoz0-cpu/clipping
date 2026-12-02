@@ -11,9 +11,9 @@ comunican con **gestos y bocadillos cortos** (2–4 palabras), así no hace falt
 - **Gags fijos:** el contador **"LIVES USED"** (sube cuando "no sobrevive"); bocadillo "Why me?!".
 - **Lema del canal:** *"He tries it so you don't have to."*
 
-## PROF. HAZEL — la científica
-- **Qué es:** científica mayor y bajita, pelo blanco alborotado, gafas redondas enormes, bata
-  blanca, portapapeles.
+## PROF. HAZEL — el científico (HOMBRE: «he/him», nunca «she»)
+- **Qué es:** científico mayor y bajito, pelo blanco alborotado, **barba blanca poblada, bigote y cejas
+  gruesas**, gafas redondas enormes, bata blanca, portapapeles. En los guiones: **he / him / his**.
 - **Personalidad:** entusiasta, temeraria con la seguridad de Dummy (nunca con la suya).
 - **Gags fijos:** empuja a Dummy a las pruebas; se lleva la mano a la cara cuando algo sale mal;
   apunta todo en el portapapeles.

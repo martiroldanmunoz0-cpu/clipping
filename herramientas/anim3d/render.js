@@ -10,6 +10,9 @@ const { spawn, execFileSync } = require('child_process');
 const http = require('http'), fs = require('fs'), path = require('path');
 const MIME = { '.html': 'text/html', '.js': 'text/javascript' };
 const FPS = 30;
+// Nitidez: se renderiza a 1440p (2560×1440 largos, 1440×2560 Shorts). YouTube da a los vídeos ≥1440p el códec bueno (VP9/AV1)
+// con mucha más tasa de bits, y se ven más nítidos incluso en 1080p. --k 1 = 1080p (pruebas rápidas).
+const K = +(process.argv.includes('--k') ? process.argv[process.argv.indexOf('--k') + 1] : 4 / 3);
 
 function guionDe(dir) {
   const ep = path.basename(path.resolve(dir)), root = path.join(__dirname, '..', '..', 'guiones');
@@ -47,15 +50,15 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
     r.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); }).listen(0, '127.0.0.1');
   await new Promise(r => srv.once('listening', r));
   const browser = await chromium.launch({ args: ['--no-proxy-server', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const page = await browser.newPage({ viewport: { width: W, height: H } });
+  const page = await browser.newPage({ viewport: { width: Math.round(W * K), height: Math.round(H * K) } });
   page.on('pageerror', e => { console.error('JS:', e.message); process.exit(1); });
   page.on('console', m => { if (m.type() === 'error') console.error('console:', m.text()); });
-  await page.goto(`http://127.0.0.1:${srv.address().port}/index.html?ep=${motor}&w=${W}&h=${H}`);
+  await page.goto(`http://127.0.0.1:${srv.address().port}/index.html?ep=${motor}&w=${W}&h=${H}&k=${K}`);
   await page.waitForFunction(() => window.__ready === true || window.__error, null, { timeout: 120000 });
   const err = await page.evaluate(() => window.__error); if (err) { console.error(err); process.exit(1); }
   await page.evaluate(tl => window.setTimeline(tl), tl);
   await page.evaluate(() => document.fonts.load('900 80px Inter'));
-  const frame = async (t, q = .92) => Buffer.from((await page.evaluate(([t, q]) => { render(t); return document.getElementById('o').toDataURL('image/jpeg', q); }, [t, q])).split(',')[1], 'base64');
+  const frame = async (t, q = .97) => Buffer.from((await page.evaluate(([t, q]) => { render(t); return document.getElementById('o').toDataURL('image/jpeg', q); }, [t, q])).split(',')[1], 'base64');
   const done = async () => { await browser.close(); srv.close(); };
 
   const preview = arg('--preview');
@@ -63,11 +66,19 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
     for (const t of preview.split(',').map(Number)) { const s = Date.now(); fs.writeFileSync(path.join(dir, `p3d_${t}.jpg`), await frame(t)); console.log(`t=${t} ${Date.now() - s} ms`); }
     return done();
   }
+  if (process.argv.includes('--planos')) { // un fotograma por plano + hoja de contactos (para revisar la variedad)
+    const pl = await page.evaluate(() => window.__planMid), od = path.join(dir, 'planos'); fs.mkdirSync(od, { recursive: true });
+    const only = arg('--planos'), sel = only && !only.startsWith('--') ? only.split(',') : null;
+    for (const [n, p] of pl.entries()) { if (sel && !sel.includes(p.kind) && !sel.includes(String(n))) continue;
+      fs.writeFileSync(path.join(od, `${String(n).padStart(3, '0')}-${p.kind}.jpg`), await frame(p.t, .85)); }
+    console.log(pl.length, 'planos:', JSON.stringify(pl.reduce((a, p) => (a[p.kind] = (a[p.kind] || 0) + 1, a), {})));
+    return done();
+  }
   if (process.argv.includes('--portada')) {
     const m = g.miniatura;
     const t = m ? await page.evaluate(id => window.lineAt(id), m.linea) : 1.5;
     await page.evaluate(([t, txt]) => { window.__thumb = true; render(t); if (txt) window.thumbText(txt); }, [t, m ? m.texto : null]);
-    const d = await page.evaluate(() => document.getElementById('o').toDataURL('image/jpeg', .9));
+    const d = await page.evaluate(() => document.getElementById('o').toDataURL('image/jpeg', .95));
     fs.writeFileSync(path.join(dir, 'portada.jpg'), Buffer.from(d.split(',')[1], 'base64')); console.log('→ portada.jpg', t.toFixed(1), 's');
     return done();
   }
@@ -78,7 +89,7 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
     const [i, n] = tz.split('/').map(Number); f0 = Math.floor(N * i / n); f1 = Math.floor(N * (i + 1) / n);
     fs.mkdirSync(path.join(dir, 'trozos'), { recursive: true }); outFile = path.join(dir, 'trozos', `${String(i).padStart(2, '0')}.mp4`); withAudio = false;
   }
-  const enc = ['-c:v', 'libx264', '-preset', 'medium', '-crf', largo ? '20' : '19', '-pix_fmt', 'yuv420p', '-r', String(FPS)];
+  const enc = ['-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', String(FPS)];
   const ffArgs = ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-'];
   if (withAudio) ffArgs.push('-i', path.join(dir, audio), ...enc, '-af', 'apad', '-t', String(tl.total), '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', outFile);
   else ffArgs.push(...enc, '-an', outFile);

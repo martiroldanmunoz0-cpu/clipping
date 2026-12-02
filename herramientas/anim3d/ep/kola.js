@@ -239,8 +239,7 @@ function hud(t, L, line) {
   let val = 0, pop = 0, rew = false;
   if (sB && t >= sB.inicio + 2.5) { val = 1; pop = Math.max(0, 1 - (t - sB.inicio - 2.5) * 3); }
   if (sS && t >= sS.inicio + 1.5) { val = 0; rew = t < sS.inicio + 2.6; pop = rew ? .2 : 0; }
-  lives(val, pop, rew);
-  if (sS && t >= sS.inicio + 1.6 && t < sS.inicio + 5) bigText("(HE DIDN'T FIT)", 205, 300, 34, '#7fd3ff', 1);
+  if (sS && t >= sS.inicio + 1.6 && t < sS.inicio + 5) bigText("(HE DIDN'T FIT)", W / 2, 300, 46, '#7fd3ff', 1);
 }
 function post(t) {
   if (S.scene === EXT) { updSnow(t, cam.position); const s = EXT.userData.sun; s.target.position.set(dummy.root.position.x * .5, 0, 0); s.position.set(s.target.position.x + 6, 12, 8); }
