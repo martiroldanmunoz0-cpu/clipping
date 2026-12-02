@@ -50,6 +50,14 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-02 — Pide **2 vídeos largos y 1 Short más** (generados: guion + voz + animación 3D).
 - 2026-12-02 — Quiere en el panel una sección **«Aprobar»** con todos los vídeos pendientes de aprobar y un
   **botón «Publicar»** para subirlos al canal. Pregunta qué tiene que hacer ahora.
+- 2026-12-02 — Ha visto los largos y los Shorts: **le gustan**. Cambios pedidos:
+  1. **Más calidad / más nítidos.**
+  2. **El científico es HOMBRE** ("he", no "she"): un señor con barba y pelo, nada de mujer.
+     (Ojo: la línea 56 de 002 habla de Inge Lehmann, mujer real → ese "she" se queda.)
+  3. **Quitar el contador «LIVES USED»** de los vídeos.
+  4. **Muchísimas más escenas**, sin reutilizar planos: como Youtube-auto (~150 escenas en un largo),
+     con muchos más detalles. Shorts también.
+  → Decidió **aplazar** 001–004 en YouTube (20–21 dic) y **rehacerlos** con estos cambios.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
