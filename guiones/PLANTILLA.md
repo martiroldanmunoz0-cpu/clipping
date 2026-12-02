@@ -17,6 +17,16 @@ revelacion, susurro, miedo, rapido, lento.
 | 4 | | [revelacion] … | | | | | |
 | 5 | final | [normal] frase que enlaza con el gancho (bucle) | queda en la pose del plano 1 | | | | |
 
+## Quién habla (campo `"habla"` de la línea en el .json)
+Por defecto todo lo dice el **narrador**. Una línea puede decirla un personaje: `"habla": "bolt" | "otto" | "dummy"`.
+- Suena con **su voz** (siempre la misma, `herramientas/tono.py` VOCES; Bolt hace su «bi-bip» antes de hablar).
+- El plano **empieza en primer plano de quien habla**, con la boca (Bolt: anillo de luz y lente) moviéndose al
+  ritmo exacto de su voz, y los subtítulos salen de **su color** (Bolt cian, Otto coral, Dummy lima).
+- Reglas de guion: frase **en primera persona y corta** (≤ 12 palabras), con la personalidad del personaje
+  (Bolt miedoso, Otto entusiasta, Dummy quejica). **Nunca** «Bolt says…» ni rótulos tipo «ahora habla…»:
+  se entiende por la imagen y la voz. Máx. ~1 frase de personaje cada 30–45 s en largos, 1–2 por Short.
+- Ejemplo: `{"id": "14", "emo": "miedo", "habla": "bolt", "texto": "Professor? My lens is melting. Is that normal?"}`
+
 ## Texto en pantalla (primeros 2 s, distinto de lo hablado)
 
 ## Dato extra (lo que casi nadie cuenta)

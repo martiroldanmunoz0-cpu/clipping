@@ -12,11 +12,16 @@ pausas y escribe:
     <salida>/timeline.json  inicio y fin de cada línea (lo usa el animador)
 
 Opciones: --sin-tono  (no aplicar emociones, p. ej. si tu programa de voz ya las hace)
+
+Líneas con "habla": "bolt" | "otto" | "dummy" → las dice ese personaje: se les aplica su voz (tono.VOCES),
+su sonido de aviso (tono.SENAL) y se guarda en el timeline "env" = volumen de la voz 30 veces por
+segundo (0–1), con lo que el animador le mueve la boca / la luz al personaje que habla.
 """
-import json, os, subprocess, sys, tempfile
+import json, os, subprocess, sys, tempfile, wave
+from array import array
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tono import filtro, duracion  # noqa: E402
+from tono import filtro, duracion, VOCES, SENAL  # noqa: E402
 
 HUECO = 0.22      # silencio entre líneas
 INICIO = 0.05     # el gancho empieza ya
@@ -24,6 +29,32 @@ INICIO = 0.05     # el gancho empieza ya
 
 def run(*cmd):
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def envolvente(ruta, fps=30):
+    """Volumen (0–1) de un wav mono de 16 bits, fps valores por segundo (para mover la boca)."""
+    with wave.open(ruta) as w:
+        sr, n = w.getframerate(), w.getnframes(); a = array("h", w.readframes(n))
+    paso = max(1, sr // fps); v = []
+    for i in range(0, len(a), paso):
+        b = a[i:i + paso]; v.append((sum(x * x for x in b) / max(1, len(b))) ** .5)
+    top = sorted(v)[int(len(v) * .95)] if v else 1
+    return [round(min(1.0, x / top), 2) if top else 0 for x in v]
+
+
+def senal(tramos, ruta, sr=48000):
+    """Sintetiza el aviso de un personaje (barridos de tono suaves) en un wav mono."""
+    import math
+    a, fase = array("h"), 0.0
+    for f0, f1, d, vol in tramos:
+        n = int(sr * d)
+        for k in range(n):
+            f = f0 + (f1 - f0) * k / max(1, n); fase += 2 * math.pi * f / sr
+            env = min(1, k / (sr * .006), (n - k) / (sr * .012))
+            a.append(int(32767 * vol * env * (math.sin(fase) + .25 * math.sin(2 * fase)) / 1.25))
+    with wave.open(ruta, "w") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(a.tobytes())
+    return ruta
 
 
 def main():
@@ -51,16 +82,24 @@ def main():
                 run("espeak-ng", "-v", "en-us+m3", "-s", "168", "-p", "45", "-w", crudo, ln["texto"])
             fin = os.path.join(tmp, ln["id"] + ".wav")
             emo = "normal" if sin_tono else ln.get("emo", "normal")
+            quien = ln.get("habla")
+            if quien and quien not in VOCES:
+                sys.exit(f"línea {ln['id']}: habla '{quien}' no existe (usa: {', '.join(VOCES)})")
             run("ffmpeg", "-y", "-i", crudo, "-af",
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                + filtro(emo, 10), "-ar", "48000", "-ac", "1", fin)
+                + (VOCES[quien] + "," if quien else "") + filtro(emo, 10),
+                "-ar", "48000", "-ac", "1", "-sample_fmt", "s16", fin)
             p = ln.get("pausa_antes", 0)
             if p:
                 piezas.append(sil(p, os.path.join(tmp, ln["id"] + "_p.wav"))); t += p
+            if quien and SENAL.get(quien):   # el personaje "avisa" antes de hablar (bip del dron)
+                s = senal(SENAL[quien], os.path.join(tmp, ln["id"] + "_s.wav"))
+                piezas.append(s); t += duracion(s)
             d = duracion(fin)
             timeline.append({**ln, "inicio": round(t, 3), "fin": round(t + d, 3),
-                             "voz": "propia" if propio else "guia"})
+                             "voz": "propia" if propio else "guia",
+                             **({"env": envolvente(fin)} if quien else {})})
             piezas.append(fin); t += d
             piezas.append(sil(HUECO, os.path.join(tmp, ln["id"] + "_h.wav"))); t += HUECO
         lista = os.path.join(tmp, "l.txt")

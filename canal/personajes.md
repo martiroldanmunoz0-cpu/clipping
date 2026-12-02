@@ -1,8 +1,10 @@
 # Reparto: "The Lab" (propuesta v1 — pendiente de aprobar por el usuario)
 
 Tres personajes fijos que aparecen en todos los vídeos e **interactúan entre ellos y con el
-entorno**. El narrador es la voz IA del usuario; los personajes no hablan con voz propia, se
-comunican con **gestos y bocadillos cortos** (2–4 palabras), así no hace falta generar más voces.
+entorno**. El narrador es la voz IA del usuario. Los personajes se comunican con **gestos y bocadillos
+cortos** y, a veces, **hablan con su propia voz** (derivada de la clonada: Bolt agudo y con altavoz de dron
++ «bi-bip», Otto grave de señor mayor, Dummy algo agudo). Cuando hablan se les ve en primer plano moviendo
+la boca/luz al ritmo de la voz y los subtítulos van en su color (ver `guiones/PLANTILLA.md`, «Quién habla»).
 
 ## DUMMY — el protagonista
 - **Qué es:** muñeco de pruebas de choque, indestructible. Cuerpo amarillo, marcas de diana
