@@ -156,7 +156,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [x] 001–004 rehechos con el motor nuevo (1440p, profesor Otto con barba, sin LIVES USED, 17/169/172/24 planos).
       Voz nueva de las 4 frases «he» OK (Whisper 100 %).
-- [ ] Usuario: revisar 001–004 en el panel → «Aprobar» y pulsar ✓ Publicar (o pedir cambios).
+- [ ] Usuario: revisar 003 y 004 en el panel → «Aprobar» y pulsar ✓ Publicar (001 y 002 ya subidos).
+- [ ] **Usuario: verificar el canal en https://www.youtube.com/verify** (teléfono) para poder poner miniaturas propias;
+      luego pulsar «🖼 Miniatura» en 002 (en el panel, pestaña Vídeos).
 - [ ] Publicar 001–004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
@@ -181,6 +183,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-02: **miniaturas nuevas** (`anim3d/miniatura.js`): fondo del episodio sin personajes y con colores vivos + Dummy
+  GRANDE con brazos arriba en pánico, contorno blanco y halo de color + 2 líneas de texto enormes (una en amarillo) +
+  flecha roja opcional; nunca tapa la esquina de la duración. Se ajusta con "miniatura" en el guion (linea, cam, dx,
+  zoom, texto "A|B", amarillo, flecha, desde, cara, casco, halo, brillo). Workflow `miniatura.yml` + botón «🖼 Miniatura»
+  / «Rehacer» en el panel (la rehace y la pone en YouTube si ya está subido). En «Aprobar» se ve debajo del vídeo.
+  Arreglado: los vídeos publicados no salían de «Aprobar» (el registro de 002 se perdió al guardar 2 a la vez → ahora
+  `registro.py` fusiona con main; el panel falló al desplegar → reintento; y el panel los oculta al momento).
+  YouTube **rechazó la miniatura (403)**: el canal tiene que estar verificado (youtube.com/verify).
 - 2026-12-02: cambios pedidos tras ver los vídeos: render a **1440p** (2560×1440 / 1440×2560, CRF 16, JPEG 97 %),
   profesor **hombre** (barba, bigote, cejas; he/him en 002 líneas 03/39 y 003 líneas 43/69, voz de esas 4 frases a
   regenerar), **fuera el contador LIVES USED**, y sistema de **PLANOS**: cada frase se corta cada ~3 s (largos) / 2,3 s

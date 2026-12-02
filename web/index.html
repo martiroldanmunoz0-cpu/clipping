@@ -34,6 +34,8 @@ h2{font-size:18px;margin:8px 0 12px}.hint{color:var(--mute);font-size:13px;margi
 .aprobar{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
 .aprobar .card{border-width:2px}
 .aprobar .big{font-size:16px;padding:11px 18px;background:var(--ok)}
+.mini{border-top:1px solid var(--line);padding:10px 12px 0}.mini img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;background:#0d0b14}
+.mini .tag{margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;gap:8px}.mini button{padding:4px 10px;font-size:12px}
 .card .ph{display:grid;place-items:center;color:#8d88a8;font-size:13px;text-align:center;padding:20px}
 .card .b{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{font-size:15px;margin:0}.tag{font-size:12px;color:var(--mute)}
@@ -204,7 +206,7 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
     catch (e) { toast("No se pudo lanzar (" + e.message + ")", true); return null; }
   }
   // espera a que termine la ejecución del workflow cuyo título contiene `id`
-  async function watch(wf, id, t0, okMsg, badMsg) {
+  async function watch(wf, id, t0, okMsg, badMsg, onOk) {
     for (let i = 0; i < 40; i++) {
       await new Promise(r => setTimeout(r, 10000));
       try {
@@ -212,7 +214,7 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
           .filter(x => new Date(x.created_at) >= new Date(t0 - 60000) && (x.display_title || "").includes(id))[0];
         if (!r || r.status !== "completed") continue;
         busy.delete(id);
-        if (r.conclusion === "success") { toast(okMsg); setTimeout(loadData, 45000); }
+        if (r.conclusion === "success") { onOk && onOk(); toast(okMsg); setTimeout(loadData, 45000); setTimeout(loadData, 120000); }
         else { toast(badMsg, true); window.open(r.html_url, "_blank"); }
         render(); return;
       } catch {}
@@ -248,6 +250,10 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
   // ---------- datos ----------
   let DATA = { episodios: [], publicados: [] };
   const busy = new Set();
+  // vídeos que acabas de publicar desde aquí: salen de «Aprobar» al momento, aunque GitHub tarde en actualizar el panel
+  const hechos = (() => { try { return JSON.parse(store.get("hechos") || "{}"); } catch { return {}; } })();
+  const marcarHecho = id => { hechos[id] = Date.now(); store.set("hechos", JSON.stringify(hechos)); };
+  const ver = Date.now();
   const titleOf = id => (DATA.episodios.find(e => e.id === id) || {}).titulo || id;
   async function loadData() {
     try { DATA = await (await fetch("datos.json?" + Date.now())).json(); } catch { DATA = { episodios: [], publicados: [] }; }
@@ -259,6 +265,7 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
   // ---------- aprobar ----------
   function renderAprobar() {
     const pub = new Set(DATA.publicados.map(p => p.guion));
+    for (const [id, t] of Object.entries(hechos)) if (Date.now() - t < 3 * 3600000) pub.add(id);
     const L = DATA.episodios.filter(e => e.video && !pub.has(e.id));
     $("#nap").textContent = L.length; $("#nap").hidden = !L.length;
     $("#aps").innerHTML = L.length ? L.map(e => { const b = busy.has(e.id), h = isLargo(e) ? " h" : "";
@@ -266,6 +273,9 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
         <div class="b"><h3>${esc(e.titulo)}</h3>
         <div class="tag">${isLargo(e) ? "🎬 Vídeo largo (monetiza)" : "📱 Short (para que nos conozcan)"} · ${esc(e.id)}</div>
         ${b ? `<span class="pill busy">Subiendo…</span>` : `<span class="pill wait">Pendiente de aprobar</span>`}
+        ${isLargo(e) ? `<div class="mini" style="padding:0;border:0"><div class="tag"><b>🖼 Miniatura (lo que la gente ve antes de hacer clic)</b>
+          <button class="sec" data-mini="${esc(e.id)}" ${b ? "disabled" : ""}>Rehacer</button></div>
+          <a href="videos/${esc(e.id)}.jpg?v=${ver}" target="_blank" rel="noopener"><img src="videos/${esc(e.id)}.jpg?v=${ver}" alt="Miniatura de ${esc(e.titulo)}" loading="lazy"></a></div>` : ""}
         <div class="row" style="margin-top:auto">
           <button class="big" data-pub="${esc(e.id)}" ${b ? "disabled" : ""}>✓ Publicar</button>
           <button class="sec" data-prod="${esc(e.id)}" ${b ? "disabled" : ""}>Rehacer</button>
@@ -303,6 +313,7 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
           ${e.video && !p ? `<button data-pub="${esc(e.id)}" ${b ? "disabled" : ""}>Publicar</button>` : ""}
           ${p && new Date(p.publica) > new Date() ? `<button data-move="${esc(e.id)}" ${b ? "disabled" : ""}>Cambiar hora</button>` : ""}
           ${p ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">YouTube</a>` : ""}
+          ${e.video && isLargo(e) ? `<button class="sec" data-mini="${esc(e.id)}" ${b ? "disabled" : ""} title="Rehacer la miniatura (y ponerla en YouTube si ya está subido)">🖼 Miniatura</button>` : ""}
           ${(e.video || p) ? `<button class="del" data-del="${esc(e.id)}" ${b ? "disabled" : ""} title="Eliminar vídeo">🗑</button>` : ""}
         </div></div></div>`;
     }).join("") : `<p class="tag">No hay guiones todavía.</p>`;
@@ -398,7 +409,7 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
     const date = $("#w-date").value, time = $("#w-time").value, id = cur; $("#dlg-when").close();
     if (mode === "pub") {
       const t0 = await dispatch("publicar.yml", { guion: id, fecha: madridToDate(date, time).toISOString() });
-      if (t0) { busy.add(id); render(); toast("Subiendo a YouTube… (2–3 min)"); watch("publicar.yml", id, t0, "✓ Subido y programado en YouTube", "✕ No se pudo subir. Mira «detalles»."); }
+      if (t0) { busy.add(id); render(); toast("Subiendo a YouTube… (2–3 min)"); watch("publicar.yml", id, t0, "✓ Subido y programado en YouTube", "✕ No se pudo subir. Mira «detalles».", () => marcarHecho(id)); }
     } else {
       const p = DATA.publicados.find(x => x.guion === id), before = p.publica;
       const t0 = await dispatch("reprogramar.yml", { guion: id, fecha: date, hora: time });
@@ -415,7 +426,9 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
   }
   $("#w-del").onclick = () => del(cur);
   document.addEventListener("click", ev => {
-    const t = ev.target.closest("[data-prod],[data-pub],[data-move],[data-del]"); if (!t) return;
+    const t = ev.target.closest("[data-prod],[data-pub],[data-move],[data-del],[data-mini]"); if (!t) return;
+    if (t.dataset.mini) { const id = t.dataset.mini; dispatch("miniatura.yml", { guion: id }).then(t0 => { if (!t0) return; busy.add(id); render(); toast("Rehaciendo la miniatura… (≈ 3 min)");
+      watch("miniatura.yml", id, t0, "✓ Miniatura nueva lista" + (DATA.publicados.some(x => x.guion === id) ? " y puesta en YouTube" : ""), "✕ La miniatura no se pudo poner en YouTube (¿canal sin verificar?). Mira «detalles»."); }); return; }
     if (t.dataset.prod) { if (confirm(`¿Producir «${titleOf(t.dataset.prod)}»? Tarda unos 30 minutos.`)) dispatch("producir.yml", { guion: t.dataset.prod }).then(t0 => t0 && toast("✓ Producción lanzada (≈ 30 min)")); }
     else if (t.dataset.pub) openWhen(t.dataset.pub, "pub");
     else if (t.dataset.move) openWhen(t.dataset.move, "move");

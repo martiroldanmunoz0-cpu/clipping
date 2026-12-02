@@ -26,8 +26,36 @@
   "layers of the earth explained"
  ],
  "miniatura": {
-  "linea": "52",
-  "texto": "6,371 KM DOWN"
+  "linea": "57",
+  "momento": 0.5,
+  "texto": "6,371 KM|DOWN",
+  "amarillo": "6,371 KM",
+  "cara": "miedo",
+  "bolt": false,
+  "zoom": 1.0,
+  "dx": -330,
+  "flecha": [
+   600,
+   560
+  ],
+  "cam": {
+   "pos": [
+    4.3,
+    1.9,
+    4.3
+   ],
+   "look": [
+    0,
+    -0.15,
+    0
+   ],
+   "fov": 40
+  },
+  "desde": [
+   1080,
+   600
+  ],
+  "halo": "255,110,40"
  },
  "fuentes": [
   "USGS, 'The Interior of the Earth' — https://pubs.usgs.gov/gip/interior/",

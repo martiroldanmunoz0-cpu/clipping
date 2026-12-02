@@ -1,0 +1,53 @@
+name: Miniatura
+run-name: "Miniatura ${{ inputs.guion }}"
+
+# Rehace la miniatura de un vídeo largo (herramientas/anim3d/miniatura.js, según "miniatura" del guion),
+# la deja en la Release y en el panel, y si el vídeo ya está en YouTube se la pone allí.
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Vídeo (ej. 002-centro-de-la-tierra)", required: true, type: string }
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: { group: "miniatura-${{ inputs.guion }}", cancel-in-progress: true }
+
+jobs:
+  miniatura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { G: "${{ inputs.guion }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q fonts-inter
+          cd herramientas/anim3d && npm ci && npm i --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: Dibujar la miniatura
+        run: |
+          EP=$(echo "$G" | cut -d- -f1); echo "EP=$EP" >> "$GITHUB_ENV"
+          node herramientas/anim3d/render.js "salida/$EP" --portada
+      - name: Release y panel
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release upload "video-$G" "salida/$EP/portada.jpg" --clobber || echo "sin Release todavía"
+          git fetch -q --depth 1 origin gh-pages && git worktree add -q /tmp/gp origin/gh-pages && cd /tmp/gp
+          cp "$GITHUB_WORKSPACE/salida/$EP/portada.jpg" "videos/$G.jpg"
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          git add "videos/$G.jpg" && git commit -qm "Miniatura: $G" && for i in 1 2 3 4; do git push -q origin HEAD:gh-pages && break; git pull -q --rebase origin gh-pages; done || true
+      - name: Ponerla en YouTube (si ya está subido)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          python herramientas/miniatura_yt.py "$G" "salida/$EP/portada.jpg"
+      - if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run pagina.yml --ref main

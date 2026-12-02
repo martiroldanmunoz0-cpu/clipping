@@ -18,6 +18,8 @@ guion .json  →  voz.py  →  sfx.py  →  anim/render.js  →  video.mp4
    - **Planos**: cada frase se corta cada ~3 s (largos) / ~2,3 s (Shorts). Cortes impares = inserto de
      `anim3d/insertos.js` (12 decorados que cambian según el plano); pares = la escena desde otro ángulo.
      Campos opcionales por línea del guion: `"planos": ["main","pizarra"]`, `"insertos": false`, `"clave": "6,371 KM"`.
+   - **Miniatura** (largos): `render.js salida/002 --portada` → `portada.jpg` 1920×1080 (miniatura.js; ajustes en
+     "miniatura" del guion). Desde el panel: botón «🖼 Miniatura».
    - Revisar la variedad: `render.js salida/002 --planos --k .35` → `salida/002/planos/` (un fotograma por plano).
    (Three.js; ~0,5 s por fotograma → ~12 min un Short de 45 s; primera vez: `cd herramientas/anim3d && npm install`).
    - `nucleo.js`: render, personajes (Dummy, Otto, Bolt), bucle genérico (contador LIVES USED con `vidas`,

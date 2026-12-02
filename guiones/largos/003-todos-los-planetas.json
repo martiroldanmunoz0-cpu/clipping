@@ -28,7 +28,30 @@
  ],
  "miniatura": {
   "linea": "41",
-  "texto": "EVERY PLANET?!"
+  "momento": 0.5,
+  "texto": "EVERY|PLANET?!",
+  "amarillo": "PLANET?!",
+  "cara": "sorpresa",
+  "casco": true,
+  "bolt": false,
+  "zoom": 1.0,
+  "dx": -300,
+  "flecha": null,
+  "cam": {
+   "pos": [
+    1.5,
+    3.2,
+    3.5
+   ],
+   "look": [
+    -2.5,
+    -1.6,
+    -12
+   ],
+   "fov": 50
+  },
+  "brillo": 1.4,
+  "halo": "90,200,255"
  },
  "fuentes": [
   "NASA Solar System Exploration, planet fact pages — https://science.nasa.gov/solar-system/planets/",

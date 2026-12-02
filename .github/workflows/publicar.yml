@@ -41,8 +41,17 @@ jobs:
           F=$(ls guiones/*/"$GUION".json | head -1)
           python herramientas/publicar.py "$F" "gp/videos/$GUION.mp4" "$FECHA"
       - name: Guardar registro
+        # se fusiona con la última versión de main (antes, dos publicaciones seguidas chocaban y se perdía una)
+        env: { G: "${{ github.event.inputs.guion }}" }
         run: |
+          python3 -c "import json,os; r=json.load(open('data/publicados.json')); json.dump([x for x in r if x['guion']==os.environ['G']], open('/tmp/nuevo.json','w'))"
           git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
-          git add data/publicados.json && git commit -m "Publicado: ${{ github.event.inputs.guion }}" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 herramientas/registro.py data/publicados.json /tmp/nuevo.json
+            git add data/publicados.json && git commit -qm "Publicado: $G" || break
+            git push -q origin HEAD:main && break; sleep $((i * 4))
+          done
+          grep -q "\"$G\"" data/publicados.json || { echo "::error::no se pudo guardar el registro"; exit 1; }
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: gh workflow run pagina.yml --ref main

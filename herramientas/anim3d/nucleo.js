@@ -4,7 +4,7 @@ import * as THREE from 'three';
 
 const gl = document.getElementById('g'), out = document.getElementById('o');
 ctx = out.getContext('2d'); out.width = Math.round(W * K); out.height = Math.round(H * K);
-const R = new THREE.WebGLRenderer({ canvas: gl, antialias: true, preserveDrawingBuffer: true });
+const R = new THREE.WebGLRenderer({ canvas: gl, antialias: true, preserveDrawingBuffer: true, alpha: true });
 R.setPixelRatio(1); R.setSize(Math.round(W * K), Math.round(H * K), false);
 R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
 R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
@@ -334,14 +334,16 @@ window.render = function (t) {
   // plano actual dentro de la frase
   const shots = PLAN[i] || [{ a: 0, b: d, kind: 'main', gid: i, k: 0, n: 1 }];
   const sh = shots.find(x => lt < x.b) || shots[shots.length - 1];
-  Object.assign(CUR, sh); const main = sh.kind === 'main' || !INSERTOS[sh.kind];
+  Object.assign(CUR, sh); const main = sh.kind === 'main' || !INSERTOS[sh.kind] || !!window.__thumb;
   // la escena dibuja su texto en ctx: primero calculamos poses (sin texto), luego 3D, luego 2D
   const draw = EPI.SCENES[line.escena] || Object.values(EPI.SCENES)[0];
   const fns = []; const real = { bigText, bubble }; window.bigText = (...a) => fns.push(() => real.bigText(...a)); window.bubble = (...a) => fns.push(() => real.bubble(...a));
   window.despues = f => fns.push(f); // dibujo 2D que va encima del 3D
   const fillRect = ctx.fillRect.bind(ctx); const flashes = []; ctx.fillRect = (...a) => flashes.push([ctx.fillStyle, a]);
-  if (main) { draw(lt, d, t, line, i); if (sh.k > 0) otroAngulo(sh.gid); }
+  if (main) { draw(lt, d, t, line, i); if (sh.k > 0 && !window.__thumb) otroAngulo(sh.gid); }
   else { if (EPI.reset) EPI.reset(); INSERTOS[sh.kind].fn(lt - sh.a, sh.b - sh.a, t, line, i, sh.gid, sh.clave); }
+  if (window.__thumb && window.__thumbCam) { const c = window.__thumbCam; camAt(c.pos, c.look, c.fov || 40); }
+  if (window.__sinPersonajes) { dummy.root.visible = false; hazel.root.visible = false; bolt.root.visible = false; }
   ctx.fillRect = fillRect; window.bigText = real.bigText; window.bubble = real.bubble;
   if (EPI.post && main) EPI.post(t, line);
   R.render(S.scene, cam);
@@ -360,7 +362,7 @@ window.render = function (t) {
   captions(t >= line.inicio - .05 ? line : null, t, HORIZ ? H - 110 : 1660);
 };
 let TL = null; window.setTimeline = tl => { TL = tl; window.__TL = tl; planificar(tl.lineas, tl.total); };
-window.lineAt = name => { const x = TL.lineas.find(l => l.id === name); return x ? (x.inicio + x.fin) / 2 : 1; };
+window.lineAt = (name, k = .5) => { const x = TL.lineas.find(l => l.id === name); return x ? x.inicio + (x.fin - x.inicio) * k : 1; };
 
 export { THREE, R, cam, gl, out, rnd, V, std, mesh, group, canvasTex, noise, between, TX, YEL, YELD, INK, WHITE, makeEyes, setEyes, makeMouth,
   dummy, hazel, bolt, poseDummy, poseHazel, poseBolt, COAT, SKIN };

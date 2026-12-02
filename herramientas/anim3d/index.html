@@ -6,5 +6,5 @@
 <script>document.getElementById('g').width = Math.round(W * K); document.getElementById('g').height = Math.round(H * K);</script>
 <script type="module">
 const ep = new URLSearchParams(location.search).get('ep') || 'kola';
-import('./insertos.js').then(() => import('./ep/' + ep + '.js')).catch(e => { window.__error = String(e && e.stack || e); console.error(e); });
+import('./insertos.js').then(() => import('./miniatura.js')).then(() => import('./ep/' + ep + '.js')).catch(e => { window.__error = String(e && e.stack || e); console.error(e); });
 </script></body></html>
