@@ -46,7 +46,7 @@ def main():
     for x in L:
         a = ESC.get(x["escena"], ("", "", "", ""))
         par = ", ".join(f"{k}={v}" for k, v in x.items() if k not in ("id", "emo", "escena", "texto", "capitulo"))
-        r.append(f"| {x['id']} | {x.get('capitulo', '')} | [{x['emo']}] {x['texto']} | {a[0]} | {a[1]} | {a[2]} | {a[3]} | {x['escena']}{'; ' + par if par else ''} |")
+        r.append(f"| {x['id']} | {x.get('capitulo', '')} | {('**' + x['habla'].upper() + ':** ') if x.get('habla') else ''}[{x['emo']}] {x['texto']} | {a[0]} | {a[1]} | {a[2]} | {a[3]} | {x['escena']}{'; ' + par if par else ''} |")
     r += ["", "## Texto en pantalla", ""] + [f"- {x['id']}: {x['pantalla']}" for x in L if x.get("pantalla")]
     r += ["", "## Fuentes", ""] + [f"{i}. {f}" for i, f in enumerate(ep.get("fuentes", []), 1)]
     r += ["", "## Checklist (docs/originalidad.md)",

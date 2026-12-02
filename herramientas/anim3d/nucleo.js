@@ -173,14 +173,15 @@ function makeHazel() {
   mesh(new THREE.BoxGeometry(.04, .012, .012), glassM, V(0, .17, .2), head);
   const eyes = makeEyes(head, .16, .16, .078, .032);
   // es un señor: barba poblada, bigote y cejas gruesas (mismo blanco que el pelo)
-  const BEARD = std('#e9e9f0', { r: .9 });
+  const BEARD = std('#e9e9f0', { r: .9 }), jaw = group(V(0, 0, 0), head); // la barba es la mandíbula: baja al hablar
+  mesh(new THREE.SphereGeometry(.06, 16, 12), std('#3a1420', { r: .5 }), V(0, .045, .16), head, { scale: [1, .55, .5] }); // hueco oscuro de la boca
   for (let i = 0; i < 22; i++) { const a = -1.25 + (i % 11) / 10 * 2.5, row = Math.floor(i / 11), r = .155 + row * .02;
-    mesh(new THREE.SphereGeometry(.05 + rnd(i + 40) * .025, 12, 10), BEARD, V(Math.sin(a) * r, .045 - row * .06 - Math.cos(a) * .04, .1 + Math.cos(a) * .08), head); }
-  mesh(new THREE.SphereGeometry(.075, 16, 12), BEARD, V(0, -.06, .15), head, { scale: [1.1, 1.3, .8] });
+    mesh(new THREE.SphereGeometry(.05 + rnd(i + 40) * .025, 12, 10), BEARD, V(Math.sin(a) * r, .045 - row * .06 - Math.cos(a) * .04, .1 + Math.cos(a) * .08), jaw); }
+  mesh(new THREE.SphereGeometry(.075, 16, 12), BEARD, V(0, -.06, .15), jaw, { scale: [1.1, 1.3, .8] });
   for (const s of [-1, 1]) mesh(new THREE.CapsuleGeometry(.022, .07, 4, 10), BEARD, V(s * .045, .085, .2), head, { rot: [0, 0, s * 1.25] });
   for (const s of [-1, 1]) mesh(new THREE.CapsuleGeometry(.016, .07, 4, 10), BEARD, V(s * .08, .245, .19), head, { rot: [0, 0, s * 1.45 + s * .2] });
-  const mouth = makeMouth(head, V(0, .05, .2), .9);
-  return { root, body, torso, head, legL, legR, armL, armR, clip, lines, eyes, mouth };
+  const mouth = makeMouth(jaw, V(0, .05, .2), .9);
+  return { root, body, torso, head, legL, legR, armL, armR, clip, lines, eyes, mouth, jaw };
 }
 function poseHazel(h, o = {}) {
   h.root.position.set(...(o.pos || [0, 0, 0])); h.root.rotation.set(0, o.yaw || 0, 0); h.root.scale.setScalar(o.s || 1);
@@ -189,7 +190,7 @@ function poseHazel(h, o = {}) {
   h.armR.sh.rotation.set(-(o.fwdR || 0), 0, o.armR ?? .2); h.armR.el.rotation.set(-(o.elR ?? .2), 0, 0);
   h.legL.sh.rotation.set(-(o.legL || 0), 0, -.03); h.legR.sh.rotation.set(-(o.legR || 0), 0, .03);
   h.legL.el.rotation.set(o.kneeL || 0, 0, 0); h.legR.el.rotation.set(o.kneeR || 0, 0, 0);
-  h.clip.rotation.set(.3, .6, .2);
+  h.clip.rotation.set(.3, .6, .2); h.jaw.position.set(0, 0, 0); h.jaw.rotation.set(0, 0, 0);
   const w = o.write ?? 1; h.lines.forEach((l, i) => { const k = clamp(w * 4 - i); l.scale.x = Math.max(.001, k); l.position.x = -.065 * (1 - k); });
   setEyes(h.eyes, o.mood === 'excited' ? 'normal' : (o.mood || 'normal'), o.look); h.mouth.set(o.mood === 'excited' ? 'open' : o.mood === 'annoyed' ? 'flat' : 'smile');
 }
@@ -212,9 +213,11 @@ function makeBolt() {
     rotors.push(bl);
   }
   mesh(new THREE.CylinderGeometry(.006, .006, .12, 6), INK, V(.05, .24, -.05), b); mesh(new THREE.SphereGeometry(.018, 8, 8), std('#ff3b3b', { x: { emissive: '#ff0000', emissiveIntensity: 1 } }), V(.05, .3, -.05), b);
+  const talk = mesh(new THREE.TorusGeometry(.138, .012, 10, 40), new THREE.MeshBasicMaterial({ color: '#7ff0ff', transparent: true, opacity: 0, toneMapped: false }), V(0, .01, .186), b, { cast: false });
+  const led = mesh(new THREE.SphereGeometry(.018, 8, 8), new THREE.MeshBasicMaterial({ color: '#7ff0ff', transparent: true, opacity: 0, toneMapped: false }), V(.05, .3, -.05), b, { scale: [1.25, 1.25, 1.25], cast: false });
   const tape = group(V(.14, -.08, .05), b);
   const tapeM = mesh(new THREE.BoxGeometry(1, .03, .004), new THREE.MeshStandardMaterial({ map: TX.tape, roughness: .5 }), V(.5, 0, 0), tape); tape.visible = false;
-  return { root, b, iris, fog, crack, rotors, tape, tapeM };
+  return { root, b, iris, fog, crack, rotors, tape, tapeM, talk, led };
 }
 function poseBolt(b, o = {}) {
   const t = o.t || 0;
@@ -288,14 +291,14 @@ function planificar(L, total) {
     const lista = Array.isArray(l.planos) ? l.planos : null;
     const n = lista ? lista.length : Math.max(1, Math.round(d / SHOT)), cl = claveDe(l), shots = [];
     for (let k = 0; k < n; k++) {
-      let kind = lista ? lista[k] : (k % 2 === 1 && kinds.length && l.insertos !== false && EPI.insertos !== false) ? null : 'main';
+      let kind = lista ? lista[k] : l.habla ? (k % 2 === 0 ? 'voz' : 'main') : (k % 2 === 1 && kinds.length && l.insertos !== false && EPI.insertos !== false) ? null : 'main';
       if (kind === null || kind === 'inserto') {
         const sc = kinds.filter(x => !ult.includes(x)).map(x => { const I = INSERTOS[x];
           let v = (uso[x] || 0) + rnd(gid * 1.31 + x.length) * .9;
           if (I.texto && !cl) v += 50; if (I.texto && cl) v -= .6; if (I.tono && I.tono.includes(l.emo)) v -= .8; return [v, x]; }).sort((a, b) => a[0] - b[0]);
         kind = sc.length ? sc[0][1] : kinds[0];
       }
-      if (kind !== 'main') { uso[kind] = (uso[kind] || 0) + 1; ult.push(kind); if (ult.length > Math.min(4, kinds.length - 1)) ult.shift(); }
+      if (kind !== 'main' && kind !== 'voz') { uso[kind] = (uso[kind] || 0) + 1; ult.push(kind); if (ult.length > Math.min(4, kinds.length - 1)) ult.shift(); }
       shots.push({ a: d * k / n, b: d * (k + 1) / n, kind, gid: gid++, k, n, clave: cl });
     }
     return shots;
@@ -309,6 +312,48 @@ function otroAngulo(gid) {
   let a = (rnd(gid * 2.17 + .3) - .5) * 1.1; if (Math.abs(a) < .22) a = a < 0 ? -.3 : .3;
   off.applyAxisAngle(V(0, 1, 0), a).multiplyScalar(.62 + rnd(gid * 5.3) * .3); off.y += (rnd(gid * 9.1) - .4) * .25 * off.length() * .3;
   cam.position.copy(S.look).add(off); cam.fov = cam.fov * (.9 + rnd(gid * 1.9) * .15); cam.updateProjectionMatrix(); cam.lookAt(S.look);
+}
+
+// ---------- QUIÉN HABLA ----------
+// Una línea con "habla": "bolt" | "otto" | "dummy" la dice ese personaje (con su voz, ver herramientas/tono.py VOCES).
+// Para que se entienda sin rótulos: (1) el plano empieza en primer plano del que habla, (2) su boca (o el anillo de
+// luz y la lente de Bolt) se mueve al ritmo exacto de su voz ("env" del timeline), (3) la cabeza acompaña,
+// (4) los subtítulos toman su color. Si el personaje no está en el decorado, se usa su plano propio.
+const CH = { dummy: { o: () => dummy, head: () => dummy.head, off: .17, dist: 1.4, ins: 'reaccion' },
+  otto: { o: () => hazel, head: () => hazel.head, off: .1, dist: 1.4, ins: 'retrato' },
+  bolt: { o: () => bolt, head: () => bolt.b, off: 0, dist: 1.25, ins: 'bolt' } };
+function volumen(line, t) {
+  if (!line || !line.habla || t < line.inicio || t > line.fin) return 0;
+  const e = line.env; if (e && e.length) { const f = (t - line.inicio) * 30, j = Math.floor(f), a = e[Math.min(j, e.length - 1)] || 0, b = e[Math.min(j + 1, e.length - 1)] || 0; return a + (b - a) * (f - j); }
+  return clamp(.45 + .45 * Math.sin(t * 23) * Math.sin(t * 7.3 + 1)); // sin envolvente: sílabas aproximadas
+}
+function hablar(line, t) {
+  bolt.talk.material.opacity = 0; bolt.led.material.opacity = 0; bolt.iris.material.emissiveIntensity = 1.2;
+  const v = volumen(line, t); if (!line || !line.habla || v <= 0) return;
+  if (line.habla === 'bolt') {
+    bolt.talk.material.opacity = .25 + v * .75; bolt.talk.scale.setScalar(1 + v * .08);
+    bolt.iris.material.emissiveIntensity = 1.2 + v * 3.5; bolt.iris.scale.x = bolt.iris.scale.y = bolt.iris.scale.x * (1 + v * .18);
+    bolt.led.material.opacity = v > .3 ? 1 : 0; bolt.b.rotation.x += v * .07;
+  } else {
+    const c = line.habla === 'otto' ? hazel : dummy;
+    c.mouth.set(v > .5 ? 'open' : v > .18 ? 'o' : 'flat');
+    if (c.jaw) { c.jaw.position.y = -v * .04; c.jaw.position.z = v * .006; c.jaw.rotation.x = v * .12; } c.head.rotation.x += (v - .3) * .07; c.head.rotation.z += Math.sin(t * 2.1) * .025;
+  }
+}
+const visto = o => { for (let x = o.root; x; x = x.parent) { if (!x.visible) return false; if (x === S.scene) return true; } return false; };
+function primerPlano(line, lt, d, t, i, sh) { // devuelve false si ha tenido que usar el plano propio del personaje
+  const c = CH[line.habla]; if (!c) return true;
+  const o = c.o(), hd = c.head();
+  if (!visto(o)) { if (EPI.reset) EPI.reset(); const I = INSERTOS[c.ins]; if (I) { I.fn(lt - sh.a, sh.b - sh.a, t, line, i, sh.gid, sh.clave); return false; } return true; }
+  o.root.updateWorldMatrix(true, true);
+  const h = hd.localToWorld(V(0, c.off, 0)), q = new THREE.Quaternion(); hd.getWorldQuaternion(q);
+  const ws = new THREE.Vector3(); o.root.getWorldScale(ws);
+  const f = V(0, 0, 1).applyQuaternion(q); f.y = clamp(f.y, -.35, .35); f.normalize();
+  const k = (lt - sh.a) / Math.max(.1, sh.b - sh.a), side = rnd(sh.gid * 4.1) > .5 ? 1 : -1;
+  const dd = c.dist * ws.x * (HORIZ ? 1 : 1.45) * (1.08 - .14 * k), r = V(0, 1, 0).cross(f).normalize();
+  const p = h.clone().addScaledVector(f, dd).addScaledVector(r, side * dd * .32).add(V(0, dd * .08, 0));
+  camAt([p.x, p.y, p.z], [h.x, h.y - dd * .04, h.z], HORIZ ? 32 : 40);
+  return true;
 }
 
 // ---------- bucle de render ----------
@@ -334,15 +379,17 @@ window.render = function (t) {
   // plano actual dentro de la frase
   const shots = PLAN[i] || [{ a: 0, b: d, kind: 'main', gid: i, k: 0, n: 1 }];
   const sh = shots.find(x => lt < x.b) || shots[shots.length - 1];
-  Object.assign(CUR, sh); const main = sh.kind === 'main' || !INSERTOS[sh.kind] || !!window.__thumb;
+  Object.assign(CUR, sh); let main = sh.kind === 'main' || sh.kind === 'voz' || !INSERTOS[sh.kind] || !!window.__thumb;
   // la escena dibuja su texto en ctx: primero calculamos poses (sin texto), luego 3D, luego 2D
   const draw = EPI.SCENES[line.escena] || Object.values(EPI.SCENES)[0];
   const fns = []; const real = { bigText, bubble }; window.bigText = (...a) => fns.push(() => real.bigText(...a)); window.bubble = (...a) => fns.push(() => real.bubble(...a));
   window.despues = f => fns.push(f); // dibujo 2D que va encima del 3D
   const fillRect = ctx.fillRect.bind(ctx); const flashes = []; ctx.fillRect = (...a) => flashes.push([ctx.fillStyle, a]);
-  if (main) { draw(lt, d, t, line, i); if (sh.k > 0 && !window.__thumb) otroAngulo(sh.gid); }
+  if (main) { draw(lt, d, t, line, i);
+    if (window.__thumb) {} else if (sh.kind === 'voz') main = primerPlano(line, lt, d, t, i, sh); else if (sh.k > 0) otroAngulo(sh.gid); }
   else { if (EPI.reset) EPI.reset(); INSERTOS[sh.kind].fn(lt - sh.a, sh.b - sh.a, t, line, i, sh.gid, sh.clave); }
   if (window.__thumb && window.__thumbCam) { const c = window.__thumbCam; camAt(c.pos, c.look, c.fov || 40); }
+  hablar(window.__thumb ? null : line, t);
   if (window.__sinPersonajes) { dummy.root.visible = false; hazel.root.visible = false; bolt.root.visible = false; }
   ctx.fillRect = fillRect; window.bigText = real.bigText; window.bubble = real.bubble;
   if (EPI.post && main) EPI.post(t, line);

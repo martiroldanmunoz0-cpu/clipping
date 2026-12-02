@@ -38,6 +38,25 @@ EMOCIONES = {
     "lento":      (0.0, 0.88, 0.0, ""),
 }
 
+# VOCES de los personajes (campo "habla" de la línea). Sale de la misma voz clonada, pero cada personaje
+# suena SIEMPRE igual y distinto del narrador, para que el espectador aprenda quién es quién.
+#   bolt:  dron pequeño → más agudo y con formantes de cuerpo pequeño, banda de "altavoz" y un toque digital
+#   otto:  señor mayor → más grave, formantes grandes y algo de cuerpo
+#   dummy: muñeco → un poco más agudo y brillante
+VOCES = {
+    "bolt":  "rubberband=pitch=1.30:formant=shifted,highpass=f=300,lowpass=f=7500,"
+             "equalizer=f=1800:t=q:w=1.2:g=4,acrusher=bits=11:mix=0.22:mode=log:aa=1,"
+             "aphaser=in_gain=0.8:out_gain=0.95:delay=1.5:decay=0.3:speed=1.8:type=t",
+    "otto":  "rubberband=pitch=0.86:formant=shifted,equalizer=f=160:t=q:w=1:g=3,"
+             "equalizer=f=3200:t=q:w=1:g=-2,vibrato=f=5.5:d=0.04",
+    "dummy": "rubberband=pitch=1.13:formant=shifted,equalizer=f=2600:t=q:w=1:g=2.5",
+}
+# sonido que hace el personaje justo antes de hablar (firma sonora): tramos (Hz inicio, Hz fin, segundos, volumen);
+# Hz 0 = silencio. Bolt hace un "bi-bip" de dron, siempre el mismo.
+SENAL = {
+    "bolt": [(1500, 2900, .07, .2), (0, 0, .035, 0), (2700, 1900, .07, .18), (0, 0, .07, 0)],
+}
+
 
 def duracion(ruta):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",

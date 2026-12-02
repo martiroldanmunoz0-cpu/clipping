@@ -33,6 +33,8 @@ function bubble(x, y, text, a = 1, size = 64) {
   ctx.fillStyle = '#fff'; ctx.fillRect(x - 24, y - 14, 46, 16);
   ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, x, y - h / 2); ctx.restore();
 }
+// subtítulos con el color de quien habla (narrador: amarillo; Bolt: cian; Otto: coral; Dummy: lima)
+const VOZCOL = { bolt: '#58e1ff', otto: '#ff9a6b', dummy: '#c6ff3d' }, VOZTINTE = { bolt: '#e3fbff', otto: '#fff0e8', dummy: '#f6ffe0' };
 function captions(line, t, capY = 1660) {
   if (!line) return;
   const words = line.texto.split(' '), lt = (t - line.inicio) / Math.max(.1, line.fin - line.inicio);
@@ -51,7 +53,7 @@ function captions(line, t, capY = 1660) {
   shown.forEach((i, k) => {
     const txt = words[i].toUpperCase();
     ctx.lineWidth = fs * .22; ctx.strokeStyle = C.ink; ctx.strokeText(txt, x, capY);
-    ctx.fillStyle = i === cur ? C.yellow : '#fff'; ctx.fillText(txt, x, capY); x += widths[k];
+    ctx.fillStyle = i === cur ? (VOZCOL[line.habla] || C.yellow) : (line.habla ? VOZTINTE[line.habla] : '#fff'); ctx.fillText(txt, x, capY); x += widths[k];
   });
   ctx.restore();
 }

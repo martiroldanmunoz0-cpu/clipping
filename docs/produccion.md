@@ -23,7 +23,8 @@ guion .json  →  voz.py  →  sfx.py  →  anim/render.js  →  video.mp4
    - Revisar la variedad: `render.js salida/002 --planos --k .35` → `salida/002/planos/` (un fotograma por plano).
    (Three.js; ~0,5 s por fotograma → ~12 min un Short de 45 s; primera vez: `cd herramientas/anim3d && npm install`).
    - `nucleo.js`: render, personajes (Dummy, Otto, Bolt), bucle genérico (contador LIVES USED con `vidas`,
-     texto `pantalla`, `bocadillo`, tarjeta de `capitulo`, subtítulos). Vertical 1080x1920 o horizontal 1920x1080.
+     texto `pantalla`, `bocadillo`, tarjeta de `capitulo`, subtítulos). Líneas con `habla` (bolt/otto/dummy): voz del
+     personaje (`tono.py` VOCES + aviso SENAL), `env` de volumen en el timeline → primer plano + boca/luz sincronizada (`nucleo.js`, QUIÉN HABLA). Vertical 1080x1920 o horizontal 1920x1080.
    - `entornos.js`: escenarios compartidos (laboratorio con pantalla, estudio "REAL PROOF", océano, casco).
    - `ep/<motor>.js`: escenas de cada episodio (`kola`, `tierra`, `planetas`, `marianas`). El guion dice
      `"motor"` y `"tipo": "largo"` (horizontal) o `"short"`. Cada línea elige `escena` + parámetros.

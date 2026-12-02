@@ -162,6 +162,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Usuario: revisar 003 y 004 en el panel → «Aprobar» y pulsar ✓ Publicar (001 y 002 ya subidos).
 - [ ] **Usuario: verificar el canal en https://www.youtube.com/verify** (teléfono) para poder poner miniaturas propias;
       luego pulsar «🖼 Miniatura» en 002 (en el panel, pestaña Vídeos).
+- [ ] Usar `habla` en los próximos guiones (frases cortas de Bolt/Otto/Dummy en 1.ª persona, ver PLANTILLA).
 - [ ] Publicar 001–004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
@@ -186,6 +187,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-02: **quién habla** (para los siguientes vídeos): campo `"habla": "bolt"|"otto"|"dummy"` en la línea →
+  voz propia derivada de la clonada (`tono.py` VOCES; Bolt agudo + altavoz + «bi-bip» SENAL; Otto grave; Dummy agudo),
+  `voz.py` guarda `env` (volumen 30/s) → `nucleo.js` abre la frase en **primer plano del que habla** (en su decorado; si
+  no está, su plano propio), boca/barba de Otto o anillo de luz+lente de Bolt al ritmo de la voz, y subtítulos de su
+  color. Nada de rótulos. Regla en `guiones/PLANTILLA.md`. Prueba: `salida/miniaturas/prueba-quien-habla.mp4`.
 - 2026-12-02: **miniaturas nuevas** (`anim3d/miniatura.js`): fondo del episodio sin personajes y con colores vivos + Dummy
   GRANDE con brazos arriba en pánico, contorno blanco y halo de color + 2 líneas de texto enormes (una en amarillo) +
   flecha roja opcional; nunca tapa la esquina de la duración. Se ajusta con "miniatura" en el guion (linea, cam, dx,
