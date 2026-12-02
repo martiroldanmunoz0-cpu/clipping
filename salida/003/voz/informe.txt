@@ -1,0 +1,69 @@
+01  100%  265s  «The professor is sending dummy to stand on every planet in the solar system.»
+02  100%  66s  «7 Planets. 7 chances to find out exactly how each one would try to kill you?»
+03  100%  83s  «Some of them will cook him, some will freeze him, one will crush him like a soda can, and on four of them there's nothing to stand on at all.»
+04  100%  71s  «He gets a rocket, a space suit, and a clipboard with seven boxes to tick. Let's go!»
+05  100%  297s  «First stop Mercury the smallest planet and the closest one to the Sun»
+06  100%  97s  «From here, the sun looks about 3 times bigger than it does from Earth, and there's almost no atmosphere, so the sky stays black, even in the middle of the day.»
+07  84%  207s  «On the day side the ground reaches 430 degrees that's hot enough to melt lead»
+08  89%  184s  «But step into the night side, and it drops to minus 180. With no air to hold the heat, it just escapes into space.»
+09  100%  95s  «And strangely, the planet closest to the sun has ice. It's hidden at the poles, inside craters so deep that sunlight never reaches the bottom.»
+10  86%  195s  «One more thing, Mercury spins so slowly that one day, from sunrise to sunrise, lasts 176 Earth days. That's longer than its whole year.»
+11  96%  417s  «Mercury is shrinking as its giant iron core cooled down the whole planet contracted and the surface wrinkled into cliffs hundreds of kilometers long.»
+12  100%  86s  «Verdict in a good suit, standing right on the line between day and night, you might last a while. The professor ticks the first box.»
+13  100%  70s  «Next Venus. It's almost the same size as Earth and it's often called our twin»
+14  86%  287s  «It is not our twin. The surface is 465 degrees hotter than Mercury even though it's almost twice as far from the Sun»
+15  100%  416s  «That's because its air is almost all carbon dioxide, and it's incredibly thick. It traps the heat like a blanket, day and night, everywhere on the planet.»
+16  93%  85s  «And it's heavy. The pressure on the surface is 92 times what it is on Earth. That's like being 900 meters under the ocean.»
+17  100%  57s  «Dummy gets crushed and cooked at the same time. Life number one.»
+18  100%  66s  «Above him, the clouds are made of sulfuric acid, and Venus spins backwards compared to most planets, so here, the sun rises in the west.»
+19  78%  347s  «It also spins so slowly that one turn takes 243 Earth days. Going around the sun takes only 225. On Venus, a day is longer than a year.»
+20  93%  69s  «Still, we've landed there. In 1982, the Soviet Venera 13 lander touched down and sent back the first color photos from the surface of Venus.»
+21  79%  1062s  «It was designed to survive for 32 minutes. It lasted 127 before the heat and pressure finally killed it.»
+22  100%  64s  «Mars, the one everyone wants to move to, surely this one is nice.»
+23  96%  92s  «It's cold. The average temperature is around minus 60 and the air is so thin it's less than 1% of the air on earth»
+24  100%  85s  «The red color is rust the dust on Mars is full of iron oxide the same stuff that turns an old bike orange»
+25  100%  354s  «Air, that thin, is a real problem. Without a pressure suit, the water in your body would start to boil, even though it's freezing outside.»
+26  90%  226s  «On the plus side gravity is only 38% of Earth's dummy can jump almost three times higher»
+27  100%  78s  «and Mars has the tallest volcano in the solar system, Olympus Mons. It's about two and a half times taller than Mount Everest.»
+28  100%  57s  «Every few years, dust storms grow so big, they cover almost the entire planet for weeks at a time.»
+29  100%  79s  «But here's the most beautiful thing on Mars. The sky is a dusty orange during the day. And at sunset, it turns blue.»
+30  100%  74s  «Mars also has two tiny moons, Phobos and Deimos. Phobos is slowly spiraling inward. In tens of millions of years, it will either crash into Mars or get torn apart into a ring.»
+31  100%  422s  «Verdict with a suit, a heater, and a lot of oxygen. Mars is the only one where you could actually walk around. That's why we keep sending robots there.»
+32  100%  68s  «Then comes Jupiter, and it's enormous. You could fit more than 1,300 Earths inside it.»
+33  100%  93s  «But dummy has a problem. There's no ground. Jupiter is a giant ball of gas, mostly hydrogen and helium. If you try to land, you just keep falling.»
+34  100%  190s  «On the way in he passes the great red spot a storm wider than the entire earth that has been spinning for at least a hundred and fifty years»
+35  100%  947s  «And even though it's the biggest planet, it spins the fastest. A day on Jupiter lasts less than 10 hours.»
+36  100%  88s  «Gravity here is about two and a half times stronger than on Earth, so he falls fast through layers of clouds deeper and deeper into the dark.»
+37  100%  94s  «The pressure keeps rising and the temperature keeps climbing until the gas around him is so squeezed It starts acting like a liquid life number two»
+38  90%  214s  «We actually did this. In 1995, NASA dropped a probe into Jupiter. It parachuted down and kept sending data for about 58 minutes before it was crushed.»
+39  100%  96s  «And deep inside, scientists think the hydrogen gets squeezed so hard that it turns into a liquid metal, which gives Jupiter the strongest magnetic field of any planet.»
+40  100%  68s  «Before leaving, dummy passes one of Jupiter's moons, Europa. Under its shell of ice, there's a hidden ocean that may hold about twice as much water as all of Earth's oceans.»
+41  100%  270s  «Saturn, the one with the rings, and it might be the strangest planet of all.»
+42  100%  82s  «Saturn is so light for its size that on average it's less dense than water. If you had a bathtub big enough, it would float.»
+43  100%  55s  «The professor does not have a bathtub big enough. She checked»
+44  100%  95s  «So dummy goes to the rings instead. They're made of billions of chunks of ice some as small as sand some as big as a house»
+45  89%  1169s  «The rings are about 280,000 kilometers wide, but in most places, they're only about 10 meters thick, thinner than a building is tall.»
+46  100%  77s  «At Saturn's North Pole, there's a storm shaped like a perfect hexagon. Each side is longer than the width of the Earth.»
+47  100%  70s  «And just like Jupiter, there's no surface. Dummy falls into the clouds and keeps falling.»
+48  97%  76s  «In 2017, NASA's Cassini spacecraft did the same thing on purpose. After 13 years studying Saturn, it dove into the planet and burned up, sending data until the very end.»
+49  100%  93s  «Saturn's biggest moon Titan is even weirder. It's the only moon with a thick atmosphere and it has lakes and rivers, not of water, but of liquid methane.»
+50  100%  56s  «The air is thick and the gravity is so weak that with a pair of wings strapped to your arms you could actually fly.»
+51  100%  244s  «Uranus the planet that rolls around the Sun on its side»
+52  96%  83s  «It's tipped over by about 98 degrees, most likely something huge smashed into it a long time ago and knocked it over.»
+53  85%  232s  «Because of that, each pole gets around 42 years of non-stop sunlight, followed by 42 years of darkness.»
+54  81%  268s  «Uranus has recorded the coldest temperature of any planet's atmosphere, minus 224 degrees, life number three.»
+55  96%  450s  «And in 2018, scientists found hydrogen sulfide in its clouds, the same gas that makes rotten eggs smell. So Uranus scientifically stinks.»
+56  90%  259s  «Uranus has rings too. They're thin and dark almost black, and nobody knew they existed until 1977.»
+57  90%  262s  «Only one spacecraft has ever visited it. Voyager 2 flew past in 1986, and nobody has been back since.»
+58  100%  47s  «And finally, Neptune, the farthest planet 30 times farther from the Sun than we are.»
+59  96%  88s  «It has the fastest winds in the solar system, up to 2,000 km per hour, faster than the speed of sound on Earth.»
+60  100%  34s  «dummy doesn't stand a chance life number four»
+61  100%  364s  «Its biggest moon Triton orbits backwards and has geysers that shoot frozen nitrogen kilometers into its sky»
+62  94%  116s  «Neptune was the first planet found with math instead of a telescope. Astronomers noticed Uranus was being tugged by something invisible, calculated where it had to be, and found it in 1846.»
+63  87%  307s  «It's so far away that one year on Neptune lasts 165 Earth years. Since it was discovered, it has gone around the Sun exactly once.»
+64  100%  99s  «So the final results, seven planets, four lives, and only one place where dummy could survive for more than a few seconds without help, Mars with a really good suit.»
+65  100%  443s  «But there's one planet he skipped. Out of everything we've found, it's the only one with liquid water on the surface, air you can breathe, and a temperature you can actually live in.»
+66  96%  82s  «In 1990, Voyager 1 turned around and took a picture of it from 6 billion kilometers away. It's that tiny dot.»
+67  100%  53s  «Everyone who has ever lived lived on that dot»
+68  100%  54s  «Which planet should dummy go back to tell us in the comments. He'd rather you didn't but tell us anyway»
+69  100%  81s  «The professor is already planning the next trip. Somebody told her Pluto doesn't count as a planet anymore. She wants to check in person.»
