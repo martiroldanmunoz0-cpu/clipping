@@ -102,7 +102,7 @@ docs/originalidad.md        ← 10 medidas anti contenido repetitivo + checklist
 docs/interaccion.md         ← cómo interactúan los personajes + prompt por plano
 docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
 docs/CONFIGURACION.md       ← crear canal, credenciales de Google, secrets, panel, auditoría
-web/index.html              ← panel (GitHub Pages): Calendario (semana/mes), Vídeos (Producir/Publicar/🗑),
+web/index.html              ← panel (GitHub Pages): Aprobar (pendientes + ✓ Publicar), Calendario (semana/mes), Vídeos (Producir/Publicar/🗑),
                               Programados (🇪🇸/🇺🇸), En marcha, Canal. Cambiar hora y Eliminar = reprogramar.yml / eliminar.yml
 .github/workflows/         ← producir.yml (vídeo completo), publicar.yml (YouTube), pagina.yml (panel), voz.yml
 herramientas/publicar.py    ← subida programada a YouTube (API, privado + publishAt)
@@ -184,3 +184,5 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
   Motor 3D reestructurado (núcleo + episodios, formato horizontal 16:9 para largos, capítulos, miniatura).
   producir.yml en paralelo (voz en 10 runners, render por trozos: un largo ≈ 20 min). publicar.py: capítulos +
   miniatura en largos. Vídeos terminados: 002 y 003 (8:31, 16:9) y 004 (53 s, vertical).
+- 2026-12-02: panel con pestaña «Aprobar» (vídeos producidos sin publicar, ✓ Publicar con el siguiente hueco libre
+  propuesto —Shorts 1/día, largos 1/semana, 19:00 España—, «Lo antes posible», Rehacer y 🗑).

@@ -29,6 +29,11 @@ h2{font-size:18px;margin:8px 0 12px}.hint{color:var(--mute);font-size:13px;margi
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .card video,.card .ph{width:100%;aspect-ratio:9/16;background:#0d0b14;display:block;object-fit:cover}
+.card video.h,.card .ph.h{aspect-ratio:16/9}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:99px;background:var(--bad);color:#fff;font-size:12px;line-height:20px}
+.aprobar{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.aprobar .card{border-width:2px}
+.aprobar .big{font-size:16px;padding:11px 18px;background:var(--ok)}
 .card .ph{display:grid;place-items:center;color:#8d88a8;font-size:13px;text-align:center;padding:20px}
 .card .b{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{font-size:15px;margin:0}.tag{font-size:12px;color:var(--mute)}
@@ -84,14 +89,22 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
 <div class="wrap">
   <div class="banner" id="notoken" hidden>Para producir, publicar, mover o borrar vídeos desde aquí, conecta tu cuenta de GitHub una vez: <button id="notoken-btn">conectar</button></div>
   <nav id="tabs">
-    <button data-t="calendario" class="on">Calendario</button>
+    <button data-t="aprobar" class="on">Aprobar<span class="badge" id="nap" hidden></span></button>
+    <button data-t="calendario">Calendario</button>
     <button data-t="videos">Vídeos</button>
     <button data-t="programados">Programados</button>
     <button data-t="marcha">En marcha</button>
     <button data-t="canal">Canal</button>
   </nav>
 
-  <section id="calendario" class="on">
+  <section id="aprobar" class="on">
+    <h2>Vídeos para aprobar</h2>
+    <p class="hint">Míralos enteros. Si te gusta, pulsa <b>Publicar</b>: se sube a YouTube y se publica solo el día y la hora que elijas.
+      Si algo no te convence, pulsa <b>Rehacer</b> (o dímelo en el chat para cambiarlo) o 🗑 para descartarlo.</p>
+    <div class="aprobar" id="aps"></div>
+  </section>
+
+  <section id="calendario">
     <div class="cal-head">
       <button class="iconbtn" id="cal-prev">‹</button><h3 id="cal-title"></h3><button class="iconbtn" id="cal-next">›</button>
       <button class="iconbtn" id="cal-today">Hoy</button>
@@ -157,7 +170,7 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
   <p class="warn" id="w-warn"></p>
   <div class="row" style="justify-content:space-between">
     <button class="del" id="w-del">Eliminar vídeo</button>
-    <div class="row"><button class="sec" id="w-cancel">Cancelar</button><button id="w-ok">Guardar</button></div>
+    <div class="row"><button class="sec" id="w-asap">Lo antes posible</button><button class="sec" id="w-cancel">Cancelar</button><button id="w-ok">Guardar</button></div>
   </div>
 </dialog>
 <div id="toast"></div>
@@ -240,13 +253,45 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
     try { DATA = await (await fetch("datos.json?" + Date.now())).json(); } catch { DATA = { episodios: [], publicados: [] }; }
     render();
   }
-  function render() { renderVideos(); renderCalendar(); renderProgramados(); }
+  function render() { renderAprobar(); renderVideos(); renderCalendar(); renderProgramados(); }
+  const isLargo = e => e.tipo === "largos" || e.tipo === "largo";
+
+  // ---------- aprobar ----------
+  function renderAprobar() {
+    const pub = new Set(DATA.publicados.map(p => p.guion));
+    const L = DATA.episodios.filter(e => e.video && !pub.has(e.id));
+    $("#nap").textContent = L.length; $("#nap").hidden = !L.length;
+    $("#aps").innerHTML = L.length ? L.map(e => { const b = busy.has(e.id), h = isLargo(e) ? " h" : "";
+      return `<div class="card"><video class="${h}" src="videos/${esc(e.id)}.mp4" poster="videos/${esc(e.id)}.jpg" controls preload="none" playsinline></video>
+        <div class="b"><h3>${esc(e.titulo)}</h3>
+        <div class="tag">${isLargo(e) ? "🎬 Vídeo largo (monetiza)" : "📱 Short (para que nos conozcan)"} · ${esc(e.id)}</div>
+        ${b ? `<span class="pill busy">Subiendo…</span>` : `<span class="pill wait">Pendiente de aprobar</span>`}
+        <div class="row" style="margin-top:auto">
+          <button class="big" data-pub="${esc(e.id)}" ${b ? "disabled" : ""}>✓ Publicar</button>
+          <button class="sec" data-prod="${esc(e.id)}" ${b ? "disabled" : ""}>Rehacer</button>
+          <button class="del" data-del="${esc(e.id)}" ${b ? "disabled" : ""} title="Descartar">🗑</button>
+        </div></div></div>`; }).join("")
+      : `<p class="tag">No hay nada pendiente. 🎉 Cuando haya vídeos nuevos aparecerán aquí.</p>`;
+  }
+  // siguiente hueco libre: Shorts 1 al día, largos 1 a la semana, a las 19:00 de España (13:00 en Nueva York)
+  function nextSlot(id) {
+    const e = DATA.episodios.find(x => x.id === id) || {}, largo = isLargo(e);
+    const tipoDe = g => isLargo(DATA.episodios.find(x => x.id === g) || {});
+    const ocupados = DATA.publicados.filter(p => tipoDe(p.guion) === largo).map(p => new Date(p.publica));
+    for (let i = 1; i < 120; i++) {
+      const d = parts(new Date(Date.now() + i * 86400000), TZ).date, when = madridToDate(d, "19:00");
+      const lejos = ocupados.every(t => Math.abs(t - when) >= (largo ? 7 : 1) * 86400000 - 3600000);
+      const libre = DATA.publicados.every(p => Math.abs(new Date(p.publica) - when) >= 3 * 3600000);
+      if (lejos && libre) return when;
+    }
+    return madridToDate(parts(new Date(Date.now() + 86400000), TZ).date, "19:00");
+  }
 
   function renderVideos() {
     const pubBy = Object.fromEntries(DATA.publicados.map(p => [p.guion, p]));
     $("#eps").innerHTML = DATA.episodios.length ? DATA.episodios.map(e => {
       const p = pubBy[e.id], b = busy.has(e.id);
-      const media = e.video ? `<video src="videos/${esc(e.id)}.mp4" poster="videos/${esc(e.id)}.jpg" controls preload="none" playsinline></video>`
+      const media = e.video ? `<video class="${isLargo(e) ? "h" : ""}" src="videos/${esc(e.id)}.mp4" poster="videos/${esc(e.id)}.jpg" controls preload="none" playsinline></video>`
                             : `<div class="ph">Aún sin vídeo.<br>Pulsa «Producir» (≈ 30 min).</div>`;
       const estado = b ? `<span class="pill busy">Cambiando…</span>`
         : p ? `<span class="pill ok">${new Date(p.publica) <= new Date() ? "Publicado" : "Programado"} · ${esc(fmtDay(new Date(p.publica)))} ${esc(fmtTime(new Date(p.publica)))}</span>`
@@ -327,8 +372,9 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
     const p = DATA.publicados.find(x => x.guion === id);
     $("#w-head").textContent = m === "pub" ? "Publicar en YouTube" : "Cambiar día y hora";
     $("#w-title").textContent = titleOf(id);
-    $("#w-now").textContent = p ? `Ahora: ${fmtDay(new Date(p.publica))} a las ${fmtTime(new Date(p.publica))}` : "Se sube privado y YouTube lo publica solo a esa hora.";
-    const base = p ? new Date(p.publica) : (() => { const d = new Date(Date.now() + 86400000); return madridToDate(parts(d, TZ).date, "19:00"); })();
+    $("#w-now").textContent = p ? `Ahora: ${fmtDay(new Date(p.publica))} a las ${fmtTime(new Date(p.publica))}` : "Te propongo el siguiente hueco libre. Se sube privado y YouTube lo publica solo a esa hora.";
+    $("#w-asap").hidden = m !== "pub"; $("#w-ok").textContent = m === "pub" ? "✓ Publicar" : "Guardar";
+    const base = p ? new Date(p.publica) : nextSlot(id);
     const pp = parts(base, TZ); $("#w-date").value = pp.date; $("#w-time").value = pp.time; $("#w-date").min = parts(new Date(), TZ).date;
     $("#w-del").hidden = m === "pub"; check(); $("#dlg-when").showModal();
   }
@@ -346,6 +392,7 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
   }
   $("#w-date").onchange = $("#w-time").onchange = () => { const e = check(); if (e) $("#w-warn").textContent = e; };
   $("#w-cancel").onclick = () => $("#dlg-when").close();
+  $("#w-asap").onclick = () => { const p = parts(new Date(Date.now() + 35 * 60000), TZ); $("#w-date").value = p.date; $("#w-time").value = p.time; const e = check(); if (e) $("#w-warn").textContent = e; };
   $("#w-ok").onclick = async () => {
     const err = check(); if (err) { $("#w-warn").textContent = err; return; }
     const date = $("#w-date").value, time = $("#w-time").value, id = cur; $("#dlg-when").close();
