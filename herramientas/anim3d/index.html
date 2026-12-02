@@ -3,8 +3,8 @@
 <style>body{margin:0;background:#000}canvas{position:absolute;top:0;left:0}</style></head>
 <body><canvas id="g"></canvas><canvas id="o"></canvas>
 <script src="overlay.js"></script>
-<script>document.getElementById('g').width = W; document.getElementById('g').height = H;</script>
+<script>document.getElementById('g').width = Math.round(W * K); document.getElementById('g').height = Math.round(H * K);</script>
 <script type="module">
 const ep = new URLSearchParams(location.search).get('ep') || 'kola';
-import('./ep/' + ep + '.js').catch(e => { window.__error = String(e && e.stack || e); console.error(e); });
+import('./insertos.js').then(() => import('./ep/' + ep + '.js')).catch(e => { window.__error = String(e && e.stack || e); console.error(e); });
 </script></body></html>

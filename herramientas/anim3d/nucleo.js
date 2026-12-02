@@ -3,9 +3,9 @@
 import * as THREE from 'three';
 
 const gl = document.getElementById('g'), out = document.getElementById('o');
-ctx = out.getContext('2d'); out.width = W; out.height = H;
+ctx = out.getContext('2d'); out.width = Math.round(W * K); out.height = Math.round(H * K);
 const R = new THREE.WebGLRenderer({ canvas: gl, antialias: true, preserveDrawingBuffer: true });
-R.setPixelRatio(1); R.setSize(W, H, false);
+R.setPixelRatio(1); R.setSize(Math.round(W * K), Math.round(H * K), false);
 R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
 R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
 R.outputColorSpace = THREE.SRGBColorSpace;
@@ -23,7 +23,7 @@ function mesh(geo, mat, pos, parent, o = {}) {
 function group(pos, parent) { const g = new THREE.Group(); if (pos) g.position.copy(pos); if (parent) parent.add(g); return g; }
 function canvasTex(w, h, draw, rep) {
   const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
   if (rep) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); } return t;
 }
 function noise(g, w, h, base, n, a, sz = 3) {
@@ -172,7 +172,14 @@ function makeHazel() {
   for (const s of [-1, 1]) { mesh(new THREE.TorusGeometry(.068, .012, 10, 28), glassM, V(s * .078, .16, .19), head); mesh(new THREE.CircleGeometry(.066, 24), lensM, V(s * .078, .16, .192), head, { cast: false }); }
   mesh(new THREE.BoxGeometry(.04, .012, .012), glassM, V(0, .17, .2), head);
   const eyes = makeEyes(head, .16, .16, .078, .032);
-  const mouth = makeMouth(head, V(0, .05, .185), .9);
+  // es un señor: barba poblada, bigote y cejas gruesas (mismo blanco que el pelo)
+  const BEARD = std('#e9e9f0', { r: .9 });
+  for (let i = 0; i < 22; i++) { const a = -1.25 + (i % 11) / 10 * 2.5, row = Math.floor(i / 11), r = .155 + row * .02;
+    mesh(new THREE.SphereGeometry(.05 + rnd(i + 40) * .025, 12, 10), BEARD, V(Math.sin(a) * r, .045 - row * .06 - Math.cos(a) * .04, .1 + Math.cos(a) * .08), head); }
+  mesh(new THREE.SphereGeometry(.075, 16, 12), BEARD, V(0, -.06, .15), head, { scale: [1.1, 1.3, .8] });
+  for (const s of [-1, 1]) mesh(new THREE.CapsuleGeometry(.022, .07, 4, 10), BEARD, V(s * .045, .085, .2), head, { rot: [0, 0, s * 1.25] });
+  for (const s of [-1, 1]) mesh(new THREE.CapsuleGeometry(.016, .07, 4, 10), BEARD, V(s * .08, .245, .19), head, { rot: [0, 0, s * 1.45 + s * .2] });
+  const mouth = makeMouth(head, V(0, .05, .2), .9);
   return { root, body, torso, head, legL, legR, armL, armR, clip, lines, eyes, mouth };
 }
 function poseHazel(h, o = {}) {
@@ -231,23 +238,83 @@ export function put(sc, o = {}) {
   S.scene = sc; for (const c of [dummy.root, hazel.root, bolt.root]) sc.add(c);
   dummy.root.visible = o.dummy ?? true; hazel.root.visible = o.hazel ?? true; bolt.root.visible = o.bolt ?? true;
 }
-export function camAt(p, look, fov = 40) { cam.position.set(...p); cam.fov = fov; cam.updateProjectionMatrix(); cam.lookAt(...look); }
+export function camAt(p, look, fov = 40) { cam.position.set(...p); cam.fov = fov; cam.updateProjectionMatrix(); cam.lookAt(...look); S.look = V(...look); }
 export function screen(obj, off = [0, 0, 0]) { const v = new THREE.Vector3(); obj.getWorldPosition(v); v.add(V(...off)).project(cam); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H]; }
 export const walk = (t, k) => Math.sin(t * 9) * .5 * k;
 export const HORIZ = W > H;
 // cámara que cambia de ángulo según la línea (para que escenas repetidas no se vean iguales)
-export function pick(i, arr) { return arr[Math.floor(rnd(i * 7.13 + 1.7) * arr.length) % arr.length]; }
+// (usa también el plano actual: cada corte dentro de una frase elige otro ángulo)
+export function pick(i, arr) { return arr[Math.floor(rnd(i * 7.13 + CUR.gid * 3.71 + 1.7) * arr.length) % arr.length]; }
+
+// ---------- PLANOS: cada frase se parte en cortes de ~3 s (largos) / ~2,4 s (Shorts) ----------
+// Plano 0 = la escena principal; los impares = un INSERTO distinto (biblioteca insertos.js, nunca el mismo dos veces
+// seguidas y repartidos para que no se repitan); los pares > 0 = la escena principal desde otro ángulo.
+export const CUR = { gid: 0, k: 0, kind: 'main', n: 1 };
+export const INSERTOS = {}; // nombre → { fn(lt, d, t, line, i, gid), texto: usa la cifra/palabra clave, tono: [emociones preferidas] }
+let PLAN = [];
+const SHOT = W > H ? 3.0 : 2.3;
+const NUMS = { zero: 0, a: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14,
+  fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+const MULT = { hundred: 100, thousand: 1e3, million: 1e6, billion: 1e9, trillion: 1e12 };
+const UNIT = { kilometers: 'KM', kilometres: 'KM', km: 'KM', meters: 'M', metres: 'M', miles: 'MILES', degrees: '°C', percent: '%', years: 'YEARS', times: '×', hours: 'HOURS',
+  days: 'DAYS', minutes: 'MIN', seconds: 'SEC', tons: 'TONS', tonnes: 'TONS', atmospheres: 'ATM', bars: 'BAR', feet: 'FT', kilograms: 'KG', g: 'G', moons: 'MOONS', planets: 'PLANETS' };
+const STOP = new Set(['Dummy', 'Bolt', 'Professor', 'The', 'And', 'But', 'So', 'Then', 'Which', 'That', 'This', 'It', 'He', 'She', 'We', 'You', 'I', 'If', 'In', 'On', 'At', 'Tell', 'Life', 'One', 'Earth', 'Sun']);
+function numero(words, j) { // lee un número escrito en palabras desde words[j]; devuelve [valor, siguiente] o null
+  let tot = 0, cur = 0, k = j, any = false;
+  for (; k < words.length; k++) { const w = words[k].toLowerCase().replace(/[^a-z0-9.,-]/g, '');
+    if (/^\d[\d,]*(\.\d+)?$/.test(w)) { cur += parseFloat(w.replace(/,/g, '')); any = true; continue; }
+    const parts = w.split('-'); if (parts.every(x => x in NUMS) && (w !== 'a' || (words[k + 1] || '').toLowerCase() in MULT)) { cur += parts.reduce((a, x) => a + NUMS[x], 0); any = true; continue; }
+    if (w in MULT && any) { if (MULT[w] === 100) cur *= 100; else { tot += cur * MULT[w]; cur = 0; } continue; }
+    if (w === 'and' && any && (words[k + 1] || '').toLowerCase() in NUMS) continue;
+    break; }
+  return any ? [tot + cur, k] : null;
+}
+export function claveDe(line) { // cifra o palabra clave que enseñan los insertos (se puede fijar con "clave" en el guion)
+  if (line.clave !== undefined) return line.clave;
+  if (line.pantalla) return line.pantalla;
+  const words = line.texto.split(/\s+/);
+  for (let j = 0; j < words.length; j++) { const r = numero(words, j); if (!r) continue; const [v, k] = r;
+    const u = UNIT[(words[k] || '').toLowerCase().replace(/[^a-z]/g, '')]; if (v < 2 && !u) { j = k; continue; }
+    return v.toLocaleString('en-US') + (u ? (u === '%' || u === '°C' || u === '×' ? u : ' ' + u) : ''); }
+  for (let j = 1; j < words.length; j++) { const w = words[j].replace(/[^A-Za-zÀ-ÿ'-]/g, '');
+    if (/^[A-Z][a-zà-ÿ]{2,}/.test(w) && !STOP.has(w) && !/[.!?]$/.test(words[j - 1])) return w.replace(/'s$/, '').toUpperCase(); }
+  return null;
+}
+function planificar(L, total) {
+  const uso = {}, ult = []; let gid = 0;
+  const kinds = Object.keys(INSERTOS);
+  PLAN = L.map((l, i) => {
+    const s = i === 0 ? 0 : l.inicio - (l.pausa_antes || 0) - .05, e = i + 1 < L.length ? L[i + 1].inicio - (L[i + 1].pausa_antes || 0) - .05 : total, d = e - s;
+    const lista = Array.isArray(l.planos) ? l.planos : null;
+    const n = lista ? lista.length : Math.max(1, Math.round(d / SHOT)), cl = claveDe(l), shots = [];
+    for (let k = 0; k < n; k++) {
+      let kind = lista ? lista[k] : (k % 2 === 1 && kinds.length && l.insertos !== false && EPI.insertos !== false) ? null : 'main';
+      if (kind === null || kind === 'inserto') {
+        const sc = kinds.filter(x => !ult.includes(x)).map(x => { const I = INSERTOS[x];
+          let v = (uso[x] || 0) + rnd(gid * 1.31 + x.length) * .9;
+          if (I.texto && !cl) v += 50; if (I.texto && cl) v -= .6; if (I.tono && I.tono.includes(l.emo)) v -= .8; return [v, x]; }).sort((a, b) => a[0] - b[0]);
+        kind = sc.length ? sc[0][1] : kinds[0];
+      }
+      if (kind !== 'main') { uso[kind] = (uso[kind] || 0) + 1; ult.push(kind); if (ult.length > Math.min(4, kinds.length - 1)) ult.shift(); }
+      shots.push({ a: d * k / n, b: d * (k + 1) / n, kind, gid: gid++, k, n, clave: cl });
+    }
+    return shots;
+  });
+  window.__planos = gid;
+  window.__planMid = PLAN.flatMap((sh, i) => { const l = L[i], s0 = i === 0 ? 0 : l.inicio - (l.pausa_antes || 0) - .05; return sh.map(x => ({ t: s0 + (x.a + x.b) / 2, kind: x.kind, linea: l.id, clave: x.clave })); });
+}
+// otro ángulo de la escena principal: gira la cámara alrededor de lo que mira y se acerca
+function otroAngulo(gid) {
+  if (!S.look) return; const off = cam.position.clone().sub(S.look);
+  let a = (rnd(gid * 2.17 + .3) - .5) * 1.1; if (Math.abs(a) < .22) a = a < 0 ? -.3 : .3;
+  off.applyAxisAngle(V(0, 1, 0), a).multiplyScalar(.62 + rnd(gid * 5.3) * .3); off.y += (rnd(gid * 9.1) - .4) * .25 * off.length() * .3;
+  cam.position.copy(S.look).add(off); cam.fov = cam.fov * (.9 + rnd(gid * 1.9) * .15); cam.updateProjectionMatrix(); cam.lookAt(S.look);
+}
 
 // ---------- bucle de render ----------
 const EPI = { SCENES: {}, hud: null, post: null, auto: true, flash: null };
 export function registrar(o) { Object.assign(EPI, o); window.__ready = true; }
 
-function livesGeneric(t, L) {
-  if (!L.some(x => x.vidas != null)) { lives(0, 0, false); return; }
-  let val = 0, at = -9;
-  for (const x of L) if (x.vidas != null && t >= x.inicio + 1.2) { val = x.vidas; at = x.inicio + 1.2; }
-  lives(val, Math.max(0, 1 - (t - at) * 3), false);
-}
 function chapterCard(text, lt) {
   const a = clamp(lt * 5) * clamp((2.8 - lt) * 4); if (a <= 0) return;
   ctx.save(); ctx.globalAlpha = a; ctx.font = `900 ${HORIZ ? 40 : 46}px Inter`;
@@ -263,14 +330,20 @@ window.render = function (t) {
   const line = L[i], start = i === 0 ? 0 : line.inicio - (line.pausa_antes || 0) - .05;
   const next = i + 1 < L.length ? L[i + 1].inicio - (L[i + 1].pausa_antes || 0) - .05 : TL.total;
   const lt = t - start, d = next - start;
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, W, H);
+  ctx.setTransform(K, 0, 0, K, 0, 0); ctx.clearRect(0, 0, W, H);
+  // plano actual dentro de la frase
+  const shots = PLAN[i] || [{ a: 0, b: d, kind: 'main', gid: i, k: 0, n: 1 }];
+  const sh = shots.find(x => lt < x.b) || shots[shots.length - 1];
+  Object.assign(CUR, sh); const main = sh.kind === 'main' || !INSERTOS[sh.kind];
   // la escena dibuja su texto en ctx: primero calculamos poses (sin texto), luego 3D, luego 2D
   const draw = EPI.SCENES[line.escena] || Object.values(EPI.SCENES)[0];
   const fns = []; const real = { bigText, bubble }; window.bigText = (...a) => fns.push(() => real.bigText(...a)); window.bubble = (...a) => fns.push(() => real.bubble(...a));
+  window.despues = f => fns.push(f); // dibujo 2D que va encima del 3D
   const fillRect = ctx.fillRect.bind(ctx); const flashes = []; ctx.fillRect = (...a) => flashes.push([ctx.fillStyle, a]);
-  draw(lt, d, t, line, i);
+  if (main) { draw(lt, d, t, line, i); if (sh.k > 0) otroAngulo(sh.gid); }
+  else { if (EPI.reset) EPI.reset(); INSERTOS[sh.kind].fn(lt - sh.a, sh.b - sh.a, t, line, i, sh.gid, sh.clave); }
   ctx.fillRect = fillRect; window.bigText = real.bigText; window.bubble = real.bubble;
-  if (EPI.post) EPI.post(t, line);
+  if (EPI.post && main) EPI.post(t, line);
   R.render(S.scene, cam);
   ctx.drawImage(gl, 0, 0, W, H);
   flashes.forEach(([st, a]) => { ctx.fillStyle = st; fillRect(...a); });
@@ -279,14 +352,14 @@ window.render = function (t) {
   if (window.__thumb) return;
   fns.forEach(f => f());
   if (EPI.auto) {
-    if (line.pantalla) bigText(line.pantalla, W / 2, HORIZ ? 170 : 330, HORIZ ? 104 : 112, line.color || C.yellow, clamp(lt * 4) * clamp((d - lt) * 4), -.03, back(lt * 2.5));
-    if (line.bocadillo) { const [bx, by] = screen(dummy.head, [0, .55, 0]); bubble(clamp(bx, 260, W - 260), clamp(by, 220, H - 300), line.bocadillo, clamp((lt - .4) * 4) * clamp((d - .3 - lt) * 4), HORIZ ? 56 : 64); }
+    if (line.pantalla && (main || !INSERTOS[sh.kind].texto)) bigText(line.pantalla, W / 2, HORIZ ? 170 : 330, HORIZ ? 104 : 112, line.color || C.yellow, clamp(lt * 4) * clamp((d - lt) * 4), -.03, back(lt * 2.5));
+    if (line.bocadillo && main) { const [bx, by] = screen(dummy.head, [0, .55, 0]); bubble(clamp(bx, 260, W - 260), clamp(by, 220, H - 300), line.bocadillo, clamp((lt - .4) * 4) * clamp((d - .3 - lt) * 4), HORIZ ? 56 : 64); }
     if (line.capitulo && i > 0) chapterCard(line.capitulo, lt);
   }
-  if (EPI.hud) EPI.hud(t, L, line); else livesGeneric(t, L);
+  if (EPI.hud) EPI.hud(t, L, line);
   captions(t >= line.inicio - .05 ? line : null, t, HORIZ ? H - 110 : 1660);
 };
-let TL = null; window.setTimeline = tl => { TL = tl; window.__TL = tl; };
+let TL = null; window.setTimeline = tl => { TL = tl; window.__TL = tl; planificar(tl.lineas, tl.total); };
 window.lineAt = name => { const x = TL.lineas.find(l => l.id === name); return x ? (x.inicio + x.fin) / 2 : 1; };
 
 export { THREE, R, cam, gl, out, rnd, V, std, mesh, group, canvasTex, noise, between, TX, YEL, YELD, INK, WHITE, makeEyes, setEyes, makeMouth,

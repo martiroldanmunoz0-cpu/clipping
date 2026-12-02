@@ -4,7 +4,7 @@
 > · Panel: <https://martiroldanmunoz0-cpu.github.io/clipping/>
 
 Fábrica de Shorts y vídeos largos 3D en inglés del canal **Dummy Tries It**: Dummy (muñeco de pruebas
-indestructible), la profesora Hazel y Bolt (dron cámara) prueban lo que nadie debería probar.
+indestructible), la profesora Otto y Bolt (dron cámara) prueban lo que nadie debería probar.
 
 ```
 guion → voz clonada (VoxCPM2) → efectos → animación 3D (Three.js) → panel → YouTube (programado)

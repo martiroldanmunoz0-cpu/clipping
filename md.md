@@ -38,7 +38,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   iba a rehacer → preguntarle qué cambiaría cuando vea la versión 3D.
 - 2026-12-01 — Le parece bien el Short 001 en 3D con voz clonada.
 - 2026-12-01 — **Nombre del canal: "Dummy Tries It"** (@dummytriesit). Ficha en `canal/canal.md`.
-- 2026-12-01 — **Crear el canal ya.** Foto de perfil y banner: **solo los 3 personajes** (Dummy, Hazel, Bolt).
+- 2026-12-01 — **Crear el canal ya.** Foto de perfil y banner: **solo los 3 personajes** (Dummy, Otto, Bolt).
 - 2026-12-01 — Quiere **una página web tipo la de Youtube-auto** y conectar la API de YouTube
   (client id, client secret, token) para subir vídeos, como en Youtube-auto.
 - 2026-12-01 — Quiere hacer la puesta en marcha **paso a paso, desde cero, creándolo todo** (cuenta, canal,
@@ -50,6 +50,18 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-02 — Pide **2 vídeos largos y 1 Short más** (generados: guion + voz + animación 3D).
 - 2026-12-02 — Quiere en el panel una sección **«Aprobar»** con todos los vídeos pendientes de aprobar y un
   **botón «Publicar»** para subirlos al canal. Pregunta qué tiene que hacer ahora.
+- 2026-12-02 — Ha visto los largos y los Shorts: **le gustan**. Cambios pedidos:
+  1. **Más calidad / más nítidos.**
+  2. **El científico es HOMBRE** ("he", no "she"): un señor con barba y pelo, nada de mujer.
+     (Ojo: la línea 56 de 002 habla de Inge Lehmann, mujer real → ese "she" se queda.)
+  3. **Quitar el contador «LIVES USED»** de los vídeos.
+  4. **Muchísimas más escenas**, sin reutilizar planos: como Youtube-auto (~150 escenas en un largo),
+     con muchos más detalles. Shorts también.
+  → Decidió **aplazar** 001–004 en YouTube (20–21 dic) y **rehacerlos** con estos cambios.
+- 2026-12-02 — El científico **cambia de nombre: Prof. HAZEL → Prof. OTTO** (Hazel sonaba a mujer). En el código las
+  variables siguen llamándose `hazel` (interno). La foto de perfil/banner le da igual (no hace falta volver a subirlos).
+  **Da el visto bueno** a los cambios (fusionar en main) y que se hagan ya los vídeos.
+- 2026-12-02 — Borró él mismo de YouTube 001, 002, 003 y 004 (versiones viejas) desde el panel.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -108,10 +120,11 @@ web/index.html              ← panel (GitHub Pages): Aprobar (pendientes + ✓ 
 herramientas/publicar.py    ← subida programada a YouTube (API, privado + publishAt)
 canal/marca/                ← avatar.png y banner.png (3 personajes; `node herramientas/anim3d/marca.js canal/marca`)
 docs/produccion.md          ← pipeline guion → voz → efectos → animación → vídeo
-canal/personajes.md         ← reparto The Lab (Dummy, Prof. Hazel, Bolt)
+canal/personajes.md         ← reparto The Lab (Dummy, Prof. Otto, Bolt)
 herramientas/voz.py, sfx.py, anim/ ← producción de vídeos (anim/ = 2D antiguo)
-herramientas/anim3d/        ← motor 3D (Three.js): nucleo.js (personajes, bucle), entornos.js (lab, estudio,
-                              océano), ep/<motor>.js (kola, tierra, planetas, marianas), render.js (--trozo/--unir/--portada)
+herramientas/anim3d/        ← motor 3D (Three.js): nucleo.js (personajes, bucle, PLANOS), entornos.js (lab, estudio,
+                              océano), insertos.js (12 planos intercalados), ep/<motor>.js (kola, tierra, planetas, marianas),
+                              render.js (--trozo/--unir/--portada/--planos = hoja de contactos; sale a 1440p)
 herramientas/guion_md.py    ← genera el guion .md (plantilla) desde el .json
 docs/identidad.md           ← lo único nuestro en inglés: protagonista, contador de vidas, HUD, real proof
 herramientas/repeticion.py  ← compara un guion con los anteriores
@@ -139,12 +152,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] Usuario: ver 002, 003 y 004 en el panel → pestaña «Aprobar» y publicar o pedir cambios (ya están en main).
+- [ ] Rehacer 001–004 con el motor nuevo (producir.yml lanzado desde la rama `claude/wizardly-maxwell-gimt88`) y que el
+      usuario los apruebe en el panel. 001, 003 y 004 los borró él de YouTube; 002 sigue subido en privado (21 dic,
+      versión vieja) — también borrado por él. Fusionar la rama en main (aprobado).
 - [ ] Publicar 002/003/004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
-      DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
+      DUMMY muñeco indestructible + PROF. OTTO científica + BOLT dron cámara).
 - [x] Voz clonada del Short 001 generada (9/9 frases, Whisper 82–100 %) y vídeo 3D rehecho con ella.
 - [ ] Usuario opina sobre cómo suena la voz clonada y la animación 3D.
 - [ ] Usuario: crear canal + credenciales siguiendo `docs/CONFIGURACION.md` (secrets YT_CLIENT_ID,
@@ -164,6 +179,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-02: cambios pedidos tras ver los vídeos: render a **1440p** (2560×1440 / 1440×2560, CRF 16, JPEG 97 %),
+  profesor **hombre** (barba, bigote, cejas; he/him en 002 líneas 03/39 y 003 líneas 43/69, voz de esas 4 frases a
+  regenerar), **fuera el contador LIVES USED**, y sistema de **PLANOS**: cada frase se corta cada ~3 s (largos) / 2,3 s
+  (Shorts); los cortes impares son **insertos** (`insertos.js`: reacción, pizarra, cámara de Bolt, tarjeta, escala,
+  cuaderno, monitor, silueta, pasillo, taller, retrato, Bolt) que cambian de colores/objetos/ángulo y muestran la cifra
+  clave de la frase; los pares, la escena principal desde otro ángulo. Resultado: 002 = 169 planos, 003 = 172, 004 = 24,
+  001 = 17. En el guion se puede forzar: `"planos": ["main","pizarra"]`, `"insertos": false`, `"clave": "6,371 KM"`.
+  Render en hasta 30 trozos paralelos.
 - 2026-12-01: instalado youtube-agent-skill, análisis del algoritmo, nicho propuesto (misterios).
 - 2026-12-01: referencia cambia a Zach D Films; voz IA; docs/originalidad.md y
   herramientas/repeticion.py creados.
