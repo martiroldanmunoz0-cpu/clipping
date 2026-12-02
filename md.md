@@ -108,7 +108,9 @@ canal/marca/                ← avatar.png y banner.png (3 personajes; `node her
 docs/produccion.md          ← pipeline guion → voz → efectos → animación → vídeo
 canal/personajes.md         ← reparto The Lab (Dummy, Prof. Hazel, Bolt)
 herramientas/voz.py, sfx.py, anim/ ← producción de vídeos (anim/ = 2D antiguo)
-herramientas/anim3d/        ← motor 3D (Three.js): mundo.js personajes+escenarios, render.js
+herramientas/anim3d/        ← motor 3D (Three.js): nucleo.js (personajes, bucle), entornos.js (lab, estudio,
+                              océano), ep/<motor>.js (kola, tierra, planetas, marianas), render.js (--trozo/--unir/--portada)
+herramientas/guion_md.py    ← genera el guion .md (plantilla) desde el .json
 docs/identidad.md           ← lo único nuestro en inglés: protagonista, contador de vidas, HUD, real proof
 herramientas/repeticion.py  ← compara un guion con los anteriores
 herramientas/tono.py        ← cambia el tono de la voz por tramos
@@ -135,6 +137,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] Usuario: ver los vídeos nuevos 002 (largo Tierra), 003 (largo planetas), 004 (Short Marianas) en el panel
+      y decir qué cambiar. Están en la rama `claude/eager-shannon-qimy8r`: hay que fusionarla con `main` para
+      que salgan en el panel (el panel lee los guiones de main).
+- [ ] Publicar 002/003/004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
       DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
 - [x] Voz clonada del Short 001 generada (9/9 frases, Whisper 82–100 %) y vídeo 3D rehecho con ella.
@@ -169,3 +175,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-01: voz clonada OK en Actions (referencia en inglés); Short 001 3D con voz clonada (43 s).
 - 2026-12-01: canal "Dummy Tries It": avatar y banner 3D, panel web, workflows producir/publicar/pagina, guía de configuración, privacidad y términos.
 - 2026-12-01: panel con Calendario como Youtube-auto, cambiar día/hora (también en YouTube) y eliminar vídeos.
+- 2026-12-02: 2 largos + 1 Short: guiones 002 "What If You Fell Through the Center of the Earth?" (8:31),
+  003 "What If You Visited Every Planet in the Solar System?" (8:31), 004 Short Mariana Trench (53 s).
+  Motor 3D reestructurado (núcleo + episodios, formato horizontal 16:9 para largos, capítulos, miniatura).
+  producir.yml en paralelo (voz en 10 runners, render por trozos). publicar.py: capítulos + miniatura en largos.
