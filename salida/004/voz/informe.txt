@@ -1,0 +1,10 @@
+01  100%  49s  «This cup just came back from the deepest place in the ocean.»
+02  100%  256s  «The professor tied it to dummy and lowered them both into the Mariana trench»
+03  89%  162s  «At 200 meters, the sunlight is almost gone.»
+04  100%  62s  «At one kilometer, it's pitch black. The only light comes from the animals.»
+05  100%  73s  «The trench is so deep, you could drop Mount Everest in it, and the peak would still be two kilometers underwater.»
+06  96%  371s  «In every meter, the water above gets heavier. At the bottom, the pressure is over a thousand times stronger than at the surface.»
+07  100%  64s  «Dummy gets flattened and the cup shrinks because the water squeezes all the air out of the foam.»
+08  100%  294s  «But the strangest thing down here isn't the pressure. Explorers have found a plastic bag at the bottom.»
+09  91%  1041s  «It's real. Scientists really send cups down to shrink them. Only three people had reached the bottom before 2019.»
+10  100%  74s  «So, the professor kept the cup and sent dummy back for the bag.»

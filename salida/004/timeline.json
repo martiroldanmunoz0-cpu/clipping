@@ -1,0 +1,106 @@
+{
+ "titulo": "What if you sank to the bottom of the Mariana Trench?",
+ "total": 52.801,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "vaso",
+   "fase": "inicio",
+   "pantalla": "11 KM DOWN",
+   "texto": "This cup just came back from the deepest place in the ocean.",
+   "inicio": 0.05,
+   "fin": 3.003,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "humor",
+   "escena": "barco",
+   "texto": "The Professor tied it to Dummy, and lowered them both into the Mariana Trench.",
+   "inicio": 3.223,
+   "fin": 6.913,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "normal",
+   "escena": "hundir",
+   "prof": 200,
+   "texto": "At two hundred meters, the sunlight is almost gone.",
+   "inicio": 7.133,
+   "fin": 11.138,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "hundir",
+   "prof": 1000,
+   "texto": "At one kilometer, it's pitch black. The only light comes from the animals.",
+   "inicio": 11.358,
+   "fin": 15.907,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "sorpresa",
+   "escena": "everest",
+   "texto": "The trench is so deep, you could drop Mount Everest in it, and the peak would still be two kilometers underwater.",
+   "inicio": 16.127,
+   "fin": 21.911,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 8000,
+   "accion": "aplastar",
+   "texto": "And every meter, the water above gets heavier. At the bottom, the pressure is over a thousand times stronger than at the surface.",
+   "inicio": 22.131,
+   "fin": 30.342,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "miedo",
+   "escena": "vaso",
+   "fase": "encoge",
+   "vidas": 1,
+   "texto": "Dummy gets flattened. And the cup shrinks, because the water squeezes all the air out of the foam.",
+   "inicio": 30.562,
+   "fin": 35.246,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "revelacion",
+   "escena": "fondo",
+   "pausa_antes": 0.4,
+   "texto": "But the strangest thing down here isn't the pressure. Explorers have found a plastic bag at the bottom.",
+   "inicio": 35.866,
+   "fin": 41.885,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "vasos",
+   "texto": "It's real. Scientists really send cups down to shrink them. Only three people had reached the bottom before two thousand nineteen.",
+   "inicio": 42.105,
+   "fin": 48.514,
+   "voz": "propia"
+  },
+  {
+   "id": "10",
+   "emo": "humor",
+   "escena": "bucle",
+   "texto": "So the Professor kept the cup. And sent Dummy back for the bag.",
+   "inicio": 48.734,
+   "fin": 51.981,
+   "voz": "propia"
+  }
+ ]
+}
