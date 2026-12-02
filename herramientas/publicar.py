@@ -22,12 +22,30 @@ ROOT = Path(__file__).resolve().parent.parent
 REG = ROOT / "data" / "publicados.json"
 
 
-def descripcion(ep: dict) -> str:
+def capitulos(guion: Path) -> list[str]:
+    """Capítulos de YouTube a partir de salida/<NNN>/timeline.json (líneas con "capitulo")."""
+    tl = ROOT / "salida" / guion.stem.split("-")[0] / "timeline.json"
+    if not tl.exists():
+        return []
+    ep = json.loads(guion.read_text(encoding="utf-8"))
+    cap = {l["id"]: l["capitulo"] for l in ep["lineas"] if l.get("capitulo")}
+    out = []
+    for l in json.loads(tl.read_text(encoding="utf-8"))["lineas"]:
+        if l["id"] in cap:
+            s = 0 if not out else int(l["inicio"] - l.get("pausa_antes", 0))
+            out.append(f"{s // 60}:{s % 60:02d} {cap[l['id']]}")
+    return out if len(out) >= 3 else []
+
+
+def descripcion(ep: dict, guion: Path | None = None) -> str:
     partes = [ep.get("descripcion") or ep["titulo"], ""]
     partes += ["Dummy tries it so you don't have to.", ""]
+    caps = capitulos(guion) if guion and ep.get("tipo") == "largo" else []
+    if caps:
+        partes += ["Chapters:"] + caps + [""]
     if ep.get("fuentes"):
         partes += ["Sources:"] + [f"- {f}" for f in ep["fuentes"]] + [""]
-    partes += ["#shorts #whatif #science"]
+    partes += ["#whatif #science #animation" if ep.get("tipo") == "largo" else "#shorts #whatif #science"]
     return "\n".join(partes)
 
 
@@ -39,7 +57,7 @@ def main() -> int:
                         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"])
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
     body = {
-        "snippet": {"title": ep["titulo"][:100], "description": descripcion(ep), "tags": ep.get("tags", [])[:15],
+        "snippet": {"title": ep["titulo"][:100], "description": descripcion(ep, guion), "tags": ep.get("tags", [])[:15],
                     "categoryId": "28", "defaultLanguage": ep.get("idioma", "en"), "defaultAudioLanguage": ep.get("idioma", "en")},
         "status": {"privacyStatus": "private", "publishAt": publish_at.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                    "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True},
@@ -49,12 +67,21 @@ def main() -> int:
     while res is None:
         _, res = req.next_chunk()
     vid = res["id"]
+    largo = ep.get("tipo") == "largo"
+    portada = video.with_suffix(".jpg")
+    if largo and portada.exists():
+        try:  # miniatura propia (requiere canal verificado)
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(portada), mimetype="image/jpeg")).execute()
+            print("miniatura subida")
+        except Exception as e:  # noqa: BLE001
+            print(f"no se pudo subir la miniatura: {e}")
+    url = f"https://youtube.com/watch?v={vid}" if largo else f"https://youtube.com/shorts/{vid}"
     reg = json.loads(REG.read_text(encoding="utf-8")) if REG.exists() else []
-    reg.append({"guion": guion.stem, "video_id": vid, "url": f"https://youtube.com/shorts/{vid}",
+    reg.append({"guion": guion.stem, "video_id": vid, "url": url,
                 "publica": publish_at.isoformat(), "estado": res.get("status", {}).get("privacyStatus")})
     REG.parent.mkdir(exist_ok=True)
     REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"subido: https://youtube.com/shorts/{vid}  (se publica {publish_at.isoformat()})")
+    print(f"subido: {url}  (se publica {publish_at.isoformat()})")
     return 0
 
 

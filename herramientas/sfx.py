@@ -23,8 +23,42 @@ SONIDOS = {  # nombre: (fuente lavfi, filtros, duración)
 }
 
 
+def eventos_generico(tl):
+    """Episodios nuevos: efectos según los campos de cada línea (escena, vidas, pantalla, bocadillo...)."""
+    L, ev = tl["lineas"], []
+    def add(n, t, vol=1.0, dur=None): ev.append((n, max(0, t), vol, dur))
+    add("viento", 0, 0.18, tl["total"])
+    fuego = {"tunel", "nubes", "hundir", "fondo"}
+    prev = None
+    for i, x in enumerate(L):
+        s = x["inicio"] - x.get("pausa_antes", 0)
+        fin = L[i + 1]["inicio"] if i + 1 < len(L) else tl["total"]
+        if i and x["escena"] != prev:
+            add("whoosh", s - 0.1, 0.45)
+        prev = x["escena"]
+        if x["escena"] in fuego:
+            add("rumor", s, 0.35, max(0.5, fin - s))
+        if x.get("capa") in ("manto", "mantoinf", "nucleoext", "nucleoint", "borde"):
+            add("chisporro", s, 0.3, max(0.5, fin - s))
+        if x.get("vidas") is not None:
+            add("golpe", x["inicio"] + 1.1, 1.0); add("ding", x["inicio"] + 1.2, 0.6)
+        if x.get("pantalla"):
+            add("ding", s + 0.15, 0.3)
+        if x.get("bocadillo"):
+            add("boing", x["inicio"] + 0.4, 0.45)
+        if x["escena"] == "estudio":
+            add("click", s + 0.15, 0.9)
+        if x.get("capitulo") and i:
+            add("tela", s + 0.05, 0.5)
+        if x.get("gesto") == "empuja" or x.get("accion") in ("caer", "rapido") and i and L[i - 1]["escena"] != x["escena"]:
+            add("whoosh", fin - 0.7, 0.8)
+    return ev
+
+
 def eventos(tl):
     L, ev = tl["lineas"], []
+    if not any(x["escena"] == "reveal" for x in L):
+        return eventos_generico(tl)
     def add(n, t, vol=1.0, dur=None): ev.append((n, max(0, t), vol, dur))
     esc = {x["escena"]: x for x in L}
     add("viento", 0, 0.35, tl["total"])
