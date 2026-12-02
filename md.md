@@ -139,9 +139,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] Usuario: ver los vídeos nuevos 002 (largo Tierra), 003 (largo planetas), 004 (Short Marianas) en el panel
-      y decir qué cambiar. Están en la rama `claude/eager-shannon-qimy8r`: hay que fusionarla con `main` para
-      que salgan en el panel (el panel lee los guiones de main).
+- [ ] Usuario: ver 002, 003 y 004 en el panel → pestaña «Aprobar» y publicar o pedir cambios (ya están en main).
 - [ ] Publicar 002/003/004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
       en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
