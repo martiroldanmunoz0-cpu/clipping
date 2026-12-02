@@ -64,6 +64,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-02 — Borró él mismo de YouTube 001, 002, 003 y 004 (versiones viejas) desde el panel.
 - 2026-12-02 — Quiere **miniaturas MUY buenas** en los largos (que la gente haga clic), **sin errores**, y verlas en el
   panel **debajo del vídeo** en «Aprobar». Bug: publicó 001 y 002 y **no salían de «Aprobar»**.
+- 2026-12-02 — (Para los **siguientes** vídeos) Cuando habla **el dron** (u otro personaje) el espectador solo nota un
+  cambio de voz y no sabe quién habla. Arreglarlo **bien hecho, nada cutre** (nada de rótulos «ahora habla el dron»).
+  Pidió descargar la miniatura del 002.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
