@@ -1,6 +1,6 @@
 {
  "titulo": "What If You Fell Through the Center of the Earth?",
- "total": 511.32,
+ "total": 511.005,
  "lineas": [
   {
    "id": "01",
@@ -31,9 +31,9 @@
    "emo": "emocion",
    "escena": "lab",
    "gesto": "taladro",
-   "texto": "So this time, she built her own drill. And she is not stopping until it comes out the other side of the planet.",
+   "texto": "So this time, he built his own drill. And he is not stopping until it comes out the other side of the planet.",
    "inicio": 9.335,
-   "fin": 14.745,
+   "fin": 14.728,
    "voz": "propia"
   },
   {
@@ -43,8 +43,8 @@
    "prof": 0,
    "extra": "giro",
    "texto": "On the way down, he'll pass through rock that flows, an ocean hidden inside stone, and a ball of metal almost as hot as the surface of the Sun.",
-   "inicio": 14.965,
-   "fin": 23.301,
+   "inicio": 14.948,
+   "fin": 23.284,
    "voz": "propia"
   },
   {
@@ -54,8 +54,8 @@
    "prof": 3000,
    "extra": "giro",
    "texto": "Every layer is trying to destroy him in a different way. And the last part is the strangest of all, because once he reaches the center, he can't stop falling.",
-   "inicio": 23.521,
-   "fin": 32.208,
+   "inicio": 23.504,
+   "fin": 32.191,
    "voz": "propia"
   },
   {
@@ -65,8 +65,8 @@
    "gesto": "empuja",
    "bocadillo": "WHY ME?!",
    "texto": "Dummy, as usual, was not asked. Let's go.",
-   "inicio": 32.428,
-   "fin": 35.346,
+   "inicio": 32.411,
+   "fin": 35.329,
    "voz": "propia"
   },
   {
@@ -77,8 +77,8 @@
    "accion": "caer",
    "capitulo": "The crust",
    "texto": "The first few meters are easy. Soil, roots, a few worms, and some very old pipes.",
-   "inicio": 35.566,
-   "fin": 41.572,
+   "inicio": 35.549,
+   "fin": 41.555,
    "voz": "propia"
   },
   {
@@ -88,8 +88,8 @@
    "capa": "corteza",
    "accion": "caer",
    "texto": "Then comes solid rock. This is the crust, the thin shell that everything we know lives on.",
-   "inicio": 41.792,
-   "fin": 46.907,
+   "inicio": 41.775,
+   "fin": 46.89,
    "voz": "propia"
   },
   {
@@ -100,8 +100,8 @@
    "resalta": "corteza",
    "extra": "zoomcorteza",
    "texto": "And thin really is the word. Under the oceans, it's only about seven kilometers thick. Under the continents, around thirty five.",
-   "inicio": 47.127,
-   "fin": 54.391,
+   "inicio": 47.11,
+   "fin": 54.374,
    "voz": "propia"
   },
   {
@@ -112,8 +112,8 @@
    "resalta": "corteza",
    "extra": "manzana",
    "texto": "If the Earth were an apple, the crust would be thinner than the skin.",
-   "inicio": 54.611,
-   "fin": 57.873,
+   "inicio": 54.594,
+   "fin": 57.857,
    "voz": "propia"
   },
   {
@@ -124,8 +124,8 @@
    "accion": "sudar",
    "pantalla": "+25°C / KM",
    "texto": "And it gets hot fast. For every kilometer you go down, the rock gets around twenty five degrees warmer.",
-   "inicio": 58.093,
-   "fin": 64.328,
+   "inicio": 58.077,
+   "fin": 64.311,
    "voz": "propia"
   },
   {
@@ -136,8 +136,8 @@
    "accion": "caer",
    "pantalla": "-4 KM",
    "texto": "At four kilometers, Dummy passes the deepest mines on Earth. Miners in South Africa dig for gold down here, in rock that's too hot to touch.",
-   "inicio": 64.548,
-   "fin": 72.2,
+   "inicio": 64.531,
+   "fin": 72.184,
    "voz": "propia"
   },
   {
@@ -147,8 +147,8 @@
    "capa": "mina",
    "accion": "sudar",
    "texto": "They have to pump tons of ice down every day, just to keep the tunnels cool enough to work in.",
-   "inicio": 72.42,
-   "fin": 77.838,
+   "inicio": 72.404,
+   "fin": 77.822,
    "voz": "propia"
   },
   {
@@ -159,8 +159,8 @@
    "accion": "caer",
    "pantalla": "-12 KM",
    "texto": "At twelve kilometers, he passes the bottom of the Kola hole. The deepest humans have ever drilled.",
-   "inicio": 78.058,
-   "fin": 84.844,
+   "inicio": 78.042,
+   "fin": 84.828,
    "voz": "propia"
   },
   {
@@ -171,8 +171,8 @@
    "extra": "barra",
    "pantalla": "0.2%",
    "texto": "And here's the crazy part. That's only zero point two percent of the way to the center.",
-   "inicio": 85.064,
-   "fin": 88.89,
+   "inicio": 85.048,
+   "fin": 88.873,
    "voz": "propia"
   },
   {
@@ -183,8 +183,8 @@
    "accion": "aburrido",
    "bocadillo": "ARE WE THERE YET?",
    "texto": "Dummy is already deeper than any person has ever been. He has six thousand three hundred and fifty nine kilometers to go.",
-   "inicio": 89.11,
-   "fin": 94.536,
+   "inicio": 89.093,
+   "fin": 94.519,
    "voz": "propia"
   },
   {
@@ -196,8 +196,8 @@
    "capitulo": "The Moho",
    "pantalla": "-35 KM",
    "texto": "Around thirty five kilometers down, the rock suddenly changes. This boundary is called the Moho.",
-   "inicio": 94.756,
-   "fin": 100.938,
+   "inicio": 94.739,
+   "fin": 100.922,
    "voz": "propia"
   },
   {
@@ -207,8 +207,8 @@
    "gesto": "pizarra",
    "monitor": "ondas",
    "texto": "It was discovered in nineteen-oh-nine by a Croatian scientist with a very long name, so everyone just calls it the Moho.",
-   "inicio": 101.158,
-   "fin": 107.027,
+   "inicio": 101.142,
+   "fin": 107.01,
    "voz": "propia"
   },
   {
@@ -218,8 +218,8 @@
    "gesto": "pizarra",
    "monitor": "ondas",
    "texto": "He noticed that earthquake waves suddenly sped up at this depth, which meant the rock below had to be different.",
-   "inicio": 107.247,
-   "fin": 112.54,
+   "inicio": 107.23,
+   "fin": 112.523,
    "voz": "propia"
   },
   {
@@ -229,8 +229,8 @@
    "gesto": "escribe",
    "monitor": "ondas",
    "texto": "Nobody had ever seen it. He figured it out by listening to earthquakes. Which is basically how we know everything in this video.",
-   "inicio": 112.76,
-   "fin": 118.363,
+   "inicio": 112.743,
+   "fin": 118.346,
    "voz": "propia"
   },
   {
@@ -241,8 +241,8 @@
    "accion": "caer",
    "capitulo": "The mantle",
    "texto": "Below the Moho is the mantle. It makes up about eighty four percent of the Earth's volume, and it's nearly three thousand kilometers thick.",
-   "inicio": 118.583,
-   "fin": 125.951,
+   "inicio": 118.566,
+   "fin": 125.935,
    "voz": "propia"
   },
   {
@@ -253,8 +253,8 @@
    "accion": "tocar",
    "bocadillo": "NOT LAVA?",
    "texto": "It's usually drawn as a sea of lava. But it isn't. The mantle is almost entirely solid rock.",
-   "inicio": 126.171,
-   "fin": 131.855,
+   "inicio": 126.155,
+   "fin": 131.838,
    "voz": "propia"
   },
   {
@@ -265,8 +265,8 @@
    "resalta": "manto",
    "extra": "conveccion",
    "texto": "Solid, but under so much heat and pressure that, over millions of years, it slowly flows. About as fast as your fingernails grow.",
-   "inicio": 132.075,
-   "fin": 140.463,
+   "inicio": 132.058,
+   "fin": 140.447,
    "voz": "propia"
   },
   {
@@ -277,8 +277,8 @@
    "resalta": "manto",
    "extra": "conveccion",
    "texto": "Those slow currents help drag the continents around on the surface. The ground under your feet is riding on them right now.",
-   "inicio": 140.683,
-   "fin": 147.017,
+   "inicio": 140.667,
+   "fin": 147.0,
    "voz": "propia"
   },
   {
@@ -289,8 +289,8 @@
    "accion": "sudar",
    "pantalla": "1,000°C+",
    "texto": "By a hundred kilometers down, the rock is over a thousand degrees Celsius.",
-   "inicio": 147.237,
-   "fin": 151.187,
+   "inicio": 147.22,
+   "fin": 151.17,
    "voz": "propia"
   },
   {
@@ -300,8 +300,8 @@
    "capa": "manto",
    "accion": "brillo",
    "texto": "Dummy's paint starts to bubble. That's not a good sign.",
-   "inicio": 151.407,
-   "fin": 154.457,
+   "inicio": 151.39,
+   "fin": 154.441,
    "voz": "propia"
   },
   {
@@ -312,8 +312,8 @@
    "accion": "mirar",
    "pantalla": "-150 KM",
    "texto": "But then, around a hundred and fifty kilometers down, something sparkles.",
-   "inicio": 154.677,
-   "fin": 159.043,
+   "inicio": 154.661,
+   "fin": 159.027,
    "voz": "propia"
   },
   {
@@ -323,8 +323,8 @@
    "capa": "diamantes",
    "accion": "agarrar",
    "texto": "Diamonds. This is where most of them are made. Carbon, squeezed under a hundred and fifty kilometers of rock, for millions or even billions of years.",
-   "inicio": 159.263,
-   "fin": 167.48,
+   "inicio": 159.247,
+   "fin": 167.464,
    "voz": "propia"
   },
   {
@@ -335,8 +335,8 @@
    "resalta": "manto",
    "extra": "erupcion",
    "texto": "The only reason we ever find them is that rare, violent eruptions blasted them up to the surface, faster than they could turn back into ordinary carbon.",
-   "inicio": 167.7,
-   "fin": 176.001,
+   "inicio": 167.684,
+   "fin": 175.985,
    "voz": "propia"
   },
   {
@@ -347,8 +347,8 @@
    "accion": "bolsillo",
    "bocadillo": "MINE!",
    "texto": "Dummy fills his pockets. The Professor makes a note to check his pockets later.",
-   "inicio": 176.221,
-   "fin": 180.199,
+   "inicio": 176.205,
+   "fin": 180.183,
    "voz": "propia"
   },
   {
@@ -360,8 +360,8 @@
    "capitulo": "The hidden ocean",
    "pantalla": "-410 KM",
    "texto": "At four hundred and ten kilometers, the rock changes again. The pressure is so high that the minerals rearrange themselves into new crystals.",
-   "inicio": 180.419,
-   "fin": 188.527,
+   "inicio": 180.403,
+   "fin": 188.51,
    "voz": "propia"
   },
   {
@@ -371,8 +371,8 @@
    "capa": "transicion",
    "accion": "mirar",
    "texto": "One of them is a blue mineral called ringwoodite. And ringwoodite has a strange talent. It can trap water inside its crystals.",
-   "inicio": 188.747,
-   "fin": 197.042,
+   "inicio": 188.73,
+   "fin": 197.025,
    "voz": "propia"
   },
   {
@@ -383,8 +383,8 @@
    "resalta": "transicion",
    "extra": "agua",
    "texto": "Not liquid water. Water locked inside solid rock. But there's so much of this rock that this layer could hold as much water as all the oceans on the surface.",
-   "inicio": 197.262,
-   "fin": 206.131,
+   "inicio": 197.245,
+   "fin": 206.114,
    "voz": "propia"
   },
   {
@@ -393,8 +393,8 @@
    "escena": "estudio",
    "foto": "diamante",
    "texto": "We know this because in twenty fourteen, scientists studied a tiny diamond from Brazil. Trapped inside it was a speck of ringwoodite. And it had water in it.",
-   "inicio": 206.351,
-   "fin": 215.246,
+   "inicio": 206.334,
+   "fin": 215.23,
    "voz": "propia"
   },
   {
@@ -404,8 +404,8 @@
    "capa": "transicion",
    "accion": "beber",
    "texto": "Dummy tries to squeeze out a drink. It does not go well.",
-   "inicio": 215.466,
-   "fin": 218.387,
+   "inicio": 215.45,
+   "fin": 218.37,
    "voz": "propia"
   },
   {
@@ -417,8 +417,8 @@
    "capitulo": "The lower mantle",
    "pantalla": "-660 KM",
    "texto": "Six hundred and sixty kilometers. The lower mantle. It's the biggest single layer inside the Earth, and one of the ones we know the least about.",
-   "inicio": 218.607,
-   "fin": 226.246,
+   "inicio": 218.59,
+   "fin": 226.23,
    "voz": "propia"
   },
   {
@@ -430,8 +430,8 @@
    "extra": "presion",
    "texto": "The pressure down here is over two hundred thousand times what you feel at the surface.",
    "pantalla": "200,000x PRESSURE",
-   "inicio": 226.466,
-   "fin": 231.84,
+   "inicio": 226.45,
+   "fin": 231.823,
    "voz": "propia"
   },
   {
@@ -442,8 +442,8 @@
    "accion": "aplastar",
    "vidas": 1,
    "texto": "Which is a problem, because Dummy is made of plastic.",
-   "inicio": 232.06,
-   "fin": 234.437,
+   "inicio": 232.043,
+   "fin": 234.421,
    "voz": "propia"
   },
   {
@@ -452,9 +452,9 @@
    "escena": "lab",
    "gesto": "escribe",
    "monitor": "vida",
-   "texto": "Life number one. The Professor writes down: needs more pressure resistance. Then she puts him back together and keeps going.",
-   "inicio": 234.657,
-   "fin": 241.119,
+   "texto": "Life number one. The Professor writes down: needs more pressure resistance. Then he puts him back together and keeps going.",
+   "inicio": 234.641,
+   "fin": 240.804,
    "voz": "propia"
   },
   {
@@ -465,8 +465,8 @@
    "resalta": "mantoinf",
    "extra": "manchas",
    "texto": "Near the bottom of the mantle, there are two enormous blobs of rock, each one bigger than a continent, sitting right on top of the core.",
-   "inicio": 241.339,
-   "fin": 250.018,
+   "inicio": 241.024,
+   "fin": 249.703,
    "voz": "propia"
   },
   {
@@ -477,8 +477,8 @@
    "resalta": "mantoinf",
    "extra": "manchas",
    "texto": "One is under Africa, the other is under the Pacific Ocean. And they're denser than all the rock around them.",
-   "inicio": 250.238,
-   "fin": 257.216,
+   "inicio": 249.923,
+   "fin": 256.902,
    "voz": "propia"
   },
   {
@@ -488,8 +488,8 @@
    "prof": 2700,
    "extra": "theia",
    "texto": "Some scientists think they could be the leftovers of an ancient planet that crashed into the Earth billions of years ago. The same crash that may have created our Moon.",
-   "inicio": 257.436,
-   "fin": 266.64,
+   "inicio": 257.122,
+   "fin": 266.325,
    "voz": "propia"
   },
   {
@@ -501,8 +501,8 @@
    "capitulo": "The outer core",
    "pantalla": "-2,900 KM",
    "texto": "Two thousand nine hundred kilometers down, Dummy reaches the edge of the core. And the rock just ends.",
-   "inicio": 266.86,
-   "fin": 273.145,
+   "inicio": 266.545,
+   "fin": 272.831,
    "voz": "propia"
   },
   {
@@ -512,8 +512,8 @@
    "capa": "nucleoext",
    "accion": "flotar",
    "texto": "Below it is an ocean. Not of water, but of liquid metal. Mostly iron and nickel, hotter than four thousand degrees.",
-   "inicio": 273.365,
-   "fin": 280.358,
+   "inicio": 273.051,
+   "fin": 280.043,
    "voz": "propia"
   },
   {
@@ -524,8 +524,8 @@
    "resalta": "nucleoext",
    "extra": "remolino",
    "texto": "This metal is churning constantly. And moving metal makes electric currents, which make something we can't live without.",
-   "inicio": 280.578,
-   "fin": 286.401,
+   "inicio": 280.263,
+   "fin": 286.086,
    "voz": "propia"
   },
   {
@@ -535,8 +535,8 @@
    "prof": 3500,
    "extra": "campo",
    "texto": "Earth's magnetic field. It stretches far out into space and shields the planet from the solar wind. It's also the reason a compass points north.",
-   "inicio": 286.621,
-   "fin": 295.197,
+   "inicio": 286.306,
+   "fin": 294.882,
    "voz": "propia"
   },
   {
@@ -547,8 +547,8 @@
    "accion": "flotar",
    "bocadillo": "HELP?",
    "texto": "Dummy tries to swim down. But liquid iron is about ten times denser than water, so he just bobs on top like a rubber duck.",
-   "inicio": 295.417,
-   "fin": 302.213,
+   "inicio": 295.102,
+   "fin": 301.898,
    "voz": "propia"
   },
   {
@@ -557,8 +557,8 @@
    "escena": "lab",
    "gesto": "ancla",
    "texto": "So the Professor sends down an anchor.",
-   "inicio": 302.433,
-   "fin": 304.269,
+   "inicio": 302.118,
+   "fin": 303.955,
    "voz": "propia"
   },
   {
@@ -569,8 +569,8 @@
    "accion": "derretir",
    "vidas": 2,
    "texto": "It works. He sinks. And then the heat catches up with him.",
-   "inicio": 304.489,
-   "fin": 307.649,
+   "inicio": 304.175,
+   "fin": 307.335,
    "voz": "propia"
   },
   {
@@ -580,8 +580,8 @@
    "gesto": "escribe",
    "monitor": "vida",
    "texto": "Life number two. The Professor writes: needs to be less meltable.",
-   "inicio": 307.869,
-   "fin": 312.28,
+   "inicio": 307.555,
+   "fin": 311.965,
    "voz": "propia"
   },
   {
@@ -593,8 +593,8 @@
    "capitulo": "The inner core",
    "pantalla": "-5,150 KM",
    "texto": "Five thousand one hundred and fifty kilometers. The inner core.",
-   "inicio": 312.5,
-   "fin": 316.169,
+   "inicio": 312.185,
+   "fin": 315.854,
    "voz": "propia"
   },
   {
@@ -605,8 +605,8 @@
    "accion": "sudar",
    "pantalla": "5,200°C",
    "texto": "It's even hotter than the outer core. Around five thousand two hundred degrees. That's close to the temperature of the surface of the Sun.",
-   "inicio": 316.389,
-   "fin": 322.941,
+   "inicio": 316.074,
+   "fin": 322.627,
    "voz": "propia"
   },
   {
@@ -617,8 +617,8 @@
    "resalta": "nucleoint",
    "extra": "luna",
    "texto": "So you'd expect it to be liquid. But it's solid. A ball of iron about seventy percent the size of the Moon.",
-   "inicio": 323.161,
-   "fin": 329.354,
+   "inicio": 322.847,
+   "fin": 329.039,
    "voz": "propia"
   },
   {
@@ -630,8 +630,8 @@
    "extra": "presion",
    "texto": "The reason is pressure. At the center, it's around three and a half million times what you feel at the surface. The atoms are squeezed so tightly they can't melt, no matter how hot they get.",
    "pantalla": "3,600,000x",
-   "inicio": 329.574,
-   "fin": 339.505,
+   "inicio": 329.259,
+   "fin": 339.19,
    "voz": "propia"
   },
   {
@@ -640,8 +640,8 @@
    "escena": "estudio",
    "foto": "lehmann",
    "texto": "And this was also discovered by listening to earthquakes. In nineteen thirty six, a Danish scientist named Inge Lehmann noticed faint waves bouncing off something solid in the middle.",
-   "inicio": 339.725,
-   "fin": 349.644,
+   "inicio": 339.41,
+   "fin": 349.329,
    "voz": "propia"
   },
   {
@@ -650,8 +650,8 @@
    "escena": "estudio",
    "foto": "lehmann",
    "texto": "Everyone thought the core was completely liquid. She proved them wrong. And she lived to be a hundred and four.",
-   "inicio": 349.864,
-   "fin": 354.994,
+   "inicio": 349.549,
+   "fin": 354.68,
    "voz": "propia"
   },
   {
@@ -662,8 +662,8 @@
    "resalta": "nucleoint",
    "extra": "giroint",
    "texto": "Even stranger, the inner core doesn't spin exactly with the rest of the planet. Recent studies suggest it speeds up and slows down compared to the surface.",
-   "inicio": 355.214,
-   "fin": 364.548,
+   "inicio": 354.9,
+   "fin": 364.234,
    "voz": "propia"
   },
   {
@@ -674,8 +674,8 @@
    "accion": "chocar",
    "vidas": 3,
    "texto": "For Dummy, hitting the inner core is like hitting a solid wall that's as hot as the Sun.",
-   "inicio": 364.768,
-   "fin": 368.828,
+   "inicio": 364.454,
+   "fin": 368.513,
    "voz": "propia"
   },
   {
@@ -686,8 +686,8 @@
    "monitor": "tunel",
    "capitulo": "Falling through",
    "texto": "Three lives in, the Professor tries a new plan. A perfect tunnel, straight through the middle, with walls that never melt, and all the air pumped out.",
-   "inicio": 369.048,
-   "fin": 376.423,
+   "inicio": 368.733,
+   "fin": 376.108,
    "voz": "propia"
   },
   {
@@ -697,8 +697,8 @@
    "gesto": "empuja",
    "bocadillo": "AGAIN?!",
    "texto": "It's completely impossible. But this is a cartoon, and Dummy has a lot of lives.",
-   "inicio": 376.643,
-   "fin": 381.894,
+   "inicio": 376.328,
+   "fin": 381.579,
    "voz": "propia"
   },
   {
@@ -708,8 +708,8 @@
    "capa": "vacio",
    "accion": "rapido",
    "texto": "He jumps in. With no air to slow him down, he falls faster, and faster, and faster.",
-   "inicio": 382.114,
-   "fin": 387.539,
+   "inicio": 381.799,
+   "fin": 387.224,
    "voz": "propia"
   },
   {
@@ -719,8 +719,8 @@
    "prof": 2000,
    "extra": "tunel",
    "texto": "Gravity keeps speeding him up until he gets close to the core. Then the pull starts to fade, because more and more of the planet is now above him, pulling the other way.",
-   "inicio": 387.759,
-   "fin": 396.033,
+   "inicio": 387.444,
+   "fin": 395.718,
    "voz": "propia"
   },
   {
@@ -729,8 +729,8 @@
    "escena": "centro",
    "texto": "At the very center, the whole planet pulls on him equally from every direction. It all cancels out. Down here, gravity is zero.",
    "pantalla": "ZERO G",
-   "inicio": 396.253,
-   "fin": 403.319,
+   "inicio": 395.938,
+   "fin": 403.005,
    "voz": "propia"
   },
   {
@@ -741,8 +741,8 @@
    "accion": "rapido",
    "pantalla": "MACH 25+",
    "texto": "And by now, he's moving incredibly fast. Many times faster than a bullet.",
-   "inicio": 403.539,
-   "fin": 407.445,
+   "inicio": 403.225,
+   "fin": 407.131,
    "voz": "propia"
   },
   {
@@ -752,8 +752,8 @@
    "prof": 4000,
    "extra": "tunel",
    "texto": "He shoots straight through the center and starts climbing up the other side. Now gravity is behind him, slowing him down.",
-   "inicio": 407.665,
-   "fin": 414.49,
+   "inicio": 407.351,
+   "fin": 414.176,
    "voz": "propia"
   },
   {
@@ -764,8 +764,8 @@
    "extra": "tunel",
    "pantalla": "38 MIN",
    "texto": "The whole trip, from one side of the Earth to the other, takes about thirty eight minutes.",
-   "inicio": 414.71,
-   "fin": 418.326,
+   "inicio": 414.396,
+   "fin": 418.012,
    "voz": "propia"
   },
   {
@@ -775,8 +775,8 @@
    "prof": 12742,
    "extra": "tunel",
    "texto": "And here's the beautiful part. He slows down just enough to stop exactly at the surface on the other side. Then he falls back in. Forever.",
-   "inicio": 418.546,
-   "fin": 426.522,
+   "inicio": 418.232,
+   "fin": 426.207,
    "voz": "propia"
   },
   {
@@ -787,8 +787,8 @@
    "extra": "pendulo",
    "bocadillo": "WHEEE...",
    "texto": "Thirty eight minutes there. Thirty eight minutes back. Dummy is now a very expensive pendulum.",
-   "inicio": 426.742,
-   "fin": 431.903,
+   "inicio": 426.427,
+   "fin": 431.589,
    "voz": "propia"
   },
   {
@@ -798,8 +798,8 @@
    "prof": 0,
    "extra": "rotacion",
    "texto": "But there's one thing the Professor forgot. The Earth is spinning.",
-   "inicio": 432.123,
-   "fin": 435.956,
+   "inicio": 431.809,
+   "fin": 435.641,
    "voz": "propia"
   },
   {
@@ -809,8 +809,8 @@
    "prof": 0,
    "extra": "rotacion",
    "texto": "At the surface, Dummy was moving sideways with the ground at up to sixteen hundred kilometers per hour. Deep inside, the rock moves much slower.",
-   "inicio": 436.176,
-   "fin": 445.219,
+   "inicio": 435.861,
+   "fin": 444.905,
    "voz": "propia"
   },
   {
@@ -821,8 +821,8 @@
    "accion": "pared",
    "vidas": 4,
    "texto": "So as he falls, he keeps all that sideways speed, and slams straight into the tunnel wall.",
-   "inicio": 445.439,
-   "fin": 451.175,
+   "inicio": 445.125,
+   "fin": 450.86,
    "voz": "propia"
   },
   {
@@ -832,8 +832,8 @@
    "gesto": "escribe",
    "monitor": "polos",
    "texto": "Life number four. The fix? Dig from the North Pole to the South Pole, where the spin can't push you sideways.",
-   "inicio": 451.395,
-   "fin": 457.183,
+   "inicio": 451.08,
+   "fin": 456.868,
    "voz": "propia"
   },
   {
@@ -843,8 +843,8 @@
    "extra": "oceano",
    "capitulo": "The other side",
    "texto": "So, where would you come out? Probably in the ocean. Most places on land are directly opposite water.",
-   "inicio": 457.403,
-   "fin": 463.171,
+   "inicio": 457.088,
+   "fin": 462.856,
    "voz": "propia"
   },
   {
@@ -853,8 +853,8 @@
    "escena": "globo",
    "extra": "espana",
    "texto": "Jump in from Spain, and you'd pop out next to New Zealand. Jump in from most of the United States, and you'd land in the middle of the Indian Ocean.",
-   "inicio": 463.391,
-   "fin": 470.577,
+   "inicio": 463.076,
+   "fin": 470.262,
    "voz": "propia"
   },
   {
@@ -864,8 +864,8 @@
    "accion": "sale",
    "bocadillo": "HELLO?",
    "texto": "Dummy pops out near New Zealand, thirty eight minutes after leaving Spain, without a single passport check.",
-   "inicio": 470.797,
-   "fin": 476.231,
+   "inicio": 470.482,
+   "fin": 475.916,
    "voz": "propia"
   },
   {
@@ -875,8 +875,8 @@
    "foto": "sismografo",
    "capitulo": "Real proof",
    "texto": "So, how much of this is real? The layers, all of them. Nobody has ever seen them, but thousands of seismometers listen to earthquake waves bending and bouncing through the planet.",
-   "inicio": 476.451,
-   "fin": 487.086,
+   "inicio": 476.136,
+   "fin": 486.771,
    "voz": "propia"
   },
   {
@@ -885,8 +885,8 @@
    "escena": "estudio",
    "foto": "sismografo",
    "texto": "That's how we have a map of a place no one will ever visit.",
-   "inicio": 487.306,
-   "fin": 490.717,
+   "inicio": 486.991,
+   "fin": 490.402,
    "voz": "propia"
   },
   {
@@ -895,8 +895,8 @@
    "escena": "estudio",
    "foto": "kola",
    "texto": "And the deepest we've ever reached is still that twelve kilometer hole in Russia. Zero point two percent of the way down.",
-   "inicio": 490.937,
-   "fin": 498.905,
+   "inicio": 490.622,
+   "fin": 498.59,
    "voz": "propia"
   },
   {
@@ -906,8 +906,8 @@
    "gesto": "presenta",
    "monitor": "comentarios",
    "texto": "Which layer do you think Dummy should try next? Tell us in the comments. The Professor reads all of them. That's the scary part.",
-   "inicio": 499.125,
-   "fin": 505.943,
+   "inicio": 498.81,
+   "fin": 505.629,
    "voz": "propia"
   },
   {
@@ -916,8 +916,8 @@
    "escena": "lab",
    "gesto": "final",
    "texto": "For now, the center of the Earth is the one place Dummy is safe from the Professor. For now.",
-   "inicio": 506.163,
-   "fin": 510.5,
+   "inicio": 505.849,
+   "fin": 510.185,
    "voz": "propia"
   }
  ]

@@ -1,80 +1,10 @@
-01  100%  272s  «dummy is about to fall 6,000 kilometers straight down into the center of the earth»
-02  100%  41s  «Last time the professor sent him into the deepest hole ever dug and he didn't even fit»
-03  100%  156s  «So this time she built her own drill and she is not stopping until it comes out the other side of the planet»
-04  100%  47s  «On the way down, he'll pass through rock that flows, an ocean hidden inside stone and a ball of metal almost as hot as the surface of the sun.»
-05  100%  397s  «Every layer is trying to destroy him in a different way. And the last part is the strangest of all. Because once he reaches the center, he can't stop falling.»
-06  100%  225s  «Dummy as usual was not asked. Let's go»
-07  100%  324s  «The first few meters are easy, soil, roots, a few worms, and some very old pipes.»
-08  100%  38s  «Then comes solid rock. This is the crust, the thin shell that everything we know lives on.»
-09  95%  82s  «And thin really is the word. Under the oceans, it's only about 7 kilometers thick. Under the continents, around 35.»
-10  100%  28s  «If the earth were an apple, the crust would be thinner than the skin.»
-11  95%  312s  «And it gets hot fast. For every kilometer you go down, the rock gets around 25 degrees warmer.»
-12  100%  59s  «At four kilometers, dummy passes the deepest mines on Earth. Miners in South Africa dig for gold down here, in rock that's too hot to touch.»
-13  100%  144s  «They have to pump tons of ice down every day just to keep the tunnels cool enough to work in.»
-14  100%  39s  «At 12 kilometers, he passes the bottom of the Kola Hole, the deepest humans have ever drilled.»
-15  89%  805s  «And here's the crazy part. That's only 0.2% of the way to the center.»
-16  77%  1001s  «Dummy is already deeper than any person has ever been. He has 6,359 kilometers to go.»
-17  93%  311s  «Around 35 kilometers down the rock suddenly changes this boundary is called the moho»
-18  91%  133s  «Then it was discovered in 1909 by a Croatian scientist with a very long name, so everyone just calls it the moho.»
-19  100%  68s  «He noticed that earthquake waves suddenly sped up at this depth, which meant the rock below had to be different.»
-20  100%  41s  «Nobody had ever seen it. He figured it out by listening to earthquakes, which is basically how we know everything in this video.»
-21  92%  356s  «Below the moho is the mantle. It makes up about 84% of the Earth's volume, and it's nearly 3,000 kilometers thick.»
-22  100%  48s  «It's usually drawn as a sea of lava, but it isn't. The mantle is almost entirely solid rock.»
-23  100%  185s  «Solid, but under so much heat and pressure that over millions of years, it slowly flows. About as fast as your fingernails grow.»
-24  100%  41s  «Those slow currents help drag the continents around on the surface? The ground under your feet is riding on them right now?»
-25  100%  274s  «By a hundred kilometers down, the rock is over a thousand degrees Celsius.»
-26  100%  234s  «Dummy's paint starts to bubble. That's not a good sign.»
-27  73%  824s  «But then around 150 kilometers down something sparkles»
-28  88%  165s  «Diamonds? This is where most of them are made. Carbon squeezed under 150 kilometers of rock for millions or even billions of years.»
-29  100%  92s  «The only reason we ever find them is that rare violent eruptions blasted them up to the surface faster than they could turn back into ordinary carbon.»
-30  100%  33s  «Dummy fills his pockets. The professor makes a note to check his pockets later.»
-31  87%  1192s  «At 410 kilometers, the rock changes again. The pressure is so high that the minerals rearrange themselves into new crystals.»
-32  100%  57s  «One of them is a blue mineral called ringwoodite, and ringwoodite has a strange talent. It can trap water inside its crystals.»
-33  100%  219s  «Not liquid water. Water locked inside solid rock. But there's so much of this rock that this layer could hold as much water as all the oceans on the surface.»
-34  96%  51s  «We know this because in 2014, scientists studied a tiny diamond from Brazil, trapped inside it was a speck of ringwoodite, and it had water in it.»
-35  100%  679s  «Dummy tries to squeeze out a drink. It does not go well»
-36  89%  1102s  «660 kilometers the lower mantle it's the biggest single layer inside the earth and one of the ones we know the least about»
-37  94%  286s  «The pressure down here is over 200,000 times what you feel at the surface.»
-38  100%  30s  «Which is a problem because dummy is made of plastic.»
-39  100%  152s  «Life number one the professor writes down needs more pressure resistance then she puts him back together and keeps going»
-40  100%  48s  «Near the bottom of the mantle, there are two enormous blobs of rock, each one bigger than a continent, sitting right on top of the core.»
-41  100%  327s  «One is under Africa, the other is under the Pacific Ocean and they're denser than all the rock around them.»
-42  100%  60s  «Some scientists think they could be the leftovers of an ancient planet that crashed into the earth billions of years ago. The same crash that may have created our moon.»
-43  89%  468s  «2,900 kilometers down, dummy reaches the edge of the core, and the rock just ends.»
-44  100%  45s  «Below, it is an ocean, not of water, but of liquid metal, mostly iron and nickel, hotter than 4,000 degrees.»
-45  100%  338s  «This metal is churning constantly, and moving metal makes electric currents, which makes something we can't live without.»
-46  100%  372s  «Earth's magnetic field, it stretches far out into space and shields the planet from the solar wind. It's also the reason a compass points north.»
-47  100%  362s  «Dummy tries to swim down, but liquid iron is about 10 times denser than water, so he just bobs on top like a rubber duck.»
-48  100%  28s  «So the professor sends down an anchor.»
-49  100%  55s  «It works. He sinks and then the heat catches up with him»
-50  100%  35s  «Life number two, the professor writes, needs to be less meltable.»
-51  60%  732s  «5,150 kilometers, the inner core.»
-52  92%  165s  «It's even hotter than the outer core, around 5,200 degrees. That's close to the temperature of the surface of the sun.»
-53  96%  307s  «So you'd expect it to be liquid, but it's solid, a ball of iron about 70% the size of the moon.»
-54  95%  51s  «The reason is pressure. At the center, it's around 3.5 million times what you feel at the surface. The atoms are squeezed so tightly they can't melt, no matter how hot they get.»
-55  93%  923s  «and this was also discovered by listening to earthquakes. In 1936, a Danish scientist named Inge Lehmann noticed faint waves bouncing off something solid in the middle.»
-56  85%  951s  «Everyone thought the core was completely liquid, she proved them wrong, and she lived to be 104.»
-57  100%  413s  «Even stranger, the inner core doesn't spin exactly with the rest of the planet. Recent studies suggest it speeds up and slows down compared to the surface.»
-58  100%  83s  «For dummy, hitting the inner core is like hitting a solid wall that's as hot as the sun.»
-59  100%  85s  «Three lives in the professor tries a new plan a perfect tunnel straight through the middle with walls that never melt and all the air pumped out»
-60  100%  40s  «It's completely impossible, but this is a cartoon and dummy has a lot of lives»
-61  100%  311s  «He jumps in with no air to slow him down, he falls faster and faster and faster.»
-62  100%  62s  «Gravity keeps speeding him up until he gets close to the core, then the pull starts to fade because more and more of the planet is now above him pulling the other way.»
-63  100%  183s  «At the very center, the whole planet pulls on him equally from every direction. It all cancels out down here, gravity is zero.»
-64  100%  33s  «And by now, he's moving incredibly fast, many times faster than a bullet.»
-65  100%  678s  «He shoots straight through the center and starts climbing up the other side. Now gravity is behind him, slowing him down.»
-66  94%  251s  «The whole trip from one side of the earth to the other takes about 38 minutes.»
-67  100%  362s  «And here's the beautiful part he slows down just enough to stop exactly at the surface on the other side then he falls back in forever»
-68  87%  132s  «38 minutes there. 38 minutes back. Dummy is now a very expensive pendulum.»
-69  100%  56s  «But there's one thing the professor forgot the earth is spinning»
-70  96%  50s  «At the surface dummy was moving sideways with the ground at up to 1600 kilometers per hour deep inside the rock moves much slower»
-71  100%  332s  «So, as he falls, he keeps all that sideways speed and slams straight into the tunnel wall.»
-72  100%  50s  «Life number four, the fix dig from the north pole to the south pole where the spin can't push you sideways.»
-73  100%  163s  «So, where would you come out? Probably in the ocean. Most places on land are directly opposite water.»
-74  100%  47s  «Jump in from Spain and you'd pop out next to New Zealand, jump in from most of the United States and you'd land in the middle of the Indian Ocean.»
-75  94%  313s  «dummy pops out near New Zealand 38 minutes after leaving Spain without a single passport check»
-76  100%  473s  «So, how much of this is real? The layers? All of them. Nobody has ever seen them, but thousands of seismometers listen to earthquake waves bending and bouncing through the planet.»
-77  100%  235s  «That's how we have a map of a place no one will ever visit.»
-78  91%  143s  «And the deepest we've ever reached is still that 12 kilometer hole in Russia, 0.2% of the way down.»
-79  100%  82s  «Which layer do you think dummy should try next? Tell us in the comments. The professor reads all of them? That's the scary part.»
-80  100%  37s  «For now, the center of the earth is the one place dummy is safe from the professor. For now.»
+
+
+
+
+
+
+
+
+03  100%  311s  «So this time, he built his own drill, and he is not stopping until it comes out the other side of the planet.»
+39  100%  335s  «Life number one the professor writes down needs more pressure resistance then he puts him back together and keeps going»
