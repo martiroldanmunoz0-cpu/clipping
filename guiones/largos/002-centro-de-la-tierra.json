@@ -1,112 +1,720 @@
 {
-  "titulo": "What If You Fell Through the Center of the Earth?",
-  "tipo": "largo",
-  "motor": "tierra",
-  "descripcion": "What would happen if you fell through the center of the Earth? Dummy falls 6,371 km down through the crust, the mantle, a hidden ocean locked inside rock, the liquid outer core and the solid inner core, then tries to fall all the way to the other side.",
-  "tags": ["what if you fell through the earth", "center of the earth", "layers of the earth", "journey to the center of the earth", "what if", "earth's core", "inner core", "mantle", "gravity tunnel", "science animation", "3d animation", "dummy tries it"],
-  "formato": "que-pasaria-si",
-  "gancho": "Dummy is about to fall six thousand kilometers straight down, into the center of the Earth.",
-  "idioma": "en",
-  "busquedas": ["what if you fell through the earth", "journey to the center of the earth", "layers of the earth explained"],
-  "miniatura": {"linea": "52", "texto": "6,371 KM DOWN"},
-  "fuentes": [
-    "USGS, 'The Interior of the Earth' — https://pubs.usgs.gov/gip/interior/",
-    "Kola Superdeep Borehole — https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
-    "Pearson et al. 2014, 'Hydrous mantle transition zone indicated by ringwoodite included within diamond', Nature — https://www.nature.com/articles/nature13080",
-    "Yuan et al. 2023, 'Moon-forming impactor as a source of Earth's basal mantle anomalies', Nature — https://www.nature.com/articles/s41586-023-06589-1",
-    "Inge Lehmann and the discovery of the inner core — https://en.wikipedia.org/wiki/Inge_Lehmann",
-    "Klotz 2015, 'The gravity tunnel in a non-uniform Earth', American Journal of Physics — https://doi.org/10.1119/1.4898780"
-  ],
-  "lineas": [
-    {"id": "01", "emo": "sorpresa", "escena": "corte", "prof": 0, "extra": "zoom", "pantalla": "6,371 KM", "capitulo": "The plan", "texto": "Dummy is about to fall six thousand kilometers straight down, into the center of the Earth."},
-    {"id": "02", "emo": "humor", "escena": "lab", "gesto": "presenta", "monitor": "kola", "texto": "Last time, the Professor sent him into the deepest hole ever dug, and he didn't even fit."},
-    {"id": "03", "emo": "emocion", "escena": "lab", "gesto": "taladro", "texto": "So this time, she built her own drill. And she is not stopping until it comes out the other side of the planet."},
-    {"id": "04", "emo": "normal", "escena": "corte", "prof": 0, "extra": "giro", "texto": "On the way down, he'll pass through rock that flows, an ocean hidden inside stone, and a ball of metal almost as hot as the surface of the Sun."},
-    {"id": "05", "emo": "tension", "escena": "corte", "prof": 3000, "extra": "giro", "texto": "Every layer is trying to destroy him in a different way. And the last part is the strangest of all, because once he reaches the center, he can't stop falling."},
-    {"id": "06", "emo": "humor", "escena": "lab", "gesto": "empuja", "bocadillo": "WHY ME?!", "texto": "Dummy, as usual, was not asked. Let's go."},
-
-    {"id": "07", "emo": "normal", "escena": "tunel", "capa": "suelo", "accion": "caer", "capitulo": "The crust", "texto": "The first few meters are easy. Soil, roots, a few worms, and some very old pipes."},
-    {"id": "08", "emo": "normal", "escena": "tunel", "capa": "corteza", "accion": "caer", "texto": "Then comes solid rock. This is the crust, the thin shell that everything we know lives on."},
-    {"id": "09", "emo": "sorpresa", "escena": "corte", "prof": 35, "resalta": "corteza", "extra": "zoomcorteza", "texto": "And thin really is the word. Under the oceans, it's only about seven kilometers thick. Under the continents, around thirty five."},
-    {"id": "10", "emo": "normal", "escena": "corte", "prof": 35, "resalta": "corteza", "extra": "manzana", "texto": "If the Earth were an apple, the crust would be thinner than the skin."},
-    {"id": "11", "emo": "tension", "escena": "tunel", "capa": "corteza", "accion": "sudar", "pantalla": "+25°C / KM", "texto": "And it gets hot fast. For every kilometer you go down, the rock gets around twenty five degrees warmer."},
-    {"id": "12", "emo": "normal", "escena": "tunel", "capa": "mina", "accion": "caer", "pantalla": "-4 KM", "texto": "At four kilometers, Dummy passes the deepest mines on Earth. Miners in South Africa dig for gold down here, in rock that's too hot to touch."},
-    {"id": "13", "emo": "normal", "escena": "tunel", "capa": "mina", "accion": "sudar", "texto": "They have to pump tons of ice down every day, just to keep the tunnels cool enough to work in."},
-    {"id": "14", "emo": "misterio", "escena": "tunel", "capa": "corteza", "accion": "caer", "pantalla": "-12 KM", "texto": "At twelve kilometers, he passes the bottom of the Kola hole. The deepest humans have ever drilled."},
-    {"id": "15", "emo": "sorpresa", "escena": "corte", "prof": 12, "extra": "barra", "pantalla": "0.2%", "texto": "And here's the crazy part. That's only zero point two percent of the way to the center."},
-    {"id": "16", "emo": "humor", "escena": "tunel", "capa": "corteza", "accion": "aburrido", "bocadillo": "ARE WE THERE YET?", "texto": "Dummy is already deeper than any person has ever been. He has six thousand three hundred and fifty nine kilometers to go."},
-
-    {"id": "17", "emo": "misterio", "escena": "tunel", "capa": "moho", "accion": "caer", "capitulo": "The Moho", "pantalla": "-35 KM", "texto": "Around thirty five kilometers down, the rock suddenly changes. This boundary is called the Moho."},
-    {"id": "18", "emo": "normal", "escena": "lab", "gesto": "pizarra", "monitor": "ondas", "texto": "It was discovered in nineteen-oh-nine by a Croatian scientist with a very long name, so everyone just calls it the Moho."},
-    {"id": "19", "emo": "normal", "escena": "lab", "gesto": "pizarra", "monitor": "ondas", "texto": "He noticed that earthquake waves suddenly sped up at this depth, which meant the rock below had to be different."},
-    {"id": "20", "emo": "humor", "escena": "lab", "gesto": "escribe", "monitor": "ondas", "texto": "Nobody had ever seen it. He figured it out by listening to earthquakes. Which is basically how we know everything in this video."},
-
-    {"id": "21", "emo": "tension", "escena": "tunel", "capa": "manto", "accion": "caer", "capitulo": "The mantle", "texto": "Below the Moho is the mantle. It makes up about eighty four percent of the Earth's volume, and it's nearly three thousand kilometers thick."},
-    {"id": "22", "emo": "sorpresa", "escena": "tunel", "capa": "manto", "accion": "tocar", "bocadillo": "NOT LAVA?", "texto": "It's usually drawn as a sea of lava. But it isn't. The mantle is almost entirely solid rock."},
-    {"id": "23", "emo": "misterio", "escena": "corte", "prof": 400, "resalta": "manto", "extra": "conveccion", "texto": "Solid, but under so much heat and pressure that, over millions of years, it slowly flows. About as fast as your fingernails grow."},
-    {"id": "24", "emo": "normal", "escena": "corte", "prof": 400, "resalta": "manto", "extra": "conveccion", "texto": "Those slow currents help drag the continents around on the surface. The ground under your feet is riding on them right now."},
-    {"id": "25", "emo": "tension", "escena": "tunel", "capa": "manto", "accion": "sudar", "pantalla": "1,000°C+", "texto": "By a hundred kilometers down, the rock is over a thousand degrees Celsius."},
-    {"id": "26", "emo": "miedo", "escena": "tunel", "capa": "manto", "accion": "brillo", "texto": "Dummy's paint starts to bubble. That's not a good sign."},
-    {"id": "27", "emo": "sorpresa", "escena": "tunel", "capa": "diamantes", "accion": "mirar", "pantalla": "-150 KM", "texto": "But then, around a hundred and fifty kilometers down, something sparkles."},
-    {"id": "28", "emo": "emocion", "escena": "tunel", "capa": "diamantes", "accion": "agarrar", "texto": "Diamonds. This is where most of them are made. Carbon, squeezed under a hundred and fifty kilometers of rock, for millions or even billions of years."},
-    {"id": "29", "emo": "normal", "escena": "corte", "prof": 150, "resalta": "manto", "extra": "erupcion", "texto": "The only reason we ever find them is that rare, violent eruptions blasted them up to the surface, faster than they could turn back into ordinary carbon."},
-    {"id": "30", "emo": "humor", "escena": "tunel", "capa": "diamantes", "accion": "bolsillo", "bocadillo": "MINE!", "texto": "Dummy fills his pockets. The Professor makes a note to check his pockets later."},
-
-    {"id": "31", "emo": "misterio", "escena": "tunel", "capa": "transicion", "accion": "caer", "capitulo": "The hidden ocean", "pantalla": "-410 KM", "texto": "At four hundred and ten kilometers, the rock changes again. The pressure is so high that the minerals rearrange themselves into new crystals."},
-    {"id": "32", "emo": "misterio", "escena": "tunel", "capa": "transicion", "accion": "mirar", "texto": "One of them is a blue mineral called ringwoodite. And ringwoodite has a strange talent. It can trap water inside its crystals."},
-    {"id": "33", "emo": "sorpresa", "escena": "corte", "prof": 520, "resalta": "transicion", "extra": "agua", "texto": "Not liquid water. Water locked inside solid rock. But there's so much of this rock that this layer could hold as much water as all the oceans on the surface."},
-    {"id": "34", "emo": "normal", "escena": "estudio", "foto": "diamante", "texto": "We know this because in twenty fourteen, scientists studied a tiny diamond from Brazil. Trapped inside it was a speck of ringwoodite. And it had water in it."},
-    {"id": "35", "emo": "humor", "escena": "tunel", "capa": "transicion", "accion": "beber", "texto": "Dummy tries to squeeze out a drink. It does not go well."},
-
-    {"id": "36", "emo": "tension", "escena": "tunel", "capa": "mantoinf", "accion": "caer", "capitulo": "The lower mantle", "pantalla": "-660 KM", "texto": "Six hundred and sixty kilometers. The lower mantle. It's the biggest single layer inside the Earth, and one of the ones we know the least about."},
-    {"id": "37", "emo": "tension", "escena": "corte", "prof": 1000, "resalta": "mantoinf", "extra": "presion", "texto": "The pressure down here is over two hundred thousand times what you feel at the surface."},
-    {"id": "38", "emo": "miedo", "escena": "tunel", "capa": "mantoinf", "accion": "aplastar", "vidas": 1, "texto": "Which is a problem, because Dummy is made of plastic."},
-    {"id": "39", "emo": "humor", "escena": "lab", "gesto": "escribe", "monitor": "vida", "texto": "Life number one. The Professor writes down: needs more pressure resistance. Then she puts him back together and keeps going."},
-    {"id": "40", "emo": "misterio", "escena": "corte", "prof": 2700, "resalta": "mantoinf", "extra": "manchas", "texto": "Near the bottom of the mantle, there are two enormous blobs of rock, each one bigger than a continent, sitting right on top of the core."},
-    {"id": "41", "emo": "misterio", "escena": "corte", "prof": 2700, "resalta": "mantoinf", "extra": "manchas", "texto": "One is under Africa, the other is under the Pacific Ocean. And they're denser than all the rock around them."},
-    {"id": "42", "emo": "revelacion", "escena": "corte", "prof": 2700, "extra": "theia", "texto": "Some scientists think they could be the leftovers of an ancient planet that crashed into the Earth billions of years ago. The same crash that may have created our Moon."},
-
-    {"id": "43", "emo": "tension", "escena": "tunel", "capa": "borde", "accion": "caer", "capitulo": "The outer core", "pantalla": "-2,900 KM", "texto": "Two thousand nine hundred kilometers down, Dummy reaches the edge of the core. And the rock just ends."},
-    {"id": "44", "emo": "sorpresa", "escena": "tunel", "capa": "nucleoext", "accion": "flotar", "texto": "Below it is an ocean. Not of water, but of liquid metal. Mostly iron and nickel, hotter than four thousand degrees."},
-    {"id": "45", "emo": "normal", "escena": "corte", "prof": 3500, "resalta": "nucleoext", "extra": "remolino", "texto": "This metal is churning constantly. And moving metal makes electric currents, which make something we can't live without."},
-    {"id": "46", "emo": "revelacion", "escena": "corte", "prof": 3500, "extra": "campo", "texto": "Earth's magnetic field. It stretches far out into space and shields the planet from the solar wind. It's also the reason a compass points north."},
-    {"id": "47", "emo": "humor", "escena": "tunel", "capa": "nucleoext", "accion": "flotar", "bocadillo": "HELP?", "texto": "Dummy tries to swim down. But liquid iron is about ten times denser than water, so he just bobs on top like a rubber duck."},
-    {"id": "48", "emo": "humor", "escena": "lab", "gesto": "ancla", "texto": "So the Professor sends down an anchor."},
-    {"id": "49", "emo": "miedo", "escena": "tunel", "capa": "nucleoext", "accion": "derretir", "vidas": 2, "texto": "It works. He sinks. And then the heat catches up with him."},
-    {"id": "50", "emo": "humor", "escena": "lab", "gesto": "escribe", "monitor": "vida", "texto": "Life number two. The Professor writes: needs to be less meltable."},
-
-    {"id": "51", "emo": "misterio", "escena": "tunel", "capa": "nucleoint", "accion": "mirar", "capitulo": "The inner core", "pantalla": "-5,150 KM", "texto": "Five thousand one hundred and fifty kilometers. The inner core."},
-    {"id": "52", "emo": "sorpresa", "escena": "tunel", "capa": "nucleoint", "accion": "sudar", "pantalla": "5,200°C", "texto": "It's even hotter than the outer core. Around five thousand two hundred degrees. That's close to the temperature of the surface of the Sun."},
-    {"id": "53", "emo": "misterio", "escena": "corte", "prof": 5800, "resalta": "nucleoint", "extra": "luna", "texto": "So you'd expect it to be liquid. But it's solid. A ball of iron about seventy percent the size of the Moon."},
-    {"id": "54", "emo": "revelacion", "escena": "corte", "prof": 6371, "resalta": "nucleoint", "extra": "presion", "texto": "The reason is pressure. At the center, it's around three and a half million times what you feel at the surface. The atoms are squeezed so tightly they can't melt, no matter how hot they get."},
-    {"id": "55", "emo": "normal", "escena": "estudio", "foto": "lehmann", "texto": "And this was also discovered by listening to earthquakes. In nineteen thirty six, a Danish scientist named Inge Lehmann noticed faint waves bouncing off something solid in the middle."},
-    {"id": "56", "emo": "sorpresa", "escena": "estudio", "foto": "lehmann", "texto": "Everyone thought the core was completely liquid. She proved them wrong. And she lived to be a hundred and four."},
-    {"id": "57", "emo": "misterio", "escena": "corte", "prof": 6371, "resalta": "nucleoint", "extra": "giroint", "texto": "Even stranger, the inner core doesn't spin exactly with the rest of the planet. Recent studies suggest it speeds up and slows down compared to the surface."},
-    {"id": "58", "emo": "miedo", "escena": "tunel", "capa": "nucleoint", "accion": "chocar", "vidas": 3, "texto": "For Dummy, hitting the inner core is like hitting a solid wall that's as hot as the Sun."},
-
-    {"id": "59", "emo": "normal", "escena": "lab", "gesto": "plano", "monitor": "tunel", "capitulo": "Falling through", "texto": "Three lives in, the Professor tries a new plan. A perfect tunnel, straight through the middle, with walls that never melt, and all the air pumped out."},
-    {"id": "60", "emo": "humor", "escena": "lab", "gesto": "empuja", "bocadillo": "AGAIN?!", "texto": "It's completely impossible. But this is a cartoon, and Dummy has a lot of lives."},
-    {"id": "61", "emo": "emocion", "escena": "tunel", "capa": "vacio", "accion": "rapido", "texto": "He jumps in. With no air to slow him down, he falls faster, and faster, and faster."},
-    {"id": "62", "emo": "normal", "escena": "corte", "prof": 2000, "extra": "tunel", "texto": "Gravity keeps speeding him up until he gets close to the core. Then the pull starts to fade, because more and more of the planet is now above him, pulling the other way."},
-    {"id": "63", "emo": "sorpresa", "escena": "centro", "texto": "At the very center, the whole planet pulls on him equally from every direction. It all cancels out. Down here, gravity is zero."},
-    {"id": "64", "emo": "emocion", "escena": "tunel", "capa": "vacio", "accion": "rapido", "pantalla": "MACH 25+", "texto": "And by now, he's moving incredibly fast. Many times faster than a bullet."},
-    {"id": "65", "emo": "normal", "escena": "corte", "prof": 4000, "extra": "tunel", "texto": "He shoots straight through the center and starts climbing up the other side. Now gravity is behind him, slowing him down."},
-    {"id": "66", "emo": "sorpresa", "escena": "corte", "prof": 6371, "extra": "tunel", "pantalla": "38 MIN", "texto": "The whole trip, from one side of the Earth to the other, takes about thirty eight minutes."},
-    {"id": "67", "emo": "revelacion", "escena": "corte", "prof": 12742, "extra": "tunel", "texto": "And here's the beautiful part. He slows down just enough to stop exactly at the surface on the other side. Then he falls back in. Forever."},
-    {"id": "68", "emo": "humor", "escena": "corte", "prof": 0, "extra": "pendulo", "bocadillo": "WHEEE...", "texto": "Thirty eight minutes there. Thirty eight minutes back. Dummy is now a very expensive pendulum."},
-    {"id": "69", "emo": "normal", "escena": "corte", "prof": 0, "extra": "rotacion", "texto": "But there's one thing the Professor forgot. The Earth is spinning."},
-    {"id": "70", "emo": "tension", "escena": "corte", "prof": 0, "extra": "rotacion", "texto": "At the surface, Dummy was moving sideways with the ground at up to sixteen hundred kilometers per hour. Deep inside, the rock moves much slower."},
-    {"id": "71", "emo": "miedo", "escena": "tunel", "capa": "vacio", "accion": "pared", "vidas": 4, "texto": "So as he falls, he keeps all that sideways speed, and slams straight into the tunnel wall."},
-    {"id": "72", "emo": "humor", "escena": "lab", "gesto": "escribe", "monitor": "polos", "texto": "Life number four. The fix? Dig from the North Pole to the South Pole, where the spin can't push you sideways."},
-
-    {"id": "73", "emo": "normal", "escena": "globo", "extra": "oceano", "capitulo": "The other side", "texto": "So, where would you come out? Probably in the ocean. Most places on land are directly opposite water."},
-    {"id": "74", "emo": "sorpresa", "escena": "globo", "extra": "espana", "texto": "Jump in from Spain, and you'd pop out next to New Zealand. Jump in from most of the United States, and you'd land in the middle of the Indian Ocean."},
-    {"id": "75", "emo": "humor", "escena": "oceano", "accion": "sale", "bocadillo": "HELLO?", "texto": "Dummy pops out near New Zealand, thirty eight minutes after leaving Spain, without a single passport check."},
-
-    {"id": "76", "emo": "normal", "escena": "estudio", "foto": "sismografo", "capitulo": "Real proof", "texto": "So, how much of this is real? The layers, all of them. Nobody has ever seen them, but thousands of seismometers listen to earthquake waves bending and bouncing through the planet."},
-    {"id": "77", "emo": "normal", "escena": "estudio", "foto": "sismografo", "texto": "That's how we have a map of a place no one will ever visit."},
-    {"id": "78", "emo": "revelacion", "escena": "estudio", "foto": "kola", "texto": "And the deepest we've ever reached is still that twelve kilometer hole in Russia. Zero point two percent of the way down."},
-    {"id": "79", "emo": "normal", "escena": "lab", "gesto": "presenta", "monitor": "comentarios", "texto": "Which layer do you think Dummy should try next? Tell us in the comments. The Professor reads all of them. That's the scary part."},
-    {"id": "80", "emo": "humor", "escena": "lab", "gesto": "final", "texto": "For now, the center of the Earth is the one place Dummy is safe from the Professor. For now."}
-  ]
+ "titulo": "What If You Fell Through the Center of the Earth?",
+ "tipo": "largo",
+ "motor": "tierra",
+ "descripcion": "What would happen if you fell through the center of the Earth? Dummy falls 6,371 km down through the crust, the mantle, a hidden ocean locked inside rock, the liquid outer core and the solid inner core, then tries to fall all the way to the other side.",
+ "tags": [
+  "what if you fell through the earth",
+  "center of the earth",
+  "layers of the earth",
+  "journey to the center of the earth",
+  "what if",
+  "earth's core",
+  "inner core",
+  "mantle",
+  "gravity tunnel",
+  "science animation",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "que-pasaria-si",
+ "gancho": "Dummy is about to fall six thousand kilometers straight down, into the center of the Earth.",
+ "idioma": "en",
+ "busquedas": [
+  "what if you fell through the earth",
+  "journey to the center of the earth",
+  "layers of the earth explained"
+ ],
+ "miniatura": {
+  "linea": "52",
+  "texto": "6,371 KM DOWN"
+ },
+ "fuentes": [
+  "USGS, 'The Interior of the Earth' — https://pubs.usgs.gov/gip/interior/",
+  "Kola Superdeep Borehole — https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "Pearson et al. 2014, 'Hydrous mantle transition zone indicated by ringwoodite included within diamond', Nature — https://www.nature.com/articles/nature13080",
+  "Yuan et al. 2023, 'Moon-forming impactor as a source of Earth's basal mantle anomalies', Nature — https://www.nature.com/articles/s41586-023-06589-1",
+  "Inge Lehmann and the discovery of the inner core — https://en.wikipedia.org/wiki/Inge_Lehmann",
+  "Klotz 2015, 'The gravity tunnel in a non-uniform Earth', American Journal of Physics — https://doi.org/10.1119/1.4898780"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "zoom",
+   "pantalla": "6,371 KM",
+   "capitulo": "The plan",
+   "texto": "Dummy is about to fall six thousand kilometers straight down, into the center of the Earth."
+  },
+  {
+   "id": "02",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "kola",
+   "texto": "Last time, the Professor sent him into the deepest hole ever dug, and he didn't even fit."
+  },
+  {
+   "id": "03",
+   "emo": "emocion",
+   "escena": "lab",
+   "gesto": "taladro",
+   "texto": "So this time, she built her own drill. And she is not stopping until it comes out the other side of the planet."
+  },
+  {
+   "id": "04",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "giro",
+   "texto": "On the way down, he'll pass through rock that flows, an ocean hidden inside stone, and a ball of metal almost as hot as the surface of the Sun."
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "corte",
+   "prof": 3000,
+   "extra": "giro",
+   "texto": "Every layer is trying to destroy him in a different way. And the last part is the strangest of all, because once he reaches the center, he can't stop falling."
+  },
+  {
+   "id": "06",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "empuja",
+   "bocadillo": "WHY ME?!",
+   "texto": "Dummy, as usual, was not asked. Let's go."
+  },
+  {
+   "id": "07",
+   "emo": "normal",
+   "escena": "tunel",
+   "capa": "suelo",
+   "accion": "caer",
+   "capitulo": "The crust",
+   "texto": "The first few meters are easy. Soil, roots, a few worms, and some very old pipes."
+  },
+  {
+   "id": "08",
+   "emo": "normal",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "caer",
+   "texto": "Then comes solid rock. This is the crust, the thin shell that everything we know lives on."
+  },
+  {
+   "id": "09",
+   "emo": "sorpresa",
+   "escena": "corte",
+   "prof": 35,
+   "resalta": "corteza",
+   "extra": "zoomcorteza",
+   "texto": "And thin really is the word. Under the oceans, it's only about seven kilometers thick. Under the continents, around thirty five."
+  },
+  {
+   "id": "10",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 35,
+   "resalta": "corteza",
+   "extra": "manzana",
+   "texto": "If the Earth were an apple, the crust would be thinner than the skin."
+  },
+  {
+   "id": "11",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "sudar",
+   "pantalla": "+25°C / KM",
+   "texto": "And it gets hot fast. For every kilometer you go down, the rock gets around twenty five degrees warmer."
+  },
+  {
+   "id": "12",
+   "emo": "normal",
+   "escena": "tunel",
+   "capa": "mina",
+   "accion": "caer",
+   "pantalla": "-4 KM",
+   "texto": "At four kilometers, Dummy passes the deepest mines on Earth. Miners in South Africa dig for gold down here, in rock that's too hot to touch."
+  },
+  {
+   "id": "13",
+   "emo": "normal",
+   "escena": "tunel",
+   "capa": "mina",
+   "accion": "sudar",
+   "texto": "They have to pump tons of ice down every day, just to keep the tunnels cool enough to work in."
+  },
+  {
+   "id": "14",
+   "emo": "misterio",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "caer",
+   "pantalla": "-12 KM",
+   "texto": "At twelve kilometers, he passes the bottom of the Kola hole. The deepest humans have ever drilled."
+  },
+  {
+   "id": "15",
+   "emo": "sorpresa",
+   "escena": "corte",
+   "prof": 12,
+   "extra": "barra",
+   "pantalla": "0.2%",
+   "texto": "And here's the crazy part. That's only zero point two percent of the way to the center."
+  },
+  {
+   "id": "16",
+   "emo": "humor",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "aburrido",
+   "bocadillo": "ARE WE THERE YET?",
+   "texto": "Dummy is already deeper than any person has ever been. He has six thousand three hundred and fifty nine kilometers to go."
+  },
+  {
+   "id": "17",
+   "emo": "misterio",
+   "escena": "tunel",
+   "capa": "moho",
+   "accion": "caer",
+   "capitulo": "The Moho",
+   "pantalla": "-35 KM",
+   "texto": "Around thirty five kilometers down, the rock suddenly changes. This boundary is called the Moho."
+  },
+  {
+   "id": "18",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "ondas",
+   "texto": "It was discovered in nineteen-oh-nine by a Croatian scientist with a very long name, so everyone just calls it the Moho."
+  },
+  {
+   "id": "19",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "ondas",
+   "texto": "He noticed that earthquake waves suddenly sped up at this depth, which meant the rock below had to be different."
+  },
+  {
+   "id": "20",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "ondas",
+   "texto": "Nobody had ever seen it. He figured it out by listening to earthquakes. Which is basically how we know everything in this video."
+  },
+  {
+   "id": "21",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "manto",
+   "accion": "caer",
+   "capitulo": "The mantle",
+   "texto": "Below the Moho is the mantle. It makes up about eighty four percent of the Earth's volume, and it's nearly three thousand kilometers thick."
+  },
+  {
+   "id": "22",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "manto",
+   "accion": "tocar",
+   "bocadillo": "NOT LAVA?",
+   "texto": "It's usually drawn as a sea of lava. But it isn't. The mantle is almost entirely solid rock."
+  },
+  {
+   "id": "23",
+   "emo": "misterio",
+   "escena": "corte",
+   "prof": 400,
+   "resalta": "manto",
+   "extra": "conveccion",
+   "texto": "Solid, but under so much heat and pressure that, over millions of years, it slowly flows. About as fast as your fingernails grow."
+  },
+  {
+   "id": "24",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 400,
+   "resalta": "manto",
+   "extra": "conveccion",
+   "texto": "Those slow currents help drag the continents around on the surface. The ground under your feet is riding on them right now."
+  },
+  {
+   "id": "25",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "manto",
+   "accion": "sudar",
+   "pantalla": "1,000°C+",
+   "texto": "By a hundred kilometers down, the rock is over a thousand degrees Celsius."
+  },
+  {
+   "id": "26",
+   "emo": "miedo",
+   "escena": "tunel",
+   "capa": "manto",
+   "accion": "brillo",
+   "texto": "Dummy's paint starts to bubble. That's not a good sign."
+  },
+  {
+   "id": "27",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "diamantes",
+   "accion": "mirar",
+   "pantalla": "-150 KM",
+   "texto": "But then, around a hundred and fifty kilometers down, something sparkles."
+  },
+  {
+   "id": "28",
+   "emo": "emocion",
+   "escena": "tunel",
+   "capa": "diamantes",
+   "accion": "agarrar",
+   "texto": "Diamonds. This is where most of them are made. Carbon, squeezed under a hundred and fifty kilometers of rock, for millions or even billions of years."
+  },
+  {
+   "id": "29",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 150,
+   "resalta": "manto",
+   "extra": "erupcion",
+   "texto": "The only reason we ever find them is that rare, violent eruptions blasted them up to the surface, faster than they could turn back into ordinary carbon."
+  },
+  {
+   "id": "30",
+   "emo": "humor",
+   "escena": "tunel",
+   "capa": "diamantes",
+   "accion": "bolsillo",
+   "bocadillo": "MINE!",
+   "texto": "Dummy fills his pockets. The Professor makes a note to check his pockets later."
+  },
+  {
+   "id": "31",
+   "emo": "misterio",
+   "escena": "tunel",
+   "capa": "transicion",
+   "accion": "caer",
+   "capitulo": "The hidden ocean",
+   "pantalla": "-410 KM",
+   "texto": "At four hundred and ten kilometers, the rock changes again. The pressure is so high that the minerals rearrange themselves into new crystals."
+  },
+  {
+   "id": "32",
+   "emo": "misterio",
+   "escena": "tunel",
+   "capa": "transicion",
+   "accion": "mirar",
+   "texto": "One of them is a blue mineral called ringwoodite. And ringwoodite has a strange talent. It can trap water inside its crystals."
+  },
+  {
+   "id": "33",
+   "emo": "sorpresa",
+   "escena": "corte",
+   "prof": 520,
+   "resalta": "transicion",
+   "extra": "agua",
+   "texto": "Not liquid water. Water locked inside solid rock. But there's so much of this rock that this layer could hold as much water as all the oceans on the surface."
+  },
+  {
+   "id": "34",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "diamante",
+   "texto": "We know this because in twenty fourteen, scientists studied a tiny diamond from Brazil. Trapped inside it was a speck of ringwoodite. And it had water in it."
+  },
+  {
+   "id": "35",
+   "emo": "humor",
+   "escena": "tunel",
+   "capa": "transicion",
+   "accion": "beber",
+   "texto": "Dummy tries to squeeze out a drink. It does not go well."
+  },
+  {
+   "id": "36",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "mantoinf",
+   "accion": "caer",
+   "capitulo": "The lower mantle",
+   "pantalla": "-660 KM",
+   "texto": "Six hundred and sixty kilometers. The lower mantle. It's the biggest single layer inside the Earth, and one of the ones we know the least about."
+  },
+  {
+   "id": "37",
+   "emo": "tension",
+   "escena": "corte",
+   "prof": 1000,
+   "resalta": "mantoinf",
+   "extra": "presion",
+   "texto": "The pressure down here is over two hundred thousand times what you feel at the surface.",
+   "pantalla": "200,000x PRESSURE"
+  },
+  {
+   "id": "38",
+   "emo": "miedo",
+   "escena": "tunel",
+   "capa": "mantoinf",
+   "accion": "aplastar",
+   "vidas": 1,
+   "texto": "Which is a problem, because Dummy is made of plastic."
+  },
+  {
+   "id": "39",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "vida",
+   "texto": "Life number one. The Professor writes down: needs more pressure resistance. Then she puts him back together and keeps going."
+  },
+  {
+   "id": "40",
+   "emo": "misterio",
+   "escena": "corte",
+   "prof": 2700,
+   "resalta": "mantoinf",
+   "extra": "manchas",
+   "texto": "Near the bottom of the mantle, there are two enormous blobs of rock, each one bigger than a continent, sitting right on top of the core."
+  },
+  {
+   "id": "41",
+   "emo": "misterio",
+   "escena": "corte",
+   "prof": 2700,
+   "resalta": "mantoinf",
+   "extra": "manchas",
+   "texto": "One is under Africa, the other is under the Pacific Ocean. And they're denser than all the rock around them."
+  },
+  {
+   "id": "42",
+   "emo": "revelacion",
+   "escena": "corte",
+   "prof": 2700,
+   "extra": "theia",
+   "texto": "Some scientists think they could be the leftovers of an ancient planet that crashed into the Earth billions of years ago. The same crash that may have created our Moon."
+  },
+  {
+   "id": "43",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "borde",
+   "accion": "caer",
+   "capitulo": "The outer core",
+   "pantalla": "-2,900 KM",
+   "texto": "Two thousand nine hundred kilometers down, Dummy reaches the edge of the core. And the rock just ends."
+  },
+  {
+   "id": "44",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "nucleoext",
+   "accion": "flotar",
+   "texto": "Below it is an ocean. Not of water, but of liquid metal. Mostly iron and nickel, hotter than four thousand degrees."
+  },
+  {
+   "id": "45",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 3500,
+   "resalta": "nucleoext",
+   "extra": "remolino",
+   "texto": "This metal is churning constantly. And moving metal makes electric currents, which make something we can't live without."
+  },
+  {
+   "id": "46",
+   "emo": "revelacion",
+   "escena": "corte",
+   "prof": 3500,
+   "extra": "campo",
+   "texto": "Earth's magnetic field. It stretches far out into space and shields the planet from the solar wind. It's also the reason a compass points north."
+  },
+  {
+   "id": "47",
+   "emo": "humor",
+   "escena": "tunel",
+   "capa": "nucleoext",
+   "accion": "flotar",
+   "bocadillo": "HELP?",
+   "texto": "Dummy tries to swim down. But liquid iron is about ten times denser than water, so he just bobs on top like a rubber duck."
+  },
+  {
+   "id": "48",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "ancla",
+   "texto": "So the Professor sends down an anchor."
+  },
+  {
+   "id": "49",
+   "emo": "miedo",
+   "escena": "tunel",
+   "capa": "nucleoext",
+   "accion": "derretir",
+   "vidas": 2,
+   "texto": "It works. He sinks. And then the heat catches up with him."
+  },
+  {
+   "id": "50",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "vida",
+   "texto": "Life number two. The Professor writes: needs to be less meltable."
+  },
+  {
+   "id": "51",
+   "emo": "misterio",
+   "escena": "tunel",
+   "capa": "nucleoint",
+   "accion": "mirar",
+   "capitulo": "The inner core",
+   "pantalla": "-5,150 KM",
+   "texto": "Five thousand one hundred and fifty kilometers. The inner core."
+  },
+  {
+   "id": "52",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "nucleoint",
+   "accion": "sudar",
+   "pantalla": "5,200°C",
+   "texto": "It's even hotter than the outer core. Around five thousand two hundred degrees. That's close to the temperature of the surface of the Sun."
+  },
+  {
+   "id": "53",
+   "emo": "misterio",
+   "escena": "corte",
+   "prof": 5800,
+   "resalta": "nucleoint",
+   "extra": "luna",
+   "texto": "So you'd expect it to be liquid. But it's solid. A ball of iron about seventy percent the size of the Moon."
+  },
+  {
+   "id": "54",
+   "emo": "revelacion",
+   "escena": "corte",
+   "prof": 6371,
+   "resalta": "nucleoint",
+   "extra": "presion",
+   "texto": "The reason is pressure. At the center, it's around three and a half million times what you feel at the surface. The atoms are squeezed so tightly they can't melt, no matter how hot they get.",
+   "pantalla": "3,600,000x"
+  },
+  {
+   "id": "55",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "lehmann",
+   "texto": "And this was also discovered by listening to earthquakes. In nineteen thirty six, a Danish scientist named Inge Lehmann noticed faint waves bouncing off something solid in the middle."
+  },
+  {
+   "id": "56",
+   "emo": "sorpresa",
+   "escena": "estudio",
+   "foto": "lehmann",
+   "texto": "Everyone thought the core was completely liquid. She proved them wrong. And she lived to be a hundred and four."
+  },
+  {
+   "id": "57",
+   "emo": "misterio",
+   "escena": "corte",
+   "prof": 6371,
+   "resalta": "nucleoint",
+   "extra": "giroint",
+   "texto": "Even stranger, the inner core doesn't spin exactly with the rest of the planet. Recent studies suggest it speeds up and slows down compared to the surface."
+  },
+  {
+   "id": "58",
+   "emo": "miedo",
+   "escena": "tunel",
+   "capa": "nucleoint",
+   "accion": "chocar",
+   "vidas": 3,
+   "texto": "For Dummy, hitting the inner core is like hitting a solid wall that's as hot as the Sun."
+  },
+  {
+   "id": "59",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "plano",
+   "monitor": "tunel",
+   "capitulo": "Falling through",
+   "texto": "Three lives in, the Professor tries a new plan. A perfect tunnel, straight through the middle, with walls that never melt, and all the air pumped out."
+  },
+  {
+   "id": "60",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "empuja",
+   "bocadillo": "AGAIN?!",
+   "texto": "It's completely impossible. But this is a cartoon, and Dummy has a lot of lives."
+  },
+  {
+   "id": "61",
+   "emo": "emocion",
+   "escena": "tunel",
+   "capa": "vacio",
+   "accion": "rapido",
+   "texto": "He jumps in. With no air to slow him down, he falls faster, and faster, and faster."
+  },
+  {
+   "id": "62",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 2000,
+   "extra": "tunel",
+   "texto": "Gravity keeps speeding him up until he gets close to the core. Then the pull starts to fade, because more and more of the planet is now above him, pulling the other way."
+  },
+  {
+   "id": "63",
+   "emo": "sorpresa",
+   "escena": "centro",
+   "texto": "At the very center, the whole planet pulls on him equally from every direction. It all cancels out. Down here, gravity is zero.",
+   "pantalla": "ZERO G"
+  },
+  {
+   "id": "64",
+   "emo": "emocion",
+   "escena": "tunel",
+   "capa": "vacio",
+   "accion": "rapido",
+   "pantalla": "MACH 25+",
+   "texto": "And by now, he's moving incredibly fast. Many times faster than a bullet."
+  },
+  {
+   "id": "65",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 4000,
+   "extra": "tunel",
+   "texto": "He shoots straight through the center and starts climbing up the other side. Now gravity is behind him, slowing him down."
+  },
+  {
+   "id": "66",
+   "emo": "sorpresa",
+   "escena": "corte",
+   "prof": 6371,
+   "extra": "tunel",
+   "pantalla": "38 MIN",
+   "texto": "The whole trip, from one side of the Earth to the other, takes about thirty eight minutes."
+  },
+  {
+   "id": "67",
+   "emo": "revelacion",
+   "escena": "corte",
+   "prof": 12742,
+   "extra": "tunel",
+   "texto": "And here's the beautiful part. He slows down just enough to stop exactly at the surface on the other side. Then he falls back in. Forever."
+  },
+  {
+   "id": "68",
+   "emo": "humor",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "pendulo",
+   "bocadillo": "WHEEE...",
+   "texto": "Thirty eight minutes there. Thirty eight minutes back. Dummy is now a very expensive pendulum."
+  },
+  {
+   "id": "69",
+   "emo": "normal",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "rotacion",
+   "texto": "But there's one thing the Professor forgot. The Earth is spinning."
+  },
+  {
+   "id": "70",
+   "emo": "tension",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "rotacion",
+   "texto": "At the surface, Dummy was moving sideways with the ground at up to sixteen hundred kilometers per hour. Deep inside, the rock moves much slower."
+  },
+  {
+   "id": "71",
+   "emo": "miedo",
+   "escena": "tunel",
+   "capa": "vacio",
+   "accion": "pared",
+   "vidas": 4,
+   "texto": "So as he falls, he keeps all that sideways speed, and slams straight into the tunnel wall."
+  },
+  {
+   "id": "72",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "polos",
+   "texto": "Life number four. The fix? Dig from the North Pole to the South Pole, where the spin can't push you sideways."
+  },
+  {
+   "id": "73",
+   "emo": "normal",
+   "escena": "globo",
+   "extra": "oceano",
+   "capitulo": "The other side",
+   "texto": "So, where would you come out? Probably in the ocean. Most places on land are directly opposite water."
+  },
+  {
+   "id": "74",
+   "emo": "sorpresa",
+   "escena": "globo",
+   "extra": "espana",
+   "texto": "Jump in from Spain, and you'd pop out next to New Zealand. Jump in from most of the United States, and you'd land in the middle of the Indian Ocean."
+  },
+  {
+   "id": "75",
+   "emo": "humor",
+   "escena": "oceano",
+   "accion": "sale",
+   "bocadillo": "HELLO?",
+   "texto": "Dummy pops out near New Zealand, thirty eight minutes after leaving Spain, without a single passport check."
+  },
+  {
+   "id": "76",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "sismografo",
+   "capitulo": "Real proof",
+   "texto": "So, how much of this is real? The layers, all of them. Nobody has ever seen them, but thousands of seismometers listen to earthquake waves bending and bouncing through the planet."
+  },
+  {
+   "id": "77",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "sismografo",
+   "texto": "That's how we have a map of a place no one will ever visit."
+  },
+  {
+   "id": "78",
+   "emo": "revelacion",
+   "escena": "estudio",
+   "foto": "kola",
+   "texto": "And the deepest we've ever reached is still that twelve kilometer hole in Russia. Zero point two percent of the way down."
+  },
+  {
+   "id": "79",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "comentarios",
+   "texto": "Which layer do you think Dummy should try next? Tell us in the comments. The Professor reads all of them. That's the scary part."
+  },
+  {
+   "id": "80",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "final",
+   "texto": "For now, the center of the Earth is the one place Dummy is safe from the Professor. For now."
+  }
+ ]
 }

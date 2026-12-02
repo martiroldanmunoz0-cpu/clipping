@@ -1,6 +1,7 @@
 // Capa 2D encima del 3D: subtítulos, contador de vidas, textos grandes, bocadillos.
-// Usa el canvas #o (1080x1920). Script clásico: deja funciones globales.
-const W = 1080, H = 1920;
+// Usa el canvas #o (1080x1920 Short, o 1920x1080 largo con ?w=1920&h=1080). Script clásico: deja funciones globales.
+const QS = new URLSearchParams(location.search);
+const W = +(QS.get('w') || 1080), H = +(QS.get('h') || 1920);
 const C = { ink: '#1d1b26', yellow: '#ffcc1f' };
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -31,7 +32,7 @@ function bubble(x, y, text, a = 1, size = 64) {
   ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, x, y - h / 2); ctx.restore();
 }
 function lives(val, pop, rewinding) {
-  ctx.save(); ctx.translate(40, 120);
+  ctx.save(); if (W > H) { ctx.translate(36, 36); ctx.scale(.8, .8); } else ctx.translate(40, 120);
   ctx.fillStyle = 'rgba(20,18,30,.82)'; rr(0, 0, 330, 120, 26); ctx.fill();
   ctx.fillStyle = C.yellow; ctx.font = '800 30px Inter'; ctx.textBaseline = 'top'; ctx.fillText('LIVES USED', 26, 18);
   target2d(290, 34, 18);
@@ -46,18 +47,34 @@ function captions(line, t, capY = 1660) {
   if (lt < 0 || lt > 1.15) return;
   const lens = words.map(w => w.length + 2), tot = lens.reduce((a, b) => a + b, 0);
   let acc = 0, cur = 0; for (let i = 0; i < words.length; i++) { if (lt * tot >= acc) cur = i; acc += lens[i]; }
-  ctx.save(); ctx.font = '900 80px Inter'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const hz = W > H, fs = hz ? 64 : 80, maxW = hz ? 1300 : 940, maxN = hz ? 4 : 3;
+  ctx.save(); ctx.font = `900 ${fs}px Inter`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
   const chunks = []; let c = [], w = 0;
   words.forEach((wd, i) => { const ww = ctx.measureText(wd.toUpperCase() + ' ').width;
-    if (c.length && (c.length >= 3 || w + ww > 940)) { chunks.push(c); c = []; w = 0; } c.push(i); w += ww; });
+    if (c.length && (c.length >= maxN || w + ww > maxW)) { chunks.push(c); c = []; w = 0; } c.push(i); w += ww; });
   if (c.length) chunks.push(c);
   const shown = chunks.find(ch => ch.includes(cur)) || chunks[0];
   const widths = shown.map(i => ctx.measureText(words[i].toUpperCase() + ' ').width), total = widths.reduce((a, b) => a + b, 0);
   let x = W / 2 - total / 2 + 10;
   shown.forEach((i, k) => {
     const txt = words[i].toUpperCase();
-    ctx.lineWidth = 18; ctx.strokeStyle = C.ink; ctx.strokeText(txt, x, capY);
+    ctx.lineWidth = fs * .22; ctx.strokeStyle = C.ink; ctx.strokeText(txt, x, capY);
     ctx.fillStyle = i === cur ? C.yellow : '#fff'; ctx.fillText(txt, x, capY); x += widths[k];
   });
   ctx.restore();
 }
+// Texto de miniatura (portada de los largos): grande, a la izquierda, con degradado detrás.
+window.thumbText = function (text) {
+  const hz = W > H; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  // tapa subtítulos/contador: la portada no los lleva
+  const gr = ctx.createLinearGradient(0, 0, hz ? W * .6 : 0, hz ? 0 : H * .4);
+  gr.addColorStop(0, 'rgba(20,18,30,.75)'); gr.addColorStop(1, 'rgba(20,18,30,0)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+  const words = text.split(' '), lines = []; let cur = '';
+  for (const w of words) { if ((cur + ' ' + w).trim().length > 9 && cur) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }
+  if (cur) lines.push(cur);
+  const size = hz ? 190 : 170; ctx.font = `900 ${size}px Inter`; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  lines.forEach((l, k) => { const x = hz ? 70 : W / 2, y = (hz ? H * .3 : H * .2) + k * size * 1.02;
+    ctx.textAlign = hz ? 'left' : 'center'; ctx.lineWidth = size * .22; ctx.strokeStyle = C.ink; ctx.strokeText(l, x, y);
+    ctx.fillStyle = k === lines.length - 1 ? C.yellow : '#fff'; ctx.fillText(l, x, y); });
+  ctx.restore();
+};
