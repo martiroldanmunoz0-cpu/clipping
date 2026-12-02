@@ -12,6 +12,8 @@ Mismo método que el repo Youtube-auto (pipeline/voxtts.py):
 Uso (lo ejecuta el workflow .github/workflows/voz.yml, necesita ~5 GB de modelo):
     python herramientas/clonar_voz.py guiones/shorts/001-kola-superdeep.json salida/001
 Salida: salida/001/voz/01.wav, 02.wav, ... (las recoge herramientas/voz.py) + informe.txt
+Vídeos largos: --parte 3/10 genera solo una de cada 10 frases (el workflow lanza 10 a la vez).
+Las frases que ya tienen .wav se saltan.
 """
 from __future__ import annotations
 
@@ -65,7 +67,11 @@ def transcribe(asr, wav, sr, lang=None):
 
 
 def main() -> int:
-    guion, out = Path(sys.argv[1]), Path(sys.argv[2])
+    argv, parte, partes = list(sys.argv[1:]), 0, 1
+    if "--parte" in argv:
+        i = argv.index("--parte"); parte, partes = map(int, argv[i + 1].split("/")); del argv[i:i + 2]
+    args = argv
+    guion, out = Path(args[0]), Path(args[1])
     ep = json.loads(guion.read_text(encoding="utf-8"))
     lang = ep.get("idioma", "en")
     (out / "voz").mkdir(parents=True, exist_ok=True)
@@ -93,7 +99,9 @@ def main() -> int:
     sr = model.tts_model.sample_rate
 
     informe = []
-    for ln in ep["lineas"]:
+    for k, ln in enumerate(ep["lineas"]):
+        if k % partes != parte or (out / "voz" / f"{ln['id']}.wav").exists():
+            continue
         text, best = ln["texto"], None
         t0 = time.time()
         for i in range(3):
@@ -117,7 +125,7 @@ def main() -> int:
         linea = f"{ln['id']}  {score:.0%}{'' if same else '  TONO DISTINTO'}  {time.time() - t0:.0f}s  «{heard.strip()}»"
         print(linea, flush=True)
         informe.append(linea)
-    (out / "voz" / "informe.txt").write_text("\n".join(informe) + "\n", encoding="utf-8")
+    (out / "voz" / ("informe.txt" if partes == 1 else f"informe-{parte:02d}.txt")).write_text("\n".join(informe) + "\n", encoding="utf-8")
     return 0
 
 

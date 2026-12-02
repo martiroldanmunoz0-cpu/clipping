@@ -1,11 +1,13 @@
 name: Producir vídeo
 run-name: "Producir ${{ inputs.guion }}"
 
-# Guion → voz clonada (si falta) → efectos → animación 3D → vídeo en el panel (rama gh-pages).
+# Guion → voz clonada (si falta, en paralelo) → efectos → animación 3D (en trozos paralelos) → vídeo en el panel.
+# Los vídeos largos (8+ min) no caben en un solo runner: la voz se reparte en 10 runners y el render en ~1 por minuto de vídeo.
 on:
   workflow_dispatch:
     inputs:
       guion: { description: "Guion (ej. 001-kola-superdeep)", required: true }
+      solo_voz: { description: "Solo generar la voz (sin animación)", required: false, default: "no" }
 
 permissions:
   contents: write
@@ -13,50 +15,122 @@ permissions:
 
 concurrency: { group: "producir-${{ github.event.inputs.guion }}", cancel-in-progress: false }
 
+env:
+  GUION: ${{ github.event.inputs.guion }}
+
 jobs:
-  producir:
+  prep:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
-    env:
-      GUION: ${{ github.event.inputs.guion }}
+    outputs:
+      ep: ${{ steps.e.outputs.ep }}
+      f: ${{ steps.e.outputs.f }}
+      falta_voz: ${{ steps.e.outputs.falta_voz }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: e
+        run: |
+          F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
+          echo "f=$F" >> "$GITHUB_OUTPUT"; echo "ep=$EP" >> "$GITHUB_OUTPUT"
+          FALTA=$(python3 -c "import json,os,sys; L=json.load(open('$F'))['lineas']; print(sum(not os.path.exists(f'salida/$EP/voz/{l[\"id\"]}.wav') for l in L))")
+          echo "faltan $FALTA frases de voz"; echo "falta_voz=$FALTA" >> "$GITHUB_OUTPUT"
+
+  voz:
+    needs: prep
+    if: needs.prep.outputs.falta_voz != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-voz.txt }
-      - uses: actions/setup-node@v4
-        with: { node-version: "22" }
-      - name: Programas
-        run: |
-          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter
-          cd herramientas/anim3d && npm ci && npx playwright install --with-deps chromium
-      - name: Episodio
-        run: |
-          F=$(ls guiones/*/"$GUION".json | head -1); EP=$(echo "$GUION" | cut -d- -f1)
-          echo "F=$F" >> "$GITHUB_ENV"; echo "EP=$EP" >> "$GITHUB_ENV"
-          ls salida/$EP/voz/*.wav >/dev/null 2>&1 && echo "VOZ_OK=1" >> "$GITHUB_ENV" || true
-      - name: Dependencias de voz
-        if: env.VOZ_OK != '1'
-        run: |
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements-voz.txt
-      - name: Caché de modelos de voz
-        if: env.VOZ_OK != '1'
-        uses: actions/cache@v4
+      - uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
-      - name: Voz clonada
-        if: env.VOZ_OK != '1'
-        run: python herramientas/clonar_voz.py "$F" "salida/$EP"
-      - name: Voz + efectos + animación 3D
+      - run: python herramientas/clonar_voz.py "${{ needs.prep.outputs.f }}" "salida/${{ needs.prep.outputs.ep }}" --parte ${{ matrix.parte }}/10
+      - uses: actions/upload-artifact@v4
+        with: { name: "voz-${{ matrix.parte }}", path: "salida/${{ needs.prep.outputs.ep }}/voz/", if-no-files-found: ignore, retention-days: 3 }
+
+  montaje:
+    needs: [prep, voz]
+    if: always() && needs.prep.result == 'success' && needs.voz.result != 'failure' && needs.voz.result != 'cancelled'
+    runs-on: ubuntu-latest
+    outputs:
+      trozos: ${{ steps.t.outputs.trozos }}
+    env: { EP: "${{ needs.prep.outputs.ep }}", F: "${{ needs.prep.outputs.f }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { pattern: "voz-*", path: "salida/${{ needs.prep.outputs.ep }}/voz", merge-multiple: true }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
+      - name: Voz + efectos
         run: |
+          ls salida/$EP/voz/informe-*.txt >/dev/null 2>&1 && cat salida/$EP/voz/informe-*.txt | sort > salida/$EP/voz/informe.txt && rm salida/$EP/voz/informe-*.txt || true
           python herramientas/voz.py "$F" "salida/$EP"
           python herramientas/sfx.py "salida/$EP"
-          node herramientas/anim3d/render.js "salida/$EP"
-          node herramientas/anim3d/render.js "salida/$EP" --preview 1.5 && mv "salida/$EP/p3d_1.5.jpg" "salida/$EP/portada.jpg"
-      - name: Guardar voz y tiempos en main
+      - id: t
+        run: |
+          python3 -c "
+          import json, math; T = json.load(open('salida/$EP/timeline.json'))['total']; n = max(1, min(16, math.ceil(T / 40)))
+          print('trozos=' + json.dumps(list(range(n))))" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
+      - name: Guardar voz y tiempos
         run: |
           git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
           git add -f "salida/$EP/voz" "salida/$EP/timeline.json" assets/voz/narrador.txt assets/voz/narrador.lang 2>/dev/null || true
-          git commit -m "Producido: $GUION" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done || true
+          git commit -m "Voz y tiempos: $GUION" && for i in 1 2 3 4; do git pull --rebase -q origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && break; sleep 7; done || true
+      - uses: actions/upload-artifact@v4
+        with: { name: montaje, path: "salida/${{ needs.prep.outputs.ep }}/audio.wav\nsalida/${{ needs.prep.outputs.ep }}/timeline.json", retention-days: 3 }
+
+  render:
+    needs: [prep, montaje]
+    if: always() && needs.montaje.result == 'success' && github.event.inputs.solo_voz != 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: ${{ fromJSON(needs.montaje.outputs.trozos) }}
+    env: { EP: "${{ needs.prep.outputs.ep }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/download-artifact@v4
+        with: { name: montaje, path: "salida/${{ needs.prep.outputs.ep }}" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter
+          cd herramientas/anim3d && npm ci && npx playwright install --with-deps chromium
+      - run: node herramientas/anim3d/render.js "salida/$EP" --trozo ${{ matrix.trozo }}/${{ strategy.job-total }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "trozo-${{ matrix.trozo }}", path: "salida/${{ needs.prep.outputs.ep }}/trozos/", retention-days: 3 }
+
+  final:
+    needs: [prep, montaje, render]
+    if: always() && needs.render.result == 'success'
+    runs-on: ubuntu-latest
+    env: { EP: "${{ needs.prep.outputs.ep }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/download-artifact@v4
+        with: { name: montaje, path: "salida/${{ needs.prep.outputs.ep }}" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "trozo-*", path: "salida/${{ needs.prep.outputs.ep }}/trozos", merge-multiple: true }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter
+          cd herramientas/anim3d && npm ci && npx playwright install --with-deps chromium
+      - name: Unir trozos + audio y portada
+        run: |
+          node herramientas/anim3d/render.js "salida/$EP" --unir
+          node herramientas/anim3d/render.js "salida/$EP" --portada
       - name: Subir vídeo al panel (gh-pages)
         run: |
           mkdir -p /tmp/gp && cd /tmp/gp
@@ -64,7 +138,7 @@ jobs:
           git fetch -q --depth 1 origin gh-pages && git checkout -q gh-pages || git checkout -q --orphan gh-pages
           mkdir -p videos && cp "$GITHUB_WORKSPACE/salida/$EP/video3d.mp4" "videos/$GUION.mp4" && cp "$GITHUB_WORKSPACE/salida/$EP/portada.jpg" "videos/$GUION.jpg"
           git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
-          git add videos && git commit -qm "Vídeo: $GUION" && git push -q origin HEAD:gh-pages
+          git add videos && git commit -qm "Vídeo: $GUION" && for i in 1 2 3 4; do git push -q origin HEAD:gh-pages && break; git pull -q --rebase origin gh-pages; done
       - name: Actualizar panel
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh workflow run pagina.yml --ref main

@@ -1,0 +1,28 @@
+{
+  "titulo": "What if you sank to the bottom of the Mariana Trench?",
+  "tipo": "short",
+  "motor": "marianas",
+  "descripcion": "What would happen if you sank to the bottom of the Mariana Trench, the deepest place in the ocean (about 11 km)? Dummy takes a styrofoam cup down with him to find out what 1,000 atmospheres of pressure does.",
+  "tags": ["mariana trench", "deepest part of the ocean", "challenger deep", "what if", "what would happen if", "deep sea", "ocean pressure", "3d animation", "dummy tries it"],
+  "formato": "que-pasaria-si",
+  "gancho": "This cup just came back from the deepest place in the ocean.",
+  "idioma": "en",
+  "busquedas": ["mariana trench", "what if you went to the bottom of the mariana trench", "deepest part of the ocean"],
+  "fuentes": [
+    "NOAA Ocean Exploration, 'How deep is the ocean?' — https://oceanexplorer.noaa.gov/facts/ocean-depth.html",
+    "NOAA, styrofoam cups and deep-sea pressure — https://oceanexplorer.noaa.gov/edu/materials/styrofoam-cups.pdf",
+    "Chiba et al. 2018, 'Human footprint in the abyss: 30 year records of deep-sea plastic debris', Marine Policy — https://doi.org/10.1016/j.marpol.2018.03.022"
+  ],
+  "lineas": [
+    {"id": "01", "emo": "sorpresa", "escena": "vaso", "fase": "inicio", "pantalla": "11 KM DOWN", "texto": "This cup just came back from the deepest place in the ocean."},
+    {"id": "02", "emo": "humor", "escena": "barco", "texto": "The Professor tied it to Dummy, and lowered them both into the Mariana Trench."},
+    {"id": "03", "emo": "normal", "escena": "hundir", "prof": 200, "texto": "At two hundred meters, the sunlight is almost gone."},
+    {"id": "04", "emo": "misterio", "escena": "hundir", "prof": 1000, "texto": "At one kilometer, it's pitch black. The only light comes from the animals."},
+    {"id": "05", "emo": "sorpresa", "escena": "everest", "texto": "The trench is so deep, you could drop Mount Everest in it, and the peak would still be two kilometers underwater."},
+    {"id": "06", "emo": "tension", "escena": "hundir", "prof": 8000, "accion": "aplastar", "texto": "And every meter, the water above gets heavier. At the bottom, the pressure is over a thousand times stronger than at the surface."},
+    {"id": "07", "emo": "miedo", "escena": "vaso", "fase": "encoge", "vidas": 1, "texto": "Dummy gets flattened. And the cup shrinks, because the water squeezes all the air out of the foam."},
+    {"id": "08", "emo": "revelacion", "escena": "fondo", "pausa_antes": 0.4, "texto": "But the strangest thing down here isn't the pressure. Explorers have found a plastic bag at the bottom."},
+    {"id": "09", "emo": "normal", "escena": "estudio", "foto": "vasos", "texto": "It's real. Scientists really send cups down to shrink them. Only three people had reached the bottom before two thousand nineteen."},
+    {"id": "10", "emo": "humor", "escena": "bucle", "texto": "So the Professor kept the cup. And sent Dummy back for the bag."}
+  ]
+}
