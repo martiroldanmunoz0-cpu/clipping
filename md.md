@@ -47,6 +47,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   **cambiar la hora** de publicación desde el panel (pedido antes de crear el token del panel).
 - 2026-12-01 — **Voz: clonar la voz de su audio de muestra** ("lo más parecida posible"), **como se hizo
   en su repo Youtube-auto** (VoxCPM2 + Whisper en GitHub Actions). No quiere generar él las frases.
+- 2026-12-02 — Pide **2 vídeos largos y 1 Short más** (generados: guion + voz + animación 3D).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
