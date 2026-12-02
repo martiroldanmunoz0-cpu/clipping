@@ -106,7 +106,7 @@ export function labCam(i, lt, d, kind) {
 }
 // escena del laboratorio con los gestos de Hazel
 export function sceneLab(lt, d, t, line, i) {
-  put(LAB); const g = line.gesto || 'presenta', k = clamp(lt / d);
+  put(LAB); casco(false); const g = line.gesto || 'presenta', k = clamp(lt / d);
   setMonitor(line.monitor, t);
   lab.drill.visible = g === 'taladro'; lab.anchor.visible = false; lab.globo.visible = true;
   let dpos = [.7, 0, .3], dopt = { mood: 'normal', look: [-.3, 0], mouth: 'smile', armL: .2, armR: .2 }, hopt = { pos: [-.6, 0, .3], yaw: .4, mood: 'excited', look: [.4, .2] };
@@ -168,7 +168,7 @@ function setFoto(k) {
   photoTex.needsUpdate = true;
 }
 export function sceneEstudio(lt, d, t, line) {
-  put(EST); setFoto(line.foto); const a = easeOut(lt * 2.5);
+  put(EST); casco(false); setFoto(line.foto); const a = easeOut(lt * 2.5);
   EST.userData.pol.position.y = lerp(1.2, 2.1, a); EST.userData.pol.rotation.set(0, Math.sin(t * .8) * .12, -.05 * a);
   poseHazel(hazel, { pos: [HORIZ ? -1.3 : -.85, 0, .9], yaw: .5, write: lt / d, look: [.3, -.4], nod: .2 });
   poseDummy(dummy, { t, pos: [HORIZ ? 1.3 : .85, 0, .9], yaw: -.5, s: .85, thumb: true, armR: 2.6, elR: .3, mood: 'happy', mouth: 'smile' });
