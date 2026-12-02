@@ -141,6 +141,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
       y decir qué cambiar. Están en la rama `claude/eager-shannon-qimy8r`: hay que fusionarla con `main` para
       que salgan en el panel (el panel lee los guiones de main).
 - [ ] Publicar 002/003/004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
+      Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
+      en gh-pages); el panel muestra una copia a 720p. `publicar.yml` sube la de la Release.
 - [ ] Usuario opina sobre la prueba 001 y sobre el reparto "The Lab" (`canal/personajes.md`:
       DUMMY muñeco indestructible + PROF. HAZEL científica + BOLT dron cámara).
 - [x] Voz clonada del Short 001 generada (9/9 frases, Whisper 82–100 %) y vídeo 3D rehecho con ella.
@@ -178,4 +180,5 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-02: 2 largos + 1 Short: guiones 002 "What If You Fell Through the Center of the Earth?" (8:31),
   003 "What If You Visited Every Planet in the Solar System?" (8:31), 004 Short Mariana Trench (53 s).
   Motor 3D reestructurado (núcleo + episodios, formato horizontal 16:9 para largos, capítulos, miniatura).
-  producir.yml en paralelo (voz en 10 runners, render por trozos). publicar.py: capítulos + miniatura en largos.
+  producir.yml en paralelo (voz en 10 runners, render por trozos: un largo ≈ 20 min). publicar.py: capítulos +
+  miniatura en largos. Vídeos terminados: 002 y 003 (8:31, 16:9) y 004 (53 s, vertical).
