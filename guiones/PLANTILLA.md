@@ -18,9 +18,10 @@ revelacion, susurro, miedo, rapido, lento.
 | 5 | final | [normal] frase que enlaza con el gancho (bucle) | queda en la pose del plano 1 | | | | |
 
 ## Quién habla (campo `"habla"` de la línea en el .json)
-Por defecto todo lo dice el **narrador**. Una línea puede decirla un personaje: `"habla": "bolt" | "otto" | "dummy"`.
+Por defecto todo lo dice el **narrador en tercera persona** (y así sigue siendo: los personajes solo intervienen
+cuando de verdad les toca decir algo, nunca se le quitan frases al narrador). Una línea puede decirla un personaje: `"habla": "bolt" | "otto" | "dummy"`.
 - Suena con **su voz** (siempre la misma, `herramientas/tono.py` VOCES; Bolt hace su «bi-bip» antes de hablar).
-- El plano **empieza en primer plano de quien habla**, con la boca (Bolt: anillo de luz y lente) moviéndose al
+- El plano **empieza con un primer plano CORTO (~1,3 s) de quien habla** y luego vuelve a la escena, con la boca (Bolt: anillo de luz y lente) moviéndose al
   ritmo exacto de su voz, y los subtítulos salen de **su color** (Bolt cian, Otto coral, Dummy lima).
 - Reglas de guion: frase **en primera persona y corta** (≤ 12 palabras), con la personalidad del personaje
   (Bolt miedoso, Otto entusiasta, Dummy quejica). **Nunca** «Bolt says…» ni rótulos tipo «ahora habla…»:

@@ -34,6 +34,7 @@ jobs:
           import json, glob, os
           eps = []
           for f in sorted(glob.glob("codigo/guiones/*/*.json")):
+              if "/pruebas/" in f: continue  # guiones de prueba: no salen en el panel
               d = json.load(open(f, encoding="utf-8")); n = os.path.basename(f)[:-5]
               eps.append({"id": n, "tipo": os.path.basename(os.path.dirname(f)), "titulo": d.get("titulo"), "formato": d.get("formato"),
                           "video": os.path.exists(f"sitio/videos/{n}.mp4"), "lineas": len(d.get("lineas", []))})

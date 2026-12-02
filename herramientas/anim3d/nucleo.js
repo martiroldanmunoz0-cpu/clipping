@@ -290,8 +290,14 @@ function planificar(L, total) {
     const s = i === 0 ? 0 : l.inicio - (l.pausa_antes || 0) - .05, e = i + 1 < L.length ? L[i + 1].inicio - (L[i + 1].pausa_antes || 0) - .05 : total, d = e - s;
     const lista = Array.isArray(l.planos) ? l.planos : null;
     const n = lista ? lista.length : Math.max(1, Math.round(d / SHOT)), cl = claveDe(l), shots = [];
+    if (l.habla && !lista) { // frase de un personaje: primer plano CORTO de su cara al empezar y luego la escena (otros ángulos)
+      const cu = Math.min(d * .45, HORIZ ? 1.3 : 1.1), m = Math.max(1, Math.round((d - cu) / SHOT));
+      shots.push({ a: 0, b: cu, kind: 'voz', gid: gid++, k: 0, n: m + 1, clave: cl });
+      for (let k = 0; k < m; k++) shots.push({ a: cu + (d - cu) * k / m, b: cu + (d - cu) * (k + 1) / m, kind: 'main', gid: gid++, k: k + 1, n: m + 1, clave: cl });
+      return shots;
+    }
     for (let k = 0; k < n; k++) {
-      let kind = lista ? lista[k] : l.habla ? (k % 2 === 0 ? 'voz' : 'main') : (k % 2 === 1 && kinds.length && l.insertos !== false && EPI.insertos !== false) ? null : 'main';
+      let kind = lista ? lista[k] : (k % 2 === 1 && kinds.length && l.insertos !== false && EPI.insertos !== false) ? null : 'main';
       if (kind === null || kind === 'inserto') {
         const sc = kinds.filter(x => !ult.includes(x)).map(x => { const I = INSERTOS[x];
           let v = (uso[x] || 0) + rnd(gid * 1.31 + x.length) * .9;
@@ -340,6 +346,7 @@ function hablar(line, t) {
     if (c.jaw) { c.jaw.position.y = -v * .04; c.jaw.position.z = v * .006; c.jaw.rotation.x = v * .12; } c.head.rotation.x += (v - .3) * .07; c.head.rotation.z += Math.sin(t * 2.1) * .025;
   }
 }
+const RAY = new THREE.Raycaster();
 const visto = o => { for (let x = o.root; x; x = x.parent) { if (!x.visible) return false; if (x === S.scene) return true; } return false; };
 function primerPlano(line, lt, d, t, i, sh) { // devuelve false si ha tenido que usar el plano propio del personaje
   const c = CH[line.habla]; if (!c) return true;
@@ -349,9 +356,19 @@ function primerPlano(line, lt, d, t, i, sh) { // devuelve false si ha tenido que
   const h = hd.localToWorld(V(0, c.off, 0)), q = new THREE.Quaternion(); hd.getWorldQuaternion(q);
   const ws = new THREE.Vector3(); o.root.getWorldScale(ws);
   const f = V(0, 0, 1).applyQuaternion(q); f.y = clamp(f.y, -.35, .35); f.normalize();
-  const k = (lt - sh.a) / Math.max(.1, sh.b - sh.a), side = rnd(sh.gid * 4.1) > .5 ? 1 : -1;
-  const dd = c.dist * ws.x * (HORIZ ? 1 : 1.45) * (1.08 - .14 * k), r = V(0, 1, 0).cross(f).normalize();
-  const p = h.clone().addScaledVector(f, dd).addScaledVector(r, side * dd * .32).add(V(0, dd * .08, 0));
+  const k = (lt - sh.a) / Math.max(.1, sh.b - sh.a), s0 = rnd(sh.gid * 4.1) > .5 ? 1 : -1;
+  const d0 = c.dist * ws.x * (HORIZ ? 1 : 1.45), r = V(0, 1, 0).cross(f).normalize();
+  // elige un ángulo desde el que NADA tape la cara (otro personaje, una máquina…): prueba lados, giros y distancias
+  const mio = new Set(); o.root.traverse(x => mio.add(x));
+  const tapa = p => { const pts = [h, h.clone().add(V(0, .12 * ws.x, 0)), h.clone().addScaledVector(r, .12 * ws.x), h.clone().addScaledVector(r, -.12 * ws.x)];
+    let n = 0; for (const q of pts) { const dir = q.clone().sub(p), L = dir.length(); RAY.set(p, dir.normalize()); RAY.far = L - .05 * ws.x;
+      if (RAY.intersectObject(S.scene, true).some(x => x.object.visible && !mio.has(x.object) && !x.object.isPoints && !x.object.isSprite)) n++; } return n; };
+  let best = null;
+  for (const [sd, rot, dk] of [[s0, 0, 1], [-s0, 0, 1], [s0, .5, 1], [-s0, .5, 1], [0, 0, .8], [s0, .9, .85], [-s0, .9, .85], [0, 0, .6]]) {
+    const ff = f.clone().applyAxisAngle(V(0, 1, 0), -sd * rot), rr = V(0, 1, 0).cross(ff).normalize(), dd = d0 * dk;
+    const p = h.clone().addScaledVector(ff, dd).addScaledVector(rr, sd * dd * .32).add(V(0, dd * .08, 0)), n = tapa(p);
+    if (!best || n < best.n) best = { n, ff, rr, sd, dk }; if (n === 0) break; }
+  const dd = d0 * best.dk * (1.08 - .14 * k), p = h.clone().addScaledVector(best.ff, dd).addScaledVector(best.rr, best.sd * dd * .32).add(V(0, dd * .08, 0));
   camAt([p.x, p.y, p.z], [h.x, h.y - dd * .04, h.z], HORIZ ? 32 : 40);
   return true;
 }

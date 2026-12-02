@@ -67,6 +67,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-02 — (Para los **siguientes** vídeos) Cuando habla **el dron** (u otro personaje) el espectador solo nota un
   cambio de voz y no sabe quién habla. Arreglarlo **bien hecho, nada cutre** (nada de rótulos «ahora habla el dron»).
   Pidió descargar la miniatura del 002.
+- 2026-12-02 — Sobre la prueba de «quién habla»: **el narrador en tercera persona se queda SIEMPRE**. Los personajes solo
+  hablan (voz cambiada + plano a su cara) **cuando de verdad les toca decir algo**, no en frases del narrador. Le gusta el
+  primer plano y que luego cambie de plano, pero **menos tiempo apuntando a la cara**.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -192,6 +195,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
   `voz.py` guarda `env` (volumen 30/s) → `nucleo.js` abre la frase en **primer plano del que habla** (en su decorado; si
   no está, su plano propio), boca/barba de Otto o anillo de luz+lente de Bolt al ritmo de la voz, y subtítulos de su
   color. Nada de rótulos. Regla en `guiones/PLANTILLA.md`. Prueba: `salida/miniaturas/prueba-quien-habla.mp4`.
+- 2026-12-02: v2: primer plano **corto** solo al empezar la frase del personaje (1,3 s largos / 1,1 s Shorts) y luego la
+  escena; la cámara elige un ángulo sin nada delante de la cara (rayos). Prueba con narrador + 3 frases (guion
+  `guiones/pruebas/900-prueba-habla.json`, no sale en el panel) → `salida/miniaturas/prueba-quien-habla-v2.mp4`.
 - 2026-12-02: **miniaturas nuevas** (`anim3d/miniatura.js`): fondo del episodio sin personajes y con colores vivos + Dummy
   GRANDE con brazos arriba en pánico, contorno blanco y halo de color + 2 líneas de texto enormes (una en amarillo) +
   flecha roja opcional; nunca tapa la esquina de la duración. Se ajusta con "miniatura" en el guion (linea, cam, dx,
