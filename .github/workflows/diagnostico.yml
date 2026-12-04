@@ -1,0 +1,36 @@
+name: Diagnóstico del canal
+
+# Mira el estado REAL de los vídeos subidos (¿públicos?, ¿privado bloqueado?, vistas…) y lo guarda en
+# data/diagnostico.json en la misma rama. Se lanza subiendo un archivo a pedidos/diagnostico/ o a mano.
+on:
+  push:
+    paths: ["pedidos/diagnostico/*.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python herramientas/diagnostico.py
+      - name: Guardar
+        run: |
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          B="${GITHUB_REF_NAME}"
+          for i in 1 2 3 4; do
+            cp data/diagnostico.json /tmp/d.json
+            git fetch -q origin "$B" && git reset -q --hard "origin/$B" && cp /tmp/d.json data/diagnostico.json
+            git add data/diagnostico.json && git commit -qm "Diagnóstico del canal" || break
+            git push -q origin "HEAD:$B" && break; sleep $((i * 4))
+          done
