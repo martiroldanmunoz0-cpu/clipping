@@ -1,0 +1,101 @@
+{
+ "fecha": "2026-12-04T06:15:56.113199+00:00",
+ "canal": {
+  "id": "UC9YC184PXBWApDlt3JnGYTA",
+  "titulo": "Dummy Tries It.",
+  "estadisticas": {
+   "viewCount": "1891",
+   "subscriberCount": "1",
+   "hiddenSubscriberCount": false,
+   "videoCount": "4"
+  },
+  "status": {
+   "privacyStatus": "public",
+   "isLinked": true,
+   "longUploadsStatus": "allowed",
+   "isChannelMonetizationEnabled": false
+  }
+ },
+ "videos": [
+  {
+   "guion": "001-kola-superdeep",
+   "video_id": "qu0-EyDrp8U",
+   "titulo": "What if you jumped into the deepest hole on Earth?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT44S",
+   "publicado": "2026-12-02T19:15:25Z",
+   "estadisticas": {
+    "viewCount": "1346",
+    "likeCount": "22",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "002-centro-de-la-tierra",
+   "video_id": "_2fqxX6_ajk",
+   "titulo": "What If You Fell Through the Center of the Earth?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M32S",
+   "publicado": "2026-12-02T21:00:08Z",
+   "estadisticas": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "003-todos-los-planetas",
+   "video_id": "vo4sYBogJto",
+   "titulo": "What If You Visited Every Planet in the Solar System?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M32S",
+   "publicado": "2026-12-03T18:35:06Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "004-fosa-de-las-marianas",
+   "video_id": "uooDmz9laNA",
+   "titulo": "What if you sank to the bottom of the Mariana Trench?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT53S",
+   "publicado": "2026-12-03T13:00:30Z",
+   "estadisticas": {
+    "viewCount": "586",
+    "likeCount": "11",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  }
+ ]
+}
