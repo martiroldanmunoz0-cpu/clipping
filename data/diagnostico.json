@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-04T06:15:56.113199+00:00",
+ "fecha": "2026-12-04T07:03:48.559857+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
@@ -40,7 +40,7 @@
   {
    "guion": "002-centro-de-la-tierra",
    "video_id": "_2fqxX6_ajk",
-   "titulo": "What If You Fell Through the Center of the Earth?",
+   "titulo": "What If You Fell Through the Earth? (38 Minutes)",
    "privacidad": "public",
    "publishAt": null,
    "uploadStatus": "processed",
@@ -60,7 +60,7 @@
   {
    "guion": "003-todos-los-planetas",
    "video_id": "vo4sYBogJto",
-   "titulo": "What If You Visited Every Planet in the Solar System?",
+   "titulo": "How Every Planet Would Kill You (Except One)",
    "privacidad": "public",
    "publishAt": null,
    "uploadStatus": "processed",
@@ -69,7 +69,7 @@
    "duracion": "PT8M32S",
    "publicado": "2026-12-03T18:35:06Z",
    "estadisticas": {
-    "viewCount": "0",
+    "viewCount": "4",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
