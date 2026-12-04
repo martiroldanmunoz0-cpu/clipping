@@ -1,0 +1,632 @@
+{
+  "titulo": "Dropping a Crash Test Dummy Into a Volcano",
+  "tipo": "largo",
+  "motor": "volcan",
+  "formato": "mito-o-verdad",
+  "idioma": "en",
+  "descripcion": "What really happens if you fall into a volcano? A crash test dummy tests 7 volcano myths: would you sink into lava, would you burn before touching it, can you outrun lava, do volcanoes make lightning, is ash harmless, and can rocks float?",
+  "tags": [
+    "what if you fell into a volcano",
+    "falling into lava",
+    "what happens if you fall into lava",
+    "crash test dummy",
+    "volcano myths",
+    "pyroclastic flow",
+    "volcanic lightning",
+    "pumice",
+    "lava",
+    "science animation",
+    "3d animation",
+    "dummy tries it"
+  ],
+  "busquedas": [
+    "what if you fell into a volcano",
+    "what happens if you fall into lava",
+    "volcano myths"
+  ],
+  "gancho": "Dummy is hanging on a rope over a lake of lava, and the rope is starting to smoke.",
+  "fuentes": [
+    "USGS Volcano Hazards Program, Pyroclastic flows — https://www.usgs.gov/programs/VHP/pyroclastic-flows-move-fast-and-destroy-everything-their-path",
+    "USGS, Lava flows and their effects — https://www.usgs.gov/programs/VHP/lava-flows-destroy-everything-their-path",
+    "USGS, Volcanic gases (CO2) — https://www.usgs.gov/programs/VHP/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure",
+    "USGS, Volcanic ash and aviation — https://www.usgs.gov/programs/VHP/volcanic-ash-impacts-mitigation-aviation",
+    "USGS HVO, Laze (lava haze) — https://www.usgs.gov/observatories/hvo/science/laze",
+    "USGS HVO, 2018 Kilauea lower East Rift Zone eruption (new land) — https://www.usgs.gov/volcanoes/kilauea/2018-lower-east-rift-zone-eruption",
+    "NASA Earth Observatory, Pumice raft near Tonga (2019) — https://earthobservatory.nasa.gov/images/145505/a-raft-of-pumice-in-the-pacific",
+    "British Airways Flight 9 (1982) — https://en.wikipedia.org/wiki/British_Airways_Flight_9",
+    "Smithsonian Global Volcanism Program — https://volcano.si.edu/",
+    "NASA, Olympus Mons — https://science.nasa.gov/mars/"
+  ],
+  "miniatura": {
+    "paneles": []
+  },
+  "lineas": [
+    {
+      "id": "01",
+      "emo": "sorpresa",
+      "escena": "crater",
+      "accion": "colgar",
+      "pantalla": "1,200 °C",
+      "capitulo": "The plan",
+      "texto": "Dummy is hanging on a rope over a lake of lava, and the rope is starting to smoke."
+    },
+    {
+      "id": "02",
+      "emo": "tension",
+      "escena": "crater",
+      "accion": "colgar",
+      "texto": "He's about to find out what really happens if you fall into a volcano. Because almost everything the movies showed you is wrong."
+    },
+    {
+      "id": "03",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "mitos",
+      "texto": "The Professor has a list of seven volcano myths. Dummy is going to test every single one of them, personally."
+    },
+    {
+      "id": "04",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "mitos",
+      "texto": "Each myth gets a verdict, myth or true. And to keep it fair, Dummy gets three lives. He is going to need most of them."
+    },
+    {
+      "id": "05",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "mitos",
+      "texto": "Dummy asked if he could test them from a safe distance. The Professor wrote that down, and then ignored it."
+    },
+    {
+      "id": "06",
+      "emo": "miedo",
+      "escena": "crater",
+      "accion": "colgar",
+      "habla": "dummy",
+      "texto": "Why is the rope smoking? Professor? Why is it smoking?"
+    },
+    {
+      "id": "07",
+      "emo": "tension",
+      "escena": "crater",
+      "accion": "caer",
+      "capitulo": "Myth 1: You sink",
+      "texto": "The rope snaps. Myth number one: if you fall into lava, you sink straight down and disappear, like in the movies."
+    },
+    {
+      "id": "08",
+      "emo": "sorpresa",
+      "escena": "lava",
+      "accion": "flotar",
+      "pantalla": "MYTH",
+      "texto": "But that's not what happens. Dummy hits the surface, and stops. He doesn't sink. He just sits there, on top."
+    },
+    {
+      "id": "09",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "densidad",
+      "texto": "Lava is molten rock, and it's almost three times denser than water. A human body is about as dense as water, so you would float on lava easily."
+    },
+    {
+      "id": "10",
+      "emo": "normal",
+      "escena": "lava",
+      "accion": "flotar",
+      "texto": "It's also incredibly thick. Much thicker than honey. Falling into it is less like diving into a pool, and more like landing on a very hot mattress."
+    },
+    {
+      "id": "11",
+      "emo": "tension",
+      "escena": "lava",
+      "accion": "arder",
+      "texto": "Which sounds better, until you remember the temperature. Over a thousand degrees Celsius, right under him."
+    },
+    {
+      "id": "12",
+      "emo": "normal",
+      "escena": "lava",
+      "accion": "color",
+      "texto": "You can actually tell how hot lava is from its color. Yellow and orange are the hottest. Dark red is cooler, but still around six hundred degrees."
+    },
+    {
+      "id": "13",
+      "emo": "misterio",
+      "escena": "lava",
+      "accion": "flotar",
+      "texto": "The top of a lava lake is often covered in a thin black crust, where the surface has cooled a little. It cracks, and it glows underneath."
+    },
+    {
+      "id": "14",
+      "emo": "humor",
+      "escena": "lava",
+      "accion": "tocar",
+      "texto": "Dummy pokes the crust with one finger. It feels like the lid of a frying pan that someone left on full power, all night."
+    },
+    {
+      "id": "15",
+      "emo": "sorpresa",
+      "escena": "lava",
+      "accion": "arder",
+      "texto": "And the whole lake slowly moves, like a giant conveyor belt. Dummy is now drifting toward the middle, where it's hottest."
+    },
+    {
+      "id": "16",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "vida",
+      "texto": "Life number one. The Professor writes down: does not sink. Does melt."
+    },
+    {
+      "id": "17",
+      "emo": "normal",
+      "escena": "crater",
+      "accion": "asomar",
+      "capitulo": "Myth 2: The heat",
+      "texto": "Myth number two: you would burst into flames before you even touched the lava."
+    },
+    {
+      "id": "18",
+      "emo": "sorpresa",
+      "escena": "crater",
+      "accion": "asomar",
+      "pantalla": "TRUE",
+      "texto": "This one is closer to true. Lava gives off so much heat that you can feel it from far away, like standing in front of an open oven."
+    },
+    {
+      "id": "19",
+      "emo": "normal",
+      "escena": "crater",
+      "accion": "traje",
+      "texto": "Scientists who work near lava wear shiny silver suits that bounce the heat away. And even then, they can't stay close for very long."
+    },
+    {
+      "id": "20",
+      "emo": "tension",
+      "escena": "crater",
+      "accion": "arder",
+      "texto": "Dummy isn't wearing a silver suit. He's made of plastic, and most plastics start going soft long before two hundred degrees."
+    },
+    {
+      "id": "21",
+      "emo": "miedo",
+      "escena": "crater",
+      "accion": "arder",
+      "habla": "bolt",
+      "texto": "Professor, his face is dripping. Is that normal?"
+    },
+    {
+      "id": "22",
+      "emo": "humor",
+      "escena": "crater",
+      "accion": "arder",
+      "texto": "So the heat gets you first, and the lava just finishes the job. Dummy's head is now slightly the wrong shape."
+    },
+    {
+      "id": "23",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "vida",
+      "texto": "Life number two. The Professor adds a note: buy a silver suit."
+    },
+    {
+      "id": "24",
+      "emo": "normal",
+      "escena": "erupcion",
+      "momento": "dia",
+      "capitulo": "Myth 3: The killer",
+      "texto": "Myth number three: lava is the most dangerous thing about a volcano."
+    },
+    {
+      "id": "25",
+      "emo": "sorpresa",
+      "escena": "erupcion",
+      "momento": "dia",
+      "texto": "Big eruptions throw ash more than thirty kilometers into the sky. That is higher than passenger planes fly."
+    },
+    {
+      "id": "26",
+      "emo": "tension",
+      "escena": "piroclastico",
+      "accion": "mirar",
+      "pantalla": "MYTH",
+      "texto": "It isn't. The thing volcano scientists fear most looks like this. A cloud of hot gas, ash and rock, rolling down the mountain."
+    },
+    {
+      "id": "27",
+      "emo": "miedo",
+      "escena": "piroclastico",
+      "accion": "huir",
+      "texto": "It's called a pyroclastic flow. It can move at over a hundred kilometers per hour, and inside it's between two hundred and seven hundred degrees."
+    },
+    {
+      "id": "28",
+      "emo": "tension",
+      "escena": "piroclastico",
+      "accion": "huir",
+      "texto": "You can't outrun it, and in most cars you can't outdrive it either. It hugs the ground and pours around hills, almost like a liquid."
+    },
+    {
+      "id": "29",
+      "emo": "humor",
+      "escena": "piroclastico",
+      "accion": "huir",
+      "habla": "dummy",
+      "texto": "Can we go back to the lava? The lava was slow."
+    },
+    {
+      "id": "30",
+      "emo": "misterio",
+      "escena": "erupcion",
+      "momento": "dia",
+      "extra": "gas",
+      "texto": "Volcanoes also breathe out gases you can't see. Carbon dioxide is heavier than air, so it can pool in low places, where you can't see it or smell it."
+    },
+    {
+      "id": "31",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "gas",
+      "texto": "That's why volcano scientists carry gas detectors, and stay away from low, quiet hollows near an active volcano."
+    },
+    {
+      "id": "32",
+      "emo": "normal",
+      "escena": "flujo",
+      "accion": "mirar",
+      "capitulo": "Myth 4: Running",
+      "texto": "Which brings us to myth number four: you can't outrun lava."
+    },
+    {
+      "id": "33",
+      "emo": "sorpresa",
+      "escena": "flujo",
+      "accion": "caminar",
+      "pantalla": "MYTH",
+      "texto": "Most of the time, you absolutely can. Many lava flows in Hawaii move slower than a person walking."
+    },
+    {
+      "id": "34",
+      "emo": "normal",
+      "escena": "flujo",
+      "accion": "mirar",
+      "texto": "Hawaiian lava even has two types, with Hawaiian names. Pahoehoe is smooth and ropy. A'a is rough, spiky, and horrible to walk on."
+    },
+    {
+      "id": "35",
+      "emo": "humor",
+      "escena": "flujo",
+      "accion": "caminar",
+      "texto": "Dummy walks away from one. Slowly. Then he stops to tie his shoe. He doesn't even have shoes."
+    },
+    {
+      "id": "36",
+      "emo": "normal",
+      "escena": "flujo",
+      "accion": "arbol",
+      "texto": "Lava flows still destroy everything they reach. Roads, trees, whole houses. They just do it slowly, so there's usually time to get out of the way."
+    },
+    {
+      "id": "37",
+      "emo": "tension",
+      "escena": "flujo",
+      "accion": "correr",
+      "texto": "But not every flow is slow. Very runny lava on a steep slope can reach sixty kilometers per hour. So Dummy decides to run anyway."
+    },
+    {
+      "id": "38",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "vida",
+      "texto": "Life number three is saved. The Professor seems slightly disappointed."
+    },
+    {
+      "id": "39",
+      "emo": "sorpresa",
+      "escena": "erupcion",
+      "momento": "noche",
+      "extra": "rayo",
+      "capitulo": "Myth 5: Lightning",
+      "texto": "Myth number five sounds completely made up. Volcanoes can make their own lightning."
+    },
+    {
+      "id": "40",
+      "emo": "sorpresa",
+      "escena": "erupcion",
+      "momento": "noche",
+      "extra": "rayo",
+      "pantalla": "TRUE",
+      "texto": "And it's true. Inside the giant ash cloud above an eruption, billions of tiny pieces of rock and ice smash into each other."
+    },
+    {
+      "id": "41",
+      "emo": "normal",
+      "escena": "erupcion",
+      "momento": "noche",
+      "extra": "rayo",
+      "texto": "Every collision moves a little bit of electric charge. When enough charge builds up, the cloud starts firing lightning, right inside the plume."
+    },
+    {
+      "id": "42",
+      "emo": "emocion",
+      "escena": "erupcion",
+      "momento": "noche",
+      "extra": "rayo",
+      "texto": "Some eruptions make thousands of lightning flashes in a single day. Dummy is watching from a very safe distance, for once."
+    },
+    {
+      "id": "43",
+      "emo": "normal",
+      "escena": "erupcion",
+      "momento": "noche",
+      "extra": "rayo",
+      "texto": "Scientists use that lightning to watch eruptions, because special sensors can detect it from thousands of kilometers away."
+    },
+    {
+      "id": "44",
+      "emo": "normal",
+      "escena": "ceniza",
+      "accion": "caer",
+      "capitulo": "Myth 6: The ash",
+      "texto": "Then the ash starts falling. Myth number six: volcanic ash is just soft, harmless dust, like the ash from a campfire."
+    },
+    {
+      "id": "45",
+      "emo": "sorpresa",
+      "escena": "ceniza",
+      "accion": "mirar",
+      "pantalla": "MYTH",
+      "texto": "It's not. Volcanic ash is made of tiny shards of rock and glass. It's sharp, it doesn't dissolve in water, and it gets very heavy when it piles up."
+    },
+    {
+      "id": "46",
+      "emo": "tension",
+      "escena": "ceniza",
+      "accion": "caer",
+      "texto": "A layer of wet ash just ten centimeters thick can be heavy enough to collapse a roof."
+    },
+    {
+      "id": "47",
+      "emo": "tension",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "avion",
+      "texto": "In nineteen eighty two, a passenger jet flew into an ash cloud at night, and all four of its engines stopped."
+    },
+    {
+      "id": "48",
+      "emo": "revelacion",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "avion",
+      "texto": "The ash had melted inside the hot engines and clogged them. The plane glided down for minutes, until the engines restarted, and everyone landed safely."
+    },
+    {
+      "id": "49",
+      "emo": "miedo",
+      "escena": "ceniza",
+      "accion": "mirar",
+      "habla": "bolt",
+      "texto": "Professor, I have glass in my propellers."
+    },
+    {
+      "id": "50",
+      "emo": "humor",
+      "escena": "ceniza",
+      "accion": "caer",
+      "texto": "Bolt is now grounded until further notice. Dummy, as usual, is still mostly fine."
+    },
+    {
+      "id": "51",
+      "emo": "normal",
+      "escena": "pomez",
+      "accion": "flotar",
+      "capitulo": "Myth 7: Floating rock",
+      "texto": "Myth number seven: rocks can't float. Dummy is standing on a rock, in the middle of the ocean."
+    },
+    {
+      "id": "52",
+      "emo": "sorpresa",
+      "escena": "pomez",
+      "accion": "flotar",
+      "pantalla": "MYTH",
+      "texto": "And it's floating. This rock is called pumice. It forms when lava full of gas cools super fast, and the bubbles get frozen inside."
+    },
+    {
+      "id": "53",
+      "emo": "normal",
+      "escena": "pomez",
+      "accion": "flotar",
+      "texto": "So a piece of pumice is mostly holes. Some of it is lighter than water, and it floats like a sponge, until the holes slowly fill up."
+    },
+    {
+      "id": "54",
+      "emo": "humor",
+      "escena": "pomez",
+      "accion": "flotar",
+      "texto": "It is so light and rough that people keep it in the bathroom, to scrub hard skin off their feet. Dummy is standing on a giant foot scrubber."
+    },
+    {
+      "id": "55",
+      "emo": "sorpresa",
+      "escena": "pomez",
+      "accion": "balsa",
+      "texto": "In twenty nineteen, an underwater volcano near Tonga made so much pumice that it formed a floating raft of stone of around a hundred and fifty square kilometers."
+    },
+    {
+      "id": "56",
+      "emo": "normal",
+      "escena": "pomez",
+      "accion": "balsa",
+      "texto": "A couple sailing nearby drove their boat right into it. They said the rocks went on for as far as they could see."
+    },
+    {
+      "id": "57",
+      "emo": "normal",
+      "escena": "pomez",
+      "accion": "flotar",
+      "texto": "Rafts like that can drift across the ocean for months, carrying tiny sea creatures with them to new places."
+    },
+    {
+      "id": "58",
+      "emo": "tension",
+      "escena": "mar",
+      "accion": "mirar",
+      "capitulo": "Lava meets the sea",
+      "texto": "Then Dummy floats somewhere much worse. The place where lava pours straight into the sea."
+    },
+    {
+      "id": "59",
+      "emo": "sorpresa",
+      "escena": "mar",
+      "accion": "mirar",
+      "texto": "When lava hits the ocean, the water instantly explodes into steam. And that steam isn't just water."
+    },
+    {
+      "id": "60",
+      "emo": "normal",
+      "escena": "mar",
+      "accion": "mirar",
+      "texto": "That is also how black sand beaches are made. The lava shatters into tiny black grains when it hits the cold water."
+    },
+    {
+      "id": "61",
+      "emo": "tension",
+      "escena": "mar",
+      "accion": "toser",
+      "texto": "It's mixed with acid and tiny bits of glass. Scientists call it laze, short for lava haze. You really don't want to breathe it."
+    },
+    {
+      "id": "62",
+      "emo": "revelacion",
+      "escena": "mar",
+      "accion": "mirar",
+      "texto": "But this is also how brand new land is made. In twenty eighteen, lava in Hawaii added more than three square kilometers of new land to the island."
+    },
+    {
+      "id": "63",
+      "emo": "humor",
+      "escena": "mar",
+      "accion": "pisar",
+      "texto": "Dummy steps onto ground that didn't exist last week. It's still warm. He'd like to point that out."
+    },
+    {
+      "id": "64",
+      "emo": "sorpresa",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "mauna",
+      "capitulo": "Bonus",
+      "texto": "And one last surprise. The tallest mountain on Earth isn't Everest, if you measure it from the bottom."
+    },
+    {
+      "id": "65",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "mauna",
+      "texto": "Mauna Kea, a volcano in Hawaii, starts deep under the ocean. From its base to its top, it's over ten thousand meters tall."
+    },
+    {
+      "id": "66",
+      "emo": "sorpresa",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "olimpo",
+      "texto": "And the biggest volcano we know of isn't even on Earth. Olympus Mons, on Mars, is about two and a half times taller than Everest."
+    },
+    {
+      "id": "67",
+      "emo": "sorpresa",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "olimpo",
+      "texto": "It is so wide that if you stood on the top, its edges would be hidden beyond the horizon."
+    },
+    {
+      "id": "68",
+      "emo": "miedo",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "olimpo",
+      "habla": "dummy",
+      "texto": "Please don't drop me into that one."
+    },
+    {
+      "id": "69",
+      "emo": "normal",
+      "escena": "erupcion",
+      "momento": "dia",
+      "texto": "Back on Earth, around fifty volcanoes erupt every year, out of roughly thirteen hundred that could still erupt one day."
+    },
+    {
+      "id": "70",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "marcador",
+      "capitulo": "Real proof",
+      "texto": "So, here's the final scorecard. You wouldn't sink into lava. You'd float, and burn. And the heat gets to you before the lava does."
+    },
+    {
+      "id": "71",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "marcador",
+      "texto": "The real killer is the cloud, not the lava. You can usually walk away from a lava flow. Volcanoes make lightning, ash is glass, and some rocks float."
+    },
+    {
+      "id": "72",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "kilauea",
+      "texto": "And every bit of it is real. This is lava from Kilauea in Hawaii, where scientists measure its temperature with probes and heat cameras."
+    },
+    {
+      "id": "73",
+      "emo": "sorpresa",
+      "escena": "estudio",
+      "foto": "rayo",
+      "texto": "Volcanic lightning has been photographed in eruptions all over the world, from Iceland to Indonesia."
+    },
+    {
+      "id": "74",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "pomez",
+      "texto": "This is the twenty nineteen pumice raft, seen from space by a satellite. A gray smudge on the ocean, made of floating stone."
+    },
+    {
+      "id": "75",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "traje",
+      "texto": "And these are the silver heat suits that volcano scientists really wear, to get close to the lava for a few seconds at a time."
+    },
+    {
+      "id": "76",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "comentarios",
+      "texto": "Which myth surprised you the most? Write it in the comments, along with where Dummy should be dropped next."
+    },
+    {
+      "id": "77",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "final",
+      "texto": "Dummy has just one request for the next one. Somewhere cold."
+    }
+  ]
+}
