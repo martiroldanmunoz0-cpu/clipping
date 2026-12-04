@@ -48,6 +48,14 @@ def clave(t: str) -> set[str]:
     return {w.rstrip("s") for w in palabras(t) if w not in VACIAS and len(w) > 2}
 
 
+def estilo_miniatura(m: dict) -> str:
+    """Huella del diseño de una portada: escena / duelo / paneles-N."""
+    if m.get("escena"): return "escena"
+    if m.get("duelo"): return "duelo"
+    if m.get("paneles"): return f"paneles-{len(m['paneles'])}"
+    return "texto"
+
+
 def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
     ep = json.loads(ruta.read_text(encoding="utf-8"))
     L = ep.get("lineas", [])
@@ -150,10 +158,23 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
         txt = (m.get("texto") or "").replace("|", " ")
         if not m:
             err.append("sin 'miniatura' en el guion")
+        elif ("paneles" in m and not m["paneles"]) or ("duelo" in m and len(m["duelo"]) != 2) \
+                or (not any(k in m for k in ("paneles", "duelo", "escena")) and not m.get("texto")):
+            err.append("la 'miniatura' está vacía (sin paneles/duelo/escena): saldría una portada NEGRA")
         elif len(txt.split()) > 4:
             err.append(f"texto de miniatura de {len(txt.split())} palabras (máx. 4)")
         elif clave(txt) and clave(txt) <= clave(tit):
             avi.append("la miniatura repite el título: tiene que añadir algo (cifra, emoción)")
+        # portadas variadas (instrucción del usuario, 4 dic. 2026): cada largo nuevo cambia de diseño respecto al
+        # anterior; los ya publicados (≤ 008) no se tocan
+        num = int(ruta.name[:3]) if ruta.name[:3].isdigit() else 0
+        if m and num > 8:
+            prev = sorted(q for q in ruta.parent.glob("[0-9][0-9][0-9]-*.json") if int(q.name[:3]) < num)
+            if prev:
+                pm = json.loads(prev[-1].read_text(encoding="utf-8")).get("miniatura") or {}
+                if estilo_miniatura(pm) == estilo_miniatura(m):
+                    err.append(f"la portada usa el mismo diseño («{estilo_miniatura(m)}») que {prev[-1].stem}: alterna "
+                               "escena / duelo / paneles-2 / paneles-3 (docs/portadas.md)")
         # re-gancho cada 60-90 s
         t, ultimo = 0.0, 0.0
         for l in L:

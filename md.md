@@ -75,6 +75,15 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   visitas) y **los largos tienen 0 visitas**. Pide investigar cómo salir y **aplicarlo** a Shorts y largos, «bien hecho y
   sin errores». Cree que tiene que ver con el **gancho**.
 - 2026-12-04 — **Fusionar en main** la rama de la jaula de las 1.000 (Shorts 005/006, gancho.py, títulos nuevos).
+- 2026-12-04 — **El canal YA ESTÁ VERIFICADO.** Pide: analizar por qué la gente **no hace clic** en los largos (la **portada es
+  muy importante**, «que te lo curres»), analizar los problemas, y hacer **2 vídeos largos nuevos**.
+- 2026-12-04 — **Los vídeos terminados tienen que salir SOLOS en «Aprobar»**, sin tener que decir «fusiónalos». **NO
+  fusionar** 007/008 en main. (Hecho: el panel lista también los guiones de las ramas de trabajo que ya tienen vídeo, y
+  Publicar/Miniatura/Rehacer se lanzan en esa rama.)
+- 2026-12-04 — Permiso para subir a main **solo** pagina.yml + web/index.html (panel automático). Hecho.
+- 2026-12-04 — **Portadas**: las de los largos actuales están bien y **NO se tocan** (002, 003, 007, 008). Pero **las de los
+  próximos largos no pueden parecerse tanto entre sí**: cambiar de diseño en cada vídeo (escena / duelo / paneles-2 /
+  paneles-3; `gancho.py` da error si se repite el del largo anterior).
 - 2026-12-04 — **URGENTE: monetizar el canal ya** («esta semana o la que viene»). La retención es nula y los Shorts nuevos
   (005–008) van PEOR (~140 vistas). Da **permiso total** para cambiar lo que haga falta: investigar qué mira el algoritmo,
   buscar ideas, arreglarlo todo.
@@ -172,8 +181,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Usuario (lo más importante): verificar el canal** (youtube.com/verify) → sin eso no hay miniaturas y los largos siguen a 0.
-      Después: panel → Vídeos → «🖼 Miniatura» en 002 y 003.
+- [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
+- [x] **007 «Dropping a Crash Test Dummy From Space»** (8:07) y **008 «Dropping a Crash Test Dummy Into a Volcano»**
+      (8:18) producidos y revisados (Release `video-<guion>`).
+- [x] 007/008: NO fusionados (el usuario no quiere). El cambio del panel (pagina.yml + web/index.html) se subió a main con
+      permiso (2026-12-04, solo esos 2 archivos): los vídeos de las ramas de trabajo salen solos en «Aprobar».
+      Ojo: si se cambian publicar.yml / miniatura.yml / producir.yml en main, cambiarlos igual en la rama (se lanzan desde allí).
+- [ ] Usuario: mandar captura de Studio → Analytics → Alcance de 002/003 (impresiones y CTR): la API no da esos datos.
+- [ ] Shorts-tráiler de 007 y 008 (como 005/006) con `"relacionado"`.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
 - [x] 005 y 006 producidos (39 s cada uno, voz clonada + 3D, revisados). Vídeo en gh-pages y Release `video-<guion>`.
 - [x] Rama fusionada en main (2026-12-04). [ ] Publicar 005/006 desde «Aprobar», 1/día. A las 48 h mirar
@@ -209,6 +224,21 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-04: **por qué no hay clics** (`docs/portadas.md`, datos de `herramientas/competencia.py` → `data/competencia/`): el
+  nicho «what if / how long would you survive» está lleno de clones IA con el MISMO título (2–167 vistas); las portadas que
+  ganan enseñan **qué le pasa al personaje** o **comparan en paneles**; las nuestras eran Dummy con brazos arriba, amarillo
+  sobre amarillo y texto enorme. Hecho: modo `"paneles"` en `miniatura.js` (primer plano automático `cerca`/`frente`,
+  etiqueta de color arriba, palabra de consecuencia abajo, efectos calor/fuego/hielo, último panel gris con «?», o `cam`
+  propia), portadas nuevas de 002 y 003 en YouTube. Títulos con giro de marca: **«Crash Test Dummy»** (nadie lo usa).
+  **2 largos nuevos**: 007 caída desde la ISS (motor `ep/cielo.js`: órbita, capas de la atmósfera, aurora, reentrada,
+  meteoros, caída con cielo/suelo según la altura, globo estratosférico, avión, tormenta, red de Aikins; 79 frases ≈ 8:50) y
+  008 volcán, 7 mitos (motor `ep/volcan.js`: lago de lava con shader, erupción con rayos, nube piroclástica, colada, ceniza,
+  pómez, lava en el mar; 77 frases ≈ 9:00). Arreglo del motor: el cielo que sigue a la cámara se actualizaba tarde y se
+  recortaba (cúpula negra). `MON` (monitores del lab) exportado en `entornos.js`. Producidos los dos (runs 47299477195 y
+  47299450300, OK): 007 = 8:07, 008 = 8:18; fotogramas revisados, el gancho arranca en plena acción (ISS / cuerda sobre lava).
+- 2026-12-04: **portadas de 007/008 negras en el panel**: se produjeron con el guion aún con `"paneles": []` (las portadas
+  se añadieron después del lanzamiento). Rehechas con miniatura.yml en la rama (OK). `gancho.py` ahora da ERROR si la
+  miniatura está vacía (no se puede producir así).
 - 2026-12-04: **jaula de las 1.000** (`docs/jaula-1000.md`). Datos reales por la API: 001 = 1.346 vistas, 004 = 586, 002 = 1,
   003 = 0, todo público, 1 suscriptor. Causa Shorts: primer fotograma quieto en el plató + frase de presentación + contexto
   en el segundo 3 → el grupo de prueba desliza. Causa largos: sin miniatura (canal sin verificar), títulos iguales a los de
