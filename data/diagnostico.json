@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-04T22:07:40.167926+00:00",
+ "fecha": "2026-12-04T22:16:37.173325+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
@@ -89,7 +89,7 @@
    "duracion": "PT53S",
    "publicado": "2026-12-03T13:00:30Z",
    "estadisticas": {
-    "viewCount": "630",
+    "viewCount": "626",
     "likeCount": "11",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -109,11 +109,11 @@
    "duracion": "PT40S",
    "publicado": "2026-12-04T18:00:23Z",
    "estadisticas": {
-    "viewCount": "147",
-    "likeCount": "4",
+    "viewCount": "157",
+    "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "1"
    },
    "problemas": []
   },
@@ -179,6 +179,280 @@
   }
  ],
  "analitica": {
-  "error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-04&metrics=views%2CengagedViews%2CestimatedMinutesWatched%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Cshares%2CsubscribersGained&dimensions=video&sort=-views&maxResults=50&alt=json returned \"YouTube Analytics API has not been used in project 694042903098 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=694042903098 then retry. If you enabled this API"
+  "por_video": [
+   {
+    "video": "qu0-EyDrp8U",
+    "views": 1328,
+    "engagedViews": 693,
+    "estimatedMinutesWatched": 367,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 64.07,
+    "likes": 22,
+    "shares": 0,
+    "subscribersGained": 2
+   },
+   {
+    "video": "_2fqxX6_ajk",
+    "views": 1,
+    "engagedViews": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 6.22,
+    "likes": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  ],
+  "trafico": [
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 1,
+    "engagedViews": 0,
+    "averageViewDuration": 0
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 33,
+    "engagedViews": 19,
+    "averageViewDuration": 28
+   },
+   {
+    "insightTrafficSourceType": "RELATED_VIDEO",
+    "views": 1,
+    "engagedViews": 1,
+    "averageViewDuration": 31
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 3,
+    "engagedViews": 1,
+    "averageViewDuration": 47
+   },
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 1291,
+    "engagedViews": 673,
+    "averageViewDuration": 28
+   }
+  ],
+  "pais": [
+   {
+    "country": "US",
+    "views": 442,
+    "averageViewDuration": 28
+   },
+   {
+    "country": "GB",
+    "views": 296,
+    "averageViewDuration": 24
+   },
+   {
+    "country": "PH",
+    "views": 82,
+    "averageViewDuration": 26
+   },
+   {
+    "country": "CA",
+    "views": 79,
+    "averageViewDuration": 37
+   },
+   {
+    "country": "AU",
+    "views": 43,
+    "averageViewDuration": 32
+   },
+   {
+    "country": "DE",
+    "views": 23,
+    "averageViewDuration": 29
+   },
+   {
+    "country": "ZA",
+    "views": 21,
+    "averageViewDuration": 27
+   },
+   {
+    "country": "ID",
+    "views": 17,
+    "averageViewDuration": 16
+   }
+  ],
+  "dispositivo": [
+   {
+    "deviceType": "DESKTOP",
+    "views": 25
+   },
+   {
+    "deviceType": "TV",
+    "views": 243
+   },
+   {
+    "deviceType": "MOBILE",
+    "views": 763
+   },
+   {
+    "deviceType": "TABLET",
+    "views": 288
+   }
+  ],
+  "retencion": {
+   "001-kola-superdeep": [
+    {
+     "t": 0.01,
+     "quedan": 1.375,
+     "vs_similares": 0.625
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.195,
+     "vs_similares": 0.487
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.059,
+     "vs_similares": 0.416
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.893,
+     "vs_similares": 0.374
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.762,
+     "vs_similares": 0.358
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.733,
+     "vs_similares": 0.356
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.71,
+     "vs_similares": 0.362
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.685,
+     "vs_similares": 0.375
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.619,
+     "vs_similares": 0.396
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.59,
+     "vs_similares": 0.421
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.579,
+     "vs_similares": 0.453
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.554,
+     "vs_similares": 0.49
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.543,
+     "vs_similares": 0.535
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.528,
+     "vs_similares": 0.582
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.517,
+     "vs_similares": 0.618
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.508,
+     "vs_similares": 0.634
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.495,
+     "vs_similares": 0.63
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.479,
+     "vs_similares": 0.62
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.419,
+     "vs_similares": 0.614
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.391,
+     "vs_similares": 0.633
+    }
+   ],
+   "002-centro-de-la-tierra": [],
+   "003-todos-los-planetas": [],
+   "004-fosa-de-las-marianas": [],
+   "005-agujero-que-atraviesa-la-tierra": [],
+   "006-saturno-flota": [],
+   "007-caida-desde-el-espacio": [],
+   "008-volcan": []
+  },
+  "trafico_por_video": {
+   "001-kola-superdeep": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 33,
+     "engagedViews": 19
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 3,
+     "engagedViews": 1
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 1291,
+     "engagedViews": 673
+    }
+   ],
+   "002-centro-de-la-tierra": [
+    {
+     "insightTrafficSourceType": "RELATED_VIDEO",
+     "views": 1,
+     "engagedViews": 1
+    }
+   ],
+   "003-todos-los-planetas": [],
+   "004-fosa-de-las-marianas": [],
+   "005-agujero-que-atraviesa-la-tierra": [],
+   "006-saturno-flota": [],
+   "007-caida-desde-el-espacio": [],
+   "008-volcan": []
+  }
  }
 }
