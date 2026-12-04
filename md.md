@@ -87,6 +87,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-04 — **URGENTE: monetizar el canal ya** («esta semana o la que viene»). La retención es nula y los Shorts nuevos
   (005–008) van PEOR (~140 vistas). Da **permiso total** para cambiar lo que haga falta: investigar qué mira el algoritmo,
   buscar ideas, arreglarlo todo.
+- 2026-12-04 — Ha **activado la YouTube Analytics API**. Pregunta en qué se le fueron **7 $ de Claude Platform** (créditos de la
+  API) si Claude «no ha gastado nada». Pide cambiar lo que haga falta **de los primeros segundos** de los vídeos (no el
+  estilo de animación ni el formato).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
