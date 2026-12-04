@@ -38,7 +38,47 @@
     "NASA, Olympus Mons — https://science.nasa.gov/mars/"
   ],
   "miniatura": {
-    "paneles": []
+    "paneles": [
+      {
+        "linea": "21",
+        "momento": 0.6,
+        "etiqueta": "LAVA",
+        "color": "#ff5a1f",
+        "abajo": "MELTING",
+        "cerca": 2.2,
+        "efecto": "fuego"
+      },
+      {
+        "linea": "27",
+        "momento": 0.15,
+        "etiqueta": "ASH CLOUD",
+        "color": "#8a8a96",
+        "abajo": "RUN!",
+        "cam": {
+          "pos": [
+            0.4,
+            1.5,
+            36.4
+          ],
+          "look": [
+            0.1,
+            2.4,
+            26
+          ],
+          "fov": 50
+        }
+      },
+      {
+        "linea": "08",
+        "momento": 0.6,
+        "etiqueta": "SINK?",
+        "color": "#ffb300",
+        "gris": true,
+        "interrogacion": true,
+        "cerca": 2.6,
+        "frente": 1
+      }
+    ]
   },
   "lineas": [
     {

@@ -637,6 +637,34 @@
     "NASA, Meteors and meteorites — https://science.nasa.gov/solar-system/meteors-meteorites/"
   ],
   "miniatura": {
-    "paneles": []
+    "paneles": [
+      {
+        "linea": "22",
+        "momento": 0.5,
+        "etiqueta": "100 KM",
+        "color": "#ff5a1f",
+        "abajo": "ON FIRE",
+        "cerca": 2.4,
+        "efecto": "fuego"
+      },
+      {
+        "linea": "31",
+        "momento": 0.6,
+        "etiqueta": "80 KM",
+        "color": "#1fb5ff",
+        "abajo": "FROZEN",
+        "cerca": 2.2,
+        "efecto": "hielo"
+      },
+      {
+        "linea": "72",
+        "momento": 0.5,
+        "etiqueta": "GROUND",
+        "color": "#2ecc40",
+        "gris": true,
+        "interrogacion": true,
+        "cerca": 3
+      }
+    ]
   }
 }
