@@ -1,642 +1,642 @@
 {
- "titulo": "Dropping a Crash Test Dummy From Space",
- "tipo": "largo",
- "motor": "cielo",
- "formato": "como-funciona",
- "idioma": "en",
- "descripcion": "What would happen if you fell from space? A crash test dummy jumps out of the International Space Station and falls 400 km to the ground: orbit, the northern lights, re-entry at 1,500°C, the coldest layer of the sky, the sound barrier, a thunderstorm and a landing in a net.",
- "tags": [
-  "what if you fell from space",
-  "falling from space",
-  "crash test dummy",
-  "jumping from space",
-  "what if you jumped from the iss",
-  "felix baumgartner",
-  "re-entry",
-  "layers of the atmosphere",
-  "terminal velocity",
-  "science animation",
-  "3d animation",
-  "dummy tries it"
- ],
- "busquedas": [
-  "what if you fell from space",
-  "what if you jumped from the international space station",
-  "layers of the atmosphere explained"
- ],
- "gancho": "Dummy is about to jump out of the International Space Station, and fall four hundred kilometers, all the way to the ground.",
- "lineas": [
-  {
-   "id": "01",
-   "emo": "sorpresa",
-   "escena": "orbita",
-   "accion": "asomar",
-   "pantalla": "400 KM",
-   "capitulo": "The plan",
-   "texto": "Dummy is about to jump out of the International Space Station, and fall four hundred kilometers, all the way to the ground."
-  },
-  {
-   "id": "02",
-   "emo": "tension",
-   "escena": "capas",
-   "alt": 400,
-   "texto": "On the way down, he'll be frozen, set on fire, and pushed past the speed of sound. But the first problem shows up before he even starts falling."
-  },
-  {
-   "id": "03",
-   "emo": "humor",
-   "escena": "lab",
-   "gesto": "empuja",
-   "monitor": "iss",
-   "texto": "The Professor gives him a backpack, a thumbs up, and absolutely no parachute training."
-  },
-  {
-   "id": "04",
-   "emo": "normal",
-   "escena": "orbita",
-   "accion": "saltar",
-   "texto": "Dummy pushes off. And nothing happens. He doesn't fall. He just floats next to the station."
-  },
-  {
-   "id": "05",
-   "emo": "sorpresa",
-   "escena": "orbita",
-   "accion": "flotar",
-   "texto": "That's because the station isn't really floating either. It's falling, all the time. It's just moving sideways so fast that it keeps missing the Earth."
-  },
-  {
-   "id": "06",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 400,
-   "extra": "orbita",
-   "texto": "Twenty eight thousand kilometers per hour. Fast enough to go all the way around the planet in about ninety minutes."
-  },
-  {
-   "id": "07",
-   "emo": "sorpresa",
-   "escena": "orbita",
-   "accion": "flotar",
-   "texto": "That's about ten times faster than a rifle bullet. If Dummy pushed off at walking speed, he'd still be going almost exactly as fast as the station."
-  },
-  {
-   "id": "08",
-   "emo": "sorpresa",
-   "escena": "orbita",
-   "accion": "flotar",
-   "momento": "amanecer",
-   "texto": "Which means the astronauts up here see around sixteen sunrises every single day."
-  },
-  {
-   "id": "09",
-   "emo": "humor",
-   "escena": "orbita",
-   "accion": "flotar",
-   "habla": "dummy",
-   "texto": "So I'm just going to orbit forever?"
-  },
-  {
-   "id": "10",
-   "emo": "normal",
-   "escena": "lab",
-   "gesto": "presenta",
-   "monitor": "freno",
-   "texto": "To actually fall, Dummy has to get rid of that sideways speed. So the Professor sends up a fire extinguisher."
-  },
-  {
-   "id": "11",
-   "emo": "emocion",
-   "escena": "orbita",
-   "accion": "extintor",
-   "texto": "He points it forward, and starts braking. Slowly, his orbit begins to sink."
-  },
-  {
-   "id": "12",
-   "emo": "normal",
-   "escena": "orbita",
-   "accion": "extintor",
-   "texto": "It's a terrible plan. A real spacecraft needs a rocket burn just to start coming down. Dummy has a fire extinguisher and a lot of patience."
-  },
-  {
-   "id": "13",
-   "emo": "normal",
-   "escena": "aurora",
-   "accion": "caer",
-   "capitulo": "The thermosphere",
-   "texto": "Three hundred kilometers. He drops into the glow of the northern lights. Particles from the Sun, crashing into the top of the atmosphere."
-  },
-  {
-   "id": "14",
-   "emo": "sorpresa",
-   "escena": "aurora",
-   "accion": "mirar",
-   "texto": "Up here, the air can reach over a thousand degrees Celsius. But it's so thin, Dummy would actually feel freezing cold."
-  },
-  {
-   "id": "15",
-   "emo": "normal",
-   "escena": "aurora",
-   "accion": "caer",
-   "texto": "The colors depend on the gas. Green comes from oxygen, about a hundred kilometers up. Purple and blue come from nitrogen."
-  },
-  {
-   "id": "16",
-   "emo": "normal",
-   "escena": "aurora",
-   "accion": "caer",
-   "texto": "This layer is called the thermosphere. It's so big that the space station itself flies inside it, along with thousands of satellites."
-  },
-  {
-   "id": "17",
-   "emo": "sorpresa",
-   "escena": "aurora",
-   "accion": "mirar",
-   "texto": "There's still a tiny bit of air up here. It's enough to slowly drag satellites down, so the station has to fire its engines every few months to stay up."
-  },
-  {
-   "id": "18",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 100,
-   "resalta": "karman",
-   "texto": "At one hundred kilometers, he crosses the Karman line. Officially, this is where space ends."
-  },
-  {
-   "id": "19",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 100,
-   "resalta": "karman",
-   "texto": "Cross it, and most of the world counts you as an astronaut. The United States uses a slightly lower line, around eighty kilometers."
-  },
-  {
-   "id": "20",
-   "emo": "tension",
-   "escena": "reentrada",
-   "fase": "inicio",
-   "capitulo": "Re-entry",
-   "texto": "And this is where things go wrong. He's still moving at over twenty five thousand kilometers per hour. And now there's air in the way."
-  },
-  {
-   "id": "21",
-   "emo": "sorpresa",
-   "escena": "reentrada",
-   "fase": "plasma",
-   "texto": "The air in front of him can't get out of the way fast enough. It gets squeezed so hard that it heats up to over fifteen hundred degrees."
-  },
-  {
-   "id": "22",
-   "emo": "miedo",
-   "escena": "reentrada",
-   "fase": "plasma",
-   "accion": "arder",
-   "texto": "It turns into glowing plasma. A ball of fire, with Dummy right in the middle."
-  },
-  {
-   "id": "23",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 90,
-   "extra": "angulo",
-   "texto": "That's why spacecraft come back at a shallow angle, on purpose. Too steep, and they heat up too fast. Too shallow, and they skip off the atmosphere like a stone on a lake."
-  },
-  {
-   "id": "24",
-   "emo": "tension",
-   "escena": "reentrada",
-   "fase": "plasma",
-   "accion": "arder",
-   "texto": "It's the same thing that happens to every spacecraft coming home. That's why the space shuttle was covered in more than twenty thousand heat resistant tiles."
-  },
-  {
-   "id": "25",
-   "emo": "normal",
-   "escena": "reentrada",
-   "fase": "plasma",
-   "texto": "Inside that plasma, radio signals can't get through. For a few minutes, nobody on the ground can talk to the crew. Dummy is on his own."
-  },
-  {
-   "id": "26",
-   "emo": "humor",
-   "escena": "lab",
-   "gesto": "escribe",
-   "monitor": "vida",
-   "texto": "Life number one. The Professor writes down: needs a heat shield."
-  },
-  {
-   "id": "27",
-   "emo": "normal",
-   "escena": "meteoros",
-   "texto": "Up here, this happens all the time. Tiny bits of space rock hit the atmosphere and burn up, every single day. We call them shooting stars."
-  },
-  {
-   "id": "28",
-   "emo": "sorpresa",
-   "escena": "meteoros",
-   "accion": "mirar",
-   "texto": "Most of them are smaller than a grain of sand. But together, dozens of tons of space dust land on the Earth every day."
-  },
-  {
-   "id": "29",
-   "emo": "sorpresa",
-   "escena": "meteoros",
-   "texto": "They glow because they hit the air so fast. Up to seventy times faster than a bullet."
-  },
-  {
-   "id": "30",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 80,
-   "resalta": "mesosfera",
-   "capitulo": "The mesosphere",
-   "texto": "So Dummy tries again, this time with a heat shield. At eighty kilometers, he's in the mesosphere."
-  },
-  {
-   "id": "31",
-   "emo": "sorpresa",
-   "escena": "caida",
-   "alt": 80,
-   "accion": "congelar",
-   "texto": "It's the coldest part of the whole atmosphere. Around minus ninety degrees. Dummy goes from on fire to frozen solid in a few minutes."
-  },
-  {
-   "id": "32",
-   "emo": "misterio",
-   "escena": "caida",
-   "alt": 82,
-   "momento": "nubesnoct",
-   "texto": "The only clouds up here are strange glowing ones, made of ice that forms on leftover meteor dust. They shine blue, long after sunset."
-  },
-  {
-   "id": "33",
-   "emo": "sorpresa",
-   "escena": "caida",
-   "alt": 75,
-   "accion": "caer",
-   "texto": "The mesosphere is also the least explored layer of the atmosphere. Too high for planes and balloons, too low for satellites. Scientists sometimes call it the ignorosphere."
-  },
-  {
-   "id": "34",
-   "emo": "humor",
-   "escena": "lab",
-   "gesto": "presenta",
-   "monitor": "globo",
-   "texto": "The Professor decides that space was a bit ambitious. Next try: start lower. Like the people who actually did this."
-  },
-  {
-   "id": "35",
-   "emo": "normal",
-   "escena": "capsula",
-   "accion": "mirar",
-   "capitulo": "The jump",
-   "texto": "In twenty twelve, Felix Baumgartner rode a giant helium balloon up to thirty nine kilometers, and jumped."
-  },
-  {
-   "id": "36",
-   "emo": "normal",
-   "escena": "capsula",
-   "accion": "mirar",
-   "texto": "The balloon was enormous, but its plastic was thinner than a sandwich bag."
-  },
-  {
-   "id": "37",
-   "emo": "sorpresa",
-   "escena": "capsula",
-   "accion": "mirar",
-   "texto": "From up there, the sky is black in the middle of the day, and you can see the curve of the Earth."
-  },
-  {
-   "id": "38",
-   "emo": "tension",
-   "escena": "capsula",
-   "accion": "asomar",
-   "texto": "And the air is so thin that without a pressure suit, the water in your body would start to boil. Even though it's freezing."
-  },
-  {
-   "id": "39",
-   "emo": "emocion",
-   "escena": "caida",
-   "alt": 38,
-   "accion": "caer",
-   "texto": "Dummy jumps. With almost no air to slow him down, he speeds up incredibly fast."
-  },
-  {
-   "id": "40",
-   "emo": "sorpresa",
-   "escena": "caida",
-   "alt": 34,
-   "accion": "boom",
-   "texto": "In under a minute, he's falling faster than the speed of sound. Around thirteen hundred kilometers per hour, with no plane around him."
-  },
-  {
-   "id": "41",
-   "emo": "humor",
-   "escena": "caida",
-   "alt": 33,
-   "accion": "boom",
-   "texto": "Baumgartner was the first person ever to break the sound barrier with just his body. Dummy is the second. He'd like that noted."
-  },
-  {
-   "id": "42",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 30,
-   "resalta": "ozono",
-   "capitulo": "The stratosphere",
-   "texto": "He's falling through the stratosphere. This is where the ozone layer is, the thin shield that blocks most of the Sun's ultraviolet light."
-  },
-  {
-   "id": "43",
-   "emo": "normal",
-   "escena": "caida",
-   "alt": 25,
-   "accion": "caer",
-   "texto": "Ozone is actually a kind of oxygen. And without this layer, the sunlight on the ground would give you a sunburn in minutes."
-  },
-  {
-   "id": "44",
-   "emo": "miedo",
-   "escena": "caida",
-   "alt": 28,
-   "accion": "girar",
-   "texto": "Then the worst thing that can happen to a skydiver. He starts to spin. Faster, and faster."
-  },
-  {
-   "id": "45",
-   "emo": "tension",
-   "escena": "caida",
-   "alt": 27,
-   "accion": "girar",
-   "texto": "A spin like this can make you pass out. Baumgartner nearly lost control at almost exactly this point."
-  },
-  {
-   "id": "46",
-   "emo": "humor",
-   "escena": "lab",
-   "gesto": "escribe",
-   "monitor": "vida",
-   "texto": "Life number two. Dummy doesn't have any blood, but he does get very dizzy."
-  },
-  {
-   "id": "47",
-   "emo": "normal",
-   "escena": "caida",
-   "alt": 20,
-   "accion": "caer",
-   "texto": "But the lower he falls, the thicker the air gets. And thick air pushes back."
-  },
-  {
-   "id": "48",
-   "emo": "sorpresa",
-   "escena": "capas",
-   "alt": 20,
-   "extra": "terminal",
-   "texto": "Eventually the push of the air matches his weight, and he stops speeding up. It's called terminal velocity. Around two hundred kilometers per hour, lying flat."
-  },
-  {
-   "id": "49",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 20,
-   "extra": "terminal",
-   "texto": "A skydiver falling belly down gets there in about twelve seconds. After that, the speed stays the same all the way down."
-  },
-  {
-   "id": "50",
-   "emo": "normal",
-   "escena": "caida",
-   "alt": 16,
-   "accion": "caer",
-   "texto": "Head first, like a diving bird, you can go much faster. Speed skydivers point themselves straight down and reach over four hundred and fifty kilometers per hour."
-  },
-  {
-   "id": "51",
-   "emo": "normal",
-   "escena": "caida",
-   "alt": 12,
-   "accion": "caer",
-   "capitulo": "The troposphere",
-   "texto": "At twelve kilometers, he enters the troposphere. The bottom layer, where almost all of our weather happens."
-  },
-  {
-   "id": "52",
-   "emo": "sorpresa",
-   "escena": "avion",
-   "accion": "pasar",
-   "texto": "And where the planes fly. Dummy drops past an airliner cruising at eleven kilometers. The passengers were not ready for this."
-  },
-  {
-   "id": "53",
-   "emo": "normal",
-   "escena": "avion",
-   "accion": "pasar",
-   "texto": "Planes fly this high because the air is thinner. There's less drag, so they burn less fuel. But it's too thin to breathe, which is why the cabin is pumped full of air."
-  },
-  {
-   "id": "54",
-   "emo": "miedo",
-   "escena": "avion",
-   "accion": "saludar",
-   "habla": "bolt",
-   "texto": "Professor? He just waved at a plane."
-  },
-  {
-   "id": "55",
-   "emo": "normal",
-   "escena": "avion",
-   "accion": "congelar",
-   "texto": "Outside the plane, it's about minus fifty degrees. Ice starts forming on Dummy's face."
-  },
-  {
-   "id": "56",
-   "emo": "tension",
-   "escena": "tormenta",
-   "accion": "caer",
-   "texto": "Then he falls straight into a thunderstorm. These clouds can tower higher than Mount Everest."
-  },
-  {
-   "id": "57",
-   "emo": "normal",
-   "escena": "tormenta",
-   "accion": "caer",
-   "texto": "At any moment, there are around two thousand thunderstorms happening somewhere on the planet. Dummy found one."
-  },
-  {
-   "id": "58",
-   "emo": "miedo",
-   "escena": "tormenta",
-   "accion": "granizo",
-   "texto": "Inside, the wind blasts upward at over a hundred kilometers per hour, and hailstones get thrown up and down until they're as big as golf balls."
-  },
-  {
-   "id": "59",
-   "emo": "sorpresa",
-   "escena": "tormenta",
-   "accion": "granizo",
-   "texto": "The biggest hailstone ever recorded fell in South Dakota in twenty ten. It was about twenty centimeters across. Bigger than a grapefruit."
-  },
-  {
-   "id": "60",
-   "emo": "sorpresa",
-   "escena": "tormenta",
-   "accion": "rayo",
-   "texto": "And then, lightning. A bolt of lightning is about five times hotter than the surface of the Sun."
-  },
-  {
-   "id": "61",
-   "emo": "humor",
-   "escena": "tormenta",
-   "accion": "rayo",
-   "texto": "Dummy is made of plastic. It does not help as much as he hoped."
-  },
-  {
-   "id": "62",
-   "emo": "humor",
-   "escena": "lab",
-   "gesto": "escribe",
-   "monitor": "vida",
-   "texto": "Life number three. Dummy now has a slightly crispy left arm."
-  },
-  {
-   "id": "63",
-   "emo": "tension",
-   "escena": "caida",
-   "alt": 3,
-   "accion": "caer",
-   "capitulo": "The ground",
-   "texto": "Out of the clouds. Three kilometers left. At this speed, that's about one minute."
-  },
-  {
-   "id": "64",
-   "emo": "tension",
-   "escena": "caida",
-   "alt": 1,
-   "accion": "caer",
-   "texto": "The last kilometer takes less than twenty seconds."
-  },
-  {
-   "id": "65",
-   "emo": "sorpresa",
-   "escena": "caida",
-   "alt": 8.8,
-   "accion": "caer",
-   "texto": "He passes eight thousand eight hundred meters. That's the height of Mount Everest. Climbers up here only get about a third of the oxygen they'd get at sea level."
-  },
-  {
-   "id": "66",
-   "emo": "normal",
-   "escena": "caida",
-   "alt": 2,
-   "accion": "caer",
-   "texto": "This is usually where skydivers open their parachute."
-  },
-  {
-   "id": "67",
-   "emo": "miedo",
-   "escena": "caida",
-   "alt": 1.5,
-   "accion": "buscar",
-   "texto": "Dummy checks his backpack. It's the fire extinguisher. Again."
-  },
-  {
-   "id": "68",
-   "emo": "sorpresa",
-   "escena": "suelo",
-   "fase": "red",
-   "texto": "But the Professor has one more idea. Because someone has actually landed from this high without a parachute."
-  },
-  {
-   "id": "69",
-   "emo": "normal",
-   "escena": "estudio",
-   "foto": "aikins",
-   "texto": "In twenty sixteen, skydiver Luke Aikins jumped from seven and a half kilometers with no parachute at all, and landed in a giant net."
-  },
-  {
-   "id": "70",
-   "emo": "sorpresa",
-   "escena": "estudio",
-   "foto": "aikins",
-   "texto": "The net was about thirty meters wide. He hit it at close to two hundred kilometers per hour, and walked away."
-  },
-  {
-   "id": "71",
-   "emo": "emocion",
-   "escena": "suelo",
-   "fase": "caer",
-   "texto": "So the Professor builds a net. Dummy aims for it. Ten seconds."
-  },
-  {
-   "id": "72",
-   "emo": "tension",
-   "escena": "suelo",
-   "fase": "caer2",
-   "texto": "Five seconds."
-  },
-  {
-   "id": "73",
-   "emo": "humor",
-   "escena": "suelo",
-   "fase": "aterriza",
-   "texto": "He hits it perfectly. Bounces once. And lands on the Professor's car."
-  },
-  {
-   "id": "74",
-   "emo": "normal",
-   "escena": "capas",
-   "alt": 0,
-   "extra": "resumen",
-   "capitulo": "Real proof",
-   "texto": "So, how much of this is real? All of it, except the fire extinguisher. Being in orbit really is falling, and re-entry really does reach thousands of degrees."
-  },
-  {
-   "id": "75",
-   "emo": "normal",
-   "escena": "estudio",
-   "foto": "baumgartner",
-   "texto": "Felix Baumgartner fell for four minutes and nineteen seconds, and reached thirteen hundred and fifty seven kilometers per hour."
-  },
-  {
-   "id": "76",
-   "emo": "sorpresa",
-   "escena": "estudio",
-   "foto": "eustace",
-   "texto": "Two years later, Alan Eustace jumped from even higher. Forty one kilometers, using a balloon and no capsule at all."
-  },
-  {
-   "id": "77",
-   "emo": "normal",
-   "escena": "estudio",
-   "foto": "iss",
-   "texto": "And the space station really is falling. It's just going sideways fast enough to keep missing."
-  },
-  {
-   "id": "78",
-   "emo": "humor",
-   "escena": "lab",
-   "gesto": "presenta",
-   "monitor": "comentarios",
-   "texto": "Where should Dummy fall from next? Tell us in the comments. The Professor already has a list."
-  },
-  {
-   "id": "79",
-   "emo": "humor",
-   "escena": "lab",
-   "gesto": "final",
-   "texto": "And Dummy has asked, very politely, if the next one could start a little closer to the ground."
+  "titulo": "Dropping a Crash Test Dummy From Space",
+  "tipo": "largo",
+  "motor": "cielo",
+  "formato": "como-funciona",
+  "idioma": "en",
+  "descripcion": "What would happen if you fell from space? A crash test dummy jumps out of the International Space Station and falls 400 km to the ground: orbit, the northern lights, re-entry at 1,500°C, the coldest layer of the sky, the sound barrier, a thunderstorm and a landing in a net.",
+  "tags": [
+    "what if you fell from space",
+    "falling from space",
+    "crash test dummy",
+    "jumping from space",
+    "what if you jumped from the iss",
+    "felix baumgartner",
+    "re-entry",
+    "layers of the atmosphere",
+    "terminal velocity",
+    "science animation",
+    "3d animation",
+    "dummy tries it"
+  ],
+  "busquedas": [
+    "what if you fell from space",
+    "what if you jumped from the international space station",
+    "layers of the atmosphere explained"
+  ],
+  "gancho": "Dummy is about to jump out of the International Space Station, and fall four hundred kilometers, all the way to the ground.",
+  "lineas": [
+    {
+      "id": "01",
+      "emo": "sorpresa",
+      "escena": "orbita",
+      "accion": "asomar",
+      "pantalla": "400 KM",
+      "capitulo": "The plan",
+      "texto": "Dummy is about to jump out of the International Space Station, and fall four hundred kilometers, all the way to the ground."
+    },
+    {
+      "id": "02",
+      "emo": "tension",
+      "escena": "capas",
+      "alt": 400,
+      "texto": "On the way down, he'll be frozen, set on fire, and pushed past the speed of sound. But the first problem shows up before he even starts falling."
+    },
+    {
+      "id": "03",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "empuja",
+      "monitor": "iss",
+      "texto": "The Professor gives him a backpack, a thumbs up, and absolutely no parachute training."
+    },
+    {
+      "id": "04",
+      "emo": "normal",
+      "escena": "orbita",
+      "accion": "saltar",
+      "texto": "Dummy pushes off. And nothing happens. He doesn't fall. He just floats next to the station."
+    },
+    {
+      "id": "05",
+      "emo": "sorpresa",
+      "escena": "orbita",
+      "accion": "flotar",
+      "texto": "That's because the station isn't really floating either. It's falling, all the time. It's just moving sideways so fast that it keeps missing the Earth."
+    },
+    {
+      "id": "06",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 400,
+      "extra": "orbita",
+      "texto": "Twenty eight thousand kilometers per hour. Fast enough to go all the way around the planet in about ninety minutes."
+    },
+    {
+      "id": "07",
+      "emo": "sorpresa",
+      "escena": "orbita",
+      "accion": "flotar",
+      "texto": "That's about ten times faster than a rifle bullet. If Dummy pushed off at walking speed, he'd still be going almost exactly as fast as the station."
+    },
+    {
+      "id": "08",
+      "emo": "sorpresa",
+      "escena": "orbita",
+      "accion": "flotar",
+      "momento": "amanecer",
+      "texto": "Which means the astronauts up here see around sixteen sunrises every single day."
+    },
+    {
+      "id": "09",
+      "emo": "humor",
+      "escena": "orbita",
+      "accion": "flotar",
+      "habla": "dummy",
+      "texto": "So I'm just going to orbit forever?"
+    },
+    {
+      "id": "10",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "freno",
+      "texto": "To actually fall, Dummy has to get rid of that sideways speed. So the Professor sends up a fire extinguisher."
+    },
+    {
+      "id": "11",
+      "emo": "emocion",
+      "escena": "orbita",
+      "accion": "extintor",
+      "texto": "He points it forward, and starts braking. Slowly, his orbit begins to sink."
+    },
+    {
+      "id": "12",
+      "emo": "normal",
+      "escena": "orbita",
+      "accion": "extintor",
+      "texto": "It's a terrible plan. A real spacecraft needs a rocket burn just to start coming down. Dummy has a fire extinguisher and a lot of patience."
+    },
+    {
+      "id": "13",
+      "emo": "normal",
+      "escena": "aurora",
+      "accion": "caer",
+      "capitulo": "The thermosphere",
+      "texto": "Three hundred kilometers. He drops into the glow of the northern lights. Particles from the Sun, crashing into the top of the atmosphere."
+    },
+    {
+      "id": "14",
+      "emo": "sorpresa",
+      "escena": "aurora",
+      "accion": "mirar",
+      "texto": "Up here, the air can reach over a thousand degrees Celsius. But it's so thin, Dummy would actually feel freezing cold."
+    },
+    {
+      "id": "15",
+      "emo": "normal",
+      "escena": "aurora",
+      "accion": "caer",
+      "texto": "The colors depend on the gas. Green comes from oxygen, about a hundred kilometers up. Purple and blue come from nitrogen."
+    },
+    {
+      "id": "16",
+      "emo": "normal",
+      "escena": "aurora",
+      "accion": "caer",
+      "texto": "This layer is called the thermosphere. It's so big that the space station itself flies inside it, along with thousands of satellites."
+    },
+    {
+      "id": "17",
+      "emo": "sorpresa",
+      "escena": "aurora",
+      "accion": "mirar",
+      "texto": "There's still a tiny bit of air up here. It's enough to slowly drag satellites down, so the station has to fire its engines every few months to stay up."
+    },
+    {
+      "id": "18",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 100,
+      "resalta": "karman",
+      "texto": "At one hundred kilometers, he crosses the Karman line. Officially, this is where space ends."
+    },
+    {
+      "id": "19",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 100,
+      "resalta": "karman",
+      "texto": "Cross it, and most of the world counts you as an astronaut. The United States uses a slightly lower line, around eighty kilometers."
+    },
+    {
+      "id": "20",
+      "emo": "tension",
+      "escena": "reentrada",
+      "fase": "inicio",
+      "capitulo": "Re-entry",
+      "texto": "And this is where things go wrong. He's still moving at over twenty five thousand kilometers per hour. And now there's air in the way."
+    },
+    {
+      "id": "21",
+      "emo": "sorpresa",
+      "escena": "reentrada",
+      "fase": "plasma",
+      "texto": "The air in front of him can't get out of the way fast enough. It gets squeezed so hard that it heats up to over fifteen hundred degrees."
+    },
+    {
+      "id": "22",
+      "emo": "miedo",
+      "escena": "reentrada",
+      "fase": "plasma",
+      "accion": "arder",
+      "texto": "It turns into glowing plasma. A ball of fire, with Dummy right in the middle."
+    },
+    {
+      "id": "23",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 90,
+      "extra": "angulo",
+      "texto": "That's why spacecraft come back at a shallow angle, on purpose. Too steep, and they heat up too fast. Too shallow, and they skip off the atmosphere like a stone on a lake."
+    },
+    {
+      "id": "24",
+      "emo": "tension",
+      "escena": "reentrada",
+      "fase": "plasma",
+      "accion": "arder",
+      "texto": "It's the same thing that happens to every spacecraft coming home. That's why the space shuttle was covered in more than twenty thousand heat resistant tiles."
+    },
+    {
+      "id": "25",
+      "emo": "normal",
+      "escena": "reentrada",
+      "fase": "plasma",
+      "texto": "Inside that plasma, radio signals can't get through. For a few minutes, nobody on the ground can talk to the crew. Dummy is on his own."
+    },
+    {
+      "id": "26",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "vida",
+      "texto": "Life number one. The Professor writes down: needs a heat shield."
+    },
+    {
+      "id": "27",
+      "emo": "normal",
+      "escena": "meteoros",
+      "texto": "Up here, this happens all the time. Tiny bits of space rock hit the atmosphere and burn up, every single day. We call them shooting stars."
+    },
+    {
+      "id": "28",
+      "emo": "sorpresa",
+      "escena": "meteoros",
+      "accion": "mirar",
+      "texto": "Most of them are smaller than a grain of sand. But together, dozens of tons of space dust land on the Earth every day."
+    },
+    {
+      "id": "29",
+      "emo": "sorpresa",
+      "escena": "meteoros",
+      "texto": "They glow because they hit the air so fast. Up to seventy times faster than a bullet."
+    },
+    {
+      "id": "30",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 80,
+      "resalta": "mesosfera",
+      "capitulo": "The mesosphere",
+      "texto": "So Dummy tries again, this time with a heat shield. At eighty kilometers, he's in the mesosphere."
+    },
+    {
+      "id": "31",
+      "emo": "sorpresa",
+      "escena": "caida",
+      "alt": 80,
+      "accion": "congelar",
+      "texto": "It's the coldest part of the whole atmosphere. Around minus ninety degrees. Dummy goes from on fire to frozen solid in a few minutes."
+    },
+    {
+      "id": "32",
+      "emo": "misterio",
+      "escena": "caida",
+      "alt": 82,
+      "momento": "nubesnoct",
+      "texto": "The only clouds up here are strange glowing ones, made of ice that forms on leftover meteor dust. They shine blue, long after sunset."
+    },
+    {
+      "id": "33",
+      "emo": "sorpresa",
+      "escena": "caida",
+      "alt": 75,
+      "accion": "caer",
+      "texto": "The mesosphere is also the least explored layer of the atmosphere. Too high for planes and balloons, too low for satellites. Scientists sometimes call it the ignorosphere."
+    },
+    {
+      "id": "34",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "globo",
+      "texto": "The Professor decides that space was a bit ambitious. Next try: start lower. Like the people who actually did this."
+    },
+    {
+      "id": "35",
+      "emo": "normal",
+      "escena": "capsula",
+      "accion": "mirar",
+      "capitulo": "The jump",
+      "texto": "In twenty twelve, Felix Baumgartner rode a giant helium balloon up to thirty nine kilometers, and jumped."
+    },
+    {
+      "id": "36",
+      "emo": "normal",
+      "escena": "capsula",
+      "accion": "mirar",
+      "texto": "The balloon was enormous, but its plastic was thinner than a sandwich bag."
+    },
+    {
+      "id": "37",
+      "emo": "sorpresa",
+      "escena": "capsula",
+      "accion": "mirar",
+      "texto": "From up there, the sky is black in the middle of the day, and you can see the curve of the Earth."
+    },
+    {
+      "id": "38",
+      "emo": "tension",
+      "escena": "capsula",
+      "accion": "asomar",
+      "texto": "And the air is so thin that without a pressure suit, the water in your body would start to boil. Even though it's freezing."
+    },
+    {
+      "id": "39",
+      "emo": "emocion",
+      "escena": "caida",
+      "alt": 38,
+      "accion": "caer",
+      "texto": "Dummy jumps. With almost no air to slow him down, he speeds up incredibly fast."
+    },
+    {
+      "id": "40",
+      "emo": "sorpresa",
+      "escena": "caida",
+      "alt": 34,
+      "accion": "boom",
+      "texto": "In under a minute, he's falling faster than the speed of sound. Around thirteen hundred kilometers per hour, with no plane around him."
+    },
+    {
+      "id": "41",
+      "emo": "humor",
+      "escena": "caida",
+      "alt": 33,
+      "accion": "boom",
+      "texto": "Baumgartner was the first person ever to break the sound barrier with just his body. Dummy is the second. He'd like that noted."
+    },
+    {
+      "id": "42",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 30,
+      "resalta": "ozono",
+      "capitulo": "The stratosphere",
+      "texto": "He's falling through the stratosphere. This is where the ozone layer is, the thin shield that blocks most of the Sun's ultraviolet light."
+    },
+    {
+      "id": "43",
+      "emo": "normal",
+      "escena": "caida",
+      "alt": 25,
+      "accion": "caer",
+      "texto": "Ozone is actually a kind of oxygen. And without this layer, the sunlight on the ground would give you a sunburn in minutes."
+    },
+    {
+      "id": "44",
+      "emo": "miedo",
+      "escena": "caida",
+      "alt": 28,
+      "accion": "girar",
+      "texto": "Then the worst thing that can happen to a skydiver. He starts to spin. Faster, and faster."
+    },
+    {
+      "id": "45",
+      "emo": "tension",
+      "escena": "caida",
+      "alt": 27,
+      "accion": "girar",
+      "texto": "A spin like this can make you pass out. Baumgartner nearly lost control at almost exactly this point."
+    },
+    {
+      "id": "46",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "vida",
+      "texto": "Life number two. Dummy doesn't have any blood, but he does get very dizzy."
+    },
+    {
+      "id": "47",
+      "emo": "normal",
+      "escena": "caida",
+      "alt": 20,
+      "accion": "caer",
+      "texto": "But the lower he falls, the thicker the air gets. And thick air pushes back."
+    },
+    {
+      "id": "48",
+      "emo": "sorpresa",
+      "escena": "capas",
+      "alt": 20,
+      "extra": "terminal",
+      "texto": "Eventually the push of the air matches his weight, and he stops speeding up. It's called terminal velocity. Around two hundred kilometers per hour, lying flat."
+    },
+    {
+      "id": "49",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 20,
+      "extra": "terminal",
+      "texto": "A skydiver falling belly down gets there in about twelve seconds. After that, the speed stays the same all the way down."
+    },
+    {
+      "id": "50",
+      "emo": "normal",
+      "escena": "caida",
+      "alt": 16,
+      "accion": "caer",
+      "texto": "Head first, like a diving bird, you can go much faster. Speed skydivers point themselves straight down and reach over four hundred and fifty kilometers per hour."
+    },
+    {
+      "id": "51",
+      "emo": "normal",
+      "escena": "caida",
+      "alt": 12,
+      "accion": "caer",
+      "capitulo": "The troposphere",
+      "texto": "At twelve kilometers, he enters the troposphere. The bottom layer, where almost all of our weather happens."
+    },
+    {
+      "id": "52",
+      "emo": "sorpresa",
+      "escena": "avion",
+      "accion": "pasar",
+      "texto": "And where the planes fly. Dummy drops past an airliner cruising at eleven kilometers. The passengers were not ready for this."
+    },
+    {
+      "id": "53",
+      "emo": "normal",
+      "escena": "avion",
+      "accion": "pasar",
+      "texto": "Planes fly this high because the air is thinner. There's less drag, so they burn less fuel. But it's too thin to breathe, which is why the cabin is pumped full of air."
+    },
+    {
+      "id": "54",
+      "emo": "miedo",
+      "escena": "avion",
+      "accion": "saludar",
+      "habla": "bolt",
+      "texto": "Professor? He just waved at a plane."
+    },
+    {
+      "id": "55",
+      "emo": "normal",
+      "escena": "avion",
+      "accion": "congelar",
+      "texto": "Outside the plane, it's about minus fifty degrees. Ice starts forming on Dummy's face."
+    },
+    {
+      "id": "56",
+      "emo": "sorpresa",
+      "escena": "caida",
+      "alt": 8.8,
+      "accion": "caer",
+      "texto": "He passes eight thousand eight hundred meters. That's the height of Mount Everest. Climbers up here only get about a third of the oxygen they'd get at sea level."
+    },
+    {
+      "id": "57",
+      "emo": "tension",
+      "escena": "tormenta",
+      "accion": "caer",
+      "texto": "Then he falls straight into a thunderstorm. These clouds can tower higher than Mount Everest."
+    },
+    {
+      "id": "58",
+      "emo": "normal",
+      "escena": "tormenta",
+      "accion": "caer",
+      "texto": "At any moment, there are around two thousand thunderstorms happening somewhere on the planet. Dummy found one."
+    },
+    {
+      "id": "59",
+      "emo": "miedo",
+      "escena": "tormenta",
+      "accion": "granizo",
+      "texto": "Inside, the wind blasts upward at over a hundred kilometers per hour, and hailstones get thrown up and down until they're as big as golf balls."
+    },
+    {
+      "id": "60",
+      "emo": "sorpresa",
+      "escena": "tormenta",
+      "accion": "granizo",
+      "texto": "The biggest hailstone ever recorded fell in South Dakota in twenty ten. It was about twenty centimeters across. Bigger than a grapefruit."
+    },
+    {
+      "id": "61",
+      "emo": "sorpresa",
+      "escena": "tormenta",
+      "accion": "rayo",
+      "texto": "And then, lightning. A bolt of lightning is about five times hotter than the surface of the Sun."
+    },
+    {
+      "id": "62",
+      "emo": "humor",
+      "escena": "tormenta",
+      "accion": "rayo",
+      "texto": "Dummy is made of plastic. It does not help as much as he hoped."
+    },
+    {
+      "id": "63",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "vida",
+      "texto": "Life number three. Dummy now has a slightly crispy left arm."
+    },
+    {
+      "id": "64",
+      "emo": "tension",
+      "escena": "caida",
+      "alt": 3,
+      "accion": "caer",
+      "capitulo": "The ground",
+      "texto": "Out of the clouds. Three kilometers left. At this speed, that's about one minute."
+    },
+    {
+      "id": "65",
+      "emo": "normal",
+      "escena": "caida",
+      "alt": 2,
+      "accion": "caer",
+      "texto": "This is usually where skydivers open their parachute."
+    },
+    {
+      "id": "66",
+      "emo": "miedo",
+      "escena": "caida",
+      "alt": 1.5,
+      "accion": "buscar",
+      "texto": "Dummy checks his backpack. It's the fire extinguisher. Again."
+    },
+    {
+      "id": "67",
+      "emo": "tension",
+      "escena": "caida",
+      "alt": 1,
+      "accion": "caer",
+      "texto": "The last kilometer takes less than twenty seconds."
+    },
+    {
+      "id": "68",
+      "emo": "sorpresa",
+      "escena": "suelo",
+      "fase": "red",
+      "texto": "But the Professor has one more idea. Because someone has actually landed from this high without a parachute."
+    },
+    {
+      "id": "69",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "aikins",
+      "texto": "In twenty sixteen, skydiver Luke Aikins jumped from seven and a half kilometers with no parachute at all, and landed in a giant net."
+    },
+    {
+      "id": "70",
+      "emo": "sorpresa",
+      "escena": "estudio",
+      "foto": "aikins",
+      "texto": "The net was about thirty meters wide. He hit it at close to two hundred kilometers per hour, and walked away."
+    },
+    {
+      "id": "71",
+      "emo": "emocion",
+      "escena": "suelo",
+      "fase": "caer",
+      "texto": "So the Professor builds a net. Dummy aims for it. Ten seconds."
+    },
+    {
+      "id": "72",
+      "emo": "tension",
+      "escena": "suelo",
+      "fase": "caer2",
+      "texto": "Five seconds."
+    },
+    {
+      "id": "73",
+      "emo": "humor",
+      "escena": "suelo",
+      "fase": "aterriza",
+      "texto": "He hits it perfectly. Bounces once. And lands on the Professor's car."
+    },
+    {
+      "id": "74",
+      "emo": "normal",
+      "escena": "capas",
+      "alt": 0,
+      "extra": "resumen",
+      "capitulo": "Real proof",
+      "texto": "So, how much of this is real? All of it, except the fire extinguisher. Being in orbit really is falling, and re-entry really does reach thousands of degrees."
+    },
+    {
+      "id": "75",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "baumgartner",
+      "texto": "Felix Baumgartner fell for four minutes and nineteen seconds, and reached thirteen hundred and fifty seven kilometers per hour."
+    },
+    {
+      "id": "76",
+      "emo": "sorpresa",
+      "escena": "estudio",
+      "foto": "eustace",
+      "texto": "Two years later, Alan Eustace jumped from even higher. Forty one kilometers, using a balloon and no capsule at all."
+    },
+    {
+      "id": "77",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "iss",
+      "texto": "And the space station really is falling. It's just going sideways fast enough to keep missing."
+    },
+    {
+      "id": "78",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "comentarios",
+      "texto": "Where should Dummy fall from next? Tell us in the comments. The Professor already has a list."
+    },
+    {
+      "id": "79",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "final",
+      "texto": "And Dummy has asked, very politely, if the next one could start a little closer to the ground."
+    }
+  ],
+  "fuentes": [
+    "NASA, International Space Station facts and figures — https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "NASA, Earth's atmosphere layers — https://science.nasa.gov/earth/earth-atmosphere/",
+    "NOAA / UCAR, Layers of Earth's atmosphere — https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere",
+    "Red Bull Stratos mission data (Baumgartner, 2012) — https://www.redbull.com/int-en/projects/red-bull-stratos",
+    "Alan Eustace, StratEx jump (2014) — https://en.wikipedia.org/wiki/Alan_Eustace",
+    "Luke Aikins, no-parachute jump (2016) — https://en.wikipedia.org/wiki/Luke_Aikins",
+    "NOAA National Severe Storms Laboratory, Lightning basics — https://www.nssl.noaa.gov/education/svrwx101/lightning/",
+    "NASA, Meteors and meteorites — https://science.nasa.gov/solar-system/meteors-meteorites/"
+  ],
+  "miniatura": {
+    "paneles": []
   }
- ],
- "fuentes": [
-  "NASA, International Space Station facts and figures — https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
-  "NASA, Earth's atmosphere layers — https://science.nasa.gov/earth/earth-atmosphere/",
-  "NOAA / UCAR, Layers of Earth's atmosphere — https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere",
-  "Red Bull Stratos mission data (Baumgartner, 2012) — https://www.redbull.com/int-en/projects/red-bull-stratos",
-  "Alan Eustace, StratEx jump (2014) — https://en.wikipedia.org/wiki/Alan_Eustace",
-  "Luke Aikins, no-parachute jump (2016) — https://en.wikipedia.org/wiki/Luke_Aikins",
-  "NOAA National Severe Storms Laboratory, Lightning basics — https://www.nssl.noaa.gov/education/svrwx101/lightning/",
-  "NASA, Meteors and meteorites — https://science.nasa.gov/solar-system/meteors-meteorites/"
- ],
- "miniatura": {
-  "paneles": []
- }
 }

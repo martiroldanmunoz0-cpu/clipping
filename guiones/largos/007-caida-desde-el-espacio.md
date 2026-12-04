@@ -63,18 +63,18 @@ busquedas: what if you fell from space | what if you jumped from the internation
 | 53 |  | [normal] Planes fly this high because the air is thinner. There's less drag, so they burn less fuel. But it's too thin to breathe, which is why the cabin is pumped full of air. |  |  |  |  | avion; accion=pasar |
 | 54 |  | **BOLT:** [miedo] Professor? He just waved at a plane. |  |  |  |  | avion; accion=saludar, habla=bolt |
 | 55 |  | [normal] Outside the plane, it's about minus fifty degrees. Ice starts forming on Dummy's face. |  |  |  |  | avion; accion=congelar |
-| 56 |  | [tension] Then he falls straight into a thunderstorm. These clouds can tower higher than Mount Everest. |  |  |  |  | tormenta; accion=caer |
-| 57 |  | [normal] At any moment, there are around two thousand thunderstorms happening somewhere on the planet. Dummy found one. |  |  |  |  | tormenta; accion=caer |
-| 58 |  | [miedo] Inside, the wind blasts upward at over a hundred kilometers per hour, and hailstones get thrown up and down until they're as big as golf balls. |  |  |  |  | tormenta; accion=granizo |
-| 59 |  | [sorpresa] The biggest hailstone ever recorded fell in South Dakota in twenty ten. It was about twenty centimeters across. Bigger than a grapefruit. |  |  |  |  | tormenta; accion=granizo |
-| 60 |  | [sorpresa] And then, lightning. A bolt of lightning is about five times hotter than the surface of the Sun. |  |  |  |  | tormenta; accion=rayo |
-| 61 |  | [humor] Dummy is made of plastic. It does not help as much as he hoped. |  |  |  |  | tormenta; accion=rayo |
-| 62 |  | [humor] Life number three. Dummy now has a slightly crispy left arm. | Otto explica / empuja / apunta; Dummy reacciona | pantalla del laboratorio, portapapeles | la pantalla cambia de imagen | plano medio, ligero travelling | lab; gesto=escribe, monitor=vida |
-| 63 | The ground | [tension] Out of the clouds. Three kilometers left. At this speed, that's about one minute. |  |  |  |  | caida; alt=3, accion=caer |
-| 64 |  | [tension] The last kilometer takes less than twenty seconds. |  |  |  |  | caida; alt=1, accion=caer |
-| 65 |  | [sorpresa] He passes eight thousand eight hundred meters. That's the height of Mount Everest. Climbers up here only get about a third of the oxygen they'd get at sea level. |  |  |  |  | caida; alt=8.8, accion=caer |
-| 66 |  | [normal] This is usually where skydivers open their parachute. |  |  |  |  | caida; alt=2, accion=caer |
-| 67 |  | [miedo] Dummy checks his backpack. It's the fire extinguisher. Again. |  |  |  |  | caida; alt=1.5, accion=buscar |
+| 56 |  | [sorpresa] He passes eight thousand eight hundred meters. That's the height of Mount Everest. Climbers up here only get about a third of the oxygen they'd get at sea level. |  |  |  |  | caida; alt=8.8, accion=caer |
+| 57 |  | [tension] Then he falls straight into a thunderstorm. These clouds can tower higher than Mount Everest. |  |  |  |  | tormenta; accion=caer |
+| 58 |  | [normal] At any moment, there are around two thousand thunderstorms happening somewhere on the planet. Dummy found one. |  |  |  |  | tormenta; accion=caer |
+| 59 |  | [miedo] Inside, the wind blasts upward at over a hundred kilometers per hour, and hailstones get thrown up and down until they're as big as golf balls. |  |  |  |  | tormenta; accion=granizo |
+| 60 |  | [sorpresa] The biggest hailstone ever recorded fell in South Dakota in twenty ten. It was about twenty centimeters across. Bigger than a grapefruit. |  |  |  |  | tormenta; accion=granizo |
+| 61 |  | [sorpresa] And then, lightning. A bolt of lightning is about five times hotter than the surface of the Sun. |  |  |  |  | tormenta; accion=rayo |
+| 62 |  | [humor] Dummy is made of plastic. It does not help as much as he hoped. |  |  |  |  | tormenta; accion=rayo |
+| 63 |  | [humor] Life number three. Dummy now has a slightly crispy left arm. | Otto explica / empuja / apunta; Dummy reacciona | pantalla del laboratorio, portapapeles | la pantalla cambia de imagen | plano medio, ligero travelling | lab; gesto=escribe, monitor=vida |
+| 64 | The ground | [tension] Out of the clouds. Three kilometers left. At this speed, that's about one minute. |  |  |  |  | caida; alt=3, accion=caer |
+| 65 |  | [normal] This is usually where skydivers open their parachute. |  |  |  |  | caida; alt=2, accion=caer |
+| 66 |  | [miedo] Dummy checks his backpack. It's the fire extinguisher. Again. |  |  |  |  | caida; alt=1.5, accion=buscar |
+| 67 |  | [tension] The last kilometer takes less than twenty seconds. |  |  |  |  | caida; alt=1, accion=caer |
 | 68 |  | [sorpresa] But the Professor has one more idea. Because someone has actually landed from this high without a parachute. |  |  |  |  | suelo; fase=red |
 | 69 |  | [normal] In twenty sixteen, skydiver Luke Aikins jumped from seven and a half kilometers with no parachute at all, and landed in a giant net. | Otto apunta, Dummy pulgar arriba | foto real (polaroid) | la foto sube y se balancea | frontal | estudio; foto=aikins |
 | 70 |  | [sorpresa] The net was about thirty meters wide. He hit it at close to two hundred kilometers per hour, and walked away. | Otto apunta, Dummy pulgar arriba | foto real (polaroid) | la foto sube y se balancea | frontal | estudio; foto=aikins |
