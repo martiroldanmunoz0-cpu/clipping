@@ -233,6 +233,15 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-04 (noche 2): **Analytics activada.** 001: 1.328 vistas, solo 693 «enganchadas» (**52 % se queda**; objetivo ≥ 70 %),
+  28 s de media (64 %), retención 1,20 → 0,76 entre el s 3 y el s 9 (la frase de contexto), 39 % al final. Tráfico: 97 % del
+  feed de Shorts, 33 de búsqueda. Público: EE. UU. 442, Reino Unido 296 (buen RPM). Las cifras de 002–008 tardan 1–2 días.
+  **Los 7 $ de Claude Platform** no son de este repo (no usa la API de Claude): son de **canal-simulaciones**, workflow
+  `alertas.yml` («vigía de noticias», claude-opus-5-5, ~200.000 tokens/llamada, **2 veces cada día laborable** → ~1 $ cada
+  vez: 7,86 $ del 30-nov al 4-dic según su `data/gasto.json`). Youtube-auto también usa la API (`retencion.yml` diario).
+  **Primeros segundos (motor):** zoom de entrada 1,14 → 1 en 0,9 s en la frase 1 de los Shorts; texto del gancho en el
+  fotograma 0; bañera del 006 rehecha (agua a ras, borde, grifo, azulejos, suelo, cámara desde arriba acercándose).
+  006 en re-producción (luego: eliminar el privado programado y volver a subirlo al mismo hueco, 5-dic 18:35 UTC).
 - 2026-12-04 (noche): **plan para monetizar** (`docs/plan-monetizar.md`). Datos: 3 subs, 1.950 vistas; 005 = 147 vistas a las
   4 h (no va peor, es nuevo); 007 publicado, 006/008 programados para el 5 dic. vidIQ sin créditos ni canal conectado.
   `diagnostico.py` ampliado con YouTube Analytics (falla con 403 hasta que el usuario active la API). Motor: en los Shorts el
