@@ -75,6 +75,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   visitas) y **los largos tienen 0 visitas**. Pide investigar cómo salir y **aplicarlo** a Shorts y largos, «bien hecho y
   sin errores». Cree que tiene que ver con el **gancho**.
 - 2026-12-04 — **Fusionar en main** la rama de la jaula de las 1.000 (Shorts 005/006, gancho.py, títulos nuevos).
+- 2026-12-04 — **El canal YA ESTÁ VERIFICADO.** Pide: analizar por qué la gente **no hace clic** en los largos (la **portada es
+  muy importante**, «que te lo curres»), analizar los problemas, y hacer **2 vídeos largos nuevos**.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
