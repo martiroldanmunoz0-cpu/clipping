@@ -172,9 +172,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 
 ## Pendiente
 - [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
-- [ ] **007 «Dropping a Crash Test Dummy From Space»** y **008 «Dropping a Crash Test Dummy Into a Volcano»**: producir
-      (producir.yml en la rama), revisar fotogramas, portada con miniatura.yml tras publicar. Fusionar en main (con
-      permiso) para que salgan en «Aprobar». Largos: 1/semana.
+- [x] **007 «Dropping a Crash Test Dummy From Space»** (8:07) y **008 «Dropping a Crash Test Dummy Into a Volcano»**
+      (8:18) producidos y revisados (Release `video-<guion>`).
+- [ ] Fusionar en main (pedir permiso) para que 007/008 salgan en «Aprobar»; publicar 1/semana y, tras publicar, poner
+      su portada con miniatura.yml (las portadas en paneles ya están en el guion).
 - [ ] Usuario: mandar captura de Studio → Analytics → Alcance de 002/003 (impresiones y CTR): la API no da esos datos.
 - [ ] Shorts-tráiler de 007 y 008 (como 005/006) con `"relacionado"`.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
@@ -222,7 +223,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
   meteoros, caída con cielo/suelo según la altura, globo estratosférico, avión, tormenta, red de Aikins; 79 frases ≈ 8:50) y
   008 volcán, 7 mitos (motor `ep/volcan.js`: lago de lava con shader, erupción con rayos, nube piroclástica, colada, ceniza,
   pómez, lava en el mar; 77 frases ≈ 9:00). Arreglo del motor: el cielo que sigue a la cámara se actualizaba tarde y se
-  recortaba (cúpula negra). `MON` (monitores del lab) exportado en `entornos.js`.
+  recortaba (cúpula negra). `MON` (monitores del lab) exportado en `entornos.js`. Producidos los dos (runs 47299477195 y
+  47299450300, OK): 007 = 8:07, 008 = 8:18; fotogramas revisados, el gancho arranca en plena acción (ISS / cuerda sobre lava).
 - 2026-12-04: **jaula de las 1.000** (`docs/jaula-1000.md`). Datos reales por la API: 001 = 1.346 vistas, 004 = 586, 002 = 1,
   003 = 0, todo público, 1 suscriptor. Causa Shorts: primer fotograma quieto en el plató + frase de presentación + contexto
   en el segundo 3 → el grupo de prueba desliza. Causa largos: sin miniatura (canal sin verificar), títulos iguales a los de
