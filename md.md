@@ -171,7 +171,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] **Usuario (lo más importante): verificar el canal** (youtube.com/verify) → sin eso no hay miniaturas y los largos siguen a 0.
       Después: panel → Vídeos → «🖼 Miniatura» en 002 y 003.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
-- [ ] Producir 005 y 006 (Shorts tráiler con el método nuevo) y publicarlos (1/día). A las 48 h mirar «Visto vs. deslizado» (objetivo ≥ 70 %).
+- [x] 005 y 006 producidos (39 s cada uno, voz clonada + 3D, revisados). Vídeo en gh-pages y Release `video-<guion>`.
+- [ ] Fusionar la rama en main (pedir permiso) para que 005/006 salgan en «Aprobar»; publicarlos 1/día. A las 48 h mirar
+      «Visto vs. deslizado» (objetivo ≥ 70 %).
 - [ ] Lanzar «Diagnóstico del canal» cada pocos días para ver las vistas reales (subir `pedidos/diagnostico/<fecha>.txt`).
 - [x] 001–004 rehechos con el motor nuevo (1440p, profesor Otto con barba, sin LIVES USED, 17/169/172/24 planos).
       Voz nueva de las 4 frases «he» OK (Whisper 100 %).
