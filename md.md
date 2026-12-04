@@ -75,6 +75,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   visitas) y **los largos tienen 0 visitas**. Pide investigar cómo salir y **aplicarlo** a Shorts y largos, «bien hecho y
   sin errores». Cree que tiene que ver con el **gancho**.
 - 2026-12-04 — **Fusionar en main** la rama de la jaula de las 1.000 (Shorts 005/006, gancho.py, títulos nuevos).
+- 2026-12-04 — **URGENTE: monetizar el canal ya** («esta semana o la que viene»). La retención es nula y los Shorts nuevos
+  (005–008) van PEOR (~140 vistas). Da **permiso total** para cambiar lo que haga falta: investigar qué mira el algoritmo,
+  buscar ideas, arreglarlo todo.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
