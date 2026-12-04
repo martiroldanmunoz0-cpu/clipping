@@ -233,6 +233,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
   pómez, lava en el mar; 77 frases ≈ 9:00). Arreglo del motor: el cielo que sigue a la cámara se actualizaba tarde y se
   recortaba (cúpula negra). `MON` (monitores del lab) exportado en `entornos.js`. Producidos los dos (runs 47299477195 y
   47299450300, OK): 007 = 8:07, 008 = 8:18; fotogramas revisados, el gancho arranca en plena acción (ISS / cuerda sobre lava).
+- 2026-12-04: **portadas de 007/008 negras en el panel**: se produjeron con el guion aún con `"paneles": []` (las portadas
+  se añadieron después del lanzamiento). Rehechas con miniatura.yml en la rama (OK). `gancho.py` ahora da ERROR si la
+  miniatura está vacía (no se puede producir así).
 - 2026-12-04: **jaula de las 1.000** (`docs/jaula-1000.md`). Datos reales por la API: 001 = 1.346 vistas, 004 = 586, 002 = 1,
   003 = 0, todo público, 1 suscriptor. Causa Shorts: primer fotograma quieto en el plató + frase de presentación + contexto
   en el segundo 3 → el grupo de prueba desliza. Causa largos: sin miniatura (canal sin verificar), títulos iguales a los de

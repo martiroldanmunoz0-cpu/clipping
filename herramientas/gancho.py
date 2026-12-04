@@ -158,6 +158,9 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
         txt = (m.get("texto") or "").replace("|", " ")
         if not m:
             err.append("sin 'miniatura' en el guion")
+        elif ("paneles" in m and not m["paneles"]) or ("duelo" in m and len(m["duelo"]) != 2) \
+                or (not any(k in m for k in ("paneles", "duelo", "escena")) and not m.get("texto")):
+            err.append("la 'miniatura' está vacía (sin paneles/duelo/escena): saldría una portada NEGRA")
         elif len(txt.split()) > 4:
             err.append(f"texto de miniatura de {len(txt.split())} palabras (máx. 4)")
         elif clave(txt) and clave(txt) <= clave(tit):
