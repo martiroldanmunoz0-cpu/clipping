@@ -23,6 +23,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { path: codigo }
+      - name: Traer las ramas de trabajo (los guiones producidos fuera de main también salen en «Aprobar»)
+        run: |
+          cd codigo
+          for b in $(git ls-remote --heads origin | awk '{print $2}' | sed 's#refs/heads/##' | grep -vx -e gh-pages -e main); do
+            git fetch -q --depth 1 origin "+refs/heads/$b:refs/remotes/origin/$b" || true
+          done
       - name: Montar sitio
         run: |
           mkdir -p sitio/videos
@@ -31,13 +37,27 @@ jobs:
           mkdir -p sitio/marca && cp codigo/canal/marca/*.png sitio/marca/
           cp codigo/PRIVACIDAD.md codigo/TERMINOS.md sitio/ 2>/dev/null || true
           python3 - <<'PY'
-          import json, glob, os
+          import json, glob, os, subprocess
           eps = []
           for f in sorted(glob.glob("codigo/guiones/*/*.json")):
               if "/pruebas/" in f: continue  # guiones de prueba: no salen en el panel
               d = json.load(open(f, encoding="utf-8")); n = os.path.basename(f)[:-5]
               eps.append({"id": n, "tipo": os.path.basename(os.path.dirname(f)), "titulo": d.get("titulo"), "formato": d.get("formato"),
                           "video": os.path.exists(f"sitio/videos/{n}.mp4"), "lineas": len(d.get("lineas", []))})
+          # guiones que solo están en una rama de trabajo: salen si ya tienen vídeo; los botones del panel lanzan los
+          # workflows en esa rama ("rama"). Si está en varias, manda la rama con el commit más reciente.
+          git = lambda *a: subprocess.run(["git", "-C", "codigo", *a], capture_output=True, text=True).stdout
+          ya = {e["id"] for e in eps}
+          ramas = git("for-each-ref", "--sort=-committerdate", "--format=%(refname:strip=3)", "refs/remotes/origin").split()
+          for b in [r for r in ramas if r not in ("HEAD", "main", "gh-pages")]:
+              for f in git("ls-tree", "-r", "--name-only", f"origin/{b}", "--", "guiones").split():
+                  n, tipo = os.path.basename(f)[:-5], os.path.basename(os.path.dirname(f))
+                  if not f.endswith(".json") or "/pruebas/" in f or n in ya or not os.path.exists(f"sitio/videos/{n}.mp4"): continue
+                  try: d = json.loads(git("show", f"origin/{b}:{f}"))
+                  except ValueError: continue
+                  if not isinstance(d, dict) or "lineas" not in d: continue
+                  ya.add(n); eps.append({"id": n, "tipo": tipo, "titulo": d.get("titulo"), "formato": d.get("formato"),
+                                         "video": True, "lineas": len(d["lineas"]), "rama": b})
           pub = json.load(open("codigo/data/publicados.json")) if os.path.exists("codigo/data/publicados.json") else []
           json.dump({"episodios": eps, "publicados": pub}, open("sitio/datos.json", "w"), ensure_ascii=False)
           PY

@@ -27,6 +27,7 @@ window.miniatura = function (cfg) {
   const [o, g] = canvas(OW, OH);
   if (cfg.paneles) return paneles(cfg, o, g, OW, OH);
   if (cfg.escena) return escena(cfg, o, g, OW, OH);
+  if (cfg.duelo) return duelo(cfg, o, g, OW, OH);
   // 1) fondo: el fotograma del episodio, sin textos, más saturado y con zoom
   window.__thumb = true; window.__sinPersonajes = cfg.fondoSolo !== false; window.__thumbCam = cfg.cam || null; window.render(cfg.t); window.__sinPersonajes = false; window.__thumbCam = null;
   const z = cfg.zoom || 1.1, dx = cfg.dx || 0, dy = cfg.dy || 0;
@@ -148,6 +149,37 @@ function paneles(cfg, o, g, OW, OH) {
     if (p.abajo) grande(g, p.abajo, i * pw + pw / 2 - (i === n - 1 ? 60 : 0), OH - 120, Math.min(120, pw * .16), p.colorAbajo || '#ffffff', 'center', -.04, pw * (i === n - 1 ? .72 : .88));
   });
   g.fillStyle = '#ffffff'; for (let i = 1; i < n; i++) g.fillRect(i * pw - gap / 2, 0, gap, OH);
+  window.__thumb = false; return o.toDataURL('image/jpeg', .92);
+}
+// ---------- Estilo DUELO: dos momentos partidos en diagonal + insignia en el centro («VS», «→», «?») ----------
+// "miniatura": { "duelo": [ {panel como en PANELES}, {…} ], "centro": "VS", "colorCentro": "#ff2a2a", "inclinacion": 160 }
+// Para «antes / después» o «esto vs. aquello». Cada lado admite linea, momento, cerca, frente, cam, zoom, dx, dy,
+// etiqueta, color, abajo, efecto, gris, interrogacion.
+function duelo(cfg, o, g, OW, OH) {
+  const P = cfg.duelo.slice(0, 2), k = cfg.inclinacion ?? 160, mid = OW / 2;
+  const forma = i => { g.beginPath(); if (i === 0) { g.moveTo(0, 0); g.lineTo(mid + k, 0); g.lineTo(mid - k, OH); g.lineTo(0, OH); }
+                       else { g.moveTo(mid + k, 0); g.lineTo(OW, 0); g.lineTo(OW, OH); g.lineTo(mid - k, OH); } g.closePath(); };
+  P.forEach((p, i) => {
+    const t = p.t ?? window.lineAt(p.linea, p.momento ?? .5), src = fotograma(p, t), z = p.zoom || 1;
+    const cx = i === 0 ? mid * .5 : mid * 1.5, w = mid + k, sw = src.width, sh = src.height;
+    const dw = Math.max(w, OH * sw / sh) * z, dh = dw * sh / sw;
+    g.save(); forma(i); g.clip();
+    g.filter = `saturate(${p.sat || 1.4}) contrast(1.12) brightness(${p.brillo || 1.05})${p.gris ? ' grayscale(1) brightness(.45)' : ''}`;
+    g.drawImage(src, cx - dw / 2 + (p.dx || 0), OH / 2 - dh / 2 + (p.dy || 0), dw, dh); g.filter = 'none';
+    const gr = g.createLinearGradient(0, 0, 0, OH); gr.addColorStop(0, 'rgba(0,0,0,.35)'); gr.addColorStop(.25, 'rgba(0,0,0,0)'); gr.addColorStop(.75, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,.45)');
+    g.fillStyle = gr; g.fillRect(0, 0, OW, OH);
+    efecto(g, p.efecto, i === 0 ? 0 : mid - k, mid + k, OH);
+    if (p.interrogacion) grande(g, '?', cx, OH * .5, 420, '#ffd21f');
+    g.restore();
+    if (p.etiqueta) etiqueta(g, p.etiqueta, i === 0 ? mid * .42 : mid * 1.58, 34, p.color || '#ff3b30', 96);
+    if (p.abajo) grande(g, p.abajo, i === 0 ? mid * .45 : mid * 1.55, OH - 120, 130, p.colorAbajo || '#ffffff', 'center', -.04, mid * .8);
+  });
+  g.save(); g.lineWidth = 16; g.strokeStyle = '#ffffff'; g.beginPath(); g.moveTo(mid + k, 0); g.lineTo(mid - k, OH); g.stroke(); g.restore();
+  if (cfg.centro) { // insignia redonda en el centro
+    const r = 120; g.save(); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 30; g.fillStyle = cfg.colorCentro || '#ff2a2a';
+    g.beginPath(); g.arc(mid, OH / 2, r, 0, 6.283); g.fill(); g.shadowBlur = 0; g.lineWidth = 14; g.strokeStyle = '#fff'; g.stroke(); g.restore();
+    grande(g, cfg.centro, mid, OH / 2 + 6, 120, '#ffffff', 'center', 0, r * 1.6);
+  }
   window.__thumb = false; return o.toDataURL('image/jpeg', .92);
 }
 // ---------- Estilo ESCENA: el momento imposible a pantalla completa, Dummy DENTRO de la escena ----------

@@ -33,6 +33,14 @@
 - Probar en local: `node herramientas/anim3d/render.js salida/<NNN> --k 1 --portada --cfg prueba.json --out x.jpg`.
 - Estilo `"escena": true` para una sola imagen a pantalla completa con Dummy dentro (texto ≤ 2 palabras).
 
+## Variedad (instrucción del usuario, 4 dic. 2026)
+- Las portadas de 002, 003, 007 y 008 (paneles-3) **no se tocan**.
+- **Cada largo nuevo cambia de diseño respecto al anterior**: rotar **escena** (un momento a pantalla completa, con
+  círculo/flecha), **duelo** (dos momentos en diagonal con «VS»/«→» en el centro: mito vs. realidad, antes vs. después),
+  **paneles-2** y **paneles-3**. Cambiar también la paleta dominante (no siempre naranja/fuego).
+- `gancho.py` da ERROR si un largo nuevo (≥ 009) repite el diseño del anterior.
+- Duelo: `{"duelo": [{"linea": "08", "etiqueta": "MYTH", "abajo": "SINKS?", "cerca": 2.6}, {…}], "centro": "VS"}`.
+
 ## Títulos
 - **Nunca el título exacto de la búsqueda** (lo tienen 20 clones). Búsqueda + giro propio, ≤ 50 caracteres.
 - Nuestro giro de marca: **es un muñeco de pruebas de choque de verdad** («Crash Test Dummy»): «Dropping a Crash

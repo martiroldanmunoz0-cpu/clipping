@@ -199,10 +199,14 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
     return r.status === 204 ? null : r.json();
   }
   const need = () => { if (!token) { $("#dlg").showModal(); return true; } return false; };
+  // el vídeo puede estar aún solo en una rama de trabajo (sin fusionar en main): publicar, miniatura y producir se
+  // lanzan en esa rama (allí está el guion); reprogramar/eliminar siempre en main (guardan el registro en su rama)
+  const EN_RAMA = new Set(["publicar.yml", "miniatura.yml", "producir.yml"]);
+  const ramaDe = (wf, id) => (EN_RAMA.has(wf) && (DATA.episodios.find(e => e.id === id) || {}).rama) || "main";
   async function dispatch(wf, inputs) {
     if (need()) return null;
     const t0 = Date.now();
-    try { await gh(`/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main", inputs }) }); setTimeout(loadRuns, 4000); return t0; }
+    try { await gh(`/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref: ramaDe(wf, inputs.guion), inputs }) }); setTimeout(loadRuns, 4000); return t0; }
     catch (e) { toast("No se pudo lanzar (" + e.message + ")", true); return null; }
   }
   // espera a que termine la ejecución del workflow cuyo título contiene `id`

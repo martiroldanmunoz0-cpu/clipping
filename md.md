@@ -77,6 +77,12 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-04 — **Fusionar en main** la rama de la jaula de las 1.000 (Shorts 005/006, gancho.py, títulos nuevos).
 - 2026-12-04 — **El canal YA ESTÁ VERIFICADO.** Pide: analizar por qué la gente **no hace clic** en los largos (la **portada es
   muy importante**, «que te lo curres»), analizar los problemas, y hacer **2 vídeos largos nuevos**.
+- 2026-12-04 — **Los vídeos terminados tienen que salir SOLOS en «Aprobar»**, sin tener que decir «fusiónalos». **NO
+  fusionar** 007/008 en main. (Hecho: el panel lista también los guiones de las ramas de trabajo que ya tienen vídeo, y
+  Publicar/Miniatura/Rehacer se lanzan en esa rama.)
+- 2026-12-04 — **Portadas**: las de los largos actuales están bien y **NO se tocan** (002, 003, 007, 008). Pero **las de los
+  próximos largos no pueden parecerse tanto entre sí**: cambiar de diseño en cada vídeo (escena / duelo / paneles-2 /
+  paneles-3; `gancho.py` da error si se repite el del largo anterior).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -174,8 +180,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
 - [x] **007 «Dropping a Crash Test Dummy From Space»** (8:07) y **008 «Dropping a Crash Test Dummy Into a Volcano»**
       (8:18) producidos y revisados (Release `video-<guion>`).
-- [ ] Fusionar en main (pedir permiso) para que 007/008 salgan en «Aprobar»; publicar 1/semana y, tras publicar, poner
-      su portada con miniatura.yml (las portadas en paneles ya están en el guion).
+- [ ] 007/008: NO fusionar (el usuario no quiere). Salen solos en «Aprobar» en cuanto el cambio del panel (pagina.yml +
+      web/index.html) esté en main — necesita permiso UNA vez solo para esos 2 archivos. Publicar 1/semana.
 - [ ] Usuario: mandar captura de Studio → Analytics → Alcance de 002/003 (impresiones y CTR): la API no da esos datos.
 - [ ] Shorts-tráiler de 007 y 008 (como 005/006) con `"relacionado"`.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
