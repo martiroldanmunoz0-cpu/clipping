@@ -37,7 +37,7 @@ for q in sys.argv[1:]:
     d = OUT / re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-")
     d.mkdir(parents=True, exist_ok=True)
     ids = [i["id"]["videoId"] for i in yt.search().list(part="id", q=q, type="video", maxResults=15, regionCode="US",
-                                                        relevanceLanguage="en", videoDuration="medium").execute()["items"]]
+                                                        relevanceLanguage="en", videoDuration="medium").execute()["items"] if i["id"].get("videoId")]
     vids = yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids)).execute()["items"]
     chs = {c["id"]: c for c in yt.channels().list(part="statistics", id=",".join({v["snippet"]["channelId"] for v in vids})).execute()["items"]}
     res = []
