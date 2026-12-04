@@ -105,7 +105,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   3. Búsqueda: 3 búsquedas objetivo por vídeo, en título + 2 primeras líneas de descripción +
      dichas en el primer minuto. Capítulos siempre.
   4. Evitar: consejo médico, crímenes recientes, política, tragedias. Salud = minoría y con fuente.
-  5. Ritmo: máx. 1 Short/día + 1 largo/semana al principio.
+  5. Ritmo: **2 Shorts/día** (13:00 y 19:00 España, temas distintos) + 1 largo/semana con 3–4 Shorts-tráiler (desde 2026-12-04, `docs/plan-monetizar.md`).
   6. Los Shorts sirven para crecer; el dinero lo dan los largos.
 - **Herramientas:** skills de Jake Schincariol (`youtube-agent-skill`, MIT) en
   `.claude/skills/yt-*`: `/yt-script`, `/yt-package`, `/yt-seo`, `/yt-shorts`, `/yt-chapters`,
@@ -135,6 +135,7 @@ md.md                       ← este archivo (memoria)
 CLAUDE.md                   ← obliga a leer y actualizar md.md
 docs/algoritmo.md           ← cómo funciona el algoritmo
 docs/nicho.md               ← nicho, referencia, ideas, qué evitar
+docs/plan-monetizar.md      ← requisitos reales (1.000 subs + 4.000 h o 10 M Shorts; se DOBLA el 1-feb-2027), qué mira el algoritmo, plan
 docs/jaula-1000.md          ← POR QUÉ los Shorts se paran en ~1.000 y los largos en 0 (datos reales) + reglas de gancho
 herramientas/gancho.py      ← control de gancho/retención (obligatorio; producir.yml no produce guiones nuevos que no lo pasen)
 herramientas/diagnostico.py ← vistas y estado REAL de cada vídeo (workflow diagnostico.yml → data/diagnostico.json)
@@ -181,6 +182,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Usuario: activar la YouTube Analytics API** (https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=694042903098)
+      → luego relanzar Diagnóstico: `diagnostico.py` ya pide retención, vistas enganchadas y tráfico por vídeo.
+- [ ] Shorts 009 (lava → 008) y 010 (espacio → 007) en producción (rama claude/sweet-feynman-c21uwk). Revisar y que el usuario apruebe.
+- [ ] Usuario: «Vídeo relacionado» 009 → 008 y 010 → 007. Captura de «Visto vs. deslizado» del 005 a las 48 h.
+- [ ] Objetivo: monetizar **antes del 1-feb-2027** (después piden el doble). 2 Shorts/día; 3–4 Shorts-tráiler por largo.
 - [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
 - [x] **007 «Dropping a Crash Test Dummy From Space»** (8:07) y **008 «Dropping a Crash Test Dummy Into a Volcano»**
       (8:18) producidos y revisados (Release `video-<guion>`).
@@ -224,6 +230,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-04 (noche): **plan para monetizar** (`docs/plan-monetizar.md`). Datos: 3 subs, 1.950 vistas; 005 = 147 vistas a las
+  4 h (no va peor, es nuevo); 007 publicado, 006/008 programados para el 5 dic. vidIQ sin créditos ni canal conectado.
+  `diagnostico.py` ampliado con YouTube Analytics (falla con 403 hasta que el usuario active la API). Motor: en los Shorts el
+  texto del gancho sale ya en el fotograma 0 (antes entraba a los 0,25 s). Shorts nuevos 009 «You wouldn't sink in lava»
+  (volcan, formato mito-o-verdad) y 010 «He jumped from space with no parachute» (cielo, como-funciona), probados en vertical.
 - 2026-12-04: **por qué no hay clics** (`docs/portadas.md`, datos de `herramientas/competencia.py` → `data/competencia/`): el
   nicho «what if / how long would you survive» está lleno de clones IA con el MISMO título (2–167 vistas); las portadas que
   ganan enseñan **qué le pasa al personaje** o **comparan en paneles**; las nuestras eran Dummy con brazos arriba, amarillo
