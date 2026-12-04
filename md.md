@@ -191,7 +191,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 ## Pendiente
 - [ ] **Usuario: activar la YouTube Analytics API** (https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=694042903098)
       → luego relanzar Diagnóstico: `diagnostico.py` ya pide retención, vistas enganchadas y tráfico por vídeo.
-- [ ] Shorts 009 (lava → 008) y 010 (espacio → 007) en producción (rama claude/sweet-feynman-c21uwk). Revisar y que el usuario apruebe.
+- [x] Shorts 009 (lava → 008, 36 s) y 010 (espacio → 007, 37 s) producidos con zoom de entrada y revisados (rama claude/sweet-feynman-c21uwk).
+- [ ] Usuario: aprobar 009 y 010 en «Aprobar» (huecos 13:00 / 19:00 España).
+- [x] 006 rehecho (bañera legible) y re-subido: id QvQxut0oab0, se publica 5-dic 18:35 UTC (el privado viejo borrado).
 - [ ] Usuario: «Vídeo relacionado» 009 → 008 y 010 → 007. Captura de «Visto vs. deslizado» del 005 a las 48 h.
 - [ ] Objetivo: monetizar **antes del 1-feb-2027** (después piden el doble). 2 Shorts/día; 3–4 Shorts-tráiler por largo.
 - [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
