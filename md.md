@@ -171,8 +171,12 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Usuario (lo más importante): verificar el canal** (youtube.com/verify) → sin eso no hay miniaturas y los largos siguen a 0.
-      Después: panel → Vídeos → «🖼 Miniatura» en 002 y 003.
+- [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
+- [ ] **007 «Dropping a Crash Test Dummy From Space»** y **008 «Dropping a Crash Test Dummy Into a Volcano»**: producir
+      (producir.yml en la rama), revisar fotogramas, portada con miniatura.yml tras publicar. Fusionar en main (con
+      permiso) para que salgan en «Aprobar». Largos: 1/semana.
+- [ ] Usuario: mandar captura de Studio → Analytics → Alcance de 002/003 (impresiones y CTR): la API no da esos datos.
+- [ ] Shorts-tráiler de 007 y 008 (como 005/006) con `"relacionado"`.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
 - [x] 005 y 006 producidos (39 s cada uno, voz clonada + 3D, revisados). Vídeo en gh-pages y Release `video-<guion>`.
 - [x] Rama fusionada en main (2026-12-04). [ ] Publicar 005/006 desde «Aprobar», 1/día. A las 48 h mirar
@@ -208,6 +212,17 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-04: **por qué no hay clics** (`docs/portadas.md`, datos de `herramientas/competencia.py` → `data/competencia/`): el
+  nicho «what if / how long would you survive» está lleno de clones IA con el MISMO título (2–167 vistas); las portadas que
+  ganan enseñan **qué le pasa al personaje** o **comparan en paneles**; las nuestras eran Dummy con brazos arriba, amarillo
+  sobre amarillo y texto enorme. Hecho: modo `"paneles"` en `miniatura.js` (primer plano automático `cerca`/`frente`,
+  etiqueta de color arriba, palabra de consecuencia abajo, efectos calor/fuego/hielo, último panel gris con «?», o `cam`
+  propia), portadas nuevas de 002 y 003 en YouTube. Títulos con giro de marca: **«Crash Test Dummy»** (nadie lo usa).
+  **2 largos nuevos**: 007 caída desde la ISS (motor `ep/cielo.js`: órbita, capas de la atmósfera, aurora, reentrada,
+  meteoros, caída con cielo/suelo según la altura, globo estratosférico, avión, tormenta, red de Aikins; 79 frases ≈ 8:50) y
+  008 volcán, 7 mitos (motor `ep/volcan.js`: lago de lava con shader, erupción con rayos, nube piroclástica, colada, ceniza,
+  pómez, lava en el mar; 77 frases ≈ 9:00). Arreglo del motor: el cielo que sigue a la cámara se actualizaba tarde y se
+  recortaba (cúpula negra). `MON` (monitores del lab) exportado en `entornos.js`.
 - 2026-12-04: **jaula de las 1.000** (`docs/jaula-1000.md`). Datos reales por la API: 001 = 1.346 vistas, 004 = 586, 002 = 1,
   003 = 0, todo público, 1 suscriptor. Causa Shorts: primer fotograma quieto en el plató + frase de presentación + contexto
   en el segundo 3 → el grupo de prueba desliza. Causa largos: sin miniatura (canal sin verificar), títulos iguales a los de
