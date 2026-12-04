@@ -90,6 +90,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-04 — Ha **activado la YouTube Analytics API**. Pregunta en qué se le fueron **7 $ de Claude Platform** (créditos de la
   API) si Claude «no ha gastado nada». Pide cambiar lo que haga falta **de los primeros segundos** de los vídeos (no el
   estilo de animación ni el formato).
+- 2026-12-04 — **Que NADA gaste de la API de Claude.** Hecho: desactivados (GitHub → Actions → «Disable», reversible) todos
+  los workflows con `ANTHROPIC_API_KEY`: canal-simulaciones `alertas.yml`, `ideas.yml`; Youtube-auto `historia`, `largo`,
+  `miniatura`, `pedido`, `rehacer`, `rendimiento`, `retencion`, `semanal_montar`. Los que siguen activos no tienen la clave.
+  **No volver a activarlos sin que lo pida.** `clipping` no usa la API de Claude.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
