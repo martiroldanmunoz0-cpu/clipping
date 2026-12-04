@@ -287,16 +287,20 @@ footer{color:var(--mute);font-size:12px;padding:30px 16px;text-align:center}
         </div></div></div>`; }).join("")
       : `<p class="tag">No hay nada pendiente. 🎉 Cuando haya vídeos nuevos aparecerán aquí.</p>`;
   }
-  // siguiente hueco libre: Shorts 1 al día, largos 1 a la semana, a las 19:00 de España (13:00 en Nueva York)
+  // siguiente hueco libre: Shorts 2 al día (13:00 y 19:00 de España), largos 1 a la semana a las 19:00 (docs/plan-monetizar.md)
   function nextSlot(id) {
     const e = DATA.episodios.find(x => x.id === id) || {}, largo = isLargo(e);
     const tipoDe = g => isLargo(DATA.episodios.find(x => x.id === g) || {});
     const ocupados = DATA.publicados.filter(p => tipoDe(p.guion) === largo).map(p => new Date(p.publica));
-    for (let i = 1; i < 120; i++) {
-      const d = parts(new Date(Date.now() + i * 86400000), TZ).date, when = madridToDate(d, "19:00");
-      const lejos = ocupados.every(t => Math.abs(t - when) >= (largo ? 7 : 1) * 86400000 - 3600000);
-      const libre = DATA.publicados.every(p => Math.abs(new Date(p.publica) - when) >= 3 * 3600000);
-      if (lejos && libre) return when;
+    const horas = largo ? ["19:00"] : ["13:00", "19:00"], ahora = Date.now() + 3600000;
+    for (let i = 0; i < 120; i++) {
+      const d = parts(new Date(Date.now() + i * 86400000), TZ).date;
+      for (const h of horas) {
+        const when = madridToDate(d, h); if (when < ahora) continue;
+        const lejos = ocupados.every(t => Math.abs(t - when) >= (largo ? 7 * 86400000 : 5 * 3600000) - 3600000);
+        const libre = DATA.publicados.every(p => Math.abs(new Date(p.publica) - when) >= 3 * 3600000);
+        if (lejos && libre) return when;
+      }
     }
     return madridToDate(parts(new Date(Date.now() + 86400000), TZ).date, "19:00");
   }
