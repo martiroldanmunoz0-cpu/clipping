@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-04T07:03:48.559857+00:00",
+ "fecha": "2026-12-04T22:07:40.167926+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
   "estadisticas": {
-   "viewCount": "1891",
-   "subscriberCount": "1",
+   "viewCount": "1950",
+   "subscriberCount": "3",
    "hiddenSubscriberCount": false,
-   "videoCount": "4"
+   "videoCount": "6"
   },
   "status": {
    "privacyStatus": "public",
@@ -29,8 +29,8 @@
    "duracion": "PT44S",
    "publicado": "2026-12-02T19:15:25Z",
    "estadisticas": {
-    "viewCount": "1346",
-    "likeCount": "22",
+    "viewCount": "1359",
+    "likeCount": "23",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
@@ -69,7 +69,7 @@
    "duracion": "PT8M32S",
    "publicado": "2026-12-03T18:35:06Z",
    "estadisticas": {
-    "viewCount": "4",
+    "viewCount": "20",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -89,13 +89,96 @@
    "duracion": "PT53S",
    "publicado": "2026-12-03T13:00:30Z",
    "estadisticas": {
-    "viewCount": "586",
+    "viewCount": "630",
     "likeCount": "11",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
    },
    "problemas": []
+  },
+  {
+   "guion": "005-agujero-que-atraviesa-la-tierra",
+   "video_id": "VrzwaoByaVA",
+   "titulo": "What if you jumped into a hole through the Earth?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT40S",
+   "publicado": "2026-12-04T18:00:23Z",
+   "estadisticas": {
+    "viewCount": "147",
+    "likeCount": "4",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "006-saturno-flota",
+   "video_id": "er9M5Jpmy8A",
+   "titulo": "Saturn would float in your bathtub",
+   "privacidad": "private",
+   "publishAt": "2026-12-05T18:35:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT40S",
+   "publicado": "2026-12-04T08:01:53Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "007-caida-desde-el-espacio",
+   "video_id": "XW1KZ9DAIiM",
+   "titulo": "Dropping a Crash Test Dummy From Space",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M8S",
+   "publicado": "2026-12-04T20:00:18Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "008-volcan",
+   "video_id": "c-AAEumZnnU",
+   "titulo": "Dropping a Crash Test Dummy Into a Volcano",
+   "privacidad": "private",
+   "publishAt": "2026-12-05T20:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M18S",
+   "publicado": "2026-12-04T13:55:15Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
   }
- ]
+ ],
+ "analitica": {
+  "error": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-04&metrics=views%2CengagedViews%2CestimatedMinutesWatched%2CaverageViewDuration%2CaverageViewPercentage%2Clikes%2Cshares%2CsubscribersGained&dimensions=video&sort=-views&maxResults=50&alt=json returned \"YouTube Analytics API has not been used in project 694042903098 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=694042903098 then retry. If you enabled this API"
+ }
 }
