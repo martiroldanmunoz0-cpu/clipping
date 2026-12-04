@@ -212,7 +212,7 @@ const GN = 1600, groundGeo = new THREE.PlaneGeometry(GN, GN, 160, 160); groundGe
 const groundBase = Float32Array.from(groundGeo.attributes.position.array);
 const cloudGeo = new THREE.PlaneGeometry(GN, GN, 80, 80); cloudGeo.rotateX(-Math.PI / 2); const cloudBase = Float32Array.from(cloudGeo.attributes.position.array);
 {
-  sky.mat = skyMat('#05060f', '#6fa8ff'); sky.dome = new THREE.Mesh(new THREE.SphereGeometry(380, 48, 24), sky.mat); sky.dome.onBeforeRender = () => sky.dome.position.copy(cam.position); SKY.add(sky.dome);
+  sky.mat = skyMat('#05060f', '#6fa8ff'); sky.dome = new THREE.Mesh(new THREE.SphereGeometry(380, 48, 24), sky.mat); sky.dome.onBeforeRender = () => { sky.dome.position.copy(cam.position); sky.dome.updateMatrixWorld(); }; SKY.add(sky.dome);
   SKY.fog = new THREE.Fog('#bcd8ff', 120, 380);
   sky.hemi = new THREE.HemisphereLight('#dfeeff', '#4a6a3a', 1.0); SKY.add(sky.hemi);
   sky.sun = new THREE.DirectionalLight('#fff3e2', 2.4); sky.sun.position.set(8, 12, -6); sky.sun.castShadow = true; sky.sun.shadow.mapSize.set(1024, 1024);
@@ -396,7 +396,7 @@ function sceneTormenta(lt, d, t, line, i) {
 const SUE = new THREE.Scene(); const sue = {};
 const netGeo = new THREE.PlaneGeometry(30, 30, 40, 40); netGeo.rotateX(-Math.PI / 2); const netBase = Float32Array.from(netGeo.attributes.position.array);
 {
-  { const dm = new THREE.Mesh(new THREE.SphereGeometry(380, 32, 16), skyMat('#3f7fd6', '#e2f0ff')); dm.onBeforeRender = () => dm.position.copy(cam.position); SUE.add(dm); }
+  { const dm = new THREE.Mesh(new THREE.SphereGeometry(380, 32, 16), skyMat('#3f7fd6', '#e2f0ff')); dm.onBeforeRender = () => { dm.position.copy(cam.position); dm.updateMatrixWorld(); }; SUE.add(dm); }
   SUE.fog = new THREE.Fog('#d8ebff', 150, 380);
   SUE.add(new THREE.HemisphereLight('#e8f2ff', '#5a7a3a', 1.1));
   const sun = new THREE.DirectionalLight('#fff3e2', 2.6); sun.position.set(30, 60, 20); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
