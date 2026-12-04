@@ -80,6 +80,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-04 — **Los vídeos terminados tienen que salir SOLOS en «Aprobar»**, sin tener que decir «fusiónalos». **NO
   fusionar** 007/008 en main. (Hecho: el panel lista también los guiones de las ramas de trabajo que ya tienen vídeo, y
   Publicar/Miniatura/Rehacer se lanzan en esa rama.)
+- 2026-12-04 — Permiso para subir a main **solo** pagina.yml + web/index.html (panel automático). Hecho.
 - 2026-12-04 — **Portadas**: las de los largos actuales están bien y **NO se tocan** (002, 003, 007, 008). Pero **las de los
   próximos largos no pueden parecerse tanto entre sí**: cambiar de diseño en cada vídeo (escena / duelo / paneles-2 /
   paneles-3; `gancho.py` da error si se repite el del largo anterior).
@@ -180,8 +181,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
 - [x] **007 «Dropping a Crash Test Dummy From Space»** (8:07) y **008 «Dropping a Crash Test Dummy Into a Volcano»**
       (8:18) producidos y revisados (Release `video-<guion>`).
-- [ ] 007/008: NO fusionar (el usuario no quiere). Salen solos en «Aprobar» en cuanto el cambio del panel (pagina.yml +
-      web/index.html) esté en main — necesita permiso UNA vez solo para esos 2 archivos. Publicar 1/semana.
+- [x] 007/008: NO fusionados (el usuario no quiere). El cambio del panel (pagina.yml + web/index.html) se subió a main con
+      permiso (2026-12-04, solo esos 2 archivos): los vídeos de las ramas de trabajo salen solos en «Aprobar».
+      Ojo: si se cambian publicar.yml / miniatura.yml / producir.yml en main, cambiarlos igual en la rama (se lanzan desde allí).
 - [ ] Usuario: mandar captura de Studio → Analytics → Alcance de 002/003 (impresiones y CTR): la API no da esos datos.
 - [ ] Shorts-tráiler de 007 y 008 (como 005/006) con `"relacionado"`.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
