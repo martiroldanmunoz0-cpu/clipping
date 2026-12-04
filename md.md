@@ -74,6 +74,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-04 — **Problema: «la jaula de las 1000 visualizaciones»** (le ha pasado en 3 canales: los Shorts se quedan en ~1000
   visitas) y **los largos tienen 0 visitas**. Pide investigar cómo salir y **aplicarlo** a Shorts y largos, «bien hecho y
   sin errores». Cree que tiene que ver con el **gancho**.
+- 2026-12-04 — **Fusionar en main** la rama de la jaula de las 1.000 (Shorts 005/006, gancho.py, títulos nuevos).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -172,7 +173,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
       Después: panel → Vídeos → «🖼 Miniatura» en 002 y 003.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
 - [x] 005 y 006 producidos (39 s cada uno, voz clonada + 3D, revisados). Vídeo en gh-pages y Release `video-<guion>`.
-- [ ] Fusionar la rama en main (pedir permiso) para que 005/006 salgan en «Aprobar»; publicarlos 1/día. A las 48 h mirar
+- [x] Rama fusionada en main (2026-12-04). [ ] Publicar 005/006 desde «Aprobar», 1/día. A las 48 h mirar
       «Visto vs. deslizado» (objetivo ≥ 70 %).
 - [ ] Lanzar «Diagnóstico del canal» cada pocos días para ver las vistas reales (subir `pedidos/diagnostico/<fecha>.txt`).
 - [x] 001–004 rehechos con el motor nuevo (1440p, profesor Otto con barba, sin LIVES USED, 17/169/172/24 planos).
