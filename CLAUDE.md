@@ -9,4 +9,5 @@ Reglas:
 - Responde siempre en español.
 - La voz es IA generada por el usuario: los guiones son para que esa voz los lea en voz alta,
   con etiquetas [emoción] por frase (ver `herramientas/tono.py`).
-- Todo guion sigue `guiones/PLANTILLA.md` y pasa `herramientas/repeticion.py` antes de darse por bueno.
+- Todo guion sigue `guiones/PLANTILLA.md` y pasa `herramientas/gancho.py` (gancho y retención, ver
+  `docs/jaula-1000.md`) y `herramientas/repeticion.py` antes de darse por bueno.

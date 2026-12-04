@@ -13,7 +13,7 @@ Formato de guion recomendado (cabecera opcional):
     formato: que-pasaria-si | como-funciona | historia-real | mito-o-verdad | respuesta-comentario
     gancho: La primera frase hablada
 """
-import os, re, sys, unicodedata
+import json, os, re, sys, unicodedata
 from collections import Counter
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "guiones")
@@ -64,8 +64,14 @@ def todos():
 def revisar(nuevo, anteriores):
     n = leer(nuevo)
     avisos = []
+    # Un Short que es el «tráiler» de un largo (campo "relacionado" del .json) puede parecerse a ESE largo:
+    # comparte escenas y datos a propósito, para mandar al espectador al vídeo completo.
+    js = os.path.splitext(nuevo)[0] + ".json"
+    rel = json.load(open(js, encoding="utf-8")).get("relacionado") if os.path.exists(js) else None
     for r in anteriores:
         if os.path.abspath(r) == os.path.abspath(nuevo):
+            continue
+        if rel and os.path.basename(r).startswith(rel):
             continue
         a = leer(r)
         s = similitud(n["tri"], a["tri"])

@@ -5,6 +5,9 @@
 > codifican los skills de Jake Schincariol. Las cifras concretas que circulan por blogs
 > ("1,7 s de media antes de deslizar", etc.) son orientativas, no oficiales.
 
+> **Ver también `docs/jaula-1000.md`**: diagnóstico con datos reales del canal (Shorts parados en ~1.000,
+> largos con 0) y las reglas de gancho que comprueba `herramientas/gancho.py`.
+
 ## La idea clave
 
 El algoritmo no recomienda *vídeos*, recomienda *a personas*. Para cada espectador se hace una

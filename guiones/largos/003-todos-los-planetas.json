@@ -1,8 +1,8 @@
 {
- "titulo": "What If You Visited Every Planet in the Solar System?",
+ "titulo": "How Every Planet Would Kill You (Except One)",
  "tipo": "largo",
  "motor": "planetas",
- "descripcion": "What would actually happen if you tried to stand on every planet in the solar system? Dummy visits Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, and finds out exactly how each one would try to kill you.",
+ "descripcion": "What would happen to you on each planet? Dummy tries to stand on Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, and finds out exactly how each one would kill you, and which one you could actually survive.",
  "tags": [
   "what if you visited every planet",
   "every planet in the solar system",
@@ -29,8 +29,8 @@
  "miniatura": {
   "linea": "41",
   "momento": 0.5,
-  "texto": "EVERY|PLANET?!",
-  "amarillo": "PLANET?!",
+  "texto": "WHICH ONE|IS SAFE?",
+  "amarillo": "IS SAFE?",
   "cara": "sorpresa",
   "casco": true,
   "bolt": false,

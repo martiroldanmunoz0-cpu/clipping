@@ -33,6 +33,13 @@ jobs:
           echo "f=$F" >> "$GITHUB_OUTPUT"; echo "ep=$EP" >> "$GITHUB_OUTPUT"
           FALTA=$(python3 -c "import json,os,sys; L=json.load(open('$F'))['lineas']; print(sum(not os.path.exists(f'salida/$EP/voz/{l[\"id\"]}.wav') for l in L))")
           echo "faltan $FALTA frases de voz"; echo "falta_voz=$FALTA" >> "$GITHUB_OUTPUT"
+      - name: Control de gancho (docs/jaula-1000.md)
+        run: |
+          F="${{ steps.e.outputs.f }}"
+          if ! python3 herramientas/gancho.py "$F"; then
+            if grep -q "\"$GUION\"" data/publicados.json; then echo "::warning::$GUION no pasa el control de gancho (ya publicado: se deja rehacer)";
+            else echo "::error::$GUION no pasa herramientas/gancho.py: arregla el gancho antes de producir"; exit 1; fi
+          fi
 
   voz:
     needs: prep

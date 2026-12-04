@@ -300,8 +300,8 @@ function sceneBanera(lt, d, t, line, i) {
   tub.duck.position.set(4 + Math.sin(t * .7) * .3, 2.75 + Math.sin(t * 2) * .08, 1.2);
   poseHazel(hazel, { pos: [-6.2, 0, 4.5], yaw: .5, s: 2, mood: line.bocadillo ? 'annoyed' : 'excited', look: [.5, .5], nod: -.3, armR: line.bocadillo ? .3 : 1.6, fwdR: line.bocadillo ? 2.6 : .8, elR: line.bocadillo ? 1.9 : .2 });
   poseBolt(bolt, { t, pos: [6, 6, 2], yaw: -.7, s: 2, scared: !!line.bocadillo });
-  camAt([0, 6, 20], [0, 3.2, 0], HORIZ ? 42 : 60);
-  if (!line.bocadillo) bigText('LESS DENSE THAN WATER', W / 2, HORIZ ? H * .14 : H * .22, HORIZ ? 70 : 60, C.yellow, clamp(lt * 2));
+  if (HORIZ) camAt([0, 6, 20], [0, 3.2, 0], 42); else { const z = 12.5 - Math.min(lt, 3) * .9; camAt([0, 9, z], [0, 3.2, 0], 56); } // vertical: más cerca, la bañera llena el plano
+  if (!line.bocadillo && !line.pantalla) bigText('LESS DENSE THAN WATER', W / 2, HORIZ ? H * .14 : H * .22, HORIZ ? 70 : 60, C.yellow, clamp(lt * 2));
 }
 
 // ---------- ANILLOS ----------

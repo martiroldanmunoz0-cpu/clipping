@@ -35,7 +35,11 @@ cuando de verdad les toca decir algo, nunca se le quitan frases al narrador). Un
 ## Fuentes
 1.
 
-## Checklist (docs/originalidad.md)
+## Checklist (docs/originalidad.md + docs/jaula-1000.md)
+- [ ] `python3 herramientas/gancho.py <guion>.json` en OK (sin ERROR): primer plano en plena acción, frase 1 ≤ 14 palabras sin «This is…»,
+      texto en pantalla ≤ 4 palabras, sin contexto en los segundos 3–6, giro cada ≤ 14 s, 25–40 s, bucle. Largos: título ≤ 50,
+      la frase 1 confirma el título, nada de «last time» en los primeros 30 s
+- [ ] Si el Short sale de un largo: `"relacionado": "<guion del largo>"` (y en Studio, «Vídeo relacionado»)
 - [ ] `python3 herramientas/repeticion.py` sin avisos
 - [ ] Acción física cada 2–3 s, reacción facial en cada giro
 - [ ] Sale el protagonista con su personalidad

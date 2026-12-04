@@ -37,8 +37,13 @@ def capitulos(guion: Path) -> list[str]:
     return out if len(out) >= 3 else []
 
 
-def descripcion(ep: dict, guion: Path | None = None) -> str:
+def descripcion(ep: dict, guion: Path | None = None, reg: dict | None = None) -> str:
     partes = [ep.get("descripcion") or ep["titulo"], ""]
+    rel = ep.get("relacionado")  # Short → su vídeo largo (también hay que ponerlo como «Vídeo relacionado» en Studio)
+    if rel and reg is None and REG.exists():
+        reg = {r["guion"]: r for r in json.loads(REG.read_text(encoding="utf-8"))}
+    if rel and reg and rel in reg:
+        partes = [f"▶ Full video: https://youtube.com/watch?v={reg[rel]['video_id']}", ""] + partes
     partes += ["Dummy tries it so you don't have to.", ""]
     caps = capitulos(guion) if guion and ep.get("tipo") == "largo" else []
     if caps:

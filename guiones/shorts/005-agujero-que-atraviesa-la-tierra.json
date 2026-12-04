@@ -1,0 +1,102 @@
+{
+ "titulo": "What if you jumped into a hole through the Earth?",
+ "tipo": "short",
+ "motor": "tierra",
+ "relacionado": "002-centro-de-la-tierra",
+ "descripcion": "What would happen if you jumped into a tunnel that goes all the way through the Earth? Dummy falls faster than a bullet, floats at the center where gravity is zero, and reaches the other side in about 38 minutes. Then the Professor remembers the Earth is spinning. Full journey through every layer of the Earth on the channel.",
+ "tags": [
+  "what if you jumped into a hole through the earth",
+  "gravity tunnel",
+  "hole through the earth",
+  "falling through the earth",
+  "center of the earth",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "que-pasaria-si",
+ "gancho": "Dummy just jumped into a hole that goes all the way through the Earth.",
+ "pantalla_gancho": "NO BOTTOM",
+ "idioma": "en",
+ "busquedas": [
+  "what if you jumped into a hole through the earth",
+  "gravity tunnel",
+  "how long to fall through the earth"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "vacio",
+   "accion": "rapido",
+   "pantalla": "NO BOTTOM",
+   "texto": "Dummy just jumped into a hole that goes all the way through the Earth."
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "corte",
+   "prof": 2000,
+   "extra": "tunel",
+   "texto": "The tunnel has no air, so he can't slow down. Every second, he drops faster."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "centro",
+   "texto": "Until the middle. Rock tugs on him equally from every side. He weighs nothing."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "centro",
+   "habla": "bolt",
+   "texto": "Professor? He's floating. Is that normal?"
+  },
+  {
+   "id": "05",
+   "emo": "emocion",
+   "escena": "tunel",
+   "capa": "vacio",
+   "accion": "rapido",
+   "texto": "But he's already doing over seven kilometers a second. So he rockets right past, and up the far side."
+  },
+  {
+   "id": "06",
+   "emo": "revelacion",
+   "escena": "corte",
+   "prof": 12742,
+   "extra": "tunel",
+   "texto": "Thirty eight minutes after jumping, his head peeks out on the far side. Then down he goes again."
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "corte",
+   "prof": 0,
+   "extra": "rotacion",
+   "texto": "But one tiny detail ruins the plan. The planet is rotating."
+  },
+  {
+   "id": "08",
+   "emo": "miedo",
+   "escena": "tunel",
+   "capa": "vacio",
+   "accion": "pared",
+   "texto": "He still has the sideways speed from the surface, and smacks right into the wall."
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "final",
+   "texto": "So the Professor dug a brand new hole. And this time,"
+  }
+ ],
+ "fuentes": [
+  "Klotz, A. (2015) 'The gravity tunnel in a non-uniform Earth', American Journal of Physics 83, 231 — https://doi.org/10.1119/1.4898780",
+  "NASA Earth Fact Sheet (radius, rotation speed) — https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+ ]
+}

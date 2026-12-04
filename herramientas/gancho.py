@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""gancho.py — control de GANCHO y RETENCIÓN antes de producir un guion (Shorts y largos).
+
+Sale de lo que vimos con datos reales (docs/jaula-1000.md): los Shorts se quedaban en ~1.000 vistas
+porque los 2 primeros segundos eran un plano quieto con personajes de pie y una frase de contexto,
+y los largos no tenían clic (sin miniatura propia, título saturado) ni gancho limpio (hablaban del
+episodio anterior en el segundo 5).
+
+    python3 herramientas/gancho.py guiones/shorts/005-agujero-que-atraviesa-la-tierra.json
+    python3 herramientas/gancho.py guiones/*/*.json          # todos
+    python3 herramientas/gancho.py --todos                   # igual que el anterior
+
+ERROR  = no se produce así (sale con código 1).
+AVISO  = se puede producir, pero mira si se puede mejorar.
+Las reglas son las de docs/jaula-1000.md; si cambias una, cambia las dos cosas.
+"""
+from __future__ import annotations
+
+import glob, json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PAL_S = 2.9  # palabras por segundo de la voz clonada (medido: 001 = 2,79; 004 = 3,07)
+
+# Escenas/acciones que arrancan EN MOVIMIENTO (el primer fotograma ya cuenta algo). Plató quieto = deslizar.
+ESCENAS_QUIETAS = {"lab", "estudio", "reveal", "barco", "drill", "vaso"}
+ACCIONES_MOVIMIENTO = {"caer", "rapido", "pared", "aplastar", "aplastado", "derretir", "chocar", "surf", "volar",
+                       "viento", "congelar", "hervir", "saltar", "tormenta", "flotar", "sale", "encoge", "brillo"}
+
+CONTEXTO = re.compile(r"\b(last time|previously|in our last|welcome|today we|in this video|hi |hello|hey guys|"
+                      r"subscribe|before we start|let me explain|did you know)\b", re.I)
+FECHA = re.compile(r"\b(1[5-9]\d\d|20\d\d|nineteen|twenty (?:ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|"
+                   r"seventeen|eighteen|nineteen|twenty))\b", re.I)
+ARRANQUE_FLOJO = re.compile(r"^(this is|these are|here is|here's|there is|there are|so,? |today|in \d|once upon)", re.I)
+GIRO = re.compile(r"\b(but|until|except|problem|then|so he|so dummy|so the professor|and then|suddenly|"
+                  r"turns out|here's the|the strangest|the crazy part|wrong|forgot|yet|instead|next|ruins)\b", re.I)
+PROMESA = re.compile(r"\b(strangest|worst|last part|can't|won't|never|until|but|how|why|what|which|only one|"
+                     r"forgot|problem)\b", re.I)
+VACIAS = {"the", "a", "an", "of", "in", "on", "to", "you", "your", "if", "what", "would", "and", "it", "is", "into",
+          "through", "every", "at", "for", "with", "from", "that", "this", "he", "she", "they", "be", "was", "do"}
+
+
+def palabras(t: str) -> list[str]:
+    return re.findall(r"[a-z0-9']+", t.lower())
+
+
+def clave(t: str) -> set[str]:
+    return {w.rstrip("s") for w in palabras(t) if w not in VACIAS and len(w) > 2}
+
+
+def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
+    ep = json.loads(ruta.read_text(encoding="utf-8"))
+    L = ep.get("lineas", [])
+    err, avi = [], []
+    if not L:
+        return ["el guion no tiene líneas"], [], {}
+    largo = ep.get("tipo") == "largo"
+    l1 = L[0]
+    g = l1["texto"]
+    n1 = len(palabras(g))
+    total_pal = sum(len(palabras(l["texto"])) for l in L)
+    seg = total_pal / PAL_S
+    info = {"tipo": "largo" if largo else "short", "palabras": total_pal, "segundos_aprox": round(seg),
+            "gancho": g, "palabras_gancho": n1}
+
+    # ---------- comunes ----------
+    if ep.get("gancho") and ep["gancho"].strip() != g.strip():
+        err.append("el campo 'gancho' no coincide con la primera frase hablada")
+    if ARRANQUE_FLOJO.search(g):
+        err.append(f"el gancho empieza flojo («{g.split()[0]} {g.split()[1]}…»): empieza por el sujeto en plena acción "
+                   "o por la afirmación imposible, no por «This is / There is / So»")
+    if CONTEXTO.search(g):
+        err.append("el gancho tiene relleno/contexto (saludo, «last time», «in this video»…)")
+    if FECHA.search(g):
+        err.append("el gancho tiene una fecha/historia: el contexto va después, nunca en los 2 primeros segundos")
+    if not l1.get("pantalla"):
+        err.append("la frase 1 no tiene 'pantalla' (texto grande en el primer fotograma)")
+    else:
+        p = l1["pantalla"]
+        if len(p.split()) > 4:
+            err.append(f"el texto de pantalla del gancho tiene {len(p.split())} palabras (máx. 4)")
+        if clave(p) and clave(p) <= clave(g):
+            avi.append("el texto de pantalla repite lo que se dice: mejor que añada algo (cifra, pregunta)")
+    if l1.get("habla"):
+        err.append("la frase 1 la dice un personaje: el gancho lo dice siempre el narrador")
+    for l in L[1:]:
+        if l.get("habla") and len(palabras(l["texto"])) > 12:
+            err.append(f"línea {l['id']}: frase de personaje con más de 12 palabras")
+
+    if not largo:
+        # ---------- SHORTS ----------
+        if n1 > 14:
+            err.append(f"gancho de {n1} palabras (≈{n1 / PAL_S:.1f} s): en Shorts máx. 14 (≈ 2-3 s hablando)")
+        esc, ac = l1.get("escena", ""), l1.get("accion", "")
+        if esc in ESCENAS_QUIETAS and ac not in ACCIONES_MOVIMIENTO:
+            err.append(f"el primer plano es «{esc}» sin acción: arranca en el momento más fuerte del Short "
+                       "(caída, aplastamiento, el objeto imposible), no en el plató")
+        l2 = L[1]["texto"] if len(L) > 1 else ""
+        if FECHA.search(l2) or CONTEXTO.search(l2):
+            err.append(f"línea {L[1]['id']}: contexto/historia en el segundo 3-6; muévelo al final (el «es real» va al final)")
+        if seg > 50:
+            err.append(f"dura ≈{seg:.0f} s: máx. 50 s (ideal 25-40); recorta datos, no la acción")
+        elif seg > 40:
+            avi.append(f"dura ≈{seg:.0f} s: ideal 25-40 s")
+        # re-gancho: un giro cada ~10 s
+        t, ultimo, huecos = 0.0, 0.0, []
+        for l in L[1:]:
+            t += len(palabras(l["texto"])) / PAL_S
+            if GIRO.search(l["texto"]):
+                if t - ultimo > 14:
+                    huecos.append((round(ultimo), round(t)))
+                ultimo = t
+        if seg - ultimo > 14:
+            huecos.append((round(ultimo), round(seg)))
+        for a, b in huecos:
+            avi.append(f"de {a} s a {b} s sin giro («but / until / problem / then…»): la gente desliza en las mesetas")
+        # bucle: la última frase tiene que llevar a la primera
+        ult = L[-1]["texto"].strip()
+        if ult.endswith(".") and not (clave(ult) & clave(g)):
+            err.append("no hay bucle: la última frase tiene que enlazar con la primera (acabar a media frase "
+                       "o repetir su palabra clave) para que la repetición parezca continua")
+        if not PROMESA.search(" ".join(l["texto"] for l in L[:2])):
+            avi.append("las 2 primeras frases no abren ninguna pregunta (but / until / can't / how…)")
+    else:
+        # ---------- LARGOS ----------
+        tit = ep.get("titulo", "")
+        if len(tit) > 60:
+            err.append(f"título de {len(tit)} caracteres (máx. 60; ideal ≤ 50 para que no se corte en el móvil)")
+        elif len(tit) > 50:
+            avi.append(f"título de {len(tit)} caracteres: ideal ≤ 50")
+        if n1 > 25:
+            err.append(f"primera frase de {n1} palabras: máx. 25")
+        if not (clave(g) & clave(tit)):
+            err.append("la primera frase no confirma el título (no comparte ninguna palabra clave): "
+                       "el que hace clic tiene que oír su promesa en el segundo 1")
+        # primeros 30 s
+        t, abre, cierra = 0.0, False, False
+        for l in L:
+            if t > 30:
+                break
+            if CONTEXTO.search(l["texto"]):
+                err.append(f"línea {l['id']} (≈{t:.0f} s): referencia a otro vídeo/relleno en los primeros 30 s "
+                           "(«last time…»): el que llega nuevo no lo entiende y se va")
+            if PROMESA.search(l["texto"]):
+                abre = True
+            t += len(palabras(l["texto"])) / PAL_S
+        if not abre:
+            err.append("los primeros 30 s no abren ninguna pregunta que se cierre al final")
+        m = ep.get("miniatura") or {}
+        txt = (m.get("texto") or "").replace("|", " ")
+        if not m:
+            err.append("sin 'miniatura' en el guion")
+        elif len(txt.split()) > 4:
+            err.append(f"texto de miniatura de {len(txt.split())} palabras (máx. 4)")
+        elif clave(txt) and clave(txt) <= clave(tit):
+            avi.append("la miniatura repite el título: tiene que añadir algo (cifra, emoción)")
+        # re-gancho cada 60-90 s
+        t, ultimo = 0.0, 0.0
+        for l in L:
+            t += len(palabras(l["texto"])) / PAL_S
+            if GIRO.search(l["texto"]) or l["texto"].rstrip().endswith("?"):
+                if t - ultimo > 90:
+                    avi.append(f"de {ultimo / 60:.1f} a {t / 60:.1f} min sin giro ni pregunta (máx. 90 s)")
+                ultimo = t
+        caps = [l for l in L if l.get("capitulo")]
+        if len(caps) < 3:
+            avi.append("menos de 3 capítulos")
+    return err, avi, info
+
+
+def main(args: list[str]) -> int:
+    if not args or args == ["--todos"]:
+        args = sorted(glob.glob(str(ROOT / "guiones/*/[0-8]*.json")))
+    fallos = 0
+    for a in args:
+        p = Path(a)
+        err, avi, info = revisar(p)
+        estado = "MAL" if err else "OK"
+        print(f"\n[{estado}] {p.name}  ({info.get('tipo')}, ≈{info.get('segundos_aprox')} s)")
+        print(f"   gancho: «{info.get('gancho')}»")
+        for e in err:
+            print(f"   ERROR  {e}")
+        for w in avi:
+            print(f"   aviso  {w}")
+        fallos += bool(err)
+    return 1 if fallos else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

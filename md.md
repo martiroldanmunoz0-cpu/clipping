@@ -122,6 +122,10 @@ md.md                       ← este archivo (memoria)
 CLAUDE.md                   ← obliga a leer y actualizar md.md
 docs/algoritmo.md           ← cómo funciona el algoritmo
 docs/nicho.md               ← nicho, referencia, ideas, qué evitar
+docs/jaula-1000.md          ← POR QUÉ los Shorts se paran en ~1.000 y los largos en 0 (datos reales) + reglas de gancho
+herramientas/gancho.py      ← control de gancho/retención (obligatorio; producir.yml no produce guiones nuevos que no lo pasen)
+herramientas/diagnostico.py ← vistas y estado REAL de cada vídeo (workflow diagnostico.yml → data/diagnostico.json)
+herramientas/reempaquetar.py← cambia título/descripción de vídeos ya subidos (workflow reempaquetar.yml)
 docs/originalidad.md        ← 10 medidas anti contenido repetitivo + checklist
 docs/interaccion.md         ← cómo interactúan los personajes + prompt por plano
 docs/idioma-y-dinero.md     ← español vs inglés, RPM, pistas de audio múltiples
@@ -164,6 +168,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Usuario (lo más importante): verificar el canal** (youtube.com/verify) → sin eso no hay miniaturas y los largos siguen a 0.
+      Después: panel → Vídeos → «🖼 Miniatura» en 002 y 003.
+- [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
+- [ ] Producir 005 y 006 (Shorts tráiler con el método nuevo) y publicarlos (1/día). A las 48 h mirar «Visto vs. deslizado» (objetivo ≥ 70 %).
+- [ ] Lanzar «Diagnóstico del canal» cada pocos días para ver las vistas reales (subir `pedidos/diagnostico/<fecha>.txt`).
 - [x] 001–004 rehechos con el motor nuevo (1440p, profesor Otto con barba, sin LIVES USED, 17/169/172/24 planos).
       Voz nueva de las 4 frases «he» OK (Whisper 100 %).
 - [ ] Usuario: revisar 003 y 004 en el panel → «Aprobar» y pulsar ✓ Publicar (001 y 002 ya subidos).
@@ -194,6 +203,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-04: **jaula de las 1.000** (`docs/jaula-1000.md`). Datos reales por la API: 001 = 1.346 vistas, 004 = 586, 002 = 1,
+  003 = 0, todo público, 1 suscriptor. Causa Shorts: primer fotograma quieto en el plató + frase de presentación + contexto
+  en el segundo 3 → el grupo de prueba desliza. Causa largos: sin miniatura (canal sin verificar), títulos iguales a los de
+  canales enormes, sin puente desde los Shorts. Hecho: `gancho.py` (obligatorio en producir.yml para guiones nuevos),
+  Shorts 005 (agujero que atraviesa la Tierra → 002) y 006 (Saturno flota → 003) con el método, campo `"relacionado"`
+  (descripción con «▶ Full video»), títulos nuevos de 002 «What If You Fell Through the Earth? (38 Minutes)» y 003 «How
+  Every Planet Would Kill You (Except One)» (miniatura «WHICH ONE | IS SAFE?»), texto grande que nunca se sale en
+  vertical, bañera del 006 de cerca. `repeticion.py` no compara un Short con su propio largo «relacionado».
 - 2026-12-02: **quién habla** (para los siguientes vídeos): campo `"habla": "bolt"|"otto"|"dummy"` en la línea →
   voz propia derivada de la clonada (`tono.py` VOCES; Bolt agudo + altavoz + «bi-bip» SENAL; Otto grave; Dummy agudo),
   `voz.py` guarda `env` (volumen 30/s) → `nucleo.js` abre la frase en **primer plano del que habla** (en su decorado; si

@@ -1,10 +1,10 @@
-titulo: What If You Fell Through the Center of the Earth?
+titulo: What If You Fell Through the Earth? (38 Minutes)
 formato: que-pasaria-si
 gancho: Dummy is about to fall six thousand kilometers straight down, into the center of the Earth.
 idioma: en
 busquedas: what if you fell through the earth | journey to the center of the earth | layers of the earth explained
 
-# Guion — What If You Fell Through the Center of the Earth?
+# Guion — What If You Fell Through the Earth? (38 Minutes)
 
 | # | capítulo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | parámetros |
 |---|---|---|---|---|---|---|---|

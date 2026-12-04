@@ -20,7 +20,10 @@ function target2d(x, y, r) {
 }
 function bigText(text, x, y, size, col = '#fff', a = 1, rot = 0, sc = 1) {
   if (a <= 0) return; ctx.save(); ctx.globalAlpha = clamp(a); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc, sc);
-  ctx.font = `900 ${size}px Inter`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = `900 ${size}px Inter`;
+  const fit = (W * .92) / ((ctx.measureText(text).width + size * .2) * Math.abs(sc || 1)); // nunca se sale de la pantalla
+  if (fit < 1) { size = Math.floor(size * fit); ctx.font = `900 ${size}px Inter`; }
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round'; ctx.lineWidth = size * .2; ctx.strokeStyle = C.ink; ctx.strokeText(text, 0, 0);
   ctx.fillStyle = col; ctx.fillText(text, 0, 0); ctx.restore();
 }

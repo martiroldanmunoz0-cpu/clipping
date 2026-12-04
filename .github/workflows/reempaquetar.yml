@@ -1,0 +1,49 @@
+name: Reempaquetar (título y descripción)
+run-name: "Reempaquetar ${{ inputs.guiones || 'pedido' }}"
+
+# Pone en YouTube el título y la descripción actuales del guion a vídeos ya subidos.
+# Se lanza subiendo pedidos/reempaquetar/<algo>.txt con un guion por línea, o a mano desde Actions.
+on:
+  push:
+    paths: ["pedidos/reempaquetar/*.txt"]
+  workflow_dispatch:
+    inputs:
+      guiones: { description: "Guiones separados por espacios (ej. 002-centro-de-la-tierra)", required: true }
+
+permissions:
+  contents: write
+
+concurrency: { group: reempaquetar, cancel-in-progress: false }
+
+jobs:
+  reempaquetar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - name: Qué guiones
+        id: g
+        run: |
+          if [ -n "${{ github.event.inputs.guiones }}" ]; then G="${{ github.event.inputs.guiones }}"
+          else G=$(git diff --name-only HEAD~1 HEAD -- 'pedidos/reempaquetar/*.txt' | xargs -r cat | tr -s ' \n' ' '); fi
+          echo "guiones=$G" >> "$GITHUB_OUTPUT"; echo "guiones: $G"; [ -n "$G" ]
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python herramientas/reempaquetar.py ${{ steps.g.outputs.guiones }}
+      - name: Guardar historial (para poder deshacer)
+        if: always()
+        run: |
+          [ -f data/reempaquetado.json ] || exit 0
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          B="${GITHUB_REF_NAME}"; cp data/reempaquetado.json /tmp/r.json
+          for i in 1 2 3 4; do
+            git fetch -q origin "$B" && git reset -q --hard "origin/$B" && cp /tmp/r.json data/reempaquetado.json
+            git add data/reempaquetado.json && git commit -qm "Reempaquetado: ${{ steps.g.outputs.guiones }}" || break
+            git push -q origin "HEAD:$B" && break; sleep $((i * 4))
+          done

@@ -1,0 +1,92 @@
+{
+ "titulo": "Saturn would float in your bathtub",
+ "tipo": "short",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "descripcion": "Saturn is so light for its size that, on average, it's less dense than water. So Dummy tries to land on it, and finds out there's no ground at all. Then he goes surfing on the rings. Every planet, and how each one would try to kill you, on the channel.",
+ "tags": [
+  "saturn would float in water",
+  "saturn floats",
+  "saturn facts",
+  "saturn rings",
+  "saturn hexagon",
+  "what if you landed on saturn",
+  "planets",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "que-pasaria-si",
+ "gancho": "Saturn would float in your bathtub.",
+ "pantalla_gancho": "LIGHTER THAN WATER",
+ "idioma": "en",
+ "busquedas": [
+  "saturn would float in water",
+  "what if you landed on saturn",
+  "saturn facts"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "banera",
+   "pantalla": "LIGHTER THAN WATER",
+   "texto": "Saturn would float in your bathtub."
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "espacio",
+   "planeta": "saturno",
+   "accion": "saludar",
+   "texto": "But how? For something its size, Saturn weighs incredibly little. Less than the same amount of water."
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "banera",
+   "habla": "otto",
+   "texto": "I checked. Nobody sells a bathtub that big."
+  },
+  {
+   "id": "04",
+   "emo": "tension",
+   "escena": "nubes",
+   "planeta": "saturno",
+   "accion": "caer",
+   "texto": "So Dummy tries landing on it. Problem. There's no ground. He just sinks through the clouds."
+  },
+  {
+   "id": "05",
+   "emo": "emocion",
+   "escena": "anillos",
+   "accion": "surf",
+   "texto": "Next, he tries the rings. Billions of icy rocks, from tiny grains up to the size of a house."
+  },
+  {
+   "id": "06",
+   "emo": "sorpresa",
+   "escena": "anillos",
+   "accion": "mirar",
+   "texto": "They're almost three hundred thousand kilometers wide. Yet mostly just ten meters thick."
+  },
+  {
+   "id": "07",
+   "emo": "misterio",
+   "escena": "espacio",
+   "planeta": "saturno",
+   "accion": "mirar",
+   "momento": "hexagono",
+   "texto": "And at the north pole spins a storm with six perfectly straight sides. Each one wider than our planet."
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "banera",
+   "texto": "So the Professor is still looking for a bigger bathtub. Because, believe it or not,"
+  }
+ ],
+ "fuentes": [
+  "NASA Science, Saturn facts (density 0.687 g/cm³, rings, hexagon) — https://science.nasa.gov/saturn/facts/",
+  "NASA Saturn Fact Sheet — https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+ ]
+}

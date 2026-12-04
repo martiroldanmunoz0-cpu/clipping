@@ -1,10 +1,10 @@
-titulo: What If You Visited Every Planet in the Solar System?
+titulo: How Every Planet Would Kill You (Except One)
 formato: que-pasaria-si
 gancho: The Professor is sending Dummy to stand on every planet in the solar system.
 idioma: en
 busquedas: what if you visited every planet | what would happen to you on each planet | how long could you survive on each planet
 
-# Guion — What If You Visited Every Planet in the Solar System?
+# Guion — How Every Planet Would Kill You (Except One)
 
 | # | capítulo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | parámetros |
 |---|---|---|---|---|---|---|---|
