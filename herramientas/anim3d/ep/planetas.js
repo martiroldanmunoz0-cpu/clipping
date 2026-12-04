@@ -285,7 +285,20 @@ const TUB = new THREE.Scene(); const tub = {};
   TUB.add(new THREE.AmbientLight('#8090b0', .5)); const l = new THREE.DirectionalLight('#fff4e6', 2.6); l.position.set(-6, 8, 8); TUB.add(l);
   const shape = new THREE.Shape(); shape.moveTo(-5, 0); shape.lineTo(5, 0); shape.absarc(5, 2, 2, -Math.PI / 2, 0, false); shape.lineTo(7, 3.2); shape.lineTo(-7, 3.2); shape.lineTo(-7, 2); shape.absarc(-5, 2, 2, Math.PI, Math.PI * 1.5, false);
   tub.body = mesh(new THREE.ExtrudeGeometry(shape, { depth: 6, bevelEnabled: true, bevelSize: .2, bevelThickness: .2 }), std('#f4f4fa', { r: .25 }), V(0, 0, -3), TUB);
-  tub.water = mesh(new THREE.BoxGeometry(13.6, .1, 5.8), std('#5ab8ff', { r: .1, x: { transparent: true, opacity: .75 } }), V(0, 2.6, 0), TUB, { cast: false });
+  // bañera de verdad: el cuerpo macizo llega a 3,2 → el agua va A RAS (3,25) con un borde blanco alrededor, para que se lea
+  // «bañera llena» en el primer fotograma (antes el agua quedaba dentro del sólido y se veía una franja gris).
+  tub.water = mesh(new THREE.BoxGeometry(13.2, .12, 5.4), std('#4fb4ff', { r: .05, m: .1, x: { transparent: true, opacity: .92 } }), V(0, 3.48, 0), TUB, { cast: false });
+  const rim = std('#ffffff', { r: .2 });
+  for (const [x, z, w, dd] of [[0, -2.9, 14.4, .6], [0, 2.9, 14.4, .6], [-6.9, 0, .6, 6.4], [6.9, 0, .6, 6.4]]) mesh(new THREE.BoxGeometry(w, .5, dd), rim, V(x, 3.6, z), TUB);
+  { const f = group(V(-6.4, 3.6, -2.4), TUB), cr = std('#d8dde6', { m: .9, r: .2 }); // grifo cromado
+    mesh(new THREE.CylinderGeometry(.18, .18, 1.6, 16), cr, V(0, .8, 0), f); mesh(new THREE.CylinderGeometry(.16, .16, 1.4, 16), cr, V(.6, 1.55, 0), f, { rot: [0, 0, Math.PI / 2] });
+    for (const z of [-.6, .6]) mesh(new THREE.CylinderGeometry(.22, .22, .3, 12), std(z < 0 ? '#e0443a' : '#3a7be0'), V(-.1, .5, z), f); }
+  const tiles = canvasTex(512, 512, (g, w) => { g.fillStyle = '#9fd4e8'; g.fillRect(0, 0, w, w); g.strokeStyle = '#e8f6fb'; g.lineWidth = 6;
+    for (let k = 0; k <= 8; k++) { g.beginPath(); g.moveTo(k * w / 8, 0); g.lineTo(k * w / 8, w); g.stroke(); g.beginPath(); g.moveTo(0, k * w / 8); g.lineTo(w, k * w / 8); g.stroke(); } }, [4, 3]);
+  mesh(new THREE.PlaneGeometry(60, 40), new THREE.MeshStandardMaterial({ map: tiles, roughness: .6 }), V(0, 14, -4), TUB, { cast: false });
+  const floorT = canvasTex(256, 256, (g, w) => { for (let a = 0; a < 4; a++) for (let b = 0; b < 4; b++) { g.fillStyle = (a + b) % 2 ? '#f0ece4' : '#3c4a5c'; g.fillRect(a * w / 4, b * w / 4, w / 4, w / 4); } }, [10, 10]);
+  mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ map: floorT, roughness: .7 }), V(0, -.8, 0), TUB, { rot: [-Math.PI / 2, 0, 0], cast: false });
+  TUB.add(new THREE.HemisphereLight('#ffffff', '#8899aa', 1.1));
   for (const x of [-5, 5]) mesh(new THREE.SphereGeometry(.5, 16, 12), std('#d8b04a', { m: .7 }), V(x, -.3, 2.5), TUB);
   tub.sat = group(V(0, 2.6, 0), TUB);
   mesh(new THREE.SphereGeometry(2.2, 48, 32), new THREE.MeshStandardMaterial({ map: PTEX.saturno, roughness: .8 }), V(0, 0, 0), tub.sat);
@@ -296,11 +309,11 @@ const TUB = new THREE.Scene(); const tub = {};
 function sceneBanera(lt, d, t, line, i) {
   put(TUB, { dummy: false }); casco(false);
   const big = line.bocadillo ? lerp(1, 2.4, easeOut(clamp(lt / 1.2))) : 1;
-  tub.sat.scale.setScalar(big); tub.sat.position.set(0, 2.6 + Math.sin(t * 1.5) * .15 + (big - 1) * 1.6, 0); tub.sat.rotation.set(Math.sin(t) * .05, t * .2, Math.sin(t * 1.3) * .05);
-  tub.duck.position.set(4 + Math.sin(t * .7) * .3, 2.75 + Math.sin(t * 2) * .08, 1.2);
+  tub.sat.scale.setScalar(big); tub.sat.position.set(0, 3.2 + Math.sin(t * 1.5) * .12 + (big - 1) * 1.6, 0); tub.sat.rotation.set(Math.sin(t) * .05, t * .2, Math.sin(t * 1.3) * .05);
+  tub.duck.position.set(4 + Math.sin(t * .7) * .3, 3.75 + Math.sin(t * 2) * .08, 1.2);
   poseHazel(hazel, { pos: [-6.2, 0, 4.5], yaw: .5, s: 2, mood: line.bocadillo ? 'annoyed' : 'excited', look: [.5, .5], nod: -.3, armR: line.bocadillo ? .3 : 1.6, fwdR: line.bocadillo ? 2.6 : .8, elR: line.bocadillo ? 1.9 : .2 });
   poseBolt(bolt, { t, pos: [6, 6, 2], yaw: -.7, s: 2, scared: !!line.bocadillo });
-  if (HORIZ) camAt([0, 6, 20], [0, 3.2, 0], 42); else { const z = 12.5 - Math.min(lt, 3) * .9; camAt([0, 9, z], [0, 3.2, 0], 56); } // vertical: más cerca, la bañera llena el plano
+  if (HORIZ) camAt([0, 6, 20], [0, 3.2, 0], 42); else { const k = easeOut(clamp(lt / 2.5)); camAt([lerp(2.5, 0, k), lerp(17, 12, k), lerp(17, 12, k)], [0, 3, 0], 52); } // vertical: desde arriba (se ve el agua) y acercándose desde el fotograma 0 // vertical: más cerca, la bañera llena el plano
   if (!line.bocadillo && !line.pantalla) bigText('LESS DENSE THAN WATER', W / 2, HORIZ ? H * .14 : H * .22, HORIZ ? 70 : 60, C.yellow, clamp(lt * 2));
 }
 

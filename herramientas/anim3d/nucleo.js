@@ -411,7 +411,9 @@ window.render = function (t) {
   ctx.fillRect = fillRect; window.bigText = real.bigText; window.bubble = real.bubble;
   if (EPI.post && main) EPI.post(t, line);
   R.render(S.scene, cam);
-  ctx.drawImage(gl, 0, 0, W, H);
+  // Shorts: la primera frase entra con un zoom que se abre (1,14 → 1 en 0,9 s): el fotograma 0 nunca está quieto (docs/plan-monetizar.md)
+  const zi = !HORIZ && !window.__thumb && i === 0 ? 1 + .14 * (1 - easeOut(clamp(t / .9))) : 1;
+  if (zi > 1.0005) ctx.drawImage(gl, -W * (zi - 1) / 2, -H * (zi - 1) / 2, W * zi, H * zi); else ctx.drawImage(gl, 0, 0, W, H);
   flashes.forEach(([st, a]) => { ctx.fillStyle = st; fillRect(...a); });
   const flash = EPI.flash ? EPI.flash(line, i) : (i > 0 && L[i - 1].escena !== line.escena);
   if (i > 0 && flash && lt < .12) { ctx.fillStyle = `rgba(255,255,255,${.5 * (1 - lt / .12)})`; ctx.fillRect(0, 0, W, H); }
