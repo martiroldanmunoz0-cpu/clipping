@@ -418,7 +418,7 @@ window.render = function (t) {
   if (window.__thumb) return;
   fns.forEach(f => f());
   if (EPI.auto) {
-    if (line.pantalla && (main || !INSERTOS[sh.kind].texto)) bigText(line.pantalla, W / 2, HORIZ ? 170 : 330, HORIZ ? 104 : 112, line.color || C.yellow, clamp(lt * 4) * clamp((d - lt) * 4), -.03, back(lt * 2.5));
+    if (line.pantalla && (main || !INSERTOS[sh.kind].texto)) bigText(line.pantalla, W / 2, HORIZ ? 170 : 330, HORIZ ? 104 : 112, line.color || C.yellow, (i === 0 && !HORIZ ? 1 : clamp(lt * 4)) * clamp((d - lt) * 4), -.03, i === 0 && !HORIZ ? 1 : back(lt * 2.5));  // Short: el texto del gancho ya está en el fotograma 0
     if (line.bocadillo && main) { const [bx, by] = screen(dummy.head, [0, .55, 0]); bubble(clamp(bx, 260, W - 260), clamp(by, 220, H - 300), line.bocadillo, clamp((lt - .4) * 4) * clamp((d - .3 - lt) * 4), HORIZ ? 56 : 64); }
     if (line.capitulo && i > 0) chapterCard(line.capitulo, lt);
   }
