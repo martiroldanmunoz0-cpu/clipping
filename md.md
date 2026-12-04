@@ -71,6 +71,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   hablan (voz cambiada + plano a su cara) **cuando de verdad les toca decir algo**, no en frases del narrador. Le gusta el
   primer plano y que luego cambie de plano, pero **menos tiempo apuntando a la cara**.
 - 2026-12-02 — **Aprobada la v2 de «quién habla»** («perfecto, así me gusta»): usarla así en los siguientes vídeos.
+- 2026-12-04 — **Problema: «la jaula de las 1000 visualizaciones»** (le ha pasado en 3 canales: los Shorts se quedan en ~1000
+  visitas) y **los largos tienen 0 visitas**. Pide investigar cómo salir y **aplicarlo** a Shorts y largos, «bien hecho y
+  sin errores». Cree que tiene que ver con el **gancho**.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
