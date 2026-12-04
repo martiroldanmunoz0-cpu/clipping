@@ -74,13 +74,13 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
     console.log(pl.length, 'planos:', JSON.stringify(pl.reduce((a, p) => (a[p.kind] = (a[p.kind] || 0) + 1, a), {})));
     return done();
   }
-  if (process.argv.includes('--portada')) {
-    const m = g.miniatura;
+  if (process.argv.includes('--portada')) { // --cfg prueba.json = probar otra configuración de miniatura sin tocar el guion
+    const m = arg('--cfg') ? JSON.parse(fs.readFileSync(arg('--cfg'), 'utf8')) : g.miniatura;
     const t = m ? await page.evaluate(([id, k]) => window.lineAt(id, k), [m.linea, m.momento ?? .5]) : 1.5;
     if (largo && m) { // miniatura de verdad (miniatura.js): 1920×1080
       const d = await page.evaluate(cfg => window.miniatura(cfg), { ...m, t });
-      fs.writeFileSync(path.join(dir, 'portada.jpg'), Buffer.from(d.split(',')[1], 'base64'));
-      console.log('→ portada.jpg', t.toFixed(1), 's', Math.round(fs.statSync(path.join(dir, 'portada.jpg')).size / 1024), 'KB'); return done();
+      fs.writeFileSync(arg('--out') || path.join(dir, 'portada.jpg'), Buffer.from(d.split(',')[1], 'base64'));
+      { const of = arg('--out') || path.join(dir, 'portada.jpg'); console.log('→', of, Math.round(fs.statSync(of).size / 1024), 'KB'); } return done();
     }
     await page.evaluate(([t, txt]) => { window.__thumb = true; render(t); if (txt) window.thumbText(txt); }, [t, m ? m.texto : null]);
     const d = await page.evaluate(() => document.getElementById('o').toDataURL('image/jpeg', .95));

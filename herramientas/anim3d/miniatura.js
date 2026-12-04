@@ -25,6 +25,8 @@ function canvas(w, h) { const c = document.createElement('canvas'); c.width = w;
 window.miniatura = function (cfg) {
   const OW = 1920, OH = 1080, SW = gl.width, SH = gl.height; // salida 1920×1080 (YouTube: ≤ 2 MB)
   const [o, g] = canvas(OW, OH);
+  if (cfg.paneles) return paneles(cfg, o, g, OW, OH);
+  if (cfg.escena) return escena(cfg, o, g, OW, OH);
   // 1) fondo: el fotograma del episodio, sin textos, más saturado y con zoom
   window.__thumb = true; window.__sinPersonajes = cfg.fondoSolo !== false; window.__thumbCam = cfg.cam || null; window.render(cfg.t); window.__sinPersonajes = false; window.__thumbCam = null;
   const z = cfg.zoom || 1.1, dx = cfg.dx || 0, dy = cfg.dy || 0;
@@ -78,3 +80,92 @@ window.miniatura = function (cfg) {
   window.__thumb = false;
   return o.toDataURL('image/jpeg', .92);
 };
+
+// ---------- Estilo PANELES: «qué le pasa a Dummy en cada sitio» (lo que más clic tiene en el nicho) ----------
+// "miniatura": { "paneles": [ { "linea": "17", "momento": .6, "etiqueta": "VENUS", "color": "#ff5a1f", "abajo": "COOKED",
+//                               "cam": {...}, "zoom": 1.2, "dx": 0, "dy": 0, "brillo": 1.1 }, … ], "gris": [2] }
+// Cada panel es un fotograma del episodio CON los personajes. "interrogacion": índice del panel que se tapa con «?».
+function etiqueta(g, txt, x, y, col, size, centro = true) {
+  g.save(); g.font = `900 ${size}px Inter`; const w = g.measureText(txt).width + size * .7, h = size * 1.25;
+  const x0 = centro ? x - w / 2 : x; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 18; g.shadowOffsetY = 6;
+  g.fillStyle = col; g.beginPath(); g.roundRect(x0, y, w, h, size * .22); g.fill(); g.shadowBlur = 0; g.shadowOffsetY = 0;
+  g.lineWidth = size * .09; g.strokeStyle = '#14121e'; g.stroke();
+  g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  g.lineWidth = size * .16; g.strokeStyle = '#14121e'; g.strokeText(txt, x0 + w / 2, y + h / 2 + size * .04); g.fillText(txt, x0 + w / 2, y + h / 2 + size * .04);
+  g.restore();
+}
+function grande(g, txt, x, y, size, col = '#ffffff', align = 'center', rot = 0, maxW = 1e9) {
+  g.save(); g.translate(x, y); g.rotate(rot); g.font = `900 ${size}px Inter`;
+  const w = g.measureText(txt).width * 1.12; if (w > maxW) { size = Math.floor(size * maxW / w); g.font = `900 ${size}px Inter`; } g.textAlign = align; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 30; g.shadowOffsetY = 10; g.lineWidth = size * .22; g.strokeStyle = '#14121e'; g.strokeText(txt, 0, 0);
+  g.shadowBlur = 0; g.shadowOffsetY = 0; g.fillStyle = col; g.fillText(txt, 0, 0); g.restore();
+}
+function fotograma(p, t) { // pinta el fotograma t del episodio en el canvas 'o' (con personajes, sin textos)
+  window.__thumb = true; window.__sinPersonajes = !!p.sinPersonajes; window.__thumbCam = p.cam || null;
+  window.render(t);
+  if (p.cerca && !p.cam) { // primer plano de Dummy desde el mismo lado que la cámara del plano (cerca = distancia)
+    dummy.root.updateMatrixWorld(true); const h = new THREE.Vector3(); dummy.head.getWorldPosition(h);
+    const s = dummy.root.getWorldScale(new THREE.Vector3()).x, d = cam.position.clone().sub(h); d.y = Math.max(d.y, d.length() * .15);
+    if (p.frente) { dummy.head.getWorldDirection(d); d.y = 0; if (d.lengthSq() < 1e-4) d.set(0, 0, 1); d.normalize(); if (p.frente === -1) d.negate(); d.y = .12; }
+    const pos = h.clone().add(d.normalize().multiplyScalar(p.cerca * s)), alto = (p.alto ?? .25) * s;
+    window.__thumbCam = { pos: [pos.x, pos.y + alto * .5, pos.z], look: [h.x, h.y - alto, h.z], fov: p.fov || 40 }; window.render(t);
+  }
+  window.__sinPersonajes = false; window.__thumbCam = null; return document.getElementById('o');
+}
+function efecto(g, ef, x0, pw, OH) { // refuerza lo que le pasa: calor (vapor + brillo) o hielo (escarcha + carámbanos)
+  if (!ef) return; let rr = 7; const rnd = () => (rr = (rr * 16807) % 2147483647) / 2147483647;
+  g.save();
+  if (ef === 'calor' || ef === 'fuego') {
+    let gr = g.createLinearGradient(0, OH, 0, OH * .45); gr.addColorStop(0, 'rgba(255,90,0,.55)'); gr.addColorStop(1, 'rgba(255,90,0,0)'); g.fillStyle = gr; g.fillRect(x0, 0, pw, OH);
+    g.filter = 'blur(18px)'; for (let k = 0; k < 9; k++) { const x = x0 + pw * (.15 + .7 * rnd()), y = OH * (.12 + .4 * rnd()), r = 40 + 70 * rnd();
+      g.fillStyle = `rgba(255,255,255,${.25 + .25 * rnd()})`; g.beginPath(); g.arc(x, y, r, 0, 6.283); g.fill(); }
+    g.filter = 'none';
+  }
+  if (ef === 'hielo') {
+    const gr = g.createRadialGradient(x0 + pw / 2, OH / 2, pw * .35, x0 + pw / 2, OH / 2, OH * .75); gr.addColorStop(0, 'rgba(200,245,255,0)'); gr.addColorStop(1, 'rgba(220,250,255,.75)');
+    g.fillStyle = gr; g.fillRect(x0, 0, pw, OH);
+    g.fillStyle = 'rgba(235,252,255,.9)'; g.strokeStyle = 'rgba(120,200,230,.9)'; g.lineWidth = 3;
+    for (let x = x0; x < x0 + pw; x += 26 + 30 * rnd()) { const w = 18 + 20 * rnd(), h = 40 + 120 * rnd(); g.beginPath(); g.moveTo(x, 0); g.lineTo(x + w, 0); g.lineTo(x + w / 2, h); g.closePath(); g.fill(); g.stroke(); }
+    g.strokeStyle = 'rgba(255,255,255,.8)'; g.lineWidth = 4;
+    for (let k = 0; k < 7; k++) { const cx = x0 + pw * rnd(), cy = OH * rnd(), r = 14 + 16 * rnd(); for (let a = 0; a < 3; a++) { const an = a * 1.047; g.beginPath(); g.moveTo(cx - Math.cos(an) * r, cy - Math.sin(an) * r); g.lineTo(cx + Math.cos(an) * r, cy + Math.sin(an) * r); g.stroke(); } }
+  }
+  g.restore();
+}
+function paneles(cfg, o, g, OW, OH) {
+  const P = cfg.paneles, n = P.length, pw = OW / n, gap = 12;
+  P.forEach((p, i) => {
+    const t = p.t ?? window.lineAt(p.linea, p.momento ?? .5), src = fotograma(p, t), z = p.zoom || 1;
+    const sw = src.width, sh = src.height, dw = Math.max(pw, OH * sw / sh) * z, dh = dw * sh / sw; // «cover» del panel
+    g.save(); g.beginPath(); g.rect(i * pw, 0, pw, OH); g.clip();
+    g.filter = `saturate(${p.sat || 1.4}) contrast(1.12) brightness(${p.brillo || 1.05})${p.gris ? ' grayscale(1) brightness(.45)' : ''}`;
+    g.drawImage(src, i * pw + pw / 2 - dw / 2 + (p.dx || 0), OH / 2 - dh / 2 + (p.dy || 0), dw, dh); g.filter = 'none';
+    const gr = g.createLinearGradient(0, 0, 0, OH); gr.addColorStop(0, 'rgba(0,0,0,.35)'); gr.addColorStop(.25, 'rgba(0,0,0,0)'); gr.addColorStop(.75, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,.45)');
+    g.fillStyle = gr; g.fillRect(i * pw, 0, pw, OH);
+    efecto(g, p.efecto, i * pw, pw, OH);
+    if (p.interrogacion) grande(g, '?', i * pw + pw / 2, OH * .5, 420, '#ffd21f');
+    g.restore();
+    if (p.etiqueta) etiqueta(g, p.etiqueta, i * pw + pw / 2, 34, p.color || '#ff3b30', Math.min(92, pw * .14));
+    if (p.abajo) grande(g, p.abajo, i * pw + pw / 2 - (i === n - 1 ? 60 : 0), OH - 120, Math.min(120, pw * .16), p.colorAbajo || '#ffffff', 'center', -.04, pw * (i === n - 1 ? .72 : .88));
+  });
+  g.fillStyle = '#ffffff'; for (let i = 1; i < n; i++) g.fillRect(i * pw - gap / 2, 0, gap, OH);
+  window.__thumb = false; return o.toDataURL('image/jpeg', .92);
+}
+// ---------- Estilo ESCENA: el momento imposible a pantalla completa, Dummy DENTRO de la escena ----------
+// "miniatura": { "escena": true, "linea": "61", "momento": .5, "cam": {...}, "zoom": 1.2, "texto": "38 MIN", "lado": "izq",
+//                "circulo": [x, y, r], "flecha": [x, y], "desde": [x, y] }
+function escena(cfg, o, g, OW, OH) {
+  const t = cfg.t ?? window.lineAt(cfg.linea, cfg.momento ?? .5), src = fotograma(cfg, t), z = cfg.zoom || 1;
+  g.filter = `saturate(${cfg.sat || 1.45}) contrast(1.15) brightness(${cfg.brillo || 1.06})`;
+  g.drawImage(src, (OW - OW * z) / 2 + (cfg.dx || 0), (OH - OH * z) / 2 + (cfg.dy || 0), OW * z, OH * z); g.filter = 'none';
+  const gr = g.createRadialGradient(OW / 2, OH / 2, OH * .4, OW / 2, OH / 2, OW * .75); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,.5)');
+  g.fillStyle = gr; g.fillRect(0, 0, OW, OH);
+  if (cfg.circulo) { const [x, y, r] = cfg.circulo; g.save(); g.lineWidth = 22; g.strokeStyle = '#ffffff'; g.beginPath(); g.arc(x, y, r, 0, 6.283); g.stroke(); g.lineWidth = 13; g.strokeStyle = '#ff2a2a'; g.stroke(); g.restore(); }
+  if (cfg.flecha) {
+    const [tx, ty] = cfg.flecha, [sx, sy] = cfg.desde, ang = Math.atan2(ty - sy, tx - sx), len = Math.hypot(tx - sx, ty - sy);
+    g.save(); g.translate(sx, sy); g.rotate(ang); g.beginPath(); g.moveTo(0, -20); g.lineTo(len - 80, -20); g.lineTo(len - 80, -56); g.lineTo(len, 0); g.lineTo(len - 80, 56); g.lineTo(len - 80, 20); g.lineTo(0, 20); g.closePath();
+    g.lineJoin = 'round'; g.lineWidth = 24; g.strokeStyle = '#fff'; g.stroke(); g.fillStyle = '#ff2a2a'; g.fill(); g.restore();
+  }
+  const lines = String(cfg.texto || '').split('|').filter(Boolean), izq = cfg.lado !== 'der';
+  const size = cfg.tam || 190; lines.forEach((l, k) => grande(g, l, izq ? 70 : OW - 70, (cfg.ty || 150) + k * size * 1.02, size, k === (cfg.amarilla ?? 0) ? '#ffd21f' : '#ffffff', izq ? 'left' : 'right', izq ? -.03 : .03, OW * (cfg.anchoTexto || .6)));
+  window.__thumb = false; return o.toDataURL('image/jpeg', .92);
+}
