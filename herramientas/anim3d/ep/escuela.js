@@ -5,7 +5,7 @@
 // cuchichean, se levantan). Planos propios: cada corte alterna el plano de la frase con primeros planos de reacción.
 // Escenas: comedor, pasillo ("recuerdo": true = flash atrás), eleccion (A/B: "a" y "b").
 // Línea: accion (dummy: quieto | panico), lily (sentada | levantarse | caminar | nota), chad (leer | reir | sentado),
-//        mirar (dummy | lily | chad), cam (general | frente | cerca | lily | chad), dice (bocadillo de Lily).
+//        mirar (dummy | lily | chad), cam (general | frente | cerca | lily | chad), dice (bocadillo; de Lily, o de Chad con "dice_quien": "chad"); lily: sentada | levantarse | caminar | frente | nota.
 import { THREE, rnd, V, std, mesh, group, canvasTex, noise, INK, WHITE, dummy, makeDummy, poseDummy,
   put, camAt, cam, screen, registrar, pick, HORIZ, walk, CUR } from '../nucleo.js';
 
@@ -330,7 +330,7 @@ function sceneComedor(lt, d, t, line, i) {
   else if (tipo === 'alto') camAt([4.5 - u * .2, 5.6, 8.5], [-1, .9, -2], FOV(46));
   else if (tipo === 'lateral') camAt([-6.5 + u * .2, 1.6, 2.6], [.5, 1.3, -1.2], FOV(40));
   else { const a = pick(i, [[1.4, 1.75, 6.4], [-2.6, 1.9, 6.1], [.2, 2.6, 7]]); camAt([a[0], a[1], a[2] - Math.min(u, 4) * .25], [-.4, 1.35, -1.2], FOV(42)); }
-  if (line.dice) { lily.head.updateWorldMatrix(true, false); const [bx, by] = screen(lily.head, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
+  if (line.dice) { const qh = line.dice_quien === 'chad' ? chad.head : lily.head; qh.updateWorldMatrix(true, false); const [bx, by] = screen(qh, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
 }
 
 // =====================================================================================

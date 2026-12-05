@@ -104,6 +104,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   Quiere **muchos más detalles, más escenas, mucha más gente interactuando con el ambiente** (unos comiendo, se giran,
   expresiones), más ambiente. **Rehacerlo** mirando cómo lo hacen otros canales.
 
+- 2026-12-05 — Vio el 011 rehecho y **sigue sin gustarle**: cree que es porque **dura muy poco y el guion está mal hecho**.
+  Pide **que dure más y un guion mucho mejor**. → Historias: 45–65 s (gancho.py permite hasta 75 s en `formato: historia`),
+  con frases de la carta leídas en voz alta (humor), flash atrás con el error, giro cada ≤ 8 s y final con más tensión.
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.

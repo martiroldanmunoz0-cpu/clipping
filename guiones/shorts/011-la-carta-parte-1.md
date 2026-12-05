@@ -1,25 +1,30 @@
-titulo: His love letter got read to the whole school (Part 1)
+titulo: He put his love letter in the WRONG locker (Part 1)
 formato: historia
-gancho: Dummy's love letter just got read out loud. In front of the whole school.
+gancho: Chad is reading Dummy's love letter out loud. To the entire cafeteria.
 idioma: en
 busquedas: animated school story | crush story animation | love letter story
 
-# Guion — His love letter got read to the whole school (Part 1)
+# Guion — He put his love letter in the WRONG locker (Part 1)
 
 | # | capítulo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | parámetros |
 |---|---|---|---|---|---|---|---|
-| 01 |  | [tension] Dummy's love letter just got read out loud. In front of the whole school. |  |  |  |  | comedor; chad=leer, mirar=dummy, accion=panico, pantalla=EVERYONE HEARD IT, cam=frente |
-| 02 |  | [misterio] It was supposed to go in Lily's locker. But he picked the one next to it. |  |  |  |  | pasillo; recuerdo=True |
-| 03 |  | [humor] Chad's locker. And Chad loves an audience. |  |  |  |  | comedor; chad=leer, mirar=chad, cam=chad |
-| 04 |  | **DUMMY:** [miedo] That's... not mine. |  |  |  |  | comedor; chad=reir, mirar=dummy, accion=panico, habla=dummy |
-| 05 |  | [tension] Then the whole cafeteria goes quiet. Because Lily just stood up. |  |  |  |  | comedor; chad=reir, lily=levantarse, mirar=lily, cam=lily |
-| 06 |  | [tension] She walks right up to Dummy. Everyone is watching. |  |  |  |  | comedor; chad=sentado, lily=caminar, mirar=lily |
-| 07 |  | [sorpresa] And she hands him a note of her own. |  |  |  |  | comedor; chad=sentado, lily=nota, mirar=lily, cam=cerca, dice=Read it. |
-| 08 |  | [misterio] Should he open it right now, in front of everyone? Or wait until he's alone? Comment A or B. |  |  |  |  | eleccion; a=OPEN IT NOW, b=WAIT TILL ALONE |
+| 01 |  | [tension] Chad is reading Dummy's love letter out loud. To the entire cafeteria. |  |  |  |  | comedor; chad=leer, mirar=dummy, accion=panico, pantalla=HE'S READING IT, cam=frente |
+| 02 |  | [humor] "Dear Lily. Every time you walk past, my battery drops to one percent." But it gets worse. |  |  |  |  | comedor; chad=leer, mirar=chad, cam=chad, dice=Dear Lily..., dice_quien=chad |
+| 03 |  | [humor] The whole room loses it. Then three people start filming. |  |  |  |  | comedor; chad=reir, mirar=dummy, accion=panico |
+| 04 |  | [misterio] He wrote it at two in the morning. One job: Lily's locker. |  |  |  |  | pasillo; recuerdo=True |
+| 05 |  | [humor] But his hands were shaking. So he picked the wrong one. Chad's. |  |  |  |  | pasillo; recuerdo=True |
+| 06 |  | [humor] And Chad saved the worst part for last. "P.S. I sit behind you every day. Sorry if that's weird." |  |  |  |  | comedor; chad=leer, mirar=chad, cam=chad, dice=P.S. ..., dice_quien=chad |
+| 07 |  | **DUMMY:** [miedo] Cool. I'm going to go live in the trash can now. |  |  |  |  | comedor; chad=reir, mirar=dummy, accion=panico, habla=dummy |
+| 08 |  | [tension] Then the laughing stops. Because Lily just stood up. |  |  |  |  | comedor; chad=reir, lily=levantarse, mirar=lily, cam=lily |
+| 09 |  | [tension] She walks right past Chad. Straight to Dummy. Every phone follows her. |  |  |  |  | comedor; chad=sentado, lily=caminar, mirar=lily |
+| 10 |  | [sorpresa] She stops in front of him. Then asks one question. |  |  |  |  | comedor; chad=sentado, lily=frente, mirar=lily, cam=cerca, dice=Did you write that? |
+| 11 |  | **DUMMY:** [miedo] Maybe? Yes. Hi. |  |  |  |  | comedor; chad=sentado, lily=frente, mirar=dummy, habla=dummy |
+| 12 |  | [sorpresa] She doesn't laugh. She slips a folded note into his hand. But Chad is already leaning in. |  |  |  |  | comedor; chad=sentado, lily=nota, mirar=lily, cam=cerca, dice=Don't let Chad see it. |
+| 13 |  | [misterio] So what does Dummy do? A: open it now, with Chad watching. B: hide it and read it alone. Comment A or B. |  |  |  |  | eleccion; a=OPEN IT NOW, b=HIDE IT |
 
 ## Texto en pantalla
 
-- 01: EVERYONE HEARD IT
+- 01: HE'S READING IT
 
 ## Fuentes
 

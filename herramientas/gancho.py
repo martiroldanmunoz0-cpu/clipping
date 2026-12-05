@@ -106,7 +106,11 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
         l2 = L[1]["texto"] if len(L) > 1 else ""
         if FECHA.search(l2) or CONTEXTO.search(l2):
             err.append(f"línea {L[1]['id']}: contexto/historia en el segundo 3-6; muévelo al final (el «es real» va al final)")
-        if seg > 50:
+        if ep.get("formato") == "historia":
+            # historias: el usuario pidió que duren más (5 dic.): 45-65 s
+            if seg > 75:
+                err.append(f"dura ≈{seg:.0f} s: en historias máx. 75 s")
+        elif seg > 50:
             err.append(f"dura ≈{seg:.0f} s: máx. 50 s (ideal 25-40); recorta datos, no la acción")
         elif seg > 40:
             avi.append(f"dura ≈{seg:.0f} s: ideal 25-40 s")
