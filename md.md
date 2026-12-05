@@ -135,6 +135,11 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   (salida/011, Release video-011-la-carta-parte-1). **La voz cambia en algunos momentos** («raro, no parece normal»):
   revisarlo. **Próximo vídeo: del mismo tipo (historia con narrador, bloques, fondos realistas) pero de OTRO tema.**
 
+- 2026-12-05 — Se va a crear también un **canal de TikTok** (de momento NO hacemos nada ahí). Ha visto que funcionan
+  **juegos de moda** y **memes antiguos/nuevos** (p. ej. el meme del conejo ruso «Patrick»). Pide **otro vídeo formato
+  «In this town…»** (narrador explica las reglas de un pueblo: «In this town, Dummy has to steal…») **sobre la moda de
+  «Steal a Brainrot»** (Roblox). Hacerlo con criaturas y mundo PROPIOS al estilo brainrot (no copiar el juego ni su arte).
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.

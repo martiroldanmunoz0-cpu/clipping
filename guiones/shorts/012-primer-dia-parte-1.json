@@ -1,0 +1,193 @@
+{
+ "titulo": "His first day at work went VERY wrong (Part 1)",
+ "tipo": "short",
+ "motor": "burger",
+ "formato": "historia",
+ "serie": "primer-dia",
+ "parte": 1,
+ "eleccion": {
+  "a": "NO IDEA HOW",
+  "b": "SECRET RECIPE"
+ },
+ "descripcion": "Dummy's first day at Mega Burger. One rule: never touch the shake machine. He touched the shake machine. Now the kitchen is under a foot of milkshake, 40 people are filming, and his boss just walked in. Should Dummy admit he has no idea how he did it (A) or call it his secret recipe (B)? Comment A or B: the most voted answer is Part 2.",
+ "tags": [
+  "animated story",
+  "first day at work",
+  "work story",
+  "fast food story",
+  "storytime animation",
+  "3d animation",
+  "choose the ending",
+  "dummy tries it"
+ ],
+ "gancho": "Dummy's first day at work. The kitchen is under a foot of milkshake.",
+ "pantalla_gancho": "ONE RULE BROKEN",
+ "idioma": "en",
+ "busquedas": [
+  "first day at work story",
+  "fast food job story animation",
+  "animated storytime"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "local",
+   "dummy": "cubierto",
+   "batido": "inundado",
+   "cam": "general",
+   "pantalla": "ONE RULE BROKEN",
+   "texto": "Dummy's first day at work. The kitchen is under a foot of milkshake."
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "local",
+   "dummy": "cubierto",
+   "batido": "inundado",
+   "cam": "puerta",
+   "jefa": "fuera",
+   "texto": "But his boss gets back from her break in ten seconds."
+  },
+  {
+   "id": "03",
+   "emo": "normal",
+   "escena": "local",
+   "dummy": "caja",
+   "exterior": true,
+   "rotulo": "THIS MORNING",
+   "cam": "caja",
+   "texto": "This morning, he showed up twenty minutes early. Name tag spelled wrong. Still proud."
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "local",
+   "dummy": "escucha",
+   "jefa": "regla",
+   "cam": "jefa",
+   "texto": "His boss, Brenda, gives him exactly one rule. Never touch the shake machine."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "local",
+   "dummy": "escucha",
+   "jefa": "regla",
+   "batido": "ronca",
+   "cam": "maquina",
+   "texto": "It's older than she is. And it growls when nobody's near it."
+  },
+  {
+   "id": "06",
+   "emo": "rapido",
+   "escena": "local",
+   "dummy": "caja",
+   "cola": "prisa",
+   "cam": "clientes",
+   "texto": "Then the lunch rush hits. Forty people. One register. One Dummy."
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "local",
+   "dummy": "caja",
+   "cola": "prisa",
+   "cam": "caja",
+   "texto": "He's doing great. He only gave one guy a fish burger by mistake. Twice."
+  },
+  {
+   "id": "08",
+   "emo": "tension",
+   "escena": "local",
+   "dummy": "caja",
+   "cola": "nino",
+   "cam": "nino",
+   "texto": "Then a little kid at the front orders a large chocolate shake."
+  },
+  {
+   "id": "09",
+   "emo": "tension",
+   "escena": "local",
+   "dummy": "maquina",
+   "cola": "nino",
+   "cam": "maquina",
+   "texto": "Dummy looks at the machine. The machine looks at Dummy."
+  },
+  {
+   "id": "10",
+   "emo": "sorpresa",
+   "escena": "local",
+   "dummy": "pulsa",
+   "cam": "boton",
+   "texto": "He presses one button. Just one."
+  },
+  {
+   "id": "11",
+   "emo": "miedo",
+   "escena": "local",
+   "dummy": "panico",
+   "batido": "tiembla",
+   "cola": "mira",
+   "cam": "maquina",
+   "texto": "It starts shaking. Then rumbling. Then it sounds like a very sad whale."
+  },
+  {
+   "id": "12",
+   "emo": "sorpresa",
+   "escena": "local",
+   "dummy": "panico",
+   "batido": "explota",
+   "cola": "mira",
+   "cam": "general",
+   "texto": "Chocolate shake everywhere. The ceiling. The fryer. Dummy."
+  },
+  {
+   "id": "13",
+   "emo": "humor",
+   "escena": "local",
+   "dummy": "cubierto",
+   "batido": "inundado",
+   "cola": "graba",
+   "cam": "clientes",
+   "texto": "Forty customers. Forty phones. All filming."
+  },
+  {
+   "id": "14",
+   "emo": "tension",
+   "escena": "local",
+   "dummy": "saluda",
+   "batido": "inundado",
+   "jefa": "entra",
+   "cam": "puerta",
+   "texto": "Then Brenda walks back in. Dummy gives her a tiny wave."
+  },
+  {
+   "id": "15",
+   "emo": "revelacion",
+   "escena": "local",
+   "dummy": "cubierto",
+   "batido": "inundado",
+   "jefa": "asombro",
+   "dice": "It WORKS?!",
+   "cam": "jefa",
+   "texto": "She stares at the machine. Because that thing hasn't worked in six years."
+  },
+  {
+   "id": "16",
+   "emo": "sorpresa",
+   "escena": "fuera",
+   "cola": "calle",
+   "cam": "cola",
+   "texto": "But outside, the line already goes around the block. Everyone wants the shake from the video."
+  },
+  {
+   "id": "17",
+   "emo": "misterio",
+   "escena": "eleccion",
+   "a": "NO IDEA HOW",
+   "b": "SECRET RECIPE",
+   "texto": "So what does Dummy do? A: admit he has no idea how. B: call it his secret recipe. Comment below, A or B."
+  }
+ ]
+}
