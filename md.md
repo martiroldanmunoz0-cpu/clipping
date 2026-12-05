@@ -94,6 +94,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   los workflows con `ANTHROPIC_API_KEY`: canal-simulaciones `alertas.yml`, `ideas.yml`; Youtube-auto `historia`, `largo`,
   `miniatura`, `pedido`, `rehacer`, `rendimiento`, `retencion`, `semanal_montar`. Los que siguen activos no tienen la clave.
   **No volver a activarlos sin que lo pida.** `clipping` no usa la API de Claude.
+- 2026-12-05 — **Idea de formato nuevo**: mismo Dummy, pero **historias de la vida** (cotilleos, amor: «¿qué pasaría si Dummy
+  se declarara a su crush?»), **sin el profesor ni el dron**, en sitios normales (**escuela**…) con **más personajes**. Al
+  final, **2 opciones para que el público elija en comentarios** (obligarles a comentar para saber qué pasa). Lo ha visto
+  en TikTok (en YouTube casi no). Pide investigarlo y decir cómo hacerlo.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
