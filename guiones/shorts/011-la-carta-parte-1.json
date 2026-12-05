@@ -46,7 +46,6 @@
    "escena": "comedor",
    "chad": "leer",
    "mirar": "chad",
-   "habla": "chad",
    "texto": "Dear Lily. When you walk past, my battery drops to one percent."
   },
   {
@@ -65,8 +64,7 @@
    "chad": "reir",
    "mirar": "dummy",
    "accion": "panico",
-   "habla": "alumna",
-   "texto": "Oh my god. Wait. Is that Dummy's?"
+   "texto": "Someone in the back gasps. Wait. Is that Dummy's?"
   },
   {
    "id": "05",
@@ -80,8 +78,7 @@
    "emo": "susurro",
    "escena": "habitacion",
    "rotulo": "LAST NIGHT",
-   "habla": "dummy",
-   "texto": "Locker two fourteen. Just don't mess this up.",
+   "texto": "Every draft ended the same. Locker two fourteen. Don't mess this up.",
    "planos": [
     "main",
     "main"
@@ -101,8 +98,7 @@
    "escena": "comedor",
    "chad": "leer",
    "mirar": "chad",
-   "habla": "chad",
-   "texto": "P.S. I sit behind you every day. Sorry if that's weird!"
+   "texto": "Then the last line. P.S. I sit behind you every day. Sorry if that's weird."
   },
   {
    "id": "09",
@@ -111,8 +107,7 @@
    "chad": "reir",
    "mirar": "dummy",
    "accion": "panico",
-   "habla": "alumno",
-   "texto": "Bro, it's so weird!"
+   "texto": "A kid yells that it's SO weird."
   },
   {
    "id": "10",
@@ -121,8 +116,7 @@
    "chad": "reir",
    "mirar": "dummy",
    "accion": "panico",
-   "habla": "dummy",
-   "texto": "Cool. I'm just going to go live in the trash can now."
+   "texto": "Dummy decides he lives in the trash can now. Forever."
   },
   {
    "id": "11",
@@ -150,8 +144,8 @@
    "chad": "sentado",
    "lily": "frente",
    "mirar": "lily",
-   "habla": "lily",
-   "texto": "Did you really write that?"
+   "texto": "She asks him. Did you really write that?",
+   "dice": "Did you really write that?"
   },
   {
    "id": "14",
@@ -160,8 +154,7 @@
    "chad": "sentado",
    "lily": "frente",
    "mirar": "dummy",
-   "habla": "dummy",
-   "texto": "Maybe? Yes. Hi."
+   "texto": "Dummy says maybe. Then yes. Then just... hi."
   },
   {
    "id": "15",
@@ -170,8 +163,8 @@
    "chad": "sentado",
    "lily": "nota",
    "mirar": "lily",
-   "habla": "lily",
-   "texto": "Then read this. Just don't let Chad see it."
+   "texto": "She slips him a note. Just don't let Chad see it.",
+   "dice": "Don't let Chad see it!"
   },
   {
    "id": "16",
