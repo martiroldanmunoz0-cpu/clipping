@@ -1,0 +1,65 @@
+# Formato nuevo: «La vida de Dummy» (historias con final a elegir)
+
+> Idea del usuario (5 dic. 2026). Estado: **propuesta**, pendiente de su visto bueno antes de construir la escuela y los
+> personajes nuevos.
+
+## Qué es
+El mismo Dummy, pero **sin experimentos, sin el profesor y sin el dron**: Dummy vive cosas normales (escuela, amor,
+cotilleos, vergüenzas) y **al final el público elige qué pasa** (A o B en comentarios). La opción más votada es la
+**parte 2**, que se publica al día siguiente.
+
+## Por qué puede funcionar (y encaja con el algoritmo)
+- **Se quedan para saber qué pasa**: la tensión social («¿qué dirá ella?») engancha más que un dato. Ayuda al «visto vs.
+  deslizado» y al % visto.
+- **Comentarios**: si votan A o B, el vídeo recibe muchos más comentarios, y YouTube los cuenta como interacción.
+- **Suscripciones**: «la parte 2 depende de tu voto» → se suscriben para verla. **Lo que más nos falta son los
+  1.000 suscriptores**, y un formato por partes es lo que mejor los consigue.
+- **Poco hecho en YouTube con 3D y un protagonista fijo**: en TikTok hay canales de «storytime» animado por partes
+  (SPIRTOV, All Animated Stories) y en YouTube abundan en 2D (AnimatedStoryTimes, The Animated Espresso). El nuestro sería
+  3D y con un personaje que ya existe en el canal → más original («contenido no auténtico» = plantillas repetidas sin
+  personaje propio; esto lo evita).
+
+## Riesgos (y cómo evitarlos)
+- **«Hecho para niños»**: escuela + dibujos puede hacer que YouTube lo trate como contenido infantil (sin anuncios
+  personalizados ni comentarios). → Instituto/universidad (16+), humor de adolescente/adulto joven, y marcar siempre
+  «No es contenido para niños».
+- **Pide-votos vacío**: si los votos no cambian nada, la gente lo nota. → La parte 2 sigue **de verdad** la opción
+  ganadora, y el vídeo lo dice («You picked B.»).
+- **Dos canales en uno**: las historias atraen a otro público que los experimentos. → Probar 2 historias (4 Shorts) esta
+  semana y comparar números con los Shorts de ciencia antes de cambiar el canal.
+- **Los largos**: este formato da suscriptores, no horas. Las horas siguen viniendo de los largos.
+
+## Cómo se hace (técnico)
+1. **Escenario nuevo «escuela»** en el motor 3D: pasillo con taquillas, clase (pupitres y pizarra), comedor y patio. Cada
+   uno con detalle y extras (alumnos de fondo que reaccionan: giran la cabeza, se tapan la boca, se ríen).
+2. **Personajes nuevos** con el mismo esqueleto que Dummy (otros colores, pelo, ropa):
+   - **La crush** (nombre a elegir): pelo, lazo, otro color. Habla con **bocadillos** (sin voz: evita una voz de chica
+     sacada de la del narrador, que sonaría rara) y con caras muy claras.
+   - **El rival** (el «popular»), **el mejor amigo** y 6–8 **alumnos de fondo** que reaccionan.
+3. **Voz**: el narrador en tercera persona se queda (regla del usuario). Dummy dice frases cortas con su voz.
+4. **Pantalla final A/B**: dos tarjetas grandes de colores («A: OPEN IT NOW» / «B: WAIT»), la imagen congelada en el
+   momento de más tensión y la frase «Comment A or B. Most votes = part 2.». Además, un comentario fijado del canal
+   con la misma pregunta.
+5. **Parte 2**: al día siguiente se cuentan los votos (A/B en los comentarios, con la API de YouTube) y se escribe la parte
+   2 con la opción ganadora. Parte 1 → «Vídeo relacionado» = parte 2, y una lista de reproducción por historia.
+6. `gancho.py`: nuevo tipo `historia` (frase 1 = el momento más incómodo, nunca «Dummy is a student…»; giro cada ≤ 8 s;
+   final con A/B obligatorio en la parte 1).
+
+## Primer guion (borrador, ~32 s)
+**«Dummy's crush got his love letter (and so did everyone else)»** — formato `historia`, parte 1.
+
+| # | Plano | Narrador / personaje |
+|---|---|---|
+| 1 | Comedor lleno, todos girados hacia Dummy. Texto: **«EVERYONE READ IT»** | «Dummy's love letter just got read out loud. In front of the whole school.» |
+| 2 | Flash atrás: Dummy mete la carta en la taquilla equivocada | «It was supposed to go in Lily's locker. He picked the one next to it.» |
+| 3 | El rival sube a una mesa con la carta | «Chad's locker. And Chad loves an audience.» |
+| 4 | Primer plano de Dummy (habla) | «That's… not mine.» |
+| 5 | Silencio. Todos miran a Lily. Lily mira a Dummy | «Then the whole cafeteria goes quiet. Because Lily stands up.» |
+| 6 | Lily camina hacia él y le da una nota doblada | «She walks over. And hands him a note of her own.» |
+| 7 | Pantalla A/B | «Should Dummy open it right now, in front of everyone? Or wait until he's alone? Comment A or B. Most votes is part two.» |
+
+## Fuentes (ejemplos del formato)
+- AnimatedStoryTimes (Shorts de storytime animado: escuela, crush): https://www.youtube.com/@AnimatedStoryTimes_ENG/shorts
+- Lista «Short Animated Storytime» por partes: https://www.youtube.com/playlist?list=PLXJKRZz3czwc
+- TikTok, storytime animado: https://www.tiktok.com/discover/every-storytime-animation · https://www.tiktok.com/discover/short-drama-animation-american
+- Snapchat, «animated crush story»: https://www.snapchat.com/topic/animated-crush-story
