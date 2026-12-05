@@ -1,0 +1,108 @@
+{
+ "titulo": "His love letter got read to the whole school (Part 1)",
+ "tipo": "short",
+ "motor": "escuela",
+ "formato": "historia",
+ "serie": "la-carta",
+ "parte": 1,
+ "eleccion": {
+  "a": "OPEN IT NOW",
+  "b": "WAIT TILL ALONE"
+ },
+ "descripcion": "Dummy's love letter ended up in the wrong locker, and Chad read it to the whole cafeteria. Then Lily stood up... Should Dummy open her note right now (A) or wait until he's alone (B)? Comment A or B: the most voted answer is Part 2.",
+ "tags": [
+  "animated story",
+  "school story",
+  "crush story",
+  "love letter",
+  "storytime animation",
+  "3d animation",
+  "choose the ending",
+  "dummy tries it"
+ ],
+ "gancho": "Dummy's love letter just got read out loud. In front of the whole school.",
+ "pantalla_gancho": "EVERYONE HEARD IT",
+ "idioma": "en",
+ "busquedas": [
+  "animated school story",
+  "crush story animation",
+  "love letter story"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "comedor",
+   "chad": "leer",
+   "mirar": "dummy",
+   "accion": "panico",
+   "pantalla": "EVERYONE HEARD IT",
+   "texto": "Dummy's love letter just got read out loud. In front of the whole school.",
+   "cam": "frente"
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "pasillo",
+   "recuerdo": true,
+   "texto": "It was supposed to go in Lily's locker. But he picked the one next to it."
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "comedor",
+   "chad": "leer",
+   "mirar": "chad",
+   "cam": "chad",
+   "texto": "Chad's locker. And Chad loves an audience."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "comedor",
+   "chad": "reir",
+   "mirar": "dummy",
+   "accion": "panico",
+   "habla": "dummy",
+   "texto": "That's... not mine."
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "comedor",
+   "chad": "reir",
+   "lily": "levantarse",
+   "mirar": "lily",
+   "cam": "lily",
+   "texto": "Then the whole cafeteria goes quiet. Because Lily just stood up."
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "comedor",
+   "chad": "sentado",
+   "lily": "caminar",
+   "mirar": "lily",
+   "texto": "She walks right up to Dummy. Everyone is watching."
+  },
+  {
+   "id": "07",
+   "emo": "sorpresa",
+   "escena": "comedor",
+   "chad": "sentado",
+   "lily": "nota",
+   "mirar": "lily",
+   "cam": "cerca",
+   "texto": "And she hands him a note of her own.",
+   "dice": "Read it."
+  },
+  {
+   "id": "08",
+   "emo": "misterio",
+   "escena": "eleccion",
+   "a": "OPEN IT NOW",
+   "b": "WAIT TILL ALONE",
+   "texto": "Should he open it right now, in front of everyone? Or wait until he's alone? Comment A or B."
+  }
+ ]
+}

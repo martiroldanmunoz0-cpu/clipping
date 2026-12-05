@@ -122,9 +122,21 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
             huecos.append((round(ultimo), round(seg)))
         for a, b in huecos:
             avi.append(f"de {a} s a {b} s sin giro («but / until / problem / then…»): la gente desliza en las mesetas")
-        # bucle: la última frase tiene que llevar a la primera
+        # bucle: la última frase tiene que llevar a la primera (las HISTORIAS acaban en la elección A/B: docs/formato-historias.md)
         ult = L[-1]["texto"].strip()
-        if ult.endswith(".") and not (clave(ult) & clave(g)):
+        if ep.get("formato") == "historia":
+            el = ep.get("eleccion") or {}
+            if ep.get("parte", 1) == 1 or el:
+                if not (el.get("a") and el.get("b")):
+                    err.append("historia sin 'eleccion' {a, b}: la parte 1 acaba siempre con las dos opciones")
+                if L[-1].get("escena") != "eleccion":
+                    err.append("historia: la última línea tiene que ser la escena 'eleccion' (pantalla A/B)")
+                if not re.search(r"\bcomment\b", ult, re.I):
+                    err.append("historia: la última frase tiene que pedir el voto («Comment A or B»)")
+            for a, b in huecos:
+                if b - a > 8:
+                    avi.append(f"historia: de {a} s a {b} s sin giro (en historias, un giro cada ≤ 8 s)")
+        elif ult.endswith(".") and not (clave(ult) & clave(g)):
             err.append("no hay bucle: la última frase tiene que enlazar con la primera (acabar a media frase "
                        "o repetir su palabra clave) para que la repetición parezca continua")
         if not PROMESA.search(" ".join(l["texto"] for l in L[:2])):

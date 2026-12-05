@@ -61,7 +61,7 @@ const TX = {
 };
 
 // ---------- personajes ----------
-const YEL = std('#ffc61a', { r: .42 }), YELD = std('#d99a00', { r: .5 }), INK = std('#1d1b26', { r: .4 }), WHITE = std('#ffffff', { r: .3 });
+const YEL0 = std('#ffc61a', { r: .42 }), YELD0 = std('#d99a00', { r: .5 }), YEL = YEL0, YELD = YELD0, INK = std('#1d1b26', { r: .4 }), WHITE = std('#ffffff', { r: .3 });
 const eyeMat = std('#ffffff', { r: .15 }), pupilMat = std('#111018', { r: .1 });
 function makeEyes(head, y, z, sep, r) {
   const e = {};
@@ -104,7 +104,9 @@ function limb(parent, at, r1, l1, r2, l2, mat, jointMat, handMat, handR) {
   return { sh, el, hand };
 }
 
-function makeDummy() {
+// makeDummy({ col, dark, target, cap }): el mismo esqueleto sirve para otros personajes (formato historias: Lily, Chad, alumnos)
+function makeDummy(op = {}) {
+  const YEL = op.col ? std(op.col, { r: .42 }) : YEL0, YELD = op.dark ? std(op.dark, { r: .5 }) : YELD0;
   const root = group(), body = group(V(0, 0, 0), root), hips = group(V(0, .95, 0), body);
   mesh(new THREE.SphereGeometry(.2, 20, 14), YELD, V(0, 0, 0), hips, { scale: [1.1, .6, .8] });
   const legL = limb(hips, V(-.12, -.02, 0), .085, .32, .075, .3, YEL, YELD);
@@ -112,7 +114,7 @@ function makeDummy() {
   for (const L of [legL, legR]) mesh(new THREE.CapsuleGeometry(.07, .12, 4, 10), INK, V(0, -.02, .06), L.hand, { rot: [Math.PI / 2, 0, 0] });
   const torso = group(V(0, .05, 0), hips);
   mesh(new THREE.CapsuleGeometry(.2, .32, 8, 20), YEL, V(0, .3, 0), torso, { scale: [1.15, 1, .8] });
-  mesh(new THREE.CircleGeometry(.085, 32), new THREE.MeshStandardMaterial({ map: TX.target, roughness: .4 }), V(0, .36, .165), torso, { cast: false });
+  if (op.target !== false) mesh(new THREE.CircleGeometry(.085, 32), new THREE.MeshStandardMaterial({ map: TX.target, roughness: .4 }), V(0, .36, .165), torso, { cast: false });
   mesh(new THREE.BoxGeometry(.46, .05, .3), INK, V(0, .06, 0), torso);
   const armL = limb(torso, V(-.29, .5, 0), .065, .24, .06, .22, YEL, YELD, YEL, .07);
   const armR = limb(torso, V(.29, .5, 0), .065, .24, .06, .22, YEL, YELD, YEL, .07);
@@ -121,14 +123,14 @@ function makeDummy() {
   const head = group(V(0, .72, 0), torso);
   mesh(new THREE.SphereGeometry(.21, 32, 24), YEL, V(0, .17, 0), head);
   const capM = new THREE.MeshStandardMaterial({ map: TX.target, roughness: .4 });
-  for (const s of [-1, 1]) mesh(new THREE.CircleGeometry(.07, 32), capM, V(s * .205, .2, 0), head, { rot: [0, s * Math.PI / 2, 0], cast: false });
-  mesh(new THREE.SphereGeometry(.212, 32, 24, Math.PI * .5, Math.PI * .5, 0, Math.PI * .3), INK, V(0, .17, 0), head);
+  if (op.target !== false) for (const s of [-1, 1]) mesh(new THREE.CircleGeometry(.07, 32), capM, V(s * .205, .2, 0), head, { rot: [0, s * Math.PI / 2, 0], cast: false });
+  if (op.cap !== false) mesh(new THREE.SphereGeometry(.212, 32, 24, Math.PI * .5, Math.PI * .5, 0, Math.PI * .3), INK, V(0, .17, 0), head);
   const eyes = makeEyes(head, .2, .165, .08, .06);
   const mouth = makeMouth(head, V(0, .08, .195));
   const glowMats = [YEL, YELD];
   const sweat = []; const sm = std('#7fd3ff', { r: .1, x: { transparent: true, opacity: .9 } });
   for (let i = 0; i < 4; i++) sweat.push(mesh(new THREE.SphereGeometry(.022, 10, 8), sm, V(0, 0, 0), head, { scale: [1, 1.5, 1], cast: false }));
-  return { root, body, hips, torso, head, legL, legR, armL, armR, thumb, eyes, mouth, glowMats, sweat };
+  return { root, body, hips, torso, head, legL, legR, armL, armR, thumb, eyes, mouth, glowMats, sweat, base: [op.col || '#ffc61a', op.dark || '#d99a00'] };
 }
 function poseDummy(d, o = {}) {
   const t = o.t || 0;
@@ -143,8 +145,8 @@ function poseDummy(d, o = {}) {
   d.legR.sh.rotation.set(-(o.legR || 0), 0, o.spread || .04); d.legR.el.rotation.set(o.kneeR || 0, 0, 0);
   d.thumb.visible = !!o.thumb;
   setEyes(d.eyes, o.mood || 'normal', o.look); d.mouth.set(o.mouth || 'smile');
-  const g = o.glow || 0; d.glowMats[0].color.set('#ffc61a').lerp(new THREE.Color('#ff3c12'), g); d.glowMats[0].emissive.set('#ff2a00').multiplyScalar(g * .6);
-  d.glowMats[1].color.set('#d99a00').lerp(new THREE.Color('#b51d05'), g); d.glowMats[1].emissive.set('#ff2a00').multiplyScalar(g * .4);
+  const g = o.glow || 0; d.glowMats[0].color.set(d.base[0]).lerp(new THREE.Color('#ff3c12'), g); d.glowMats[0].emissive.set('#ff2a00').multiplyScalar(g * .6);
+  d.glowMats[1].color.set(d.base[1]).lerp(new THREE.Color('#b51d05'), g); d.glowMats[1].emissive.set('#ff2a00').multiplyScalar(g * .4);
   d.sweat.forEach((s, i) => { const k = (t * 1.2 + i / 4) % 1; s.visible = (o.sweat || 0) > k; s.position.set((i - 1.5) * .12, .32 - k * .35, .12 + Math.abs(i - 1.5) * .02); });
 }
 
@@ -431,4 +433,4 @@ let TL = null; window.setTimeline = tl => { TL = tl; window.__TL = tl; planifica
 window.lineAt = (name, k = .5) => { const x = TL.lineas.find(l => l.id === name); return x ? x.inicio + (x.fin - x.inicio) * k : 1; };
 
 export { THREE, R, cam, gl, out, rnd, V, std, mesh, group, canvasTex, noise, between, TX, YEL, YELD, INK, WHITE, makeEyes, setEyes, makeMouth,
-  dummy, hazel, bolt, poseDummy, poseHazel, poseBolt, COAT, SKIN };
+  dummy, hazel, bolt, makeDummy, poseDummy, poseHazel, poseBolt, COAT, SKIN };
