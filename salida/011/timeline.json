@@ -1,6 +1,6 @@
 {
  "titulo": "He put his love letter in the WRONG locker (Part 1)",
- "total": 56.905,
+ "total": 56.516,
  "lineas": [
   {
    "id": "01",
@@ -291,9 +291,9 @@
    "escena": "eleccion",
    "a": "OPEN IT NOW",
    "b": "HIDE IT",
-   "texto": "So what does Dummy do? A: open it now, with Chad watching. B: hide it and read it alone. Comment A or B.",
+   "texto": "So what does Dummy do? A: open it now, with Chad watching. B: hide it and read it alone. Comment below, A or B.",
    "inicio": 47.712,
-   "fin": 56.085,
+   "fin": 55.696,
    "voz": "propia"
   }
  ]
