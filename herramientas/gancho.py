@@ -137,6 +137,10 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
                     err.append("historia: la última línea tiene que ser la escena 'eleccion' (pantalla A/B)")
                 if not re.search(r"\bcomment\b", ult, re.I):
                     err.append("historia: la última frase tiene que pedir el voto («Comment A or B»)")
+            # (5 dic.) el usuario: TODO lo cuenta un narrador externo con la voz principal (sin voces de personaje)
+            hab = [l["id"] for l in L if l.get("habla")]
+            if hab:
+                avi.append(f"historia: líneas {', '.join(hab)} con 'habla': ahora todo lo narra el narrador externo (voz principal); cuenta lo que dicen en 3ª persona")
             for a, b in huecos:
                 if b - a > 8:
                     avi.append(f"historia: de {a} s a {b} s sin giro (en historias, un giro cada ≤ 8 s)")

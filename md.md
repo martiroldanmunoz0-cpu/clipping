@@ -118,6 +118,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   Sigue en 3D. **Fondos con mucho detalle y aspecto realista** como en la referencia (suelo de mármol, estanterías, ladrillo,
   tiras LED, cuadros, fondo desenfocado). «Créame un vídeo». Las voces se revisan después; primero este cambio.
 
+- 2026-12-05 — **Todos los guiones narrados por un NARRADOR EXTERNO con la voz principal** (la del usuario). Sin voces
+  de personaje: lo que dicen los personajes lo cuenta el narrador en 3ª persona (docs/formato-historias.md; gancho.py avisa).
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.

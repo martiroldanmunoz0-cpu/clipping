@@ -29,6 +29,12 @@ cotilleos, vergüenzas) y **al final el público elige qué pasa** (A o B en com
   semana y comparar números con los Shorts de ciencia antes de cambiar el canal.
 - **Los largos**: este formato da suscriptores, no horas. Las horas siguen viniendo de los largos.
 
+## Narrador externo (5 dic. 2026, instrucción del usuario)
+**Todos los guiones los cuenta un narrador externo con la voz principal** (assets/voz/narrador.wav, la voz del usuario).
+Nada de líneas con `habla`: lo que dicen los personajes lo cuenta el narrador («Chad reads it out loud: "Dear Lily…"»,
+«Lily just looks at him and asks if he really wrote it»). Los personajes mueven la boca y gesticulan en el plano; los
+bocadillos (`dice`) pueden mostrar sus frases en pantalla. `gancho.py` avisa si queda alguna línea con `habla`.
+
 ## Cómo se hace (técnico)
 1. **Escenario nuevo «escuela»** en el motor 3D: pasillo con taquillas, clase (pupitres y pizarra), comedor y patio. Cada
    uno con detalle y extras (alumnos de fondo que reaccionan: giran la cabeza, se tapan la boca, se ríen).
