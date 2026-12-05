@@ -1,0 +1,30 @@
+name: Conectar TikTok
+run-name: "Conectar TikTok${{ inputs.direccion != '' && ' (guardar token)' || ' (enlace)' }}"
+# 1.ª vez: ejecútalo SIN nada → en el resumen sale el enlace para autorizar.
+# 2.ª vez: pega en «direccion» la dirección completa a la que te llevó TikTok (o solo el código) → guarda el token.
+on:
+  workflow_dispatch:
+    inputs:
+      direccion: { description: "Dirección completa tras autorizar (vacío = darme el enlace)", required: false, default: "" }
+
+permissions: { contents: read }
+
+jobs:
+  conectar:
+    runs-on: ubuntu-latest
+    env:
+      TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+      TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+      GH_TOKEN: ${{ secrets.GH_PAT }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enlace para autorizar
+        if: inputs.direccion == ''
+        run: |
+          [ -n "$TT_CLIENT_KEY" ] || { echo "::error::falta el secreto TT_CLIENT_KEY"; exit 1; }
+          U=$(python3 herramientas/tiktok.py url)
+          echo "$U"; { echo "### Abre este enlace, acepta y copia la dirección a la que te lleva"; echo; echo "$U"; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Guardar el token
+        if: inputs.direccion != ''
+        env: { DIR: "${{ inputs.direccion }}" }
+        run: python3 herramientas/tiktok.py conectar "$DIR"
