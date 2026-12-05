@@ -31,16 +31,24 @@ PERSONAJES = {
     "lily": dict(desc="A confident teenage girl, about sixteen, clear and warm voice, calm, a little playful",
                  frase="Hey. You don't have to be so nervous around me, you know. I actually think it's kind of cute.",
                  tono=(170, 330)),
-    "chad": dict(desc="A cocky high school jock, about seventeen, loud, smug and mocking, lower young male voice",
+    "chad": dict(desc="A young man with a deep, low-pitched baritone voice, eighteen, cocky and smug, slow mocking drawl, chest voice, not shouting",
                  frase="Yo, everybody listen up! You are not gonna believe what I just found in my locker. This is gold.",
-                 tono=(80, 180)),
+                 tono=(75, 165)),
     "alumna": dict(desc="A gossipy teenage girl, about fifteen, bright, excited and fast voice",
                    frase="Oh my god, did you see that? No way. No way! I'm literally texting everyone right now.",
                    tono=(170, 350)),
-    "alumno": dict(desc="A goofy teenage boy, about fifteen, voice cracking, laughing while he talks",
+    "alumno": dict(desc="A young man, seventeen, low male voice, relaxed and goofy, chuckling, speaks casually, not shouting",
                    frase="Bro, that is the funniest thing I have ever seen. I can't breathe. Somebody record this!",
-                   tono=(95, 230)),
+                   tono=(80, 185)),
 }
+
+
+def tono_medio(wav, sr):
+    import librosa
+    y = librosa.resample(wav, orig_sr=sr, target_sr=16000)
+    f0, _, _ = librosa.pyin(y, fmin=60, fmax=500, sr=16000)
+    f0 = f0[~np.isnan(f0)]
+    return float(np.median(f0)) if len(f0) else None
 
 
 def referencia(pj: str) -> tuple[Path, Path]:
@@ -66,11 +74,11 @@ def main() -> int:
     sr = model.tts_model.sample_rate
     for pj in hace_falta:
         P, best = PERSONAJES[pj], None
-        for i in range(4):
+        for i in range(8):
             wav = model.generate(text=f"({P['desc']}){P['frase']}", cfg_value=2.0, inference_timesteps=10,
                                  max_len=1200, retry_badcase=False)
             heard, _ = transcribe(asr, wav, sr, "en")
-            sc, p = similarity(P["frase"], heard), median_pitch(np.asarray(wav, dtype=np.float32), sr)
+            sc, p = similarity(P["frase"], heard), tono_medio(np.asarray(wav, dtype=np.float32), sr)
             ok = p is not None and P["tono"][0] <= p <= P["tono"][1]
             rank = sc + (0 if ok else -1)
             print(f"  {pj} toma {i + 1}: {sc:.0%}, tono {p and round(p)} Hz{'' if ok else ' (fuera de rango)'}", flush=True)
