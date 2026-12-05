@@ -111,14 +111,10 @@ def main():
                 y, sr_ = timbre.leer(crudo); timbre.escribir(crudo, timbre.igualar(y, sr_, ref_perfil), sr_)
             if quien and quien not in VOCES and not propia_pj:
                 sys.exit(f"línea {ln['id']}: habla '{quien}' no tiene voz (tono.VOCES o assets/voz/{quien}.wav)")
-            # misma voz en todas las frases: tono corregido al de la referencia (<id>.tono, lo deja clonar_voz.py;
-            # máx. ±3 semitonos) y volumen igualado por frase antes de la emoción
+            # misma voz en todas las frases: volumen igualado por frase. (Ya NO se corrige el tono con rubberband:
+            # la medida del tono de una frase es poco fiable y bajarla 1-2 semitonos la hacía sonar grave. El tono
+            # se controla al generar: clonar_voz.py rechaza tomas fuera de tono o con tramos graves/roncos.)
             iguala = ""
-            ftono = os.path.join(out, "voz", ln["id"] + ".tono")
-            if propio and not propia_pj and os.path.exists(ftono):
-                r = min(1.19, max(0.84, float(open(ftono).read())))
-                if abs(r - 1) > 0.04:
-                    iguala += f"rubberband=pitch={r:.4f}:formant=preserved,"
             if propio:
                 iguala += "loudnorm=I=-18:TP=-2:LRA=7,"
             run("ffmpeg", "-y", "-i", crudo, "-af",

@@ -152,6 +152,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   cada frase al timbre de narrador.wav, solo >250 Hz), emociones sin cambio de tono/EQ (solo velocidad y volumen),
   efectos nuevos frio, nervioso (tartamudeo), llorando, jadeando, gritando, borracho, radio, lejos, eco; el clonador
   elige la toma por timbre (≤2.5 dB) y con semilla fija.
+- 2026-12-06 — Escucha la muestra: **sigue cambiando de normal a grave** (seg. 13–18). Causa: la corrección de tono
+  (rubberband) y la ralentización de «misterio» la bajaban, y el clonador mete tramos roncos/graves. Hecho: fuera la
+  corrección de tono y las ralentizaciones; clonar_voz.py rechaza tomas con >12 % de tramos graves (<80 % del tono de
+  la referencia), 7 intentos. Regeneradas las frases malas del 012 (7) y del 013 (9).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e

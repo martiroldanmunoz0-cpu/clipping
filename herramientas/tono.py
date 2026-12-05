@@ -25,27 +25,28 @@ import os, re, subprocess, sys, tempfile
 
 # semitonos, velocidad, dB de volumen, filtros extra
 # REGLA: la voz del narrador es SIEMPRE la misma (mismo tono en Hz y mismo timbre). Las emociones solo tocan
-# velocidad y volumen; nada de subir/bajar tono, ecualizar ni eco (hacía que pareciera otra persona).
+# volumen; nada de subir/bajar tono, ecualizar, eco ni ralentizar (ralentizar la hacía sonar más grave).
+# Solo rapido, lento y borracho cambian la velocidad, porque es lo que piden.
 # Efectos que pide la historia (no la emoción en general): «frio» = la voz tiembla (temblor de volumen, sin
 # cambiar los Hz) y «nervioso» = tartamudea en la primera sílaba (voz.py la repite). Mejor aún si el guion
 # lo escribe («I-I-I didn't touch it»): el clonador lo lee de forma natural.
 EMOCIONES = {
     "normal":     (0.0, 1.00, 0.0, ""),
-    "tension":    (0.0, 0.96, -1.0, ""),
-    "misterio":   (0.0, 0.93, -2.0, ""),
-    "sorpresa":   (0.0, 1.05, 1.5, ""),
-    "emocion":    (0.0, 1.06, 1.0, ""),
-    "humor":      (0.0, 1.03, 0.5, ""),
-    "revelacion": (0.0, 0.92, 1.0, ""),
-    "susurro":    (0.0, 0.95, -5.0, ""),
-    "miedo":      (0.0, 1.06, -1.5, "tremolo=f=7:d=0.12"),
+    "tension":    (0.0, 1.00, -1.0, ""),
+    "misterio":   (0.0, 1.00, -2.0, ""),
+    "sorpresa":   (0.0, 1.00, 1.5, ""),
+    "emocion":    (0.0, 1.00, 1.0, ""),
+    "humor":      (0.0, 1.00, 0.5, ""),
+    "revelacion": (0.0, 1.00, 1.0, ""),
+    "susurro":    (0.0, 1.00, -5.0, ""),
+    "miedo":      (0.0, 1.00, -1.5, "tremolo=f=7:d=0.12"),
     "rapido":     (0.0, 1.10, 0.0, ""),
     "lento":      (0.0, 0.90, 0.0, ""),
-    "frio":       (0.0, 0.97, -0.5, "tremolo=f=11:d=0.35"),
-    "nervioso":   (0.0, 1.06, -0.5, "tremolo=f=6:d=0.08"),        # + tartamudeo (voz.py)
-    "llorando":   (0.0, 0.92, -1.0, "tremolo=f=4.5:d=0.30"),      # voz que se quiebra
-    "jadeando":   (0.0, 1.04, 0.0, "tremolo=f=2.2:d=0.40"),       # sin aliento (correr, subir escaleras)
-    "gritando":   (0.0, 1.05, 3.0, ""),                           # más fuerte, mismo tono
+    "frio":       (0.0, 1.00, -0.5, "tremolo=f=11:d=0.35"),
+    "nervioso":   (0.0, 1.00, -0.5, "tremolo=f=6:d=0.08"),        # + tartamudeo (voz.py)
+    "llorando":   (0.0, 1.00, -1.0, "tremolo=f=4.5:d=0.30"),      # voz que se quiebra
+    "jadeando":   (0.0, 1.00, 0.0, "tremolo=f=2.2:d=0.40"),       # sin aliento (correr, subir escaleras)
+    "gritando":   (0.0, 1.00, 3.0, ""),                           # más fuerte, mismo tono
     "borracho":   (0.0, 0.85, 0.0, ""),                           # arrastra las palabras (meme / mareado)
     "radio":      (0.0, 1.00, 0.0, "highpass=f=400,lowpass=f=3200,acrusher=bits=12:mix=0.15:mode=log:aa=1"),  # walkie, teléfono, altavoz
     "lejos":      (0.0, 1.00, -6.0, "lowpass=f=4500,aecho=0.8:0.5:60:0.25"),   # desde otra habitación / gritando de lejos
