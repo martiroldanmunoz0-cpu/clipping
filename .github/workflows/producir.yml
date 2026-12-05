@@ -2,7 +2,7 @@ name: Producir vídeo
 run-name: "Producir ${{ inputs.guion }}"
 
 # Guion → voz clonada (si falta, en paralelo) → efectos → animación 3D (en trozos paralelos) → vídeo en el panel.
-# Los vídeos largos (8+ min) no caben en un solo runner: la voz se reparte en 10 runners y el render en ~1 por minuto de vídeo.
+# Los vídeos largos (8+ min) no caben en un solo runner: la voz se reparte en 10 runners y el render en ~1 runner cada 8 s de vídeo (máx. 30; un short de 70 s → 9).
 on:
   workflow_dispatch:
     inputs:
@@ -109,7 +109,7 @@ jobs:
       - id: t
         run: |
           python3 -c "
-          import json, math; T = json.load(open('salida/$EP/timeline.json'))['total']; n = max(1, min(30, math.ceil(T / 20)))
+          import json, math; T = json.load(open('salida/$EP/timeline.json'))['total']; n = max(1, min(30, math.ceil(T / 8)))
           print('trozos=' + json.dumps(list(range(n))))" >> "$GITHUB_OUTPUT"
           cat "$GITHUB_OUTPUT"
       - name: Guardar voz y tiempos

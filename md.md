@@ -128,6 +128,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   con Dummy, el formato original) y **otras ideas que el usuario irá diciendo**. Alternar formatos (repeticion.py vigila la
   rotación); el estilo nuevo (bloques, fondos realistas, narrador externo, subtítulos de una palabra) vale para todos.
 
+- 2026-12-05 — **Render más rápido: repartir en 8–10 máquinas** (antes 4), siempre que el vídeo salga igual. **NO** bajar
+  la calidad del desenfoque/brillo. Hecho: producir.yml usa 1 runner cada 8 s de vídeo (máx. 30).
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
