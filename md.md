@@ -144,6 +144,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   TikTok (Content Posting API) al workflow publicar.yml; pendiente de que cree la cuenta de TikTok y la app de desarrollador.
 - 2026-12-05 — Crea la app de TikTok for Developers (organización «Dummy Tries It»). **Autoriza subir a main** los archivos
   de TikTok (verificación web tiktokSBLE8….txt, herramientas/tiktok.py, workflow «Conectar TikTok», docs/tiktok.md). Guía: docs/tiktok.md.
+- 2026-12-06 — **TikTok conectado** (sandbox; permisos user.info.basic, video.publish, video.upload; token guardado en
+  TT_REFRESH_TOKEN). Los vídeos subirán en PRIVADO hasta pedir la revisión/auditoría de TikTok.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
