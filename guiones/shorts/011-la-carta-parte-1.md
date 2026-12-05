@@ -22,7 +22,7 @@ busquedas: animated school story | crush story animation | love letter story
 | 12 |  | [tension] She walks right past Chad. Straight to Dummy. Every phone follows her. |  |  |  |  | comedor; chad=sentado, lily=caminar, mirar=lily |
 | 13 |  | [tension] She asks him. Did you really write that? |  |  |  |  | comedor; chad=sentado, lily=frente, mirar=lily, dice=Did you really write that? |
 | 14 |  | [miedo] Dummy says maybe. Then yes. Then just... hi. |  |  |  |  | comedor; chad=sentado, lily=frente, mirar=dummy |
-| 15 |  | [sorpresa] She slips him a note. Just don't let Chad see it. |  |  |  |  | comedor; chad=sentado, lily=nota, mirar=lily, dice=Don't let Chad see it! |
+| 15 |  | [sorpresa] She slips him a note. Just don't let Chad see it. |  |  |  |  | comedor; chad=sentado, lily=nota, mirar=lily, dice=Don't let Chad see it!, cam=cerca |
 | 16 |  | [tension] But Chad is already right behind him. Reading over his shoulder. |  |  |  |  | comedor; chad=asomar, lily=nota, mirar=chad, cam=cerca |
 | 17 |  | [misterio] So what does Dummy do? A: open it now, with Chad watching. B: hide it and read it alone. Comment below, A or B. |  |  |  |  | eleccion; a=OPEN IT NOW, b=HIDE IT |
 
