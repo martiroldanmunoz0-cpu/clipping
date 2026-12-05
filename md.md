@@ -108,6 +108,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   Pide **que dure más y un guion mucho mejor**. → Historias: 45–65 s (gancho.py permite hasta 75 s en `formato: historia`),
   con frases de la carta leídas en voz alta (humor), flash atrás con el error, giro cada ≤ 8 s y final con más tensión.
 
+- 2026-12-05 — El 011 (guion nuevo) **sigue pareciéndole malo**: (1) los personajes parecen llevar **«faldilla»**, un
+  cuadrado raro en la cintura → **quitarlo** para que estén mejor hechos; (2) **no usar siempre la misma voz**: buscar
+  **voces distintas para cada personaje y situación**; (3) guion, ambiente y detalles: **que me lo curre mucho más**.
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
