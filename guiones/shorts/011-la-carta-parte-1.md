@@ -20,7 +20,7 @@ busquedas: animated school story | crush story animation | love letter story
 | 10 |  | [sorpresa] She stops in front of him. Then asks one question. |  |  |  |  | comedor; chad=sentado, lily=frente, mirar=lily, cam=cerca, dice=Did you write that? |
 | 11 |  | **DUMMY:** [miedo] Maybe? Yes. Hi. |  |  |  |  | comedor; chad=sentado, lily=frente, mirar=dummy, habla=dummy |
 | 12 |  | [sorpresa] She doesn't laugh. She slips a folded note into his hand. But Chad is already leaning in. |  |  |  |  | comedor; chad=sentado, lily=nota, mirar=lily, cam=cerca, dice=Don't let Chad see it. |
-| 13 |  | [misterio] So what does Dummy do? A: open it now, with Chad watching. B: hide it and read it alone. Comment A or B. |  |  |  |  | eleccion; a=OPEN IT NOW, b=HIDE IT |
+| 13 |  | [misterio] So what does Dummy do? A: open it now, with Chad watching. B: hide it and read it alone. Comment below, A or B. |  |  |  |  | eleccion; a=OPEN IT NOW, b=HIDE IT |
 
 ## Texto en pantalla
 
