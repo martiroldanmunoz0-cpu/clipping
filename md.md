@@ -264,6 +264,15 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-05 (5): **Estilo nuevo: personajes de BLOQUES + fondos realistas** (vídeo de referencia del usuario).
+  `nucleo.js`: makeDummy ahora es de cajas redondeadas (piernas .95, torso .44×.8, brazos .8, cabeza cilíndrica) con la
+  **cara dibujada en textura** (ojos/cejas/boca/mofletes según mood, mouth, gesto; caché por expresión) y `vestir()` (ropa
+  como textura: liso, rayas, cuadros, chaqueta con corbata, sudadera; falda plisada solo en chicas). Mismo API y poses.
+  Dummy sigue amarillo con gorra negra y diana; en el insti lleva sudadera azul, vaqueros y zapatillas rojas.
+  Realismo: `TXR` (mármol con vetas, madera con veta y nudos, ladrillo, yeso, friso, alfombra), `ambiente()` (reflejos
+  RoomEnvironment) y `registrar({ dof })` = fondo desenfocado (BokehPass, foco donde mira la cámara).
+  Escuela: comedor y pasillo con mármol pulido; habitación con suelo de madera, friso, pared lila, **tira LED**, cuadros.
+  `ep/prueba.js` + `render.js --motor prueba` = galería de personajes para revisar diseños.
 - 2026-12-05 (4): **011 v3**: (1) sin la placa negra de la cintura (nucleo.js) y cadera del color del pantalón (escuela.js);
   (2) **voces propias**: `herramientas/voces_personajes.py` diseña con VoxCPM2 (descripción) una voz para dummy, lily, chad,
   alumna y alumno → `assets/voz/<pj>.wav/.txt` (una vez; luego `clonar_voz.py` clona cada frase desde su referencia y deja
