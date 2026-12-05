@@ -124,6 +124,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-05 — Vio el 011 con bloques: **arreglar el pelo** (hay sitios «medio raros»). Va a mandar **más vídeos de
   referencia** y después **rehacer el vídeo** con ellos.
 
+- 2026-12-05 — **No solo historias de amor / de instituto.** Variedad: también los **experimentos** («¿qué pasaría si…?»
+  con Dummy, el formato original) y **otras ideas que el usuario irá diciendo**. Alternar formatos (repeticion.py vigila la
+  rotación); el estilo nuevo (bloques, fondos realistas, narrador externo, subtítulos de una palabra) vale para todos.
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
