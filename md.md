@@ -131,6 +131,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-05 — **Render más rápido: repartir en 8–10 máquinas** (antes 4), siempre que el vídeo salga igual. **NO** bajar
   la calidad del desenfoque/brillo. Hecho: producir.yml usa 1 runner cada 8 s de vídeo (máx. 30).
 
+- 2026-12-05 — Le gusta «muchísimo más» el 011 v4, pero **NO lo va a subir**: guardarlo **como guía** del estilo
+  (salida/011, Release video-011-la-carta-parte-1). **La voz cambia en algunos momentos** («raro, no parece normal»):
+  revisarlo. **Próximo vídeo: del mismo tipo (historia con narrador, bloques, fondos realistas) pero de OTRO tema.**
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.

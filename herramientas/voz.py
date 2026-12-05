@@ -87,8 +87,18 @@ def main():
             propia_pj = os.path.exists(os.path.join(out, "voz", ln["id"] + ".propia"))
             if quien and quien not in VOCES and not propia_pj:
                 sys.exit(f"línea {ln['id']}: habla '{quien}' no tiene voz (tono.VOCES o assets/voz/{quien}.wav)")
+            # misma voz en todas las frases: tono corregido al de la referencia (<id>.tono, lo deja clonar_voz.py;
+            # máx. ±3 semitonos) y volumen igualado por frase antes de la emoción
+            iguala = ""
+            ftono = os.path.join(out, "voz", ln["id"] + ".tono")
+            if propio and not propia_pj and os.path.exists(ftono):
+                r = min(1.19, max(0.84, float(open(ftono).read())))
+                if abs(r - 1) > 0.04:
+                    iguala += f"rubberband=pitch={r:.4f}:formant=preserved,"
+            if propio:
+                iguala += "loudnorm=I=-18:TP=-2:LRA=7,"
             run("ffmpeg", "-y", "-i", crudo, "-af",
-                "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                iguala + "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                 + (VOCES[quien] + "," if quien and not propia_pj else "") + filtro(emo, 10),
                 "-ar", "48000", "-ac", "1", "-sample_fmt", "s16", fin)

@@ -24,16 +24,17 @@ con su emoción en el programa de voz IA (las mismas etiquetas [emoción] del gu
 import os, re, subprocess, sys, tempfile
 
 # semitonos, velocidad, dB de volumen, filtros extra
+# (semitonos pequeños a propósito, ±0.5 máx.: subir/bajar más hacía que la voz pareciera de otra persona)
 EMOCIONES = {
     "normal":     (0.0, 1.00, 0.0, ""),
-    "tension":    (-1.0, 0.94, -1.5, "equalizer=f=150:t=q:w=1:g=2"),
-    "misterio":   (-1.5, 0.90, -3.0, "equalizer=f=150:t=q:w=1:g=3,aecho=0.8:0.6:40:0.15"),
-    "sorpresa":   (1.5, 1.06, 2.0, "equalizer=f=3000:t=q:w=1:g=2"),
-    "emocion":    (1.0, 1.08, 1.5, "equalizer=f=3000:t=q:w=1:g=1.5"),
-    "humor":      (2.0, 1.05, 1.0, ""),
-    "revelacion": (-0.5, 0.88, 1.5, "equalizer=f=120:t=q:w=1:g=2"),
+    "tension":    (-0.3, 0.94, -1.5, "equalizer=f=150:t=q:w=1:g=2"),
+    "misterio":   (-0.5, 0.90, -3.0, "equalizer=f=150:t=q:w=1:g=3,aecho=0.8:0.6:40:0.15"),
+    "sorpresa":   (0.5, 1.06, 2.0, "equalizer=f=3000:t=q:w=1:g=2"),
+    "emocion":    (0.4, 1.08, 1.5, "equalizer=f=3000:t=q:w=1:g=1.5"),
+    "humor":      (0.5, 1.05, 1.0, ""),
+    "revelacion": (-0.2, 0.88, 1.5, "equalizer=f=120:t=q:w=1:g=2"),
     "susurro":    (0.0, 0.95, -6.0, "highpass=f=250,equalizer=f=5000:t=q:w=1:g=3"),
-    "miedo":      (0.8, 1.10, -2.0, "tremolo=f=6:d=0.15"),
+    "miedo":      (0.3, 1.10, -2.0, "tremolo=f=6:d=0.15"),
     "rapido":     (0.0, 1.12, 0.0, ""),
     "lento":      (0.0, 0.88, 0.0, ""),
 }
