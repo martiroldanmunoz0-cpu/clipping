@@ -140,6 +140,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   «In this town…»** (narrador explica las reglas de un pueblo: «In this town, Dummy has to steal…») **sobre la moda de
   «Steal a Brainrot»** (Roblox). Hacerlo con criaturas y mundo PROPIOS al estilo brainrot (no copiar el juego ni su arte).
 
+- 2026-12-05 — Pregunta si al darle a **publicar** puede salir **a la vez en TikTok y YouTube**. Respuesta: sí, añadiendo
+  TikTok (Content Posting API) al workflow publicar.yml; pendiente de que cree la cuenta de TikTok y la app de desarrollador.
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
