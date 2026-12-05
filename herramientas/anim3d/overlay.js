@@ -45,6 +45,13 @@ function captions(line, t, capY = 1660) {
   if (lt < 0 || lt > 1.15) return;
   const lens = words.map(w => w.length + 2), tot = lens.reduce((a, b) => a + b, 0);
   let acc = 0, cur = 0; for (let i = 0; i < words.length; i++) { if (lt * tot >= acc) cur = i; acc += lens[i]; }
+  if (window.CAP_PALABRA) { // (5 dic.) como las referencias: UNA palabra grande en el centro, que salta al entrar
+    let a0 = 0; for (let i = 0; i < cur; i++) a0 += lens[i]; const kw = clamp((lt * tot - a0) / Math.max(1, lens[cur]) * 3), e = 1 + .18 * (1 - kw);
+    const txt = words[cur].replace(/[.,!?;:"«»]+$/g, ''), big = txt.length >= 6 || /[A-Z]{2,}/.test(txt) || /^[0-9]/.test(txt);
+    const fs = (W > H ? 92 : 120); ctx.save(); ctx.translate(W / 2, W > H ? H * .78 : H * .6); ctx.scale(e, e);
+    ctx.font = `900 ${fs}px Inter`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18; ctx.lineWidth = fs * .2; ctx.strokeStyle = '#111'; ctx.strokeText(txt, 0, 0); ctx.shadowBlur = 0;
+    ctx.fillStyle = big ? '#ffe14a' : '#ffffff'; ctx.fillText(txt, 0, 0); ctx.restore(); return; }
   const hz = W > H, fs = hz ? 64 : 80, maxW = hz ? 1300 : 940, maxN = hz ? 4 : 3;
   ctx.save(); ctx.font = `900 ${fs}px Inter`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
   const chunks = []; let c = [], w = 0;

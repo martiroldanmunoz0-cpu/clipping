@@ -7,6 +7,8 @@ import { EffectComposer } from './node_modules/three/examples/jsm/postprocessing
 import { RenderPass } from './node_modules/three/examples/jsm/postprocessing/RenderPass.js';
 import { BokehPass } from './node_modules/three/examples/jsm/postprocessing/BokehPass.js';
 import { OutputPass } from './node_modules/three/examples/jsm/postprocessing/OutputPass.js';
+import { UnrealBloomPass } from './node_modules/three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from './node_modules/three/examples/jsm/postprocessing/ShaderPass.js';
 
 const gl = document.getElementById('g'), out = document.getElementById('o');
 ctx = out.getContext('2d'); out.width = Math.round(W * K); out.height = Math.round(H * K);
@@ -521,13 +523,22 @@ const TXR = {
 };
 let ENV = null;
 function ambiente(sc, k = .6) { if (!ENV) { const pm = new THREE.PMREMGenerator(R); ENV = pm.fromScene(new RoomEnvironment(), .04).texture; } sc.environment = ENV; sc.environmentIntensity = k; }
-let COMP = null, RPASS = null, BOKEH = null;
+let COMP = null, RPASS = null, BOKEH = null, BLOOM = null, GRADE = null;
+// etalonaje de cine (referencias del usuario): viñeta, contraste suave y un tinte por escena (window.__tinte = [r,g,b])
+const GradeShader = { uniforms: { tDiffuse: { value: null }, vig: { value: .45 }, tinte: { value: new THREE.Vector3(1, 1, 1) }, sat: { value: 1.12 } },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float vig; uniform vec3 tinte; uniform float sat; varying vec2 vUv;
+    void main(){ vec4 c = texture2D(tDiffuse, vUv); float l = dot(c.rgb, vec3(.299,.587,.114)); c.rgb = mix(vec3(l), c.rgb, sat) * tinte;
+      c.rgb = (c.rgb - .5) * 1.06 + .5; vec2 d = vUv - .5; d.x *= .75; c.rgb *= 1.0 - vig * smoothstep(.25, .75, length(d)); gl_FragColor = c; }` };
 function renderFinal() {
   const D = EPI.dof;
   if (!D || window.__sinDof) { R.render(S.scene, cam); return; }
   if (!COMP) { const rt = new THREE.WebGLRenderTarget(gl.width, gl.height, { type: THREE.HalfFloatType, samples: 4 });
     COMP = new EffectComposer(R, rt); RPASS = new RenderPass(S.scene, cam); BOKEH = new BokehPass(S.scene, cam, { focus: 3, aperture: .002, maxblur: .006 });
-    COMP.addPass(RPASS); COMP.addPass(BOKEH); COMP.addPass(new OutputPass()); }
+    BLOOM = new UnrealBloomPass(new THREE.Vector2(gl.width, gl.height), .2, .35, .97); GRADE = new ShaderPass(GradeShader);
+    COMP.addPass(RPASS); COMP.addPass(BOKEH); COMP.addPass(BLOOM); COMP.addPass(new OutputPass()); COMP.addPass(GRADE); }
+  BLOOM.enabled = D.brillo !== 0; BLOOM.strength = window.__brillo ?? D.brillo ?? .45; window.__brillo = undefined;
+  GRADE.uniforms.tinte.value.set(...(window.__tinte || [1, 1, 1])); window.__tinte = undefined; GRADE.uniforms.vig.value = D.vineta ?? .45;
   RPASS.scene = BOKEH.scene = S.scene;
   const foco = window.__foco ?? (S.look ? cam.position.distanceTo(S.look) : 3); window.__foco = undefined;
   BOKEH.uniforms.focus.value = foco; BOKEH.uniforms.aperture.value = (D.apertura ?? .0022) * (window.__dofK ?? 1); BOKEH.uniforms.maxblur.value = D.max ?? .007;

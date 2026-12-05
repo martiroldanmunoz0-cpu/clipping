@@ -71,7 +71,8 @@
    "emo": "misterio",
    "escena": "habitacion",
    "rotulo": "LAST NIGHT",
-   "texto": "Last night, he rewrote that letter fourteen times. He didn't sleep until two."
+   "texto": "Last night, he rewrote that letter fourteen times. He didn't sleep until two.",
+   "exterior": true
   },
   {
    "id": "06",
@@ -90,7 +91,8 @@
    "escena": "pasillo",
    "recuerdo": true,
    "rotulo": "THIS MORNING",
-   "texto": "But his hands were shaking. He counted wrong. Locker two fifteen. Chad's."
+   "texto": "But his hands were shaking. He counted wrong. Locker two fifteen. Chad's.",
+   "exterior": true
   },
   {
    "id": "08",

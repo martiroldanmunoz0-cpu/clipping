@@ -270,6 +270,12 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-05 (6): **Pelo arreglado + 3 referencias nuevas** (historias largas de TikTok con personajes de bloques):
+  pelo en una carcasa que encaja en la cabeza (antes quedaba dentro y asomaba piel) para los 7 peinados; **subtítulos de
+  UNA palabra grande en el centro** (`window.CAP_PALABRA`); **etalonaje de cine** (brillo/bloom suave, viñeta, saturación
+  y tinte por escena); **planos generales de sitios** (`"exterior": true` en la línea): calle de noche con la casa de
+  Dummy (ventana encendida, farolas, niebla, coche, luna) e instituto por la mañana (ladrillo, cartel, bandera, autobús,
+  alumnos llegando). 011 rehecho con todo esto.
 - 2026-12-05 (5): **Estilo nuevo: personajes de BLOQUES + fondos realistas** (vídeo de referencia del usuario).
   `nucleo.js`: makeDummy ahora es de cajas redondeadas (piernas .95, torso .44×.8, brazos .8, cabeza cilíndrica) con la
   **cara dibujada en textura** (ojos/cejas/boca/mofletes según mood, mouth, gesto; caché por expresión) y `vestir()` (ropa
