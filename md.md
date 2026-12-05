@@ -100,6 +100,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   en TikTok (en YouTube casi no). Pide investigarlo y decir cómo hacerlo.
 - 2026-12-05 — **Probar el formato historias** (`docs/formato-historias.md`). Si funciona, hacer también **vídeos largos de
   historias** del mismo estilo. (No eligió nombre ni edad: se usa Lily e instituto, cambiables.)
+- 2026-12-05 — Vio el 011 y le parece **«una porquería»**: animaciones pobres, cafetería **sosa**, sin ventanas ni detalles.
+  Quiere **muchos más detalles, más escenas, mucha más gente interactuando con el ambiente** (unos comiendo, se giran,
+  expresiones), más ambiente. **Rehacerlo** mirando cómo lo hacen otros canales.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
