@@ -405,7 +405,7 @@ window.render = function (t) {
   window.despues = f => fns.push(f); // dibujo 2D que va encima del 3D
   const fillRect = ctx.fillRect.bind(ctx); const flashes = []; ctx.fillRect = (...a) => flashes.push([ctx.fillStyle, a]);
   if (main) { draw(lt, d, t, line, i);
-    if (window.__thumb) {} else if (sh.kind === 'voz') main = primerPlano(line, lt, d, t, i, sh); else if (sh.k > 0) otroAngulo(sh.gid); }
+    if (window.__thumb) {} else if (sh.kind === 'voz') main = primerPlano(line, lt, d, t, i, sh); else if (sh.k > 0 && !EPI.planos) otroAngulo(sh.gid); } // EPI.planos: la escena elige sus propios planos con CUR (k, gid)
   else { if (EPI.reset) EPI.reset(); INSERTOS[sh.kind].fn(lt - sh.a, sh.b - sh.a, t, line, i, sh.gid, sh.clave); }
   if (window.__thumb && window.__thumbCam) { const c = window.__thumbCam; camAt(c.pos, c.look, c.fov || 40); }
   hablar(window.__thumb ? null : line, t);
