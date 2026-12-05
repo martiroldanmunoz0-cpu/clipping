@@ -83,12 +83,14 @@ def main():
             fin = os.path.join(tmp, ln["id"] + ".wav")
             emo = "normal" if sin_tono else ln.get("emo", "normal")
             quien = ln.get("habla")
-            if quien and quien not in VOCES:
-                sys.exit(f"línea {ln['id']}: habla '{quien}' no existe (usa: {', '.join(VOCES)})")
+            # voz propia del personaje (clonar_voz.py deja <id>.propia): ya suena como él, sin filtro de tono
+            propia_pj = os.path.exists(os.path.join(out, "voz", ln["id"] + ".propia"))
+            if quien and quien not in VOCES and not propia_pj:
+                sys.exit(f"línea {ln['id']}: habla '{quien}' no tiene voz (tono.VOCES o assets/voz/{quien}.wav)")
             run("ffmpeg", "-y", "-i", crudo, "-af",
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                + (VOCES[quien] + "," if quien else "") + filtro(emo, 10),
+                + (VOCES[quien] + "," if quien and not propia_pj else "") + filtro(emo, 10),
                 "-ar", "48000", "-ac", "1", "-sample_fmt", "s16", fin)
             p = ln.get("pausa_antes", 0)
             if p:

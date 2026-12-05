@@ -258,6 +258,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-05 (4): **011 v3**: (1) sin la placa negra de la cintura (nucleo.js) y cadera del color del pantalón (escuela.js);
+  (2) **voces propias**: `herramientas/voces_personajes.py` diseña con VoxCPM2 (descripción) una voz para dummy, lily, chad,
+  alumna y alumno → `assets/voz/<pj>.wav/.txt` (una vez; luego `clonar_voz.py` clona cada frase desde su referencia y deja
+  `<id>.propia` para que `voz.py` no le aplique filtro). Job `voces` nuevo en producir.yml. El narrador sigue siendo la voz
+  del usuario. Ojo: el Dummy de los Shorts de ciencia también usará su voz nueva al regenerar voz. (3) guion con diálogo
+  (17 frases, ~60 s: Chad lee la carta con su voz, alumnos reaccionan, Lily y Dummy hablan) y **escena nueva `habitacion`**
+  (noche: escritorio con flexo, 14 bolas de papel, móvil 2:07, cama, pósters, guirnalda, ventana con luna y ciudad);
+  Chad `asomar` (se asoma por detrás de Dummy); `hablantes` en registrar() para que hablen otros personajes.
 - 2026-12-05 (3): **011 con guion nuevo** (57 s, 13 frases): Chad lee la carta («my battery drops to one percent», «P.S. I sit
   behind you every day»), flash atrás (la escribió a las 2 de la mañana, le temblaban las manos → taquilla de Chad),
   Dummy habla 2 veces («I'm going to go live in the trash can now», «Maybe? Yes. Hi.»), Lily pregunta «Did you write that?»

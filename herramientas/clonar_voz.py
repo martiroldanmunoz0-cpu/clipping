@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REF_WAV = ROOT / "assets" / "voz" / "narrador.wav"
 REF_TXT = ROOT / "assets" / "voz" / "narrador.txt"
 REF_LANG = ROOT / "assets" / "voz" / "narrador.lang"
+DIR_VOZ = ROOT / "assets" / "voz"
 
 
 def words(s: str) -> list[str]:
@@ -104,16 +105,25 @@ def main() -> int:
             continue
         text, best = ln["texto"], None
         t0 = time.time()
+        # personaje con voz propia (herramientas/voces_personajes.py): se clona desde SU referencia
+        pj = ln.get("habla")
+        pw, pt = DIR_VOZ / f"{pj}.wav", DIR_VOZ / f"{pj}.txt"
+        propia = bool(pj) and pw.exists() and pt.exists()
+        if propia:
+            r_wav, r_txt, r_cont = pw, pt.read_text(encoding="utf-8").strip(), lang == "en"
+            rr, rs = sf.read(str(pw), dtype="float32"); r_p = median_pitch(rr if rr.ndim == 1 else rr.mean(1), rs)
+        else:
+            r_wav, r_txt, r_cont, r_p = REF_WAV, ref_text, continuar, ref_p
         for i in range(3):
             kw = dict(text=text, cfg_value=2.0, inference_timesteps=10, max_len=1200, retry_badcase=False,
-                      reference_wav_path=str(REF_WAV))
-            if continuar:
-                kw.update(prompt_wav_path=str(REF_WAV), prompt_text=ref_text)
+                      reference_wav_path=str(r_wav))
+            if r_cont:
+                kw.update(prompt_wav_path=str(r_wav), prompt_text=r_txt)
             wav = model.generate(**kw)
             heard, _ = transcribe(asr, wav, sr, lang)
             score = similarity(text, heard)
             p = median_pitch(wav, sr)
-            same = not ref_p or not p or abs(p - ref_p) / ref_p <= 0.40
+            same = not r_p or not p or abs(p - r_p) / r_p <= (0.25 if propia else 0.40)
             rank = score if same else score - 1
             if best is None or rank > best[0]:
                 best = (rank, score, same, wav, heard)
@@ -122,6 +132,8 @@ def main() -> int:
             print(f"  reintento {ln['id']} ({score:.0%}{'' if same else ', tono distinto'})", flush=True)
         _, score, same, wav, heard = best
         sf.write(str(out / "voz" / f"{ln['id']}.wav"), np.asarray(wav, dtype=np.float32), sr)
+        if propia:  # marca: esta frase ya tiene la voz del personaje (voz.py no le aplica el filtro de tono.VOCES)
+            (out / "voz" / f"{ln['id']}.propia").write_text(pj + "\n", encoding="utf-8")
         linea = f"{ln['id']}  {score:.0%}{'' if same else '  TONO DISTINTO'}  {time.time() - t0:.0f}s  «{heard.strip()}»"
         print(linea, flush=True)
         informe.append(linea)

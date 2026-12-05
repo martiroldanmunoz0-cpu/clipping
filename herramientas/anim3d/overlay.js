@@ -37,7 +37,8 @@ function bubble(x, y, text, a = 1, size = 64) {
   ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, x, y - h / 2); ctx.restore();
 }
 // subtítulos con el color de quien habla (narrador: amarillo; Bolt: cian; Otto: coral; Dummy: lima)
-const VOZCOL = { bolt: '#58e1ff', otto: '#ff9a6b', dummy: '#c6ff3d' }, VOZTINTE = { bolt: '#e3fbff', otto: '#fff0e8', dummy: '#f6ffe0' };
+const VOZCOL = { bolt: '#58e1ff', otto: '#ff9a6b', dummy: '#c6ff3d', lily: '#ff8fc8', chad: '#ff6b5a', alumno: '#9fd8ff', alumna: '#d9b3ff' },
+  VOZTINTE = { bolt: '#e3fbff', otto: '#fff0e8', dummy: '#f6ffe0', lily: '#ffeef7', chad: '#ffeceb', alumno: '#eef8ff', alumna: '#f7efff' };
 function captions(line, t, capY = 1660) {
   if (!line) return;
   const words = line.texto.split(' '), lt = (t - line.inicio) / Math.max(.1, line.fin - line.inicio);

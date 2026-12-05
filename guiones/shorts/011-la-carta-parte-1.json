@@ -9,7 +9,7 @@
   "a": "OPEN IT NOW",
   "b": "HIDE IT"
  },
- "descripcion": "Dummy spent all night writing a love letter to Lily... and put it in the wrong locker. Now Chad is reading it to the whole cafeteria. Then Lily stood up. Should Dummy open her note right now, with Chad watching (A), or hide it and read it alone (B)? Comment A or B: the most voted answer is Part 2.",
+ "descripcion": "Dummy rewrote his love letter 14 times... and put it in the wrong locker. Now Chad is reading it to the whole cafeteria. Then Lily stood up. Should Dummy open her note right now, with Chad watching (A), or hide it and read it alone (B)? Comment A or B: the most voted answer is Part 2.",
  "tags": [
   "animated story",
   "school story",
@@ -46,10 +46,8 @@
    "escena": "comedor",
    "chad": "leer",
    "mirar": "chad",
-   "cam": "chad",
-   "dice": "Dear Lily...",
-   "dice_quien": "chad",
-   "texto": "\"Dear Lily. Every time you walk past, my battery drops to one percent.\" But it gets worse."
+   "habla": "chad",
+   "texto": "Dear Lily. When you walk past, my battery drops to one percent."
   },
   {
    "id": "03",
@@ -58,45 +56,76 @@
    "chad": "reir",
    "mirar": "dummy",
    "accion": "panico",
-   "texto": "The whole room loses it. Then three people start filming."
+   "texto": "The whole room loses it. Then the phones come out."
   },
   {
    "id": "04",
-   "emo": "misterio",
-   "escena": "pasillo",
-   "recuerdo": true,
-   "texto": "He wrote it at two in the morning. One job: Lily's locker."
+   "emo": "sorpresa",
+   "escena": "comedor",
+   "chad": "reir",
+   "mirar": "dummy",
+   "accion": "panico",
+   "habla": "alumna",
+   "texto": "Oh my god. Wait. Is that Dummy's?"
   },
   {
    "id": "05",
-   "emo": "humor",
-   "escena": "pasillo",
-   "recuerdo": true,
-   "texto": "But his hands were shaking. So he picked the wrong one. Chad's."
+   "emo": "misterio",
+   "escena": "habitacion",
+   "rotulo": "LAST NIGHT",
+   "texto": "Last night, he rewrote that letter fourteen times. He didn't sleep until two."
   },
   {
    "id": "06",
+   "emo": "susurro",
+   "escena": "habitacion",
+   "rotulo": "LAST NIGHT",
+   "habla": "dummy",
+   "texto": "Locker two fourteen. Just don't mess this up.",
+   "planos": [
+    "main",
+    "main"
+   ]
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "pasillo",
+   "recuerdo": true,
+   "rotulo": "THIS MORNING",
+   "texto": "But his hands were shaking. He counted wrong. Locker two fifteen. Chad's."
+  },
+  {
+   "id": "08",
    "emo": "humor",
    "escena": "comedor",
    "chad": "leer",
    "mirar": "chad",
-   "cam": "chad",
-   "dice": "P.S. ...",
-   "dice_quien": "chad",
-   "texto": "And Chad saved the worst part for last. \"P.S. I sit behind you every day. Sorry if that's weird.\""
+   "habla": "chad",
+   "texto": "P.S. I sit behind you every day. Sorry if that's weird!"
   },
   {
-   "id": "07",
+   "id": "09",
+   "emo": "humor",
+   "escena": "comedor",
+   "chad": "reir",
+   "mirar": "dummy",
+   "accion": "panico",
+   "habla": "alumno",
+   "texto": "Bro, it's so weird!"
+  },
+  {
+   "id": "10",
    "emo": "miedo",
    "escena": "comedor",
    "chad": "reir",
    "mirar": "dummy",
    "accion": "panico",
    "habla": "dummy",
-   "texto": "Cool. I'm going to go live in the trash can now."
+   "texto": "Cool. I'm just going to go live in the trash can now."
   },
   {
-   "id": "08",
+   "id": "11",
    "emo": "tension",
    "escena": "comedor",
    "chad": "reir",
@@ -106,7 +135,7 @@
    "texto": "Then the laughing stops. Because Lily just stood up."
   },
   {
-   "id": "09",
+   "id": "12",
    "emo": "tension",
    "escena": "comedor",
    "chad": "sentado",
@@ -115,18 +144,17 @@
    "texto": "She walks right past Chad. Straight to Dummy. Every phone follows her."
   },
   {
-   "id": "10",
-   "emo": "sorpresa",
+   "id": "13",
+   "emo": "tension",
    "escena": "comedor",
    "chad": "sentado",
    "lily": "frente",
    "mirar": "lily",
-   "cam": "cerca",
-   "dice": "Did you write that?",
-   "texto": "She stops in front of him. Then asks one question."
+   "habla": "lily",
+   "texto": "Did you really write that?"
   },
   {
-   "id": "11",
+   "id": "14",
    "emo": "miedo",
    "escena": "comedor",
    "chad": "sentado",
@@ -136,18 +164,27 @@
    "texto": "Maybe? Yes. Hi."
   },
   {
-   "id": "12",
+   "id": "15",
    "emo": "sorpresa",
    "escena": "comedor",
    "chad": "sentado",
    "lily": "nota",
    "mirar": "lily",
-   "cam": "cerca",
-   "dice": "Don't let Chad see it.",
-   "texto": "She doesn't laugh. She slips a folded note into his hand. But Chad is already leaning in."
+   "habla": "lily",
+   "texto": "Then read this. Just don't let Chad see it."
   },
   {
-   "id": "13",
+   "id": "16",
+   "emo": "tension",
+   "escena": "comedor",
+   "chad": "asomar",
+   "lily": "nota",
+   "mirar": "chad",
+   "cam": "cerca",
+   "texto": "But Chad is already right behind him. Reading over his shoulder."
+  },
+  {
+   "id": "17",
    "emo": "misterio",
    "escena": "eleccion",
    "a": "OPEN IT NOW",

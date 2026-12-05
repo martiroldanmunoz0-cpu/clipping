@@ -115,7 +115,7 @@ function makeDummy(op = {}) {
   const torso = group(V(0, .05, 0), hips);
   mesh(new THREE.CapsuleGeometry(.2, .32, 8, 20), YEL, V(0, .3, 0), torso, { scale: [1.15, 1, .8] });
   if (op.target !== false) mesh(new THREE.CircleGeometry(.085, 32), new THREE.MeshStandardMaterial({ map: TX.target, roughness: .4 }), V(0, .36, .165), torso, { cast: false });
-  mesh(new THREE.BoxGeometry(.46, .05, .3), INK, V(0, .06, 0), torso);
+  // (5 dic.) sin la placa negra de la cintura: el usuario la veía como una «faldilla» rara
   const armL = limb(torso, V(-.29, .5, 0), .065, .24, .06, .22, YEL, YELD, YEL, .07);
   const armR = limb(torso, V(.29, .5, 0), .065, .24, .06, .22, YEL, YELD, YEL, .07);
   const thumb = mesh(new THREE.CapsuleGeometry(.025, .07, 4, 8), YEL, V(0, .06, .04), armR.hand); thumb.visible = false;
@@ -343,7 +343,7 @@ function hablar(line, t) {
     bolt.iris.material.emissiveIntensity = 1.2 + v * 3.5; bolt.iris.scale.x = bolt.iris.scale.y = bolt.iris.scale.x * (1 + v * .18);
     bolt.led.material.opacity = v > .3 ? 1 : 0; bolt.b.rotation.x += v * .07;
   } else {
-    const c = line.habla === 'otto' ? hazel : dummy;
+    const c = (CH[line.habla] || CH.dummy).o();
     c.mouth.set(v > .5 ? 'open' : v > .18 ? 'o' : 'flat');
     if (c.jaw) { c.jaw.position.y = -v * .04; c.jaw.position.z = v * .006; c.jaw.rotation.x = v * .12; } c.head.rotation.x += (v - .3) * .07; c.head.rotation.z += Math.sin(t * 2.1) * .025;
   }
@@ -377,7 +377,7 @@ function primerPlano(line, lt, d, t, i, sh) { // devuelve false si ha tenido que
 
 // ---------- bucle de render ----------
 const EPI = { SCENES: {}, hud: null, post: null, auto: true, flash: null };
-export function registrar(o) { Object.assign(EPI, o); window.__ready = true; }
+export function registrar(o) { Object.assign(EPI, o); if (o.hablantes) Object.assign(CH, o.hablantes); window.__ready = true; }
 
 function chapterCard(text, lt) {
   const a = clamp(lt * 5) * clamp((2.8 - lt) * 4); if (a <= 0) return;
