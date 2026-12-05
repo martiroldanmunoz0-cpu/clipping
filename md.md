@@ -98,6 +98,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   se declarara a su crush?»), **sin el profesor ni el dron**, en sitios normales (**escuela**…) con **más personajes**. Al
   final, **2 opciones para que el público elija en comentarios** (obligarles a comentar para saber qué pasa). Lo ha visto
   en TikTok (en YouTube casi no). Pide investigarlo y decir cómo hacerlo.
+- 2026-12-05 — **Probar el formato historias** (`docs/formato-historias.md`). Si funciona, hacer también **vídeos largos de
+  historias** del mismo estilo. (No eligió nombre ni edad: se usa Lily e instituto, cambiables.)
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
