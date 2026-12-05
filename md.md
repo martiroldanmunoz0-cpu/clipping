@@ -121,6 +121,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-05 — **Todos los guiones narrados por un NARRADOR EXTERNO con la voz principal** (la del usuario). Sin voces
   de personaje: lo que dicen los personajes lo cuenta el narrador en 3ª persona (docs/formato-historias.md; gancho.py avisa).
 
+- 2026-12-05 — Vio el 011 con bloques: **arreglar el pelo** (hay sitios «medio raros»). Va a mandar **más vídeos de
+  referencia** y después **rehacer el vídeo** con ellos.
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
