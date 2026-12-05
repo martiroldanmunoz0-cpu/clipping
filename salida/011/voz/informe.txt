@@ -1,10 +1,11 @@
 
 
-
-
-
-
-
-02  92%  121s  «Dear Lily, when you walk past, my battery drops to 1%.»
-08  100%  117s  «P.S., I sit behind you every day, sorry if that's weird.»
-09  100%  106s  «Bro, it's so weird»
+02  92%  102s  «Dear Lily, when you walk past, my battery drops to 1%.»
+04  80%  91s  «Someone in the back gasps. Wait, is that dummies?»
+06  92%  239s  «Every draft ended the same. Locker 214. Don't mess this up.»
+08  100%  297s  «Then the last line p.s. I sit behind you every day. Sorry if that's weird»
+09  100%  205s  «A kid yells that it's so weird.»
+10  100%  168s  «Dummy decides he lives in the trash can now, forever.»
+13  100%  195s  «She asks him, did you really write that?»
+14  100%  36s  «Dummy says maybe then yes, then just hi»
+15  100%  219s  «She slips him a note. Just don't let Chad see it.»
