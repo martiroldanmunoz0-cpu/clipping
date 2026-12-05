@@ -57,6 +57,7 @@
    "escena": "habitacion",
    "rotulo": "LAST NIGHT",
    "texto": "Last night, he rewrote that letter fourteen times. He didn't sleep until two.",
+   "exterior": true,
    "inicio": 13.455,
    "fin": 18.653,
    "voz": "propia"
@@ -82,6 +83,7 @@
    "recuerdo": true,
    "rotulo": "THIS MORNING",
    "texto": "But his hands were shaking. He counted wrong. Locker two fifteen. Chad's.",
+   "exterior": true,
    "inicio": 23.048,
    "fin": 27.16,
    "voz": "propia"
