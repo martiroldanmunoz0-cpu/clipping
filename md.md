@@ -112,6 +112,12 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   cuadrado raro en la cintura → **quitarlo** para que estén mejor hechos; (2) **no usar siempre la misma voz**: buscar
   **voces distintas para cada personaje y situación**; (3) guion, ambiente y detalles: **que me lo curre mucho más**.
 
+- 2026-12-05 — Mandó un vídeo de referencia (historia de instituto de TikTok hecha en un juego de bloques): **a partir de
+  ahora los personajes así, de BLOQUES** (piernas, torso y brazos de caja, cabeza cilíndrica con la cara plana dibujada,
+  pelo como accesorio, ropa como «textura» de camiseta), **adaptando a los nuestros** (no copiar a su chico de pelo verde).
+  Sigue en 3D. **Fondos con mucho detalle y aspecto realista** como en la referencia (suelo de mármol, estanterías, ladrillo,
+  tiras LED, cuadros, fondo desenfocado). «Créame un vídeo». Las voces se revisan después; primero este cambio.
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
