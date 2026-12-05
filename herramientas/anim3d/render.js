@@ -28,7 +28,7 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
 (async () => {
   const dir = process.argv[2];
   const tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json'), 'utf8'));
-  const g = guionDe(dir), motor = g.motor || 'kola', largo = g.tipo === 'largo';
+  const g = guionDe(dir), motor = arg('--motor') || g.motor || 'kola', largo = g.tipo === 'largo';
   // los parámetros de escena se leen del guion actual (se pueden retocar sin rehacer la voz); tiempos y texto, del timeline
   const byId = Object.fromEntries((g.lineas || []).map(l => [l.id, l]));
   tl.lineas = tl.lineas.map(l => { const { texto, ...par } = byId[l.id] || {}; return { ...l, ...par, texto: l.texto }; });
