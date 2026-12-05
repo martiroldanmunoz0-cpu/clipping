@@ -254,6 +254,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-05 (3): **011 con guion nuevo** (57 s, 13 frases): Chad lee la carta («my battery drops to one percent», «P.S. I sit
+  behind you every day»), flash atrás (la escribió a las 2 de la mañana, le temblaban las manos → taquilla de Chad),
+  Dummy habla 2 veces («I'm going to go live in the trash can now», «Maybe? Yes. Hi.»), Lily pregunta «Did you write that?»
+  y le da una nota «Don't let Chad see it», pero Chad ya se está asomando. A: OPEN IT NOW / B: HIDE IT. Bocadillo de Chad
+  (`dice_quien`). gancho.py: historias hasta 75 s.
 - 2026-12-05 (2): **011 rehecho (escuela v2)** tras «porquería»: comedor con 3 ventanales (cielo, árboles, sol y rayos,
   persianas, plantas), luces de techo, banderines, «GO TIGERS!», barra de comida con cocinera, máquinas expendedoras,
   tablón, reloj, carteles, papeleras, pared de entrada con puertas y taquillas de colores; 2 mesas largas + 1 redonda con
