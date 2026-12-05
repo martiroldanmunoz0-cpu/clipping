@@ -1,7 +1,7 @@
 # Formato nuevo: «La vida de Dummy» (historias con final a elegir)
 
-> Idea del usuario (5 dic. 2026). Estado: **propuesta**, pendiente de su visto bueno antes de construir la escuela y los
-> personajes nuevos.
+> Idea del usuario (5 dic. 2026). Estado: **en prueba** (aprobado el 5 dic.): motor `ep/escuela.js` y Short 011 «La carta» parte 1. Si funciona,
+> también largos de historias.
 
 ## Qué es
 El mismo Dummy, pero **sin experimentos, sin el profesor y sin el dron**: Dummy vive cosas normales (escuela, amor,

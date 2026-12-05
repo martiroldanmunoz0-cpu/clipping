@@ -195,6 +195,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] 011 «La carta» parte 1 en producción → revisar, aprobar. A las 24 h contar votos A/B y escribir la parte 2 (012) con la
+      opción ganadora. Comparar «visto vs. deslizado» y comentarios con los Shorts de ciencia. Si funciona: largos de historias.
 - [ ] **Usuario: activar la YouTube Analytics API** (https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=694042903098)
       → luego relanzar Diagnóstico: `diagnostico.py` ya pide retención, vistas enganchadas y tráfico por vídeo.
 - [x] Shorts 009 (lava → 008, 36 s) y 010 (espacio → 007, 37 s) producidos con zoom de entrada y revisados (rama claude/sweet-feynman-c21uwk).
@@ -245,6 +247,13 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-05: **formato historias** (`docs/formato-historias.md`): motor `ep/escuela.js` (comedor con 2 mesas y 10 alumnos que
+  giran la cabeza hacia quien toque —`mirar`—, pasillo de taquillas con flash atrás sepia —`recuerdo`—, pantalla final
+  `eleccion` con tarjetas A/B + «COMMENT A OR B · MOST VOTES = PART 2»). Personajes con el esqueleto de Dummy
+  (`makeDummy({col, dark, target, cap})` exportado; el Dummy de siempre no cambia): **Lily** (rosa, coleta castaña con lazo,
+  falda morada; habla con bocadillo `dice`), **Chad** (azul, pelo rubio en pinchos, chaqueta roja) y 10 alumnos. Cámaras:
+  general / frente (por encima del hombro de Chad) / cerca / lily / chad. `gancho.py`: en `formato: historia` la parte 1
+  exige `eleccion {a,b}`, última escena `eleccion` y «Comment»; giro cada ≤ 8 s. Short **011 «La carta» parte 1** (≈30 s).
 - 2026-12-04 (noche 2): **Analytics activada.** 001: 1.328 vistas, solo 693 «enganchadas» (**52 % se queda**; objetivo ≥ 70 %),
   28 s de media (64 %), retención 1,20 → 0,76 entre el s 3 y el s 9 (la frase de contexto), 39 % al final. Tráfico: 97 % del
   feed de Shorts, 33 de búsqueda. Público: EE. UU. 442, Reino Unido 296 (buen RPM). Las cifras de 002–008 tardan 1–2 días.
