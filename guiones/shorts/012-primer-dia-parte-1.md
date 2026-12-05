@@ -19,7 +19,7 @@ busquedas: first day at work story | fast food job story animation | animated st
 | 09 |  | [tension] Dummy looks at the machine. The machine looks at Dummy. |  |  |  |  | local; dummy=maquina, cola=nino, cam=maquina |
 | 10 |  | [sorpresa] He presses one button. Just one. |  |  |  |  | local; dummy=pulsa, cam=boton |
 | 11 |  | [miedo] It starts shaking. Then rumbling. Then it sounds like a very sad whale. |  |  |  |  | local; dummy=panico, batido=tiembla, cola=mira, cam=maquina |
-| 12 |  | [sorpresa] Chocolate shake everywhere. The ceiling. The fryer. Dummy. |  |  |  |  | local; dummy=panico, batido=explota, cola=mira, cam=general |
+| 12 |  | [sorpresa] Chocolate shake everywhere. The ceiling. The fryer. Dummy. |  |  |  |  | local; dummy=panico, batido=explota, cola=mira, cam=explosion |
 | 13 |  | [humor] Forty customers. Forty phones. All filming. |  |  |  |  | local; dummy=cubierto, batido=inundado, cola=graba, cam=clientes |
 | 14 |  | [tension] Then Brenda walks back in. Dummy gives her a tiny wave. |  |  |  |  | local; dummy=saluda, batido=inundado, jefa=entra, cam=puerta |
 | 15 |  | [revelacion] She stares at the machine. Because that thing hasn't worked in six years. |  |  |  |  | local; dummy=cubierto, batido=inundado, jefa=asombro, dice=It WORKS?!, cam=jefa |

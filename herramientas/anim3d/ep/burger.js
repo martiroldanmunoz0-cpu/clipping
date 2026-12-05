@@ -98,7 +98,7 @@ const CAJA = [-1.5, 0, -.65], MAQ = [2.7, 0, -3.75], PUERTA = [-4.3, 0, -4.9], N
 const LOC = new THREE.Scene(); const loc = {};
 {
   LOC.background = new THREE.Color('#f2e3c6'); LOC.fog = new THREE.Fog('#f2e3c6', 24, 50);
-  LOC.add(new THREE.HemisphereLight('#fff8ec', '#9a8070', .75)); ambiente(LOC, .45);
+  LOC.add(new THREE.HemisphereLight('#fff8ec', '#9a8070', .6)); ambiente(LOC, .35);
   const sol = new THREE.DirectionalLight('#fff0cc', 2.6); sol.position.set(8, 12, 16); sol.target.position.set(0, 0, -1); LOC.add(sol.target); sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048);
   Object.assign(sol.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, far: 50 }); sol.shadow.bias = -.0004; LOC.add(sol);
   const coc = new THREE.PointLight('#fff2d8', 10, 12, 1.4); coc.position.set(0, 3.6, -2.8); LOC.add(coc);
@@ -145,18 +145,17 @@ const LOC = new THREE.Scene(); const loc = {};
       g.fillStyle = '#ffe36b'; g.save(); g.translate(w / 2 + 120, 250); g.rotate(.12); g.fillRect(-110, -70, 220, 140); g.fillStyle = '#e0233f'; g.font = '900 40px Inter'; g.fillText('DO NOT', 0, -12); g.fillText('TOUCH!!', 0, 34); g.restore();
       g.fillStyle = '#1d1b26'; g.font = '700 22px Inter'; g.textAlign = 'left'; g.fillText('- Brenda', 300, 340); });
     mesh(new THREE.PlaneGeometry(1, .75), new THREE.MeshStandardMaterial({ map: pan, roughness: .4 }), V(0, 1.18, .43), m, { cast: false });
-    m.userData.boton = mesh(new THREE.CylinderGeometry(.075, .075, .06, 20), std('#ff2a2a', { r: .3, x: { emissive: new THREE.Color('#ff2a2a'), emissiveIntensity: .6 } }), V(-.3, 1.05, .45), m, { rot: [Math.PI / 2, 0, 0] });
-    for (const [x, c] of [[-.12, '#2ecc71'], [.06, '#ffcc1f']]) mesh(new THREE.CylinderGeometry(.045, .045, .04, 16), std(c, { r: .3 }), V(x, 1.05, .44), m, { rot: [Math.PI / 2, 0, 0] });
+    m.userData.boton = mesh(new THREE.CylinderGeometry(.075, .075, .06, 20), std('#ff2a2a', { r: .3, x: { emissive: new THREE.Color('#ff2a2a'), emissiveIntensity: .6 } }), V(-.3, 1.45, .45), m, { rot: [Math.PI / 2, 0, 0] });
+    for (const [x, c] of [[-.12, '#2ecc71'], [.06, '#ffcc1f']]) mesh(new THREE.CylinderGeometry(.045, .045, .04, 16), std(c, { r: .3 }), V(x, 1.45, .44), m, { rot: [Math.PI / 2, 0, 0] });
     m.userData.luz = mesh(new THREE.SphereGeometry(.04, 10, 8), std('#ff7a3a', { x: { emissive: new THREE.Color('#ff3a1a'), emissiveIntensity: 1 } }), V(.4, 1.5, .43), m);
     for (const x of [-.25, .25]) mesh(new THREE.CylinderGeometry(.04, .025, .2, 10), cromo, V(x, .62, .38), m);
     mesh(new THREE.BoxGeometry(.9, .04, .3), aceroO, V(0, .4, .35), m); mesh(new THREE.CylinderGeometry(.09, .07, .26, 16), std('#ffffff', { r: .5 }), V(-.25, .55, .33), m);
     m.userData.chorro = mesh(new THREE.CylinderGeometry(.11, .16, 1, 14, 1, true), BATIDO, V(0, 2.9, 0), m, { cast: false }); m.userData.chorro.visible = false;
     m.userData.humo = []; for (let k = 0; k < 6; k++) { const h = mesh(new THREE.SphereGeometry(.12, 10, 8), std('#f4f4f4', { x: { transparent: true, opacity: .5 } }), V(0, 2.4, 0), m, { cast: false }); h.visible = false; m.userData.humo.push(h); } }
   // lámparas de calor del pase, con hamburguesas envueltas
-  mesh(new THREE.BoxGeometry(3.2, .06, .7), acero, V(-.3, 1.45, -1.4), LOC); mesh(new THREE.BoxGeometry(3.2, .12, .5), std('#c8262e', { r: .4 }), V(-.3, 2.35, -1.4), LOC);
-  for (let k = 0; k < 4; k++) mesh(new THREE.BoxGeometry(.5, .04, .3), std('#ff7a3a', { x: { emissive: new THREE.Color('#ff5a1a'), emissiveIntensity: 1.6 } }), V(-1.5 + k * .8, 2.28, -1.4), LOC, { cast: false });
-  for (let k = 0; k < 6; k++) mesh(new THREE.BoxGeometry(.28, .14, .28), std(['#ffcc1f', '#f4f1ea', '#d8342a'][k % 3], { r: .7 }), V(-1.5 + k * .5, 1.55, -1.4), LOC, { rot: [0, rnd(k) * .6, 0] });
-  const calor = new THREE.PointLight('#ff8a3a', 3, 3, 1.6); calor.position.set(-.3, 2.1, -1.4); LOC.add(calor);
+ 
+  
+  const calor = new THREE.PointLight('#ff8a3a', 3, 3, 1.6); calor.position.set(-2, 1.9, -5); LOC.add(calor);
   // BARRA: mostrador rojo con frente de madera, cajas registradoras, servilleteros, máquina de refrescos
   mesh(new THREE.BoxGeometry(9, 1.05, .9), new THREE.MeshStandardMaterial({ map: TXR.madera('#8a4a2a', 6, [3, 1]), roughness: .45 }), V(-.5, .52, 0), LOC);
   mesh(new THREE.BoxGeometry(9.2, .08, 1.05), std('#c8262e', { r: .2, m: .1 }), V(-.5, 1.08, 0), LOC); mesh(new THREE.BoxGeometry(9.2, .14, .06), std('#d8dde3', { m: .9, r: .15 }), V(-.5, .2, .47), LOC);
@@ -168,7 +167,7 @@ const LOC = new THREE.Scene(); const loc = {};
   for (const x of [-3.7, -.2, 2.3]) { mesh(new THREE.BoxGeometry(.2, .2, .12), std('#d8dde3', { m: .9, r: .2 }), V(x, 1.22, .3), LOC); mesh(new THREE.BoxGeometry(.16, .16, .02), std('#fff'), V(x, 1.24, .25), LOC); }
   for (let k = 0; k < 6; k++) mesh(new THREE.BoxGeometry(.55, .03, .4), std(['#ff8f3a', '#c8262e'][k % 2]), V(-4.4, 1.13 + k * .03, -.05), LOC);
   // carteles de menú iluminados colgando sobre el pase
-  for (let k = 0; k < 3; k++) { const g = group(V(-2.8 + k * 2.4, 3.35, -1.05), LOC); mesh(new THREE.BoxGeometry(2.25, 1.6, .1), negro, V(0, 0, 0), g);
+  for (let k = 0; k < 3; k++) { const g = group(V(-2.4 + k * 2.1, 3.62, -1.05), LOC); g.scale.setScalar(.82); mesh(new THREE.BoxGeometry(2.25, 1.6, .1), negro, V(0, 0, 0), g);
     mesh(new THREE.PlaneGeometry(2.15, 1.5), new THREE.MeshStandardMaterial({ map: menuTex(k), emissive: new THREE.Color('#ffffff'), emissiveMap: menuTex(k), emissiveIntensity: .55 }), V(0, 0, .06), g, { cast: false });
     for (const x of [-.8, .8]) mesh(new THREE.CylinderGeometry(.01, .01, .3, 6), aceroO, V(x, .95, 0), g); }
   // COMEDOR: pared roja/madera con ventanales a la calle, reservados, neón del logo, mesas con bandejas
@@ -265,7 +264,7 @@ function poseCliente(c, k, p, yaw, t, modo, lt, foco) {
 function sceneLocal(lt, d, t, line, i) {
   if (line.exterior && !(CUR.k || 0)) { sceneFuera(lt - (CUR.a || 0), (CUR.b || d) - (CUR.a || 0), t, { ...line, cola: 'manana' }); return rotulo(line, 'THIS MORNING'); }
   put(LOC, { hazel: false, bolt: false }); for (const c of TODOS) { LOC.add(c.root); c.root.visible = true; }
-  window.__tinte = [1.03, 1, .97]; window.__brillo = .25;
+  window.__tinte = [1.03, 1, .96]; window.__brillo = .15;
   const B = batido(lt, d, t, line); const dm = line.dummy || 'caja', co = line.cola || 'normal', jf = line.jefa || 'fuera';
   // ---- Dummy ----
   let dp = CAJA.slice(), dyaw = 0; const o = { t };
@@ -275,10 +274,10 @@ function sceneLocal(lt, d, t, line, i) {
     if (co === 'nino') Object.assign(o, { nod: .45, mood: 'normal', mouth: 'o', fwdR: .9, elR: 1.1 }); gesto(dummy, co === 'prisa' ? 'triste' : 'arriba', co === 'prisa' ? .3 : .6); }
   else if (dm === 'escucha') { dp = [-.7, 0, -2.3]; dyaw = yawTo(dp, [.7, 0, -2.6]) ; Object.assign(o, { mood: 'normal', mouth: 'o', nod: Math.sin(t * 4) * .05, fwdR: .2, fwdL: .2, armL: .05, armR: .05 }); gesto(dummy, 'arriba', .3); }
   else if (dm === 'maquina' || dm === 'pulsa') { dp = [MAQ[0] - .25, 0, MAQ[2] + 1.05]; dyaw = Math.PI; const k = dm === 'pulsa' ? clamp(lt / 1.1) : 0;
-    Object.assign(o, { mood: dm === 'pulsa' ? 'squint' : 'normal', mouth: dm === 'pulsa' ? 'flat' : 'o', look: [0, -.2], fwdR: lerp(.1, 1.45, easeOut(k)), elR: lerp(.2, .1, k), armR: .02, headYaw: dm === 'maquina' ? Math.sin(t * .7) * .12 : 0, sweat: .4, lean: .05 * k }); gesto(dummy, 'duda', 0); }
-  else if (dm === 'panico') { dp = [MAQ[0] - 1.2 - Math.min(lt, 1.2) * .8, 0, MAQ[2] + 1.6]; dyaw = Math.PI * .85; const w = walk(t, lt < 1.2 ? 1 : 0);
+    Object.assign(o, { mood: dm === 'pulsa' ? 'squint' : 'normal', mouth: dm === 'pulsa' ? 'flat' : 'o', look: [0, -.2], fwdR: lerp(.1, 1.3, easeOut(k)), elR: lerp(.2, .05, k), armR: .02, headYaw: dm === 'maquina' ? Math.sin(t * .7) * .12 : 0, sweat: .4, lean: .05 * k }); gesto(dummy, 'duda', 0); }
+  else if (dm === 'panico') { dp = [MAQ[0] - 1.2 - Math.min(lt, 1.2) * .8, 0, MAQ[2] + 1.6]; dyaw = yawTo(dp, MAQ); const w = walk(t, lt < 1.2 ? 1 : 0);
     Object.assign(o, { mood: 'scared', mouth: 'wobbly', sweat: 1, armL: 1.1 + Math.sin(t * 9) * .2, armR: 1.1 - Math.sin(t * 9) * .2, fwdL: 1.3, fwdR: 1.3, elL: 1.9, elR: 1.9, legL: w, legR: -w, headRoll: Math.sin(t * 7) * .05 }); gesto(dummy, 'triste', .2); }
-  else if (dm === 'cubierto' || dm === 'saluda') { dp = [-.4, .02 + B.kS * .1, -2.4]; dyaw = jf === 'entra' || jf === 'asombro' ? yawTo(dp, [-3.2, 0, -4]) : .2;
+  else if (dm === 'cubierto' || dm === 'saluda') { dp = [.3, .02 + B.kS * .1, -2.9]; dyaw = jf === 'entra' || jf === 'asombro' ? yawTo(dp, [-3.2, 0, -4]) : .35;
     const wv = dm === 'saluda' ? clamp((lt - .8) * 2) : 0;
     Object.assign(o, { mood: dm === 'saluda' ? 'happy' : 'squint', mouth: dm === 'saluda' ? 'wobbly' : 'flat', armL: .05, armR: lerp(.05, .35, wv), fwdR: lerp(0, 1.4, wv), elR: lerp(.1, 1.5 + Math.sin(t * 10) * .25 * wv, wv), nod: .05, sweat: .3 }); gesto(dummy, dm === 'saluda' ? 'arriba' : 'normal', dm === 'saluda' ? .9 : 0); }
   poseDummy(dummy, { ...o, pos: dp, yaw: dyaw });
@@ -300,19 +299,22 @@ function sceneLocal(lt, d, t, line, i) {
   gente.slice(14).forEach(c => c.root.visible = false);
   // ---- cámara ----
   const k = CUR.k || 0, u = lt - (CUR.a || 0);
-  let tipo = k === 0 ? (line.cam || 'general') : pick(CUR.gid, line.batido === 'explota' || line.batido === 'tiembla' ? ['clientes', 'cerca', 'maquina'] : co === 'prisa' ? ['clientes', 'cerca', 'caja'] : ['cerca', 'alto', jf !== 'fuera' ? 'jefa' : 'clientes']);
+  let tipo = k === 0 ? (line.cam || 'general') : pick(CUR.gid, line.batido === 'explota' ? ['explosion', 'clientes', 'cerca'] : line.batido === 'tiembla' ? ['clientes', 'cerca', 'maquina'] : co === 'prisa' ? ['clientes', 'cerca', 'caja'] : ['cerca', 'alto', jf !== 'fuera' ? 'jefa' : 'clientes']);
   const h = dummy.head.getWorldPosition(V(0, 0, 0)), hx = h.x, hy = h.y + .18, hz = h.z;
-  if (tipo === 'general') camAt([2.4 - u * .12, 2.7, 4.6 - u * .15], [-.4, 1.1, -2.6], FOV(46));
-  else if (tipo === 'caja') camAt([CAJA[0] + .9, 1.75, 1.8 - u * .1], [CAJA[0], 1.55, CAJA[2]], FOV(40));
-  else if (tipo === 'cerca') camAt([hx + .5 + Math.sin(dyaw) * 2.1, hy + .05, hz + Math.cos(dyaw) * 2.1 - u * .05], [hx, hy - .15, hz], FOV(34));
-  else if (tipo === 'jefa') { jefa.root.updateWorldMatrix(true, true); const j = jefa.head.getWorldPosition(V(0, 0, 0)); const f = [Math.sin(jyaw), Math.cos(jyaw)];
-    camAt([j.x + f[0] * 2.3 + f[1] * .6, j.y + .2, j.z + f[1] * 2.3 - f[0] * .6], [j.x, j.y, j.z], FOV(36)); }
-  else if (tipo === 'maquina') camAt([MAQ[0] - 2.4 + u * .06, 1.75, MAQ[2] + 3.2], [MAQ[0] - .3, 1.5, MAQ[2]], FOV(44));
-  else if (tipo === 'boton') camAt([MAQ[0] - .9, 1.45, MAQ[2] + 1.6 - u * .1], [MAQ[0] - .3, 1.05, MAQ[2] + .45], FOV(30));
-  else if (tipo === 'clientes') camAt([CAJA[0] + .4, 1.9, -1.4 + u * .05], [CAJA[0] + .2, 1.35, 3.2], FOV(46));
-  else if (tipo === 'nino') camAt([CAJA[0] - .2, 1.25, -.4], [NIN[0], .95, NIN[2]], FOV(40));
+  if (tipo === 'general') camAt([1.4 - u * .06, 2.15, -.35 - u * .05], [0, 1.0, -3.6], FOV(48));                  // dentro de la cocina, por encima de la barra
+  else if (tipo === 'caja') camAt([-.7 - u * .05, 2.2, 2.6 - u * .1], [CAJA[0], 1.6, CAJA[2]], FOV(38));
+  else if (tipo === 'cerca' && (dm === 'maquina' || dm === 'pulsa')) camAt([hx - 1.7, hy + .1, hz - .55 - u * .04], [hx + .2, hy - .2, hz - .5], FOV(34)); // de perfil (de frente taparía la máquina)
+  else if (tipo === 'cerca') camAt([hx + .5 * Math.cos(dyaw) + Math.sin(dyaw) * 2.1, hy + .05, hz - .5 * Math.sin(dyaw) + Math.cos(dyaw) * 2.1 - u * .05], [hx, hy - .15, hz], FOV(34));
+  else if (tipo === 'jefa' && jf === 'regla') camAt([.05 - u * .04, 2.5, 1.1 - u * .08], [.05, 2.0, -2.5], FOV(40)); // los dos, de frente, desde la barra
+  else if (tipo === 'jefa') camAt([-1.4 + u * .04, 2.0, -1.2], [-3.1, 1.65, -3.6], FOV(38));
+  else if (tipo === 'maquina' && (dm === 'maquina' || dm === 'pulsa')) camAt([.2 + u * .04, 2.1, -1.6], [2.55, 1.5, -3.3], FOV(44)); // junto a la máquina: Dummy y la máquina cara a cara
+  else if (tipo === 'maquina') camAt([.8 - u * .06, 1.9, -1.0], [2.5, 1.5, -3.6], FOV(46));
+  else if (tipo === 'boton') camAt([3.3, 2.3, -2.2 + u * .04], [2.35, 1.4, -3.3], FOV(32));
+  else if (tipo === 'explosion') camAt([-.8, 2.3, -.5], [2.4, 2.2, -3.6], FOV(52));
+  else if (tipo === 'clientes') camAt([-3.0, 2.1, -.9], [-1.2, 1.3, 3.5], FOV(46));
+  else if (tipo === 'nino') camAt([-2.2, 2.35, -1.25], [-1.5, .9, .9], FOV(40));
   else if (tipo === 'puerta') camAt([1.2 - u * .08, 1.8, -.8], [-3.4, 1.4, -4.3], FOV(44));
-  else if (tipo === 'alto') camAt([4.5 - u * .2, 3.9, 3.5], [-1, .9, -2.6], FOV(46));
+  else if (tipo === 'alto') camAt([3.6 - u * .15, 3.6, -.3], [-1, .6, -3], FOV(48));
   if (line.dice) despues(() => { jefa.head.updateWorldMatrix(true, false); const [bx, by] = screen(jefa.head, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); });
 }
 
@@ -361,7 +363,7 @@ function sceneFuera(lt, d, t, line) {
   const cola = line.cola === 'calle', u = clamp(lt / Math.max(1, d));
   if (cola) { // todos en fila: los 16 + clones de posición (con giro) para que la fila parezca enorme
     const usar = [...gente, nino]; RUTA.forEach((p, k) => { const c = usar[k % usar.length]; if (k >= usar.length) return; c.root.visible = true; const nx = RUTA[Math.max(0, k - 1)], yaw = k ? yawTo(p, nx) : -Math.PI / 2;
-      c.movil.visible = k % 3 !== 2; poseDummy(c, { t, pos: p, yaw, s: c === nino ? .72 : 1, headYaw: Math.sin(t + k) * .25, fwdR: c.movil.visible ? 1.5 : .1, elR: c.movil.visible ? .8 : .1, nod: c.movil.visible ? .3 : 0, mood: 'happy', mouth: k % 2 ? 'open' : 'smile' }); gesto(c, 'arriba'); });
+      const mv = !!c.movil && k % 3 !== 2; if (c.movil) c.movil.visible = mv; poseDummy(c, { t, pos: p, yaw, s: c === nino ? .72 : 1, headYaw: Math.sin(t + k) * .25, fwdR: mv ? 1.5 : .1, elR: mv ? .8 : .1, nod: mv ? .3 : 0, mood: 'happy', mouth: k % 2 ? 'open' : 'smile' }); gesto(c, 'arriba'); });
     // más gente al fondo (siluetas de bloques) para el «around the block»
     if (!fue.siluetas) { fue.siluetas = []; for (let k = 0; k < 26; k++) { const g = group(V(0, 0, 0), FUE); mesh(new THREE.BoxGeometry(.44, 1.1, .3), std(ROPA[k % ROPA.length], { r: .7 }), V(0, 1.45, 0), g); mesh(new THREE.BoxGeometry(.42, .9, .26), std('#2c3e66', { r: .7 }), V(0, .45, 0), g);
       mesh(new THREE.CylinderGeometry(.2, .2, .42, 14), std(PIELES[k % 6][0], { r: .6 }), V(0, 2.25, 0), g); fue.siluetas.push(g); } }
