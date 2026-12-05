@@ -142,6 +142,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 
 - 2026-12-05 — Pregunta si al darle a **publicar** puede salir **a la vez en TikTok y YouTube**. Respuesta: sí, añadiendo
   TikTok (Content Posting API) al workflow publicar.yml; pendiente de que cree la cuenta de TikTok y la app de desarrollador.
+- 2026-12-05 — Crea la app de TikTok for Developers (organización «Dummy Tries It»). **Autoriza subir a main** los archivos
+  de TikTok (verificación web tiktokSBLE8….txt, herramientas/tiktok.py, workflow «Conectar TikTok», docs/tiktok.md). Guía: docs/tiktok.md.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
