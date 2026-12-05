@@ -1,6 +1,6 @@
 {
  "titulo": "His first day at work went VERY wrong (Part 1)",
- "total": 72.969,
+ "total": 72.404,
  "lineas": [
   {
    "id": "01",
@@ -12,7 +12,7 @@
    "pantalla": "ONE RULE BROKEN",
    "texto": "Dummy's first day at work. The kitchen is under a foot of milkshake.",
    "inicio": 0.05,
-   "fin": 4.083,
+   "fin": 4.0,
    "voz": "propia"
   },
   {
@@ -24,8 +24,8 @@
    "cam": "puerta",
    "jefa": "fuera",
    "texto": "But his boss gets back from her break in ten seconds.",
-   "inicio": 4.303,
-   "fin": 7.315,
+   "inicio": 4.22,
+   "fin": 7.169,
    "voz": "propia"
   },
   {
@@ -37,8 +37,8 @@
    "rotulo": "THIS MORNING",
    "cam": "caja",
    "texto": "This morning, he showed up twenty minutes early. Name tag spelled wrong. Still proud.",
-   "inicio": 7.535,
-   "fin": 12.559,
+   "inicio": 7.389,
+   "fin": 12.415,
    "voz": "propia"
   },
   {
@@ -49,8 +49,8 @@
    "jefa": "regla",
    "cam": "jefa",
    "texto": "His boss, Brenda, gives him exactly one rule. Never touch the shake machine.",
-   "inicio": 12.779,
-   "fin": 18.003,
+   "inicio": 12.635,
+   "fin": 17.653,
    "voz": "propia"
   },
   {
@@ -62,8 +62,8 @@
    "batido": "ronca",
    "cam": "maquina",
    "texto": "It's older than she is. And it growls when nobody's near it.",
-   "inicio": 18.223,
-   "fin": 21.36,
+   "inicio": 17.873,
+   "fin": 21.072,
    "voz": "propia"
   },
   {
@@ -74,8 +74,8 @@
    "cola": "prisa",
    "cam": "clientes",
    "texto": "Then the lunch rush hits. Forty people. One register. One Dummy.",
-   "inicio": 21.58,
-   "fin": 25.313,
+   "inicio": 21.292,
+   "fin": 25.095,
    "voz": "propia"
   },
   {
@@ -86,8 +86,8 @@
    "cola": "prisa",
    "cam": "caja",
    "texto": "He's doing great. He only gave one guy a fish burger by mistake. Twice.",
-   "inicio": 25.533,
-   "fin": 29.213,
+   "inicio": 25.315,
+   "fin": 29.069,
    "voz": "propia"
   },
   {
@@ -98,8 +98,8 @@
    "cola": "nino",
    "cam": "nino",
    "texto": "Then a little kid at the front orders a large chocolate shake.",
-   "inicio": 29.433,
-   "fin": 32.751,
+   "inicio": 29.289,
+   "fin": 32.538,
    "voz": "propia"
   },
   {
@@ -110,8 +110,8 @@
    "cola": "nino",
    "cam": "maquina",
    "texto": "Dummy looks at the machine. The machine looks at Dummy.",
-   "inicio": 32.971,
-   "fin": 35.793,
+   "inicio": 32.758,
+   "fin": 35.513,
    "voz": "propia"
   },
   {
@@ -121,8 +121,8 @@
    "dummy": "pulsa",
    "cam": "boton",
    "texto": "He presses one button. Just one.",
-   "inicio": 36.013,
-   "fin": 38.433,
+   "inicio": 35.733,
+   "fin": 38.173,
    "voz": "propia"
   },
   {
@@ -134,8 +134,8 @@
    "cola": "mira",
    "cam": "maquina",
    "texto": "It starts shaking. Then rumbling. Then it sounds like a very sad whale.",
-   "inicio": 38.653,
-   "fin": 42.664,
+   "inicio": 38.393,
+   "fin": 42.556,
    "voz": "propia"
   },
   {
@@ -147,8 +147,8 @@
    "cola": "mira",
    "cam": "explosion",
    "texto": "Chocolate shake everywhere. The ceiling. The fryer. Dummy.",
-   "inicio": 42.884,
-   "fin": 46.338,
+   "inicio": 42.776,
+   "fin": 46.263,
    "voz": "propia"
   },
   {
@@ -160,8 +160,8 @@
    "cola": "graba",
    "cam": "clientes",
    "texto": "Forty customers. Forty phones. All filming.",
-   "inicio": 46.558,
-   "fin": 49.825,
+   "inicio": 46.483,
+   "fin": 49.814,
    "voz": "propia"
   },
   {
@@ -173,8 +173,8 @@
    "jefa": "entra",
    "cam": "puerta",
    "texto": "Then Brenda walks back in. Dummy gives her a tiny wave.",
-   "inicio": 50.045,
-   "fin": 53.706,
+   "inicio": 50.034,
+   "fin": 53.618,
    "voz": "propia"
   },
   {
@@ -187,8 +187,8 @@
    "dice": "It WORKS?!",
    "cam": "jefa",
    "texto": "She stares at the machine. Because that thing hasn't worked in six years.",
-   "inicio": 53.926,
-   "fin": 58.789,
+   "inicio": 53.838,
+   "fin": 58.49,
    "voz": "propia"
   },
   {
@@ -198,8 +198,8 @@
    "cola": "calle",
    "cam": "cola",
    "texto": "But outside, the line already goes around the block. Everyone wants the shake from the video.",
-   "inicio": 59.009,
-   "fin": 63.532,
+   "inicio": 58.71,
+   "fin": 63.277,
    "voz": "propia"
   },
   {
@@ -209,8 +209,8 @@
    "a": "NO IDEA HOW",
    "b": "SECRET RECIPE",
    "texto": "So what does Dummy do? A: admit he has no idea how. B: call it his secret recipe. Comment below, A or B.",
-   "inicio": 63.752,
-   "fin": 72.149,
+   "inicio": 63.497,
+   "fin": 71.584,
    "voz": "propia"
   }
  ]
