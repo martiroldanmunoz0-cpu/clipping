@@ -22,6 +22,7 @@ from array import array
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tono import filtro, duracion, VOCES, SENAL  # noqa: E402
+import timbre  # noqa: E402
 
 HUECO = 0.22      # silencio entre líneas
 INICIO = 0.05     # el gancho empieza ya
@@ -57,6 +58,20 @@ def senal(tramos, ruta, sr=48000):
     return ruta
 
 
+def tartamudear(ruta, veces=2):
+    """Nervios: repite el arranque de la primera palabra («I-I-I…»), con la misma voz. Corta en un valle de volumen."""
+    import numpy as np
+    y, sr = timbre.leer(ruta)
+    if len(y) < sr:
+        return
+    v = np.array([np.sqrt(np.mean(y[i:i + sr // 100] ** 2)) for i in range(0, int(sr * .3), sr // 100)])
+    k = 12 + int(np.argmin(v[12:26]))                 # entre 0,12 y 0,26 s
+    trozo = y[:k * sr // 100].copy(); n = int(sr * .012)
+    trozo[-n:] *= np.linspace(1, 0, n)
+    hueco = np.zeros(int(sr * .07), np.float32)
+    timbre.escribir(ruta, np.concatenate([np.concatenate([trozo, hueco])] * veces + [y]), sr)
+
+
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     sin_tono = "--sin-tono" in sys.argv
@@ -67,7 +82,13 @@ def main():
     os.makedirs(os.path.join(out, "voz"), exist_ok=True)
     timeline, piezas, t = [], [], INICIO
     guia = 0
+    ref_wav = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "voz", "narrador.wav")
     with tempfile.TemporaryDirectory() as tmp:
+        # timbre de la grabación del usuario: todas las frases del narrador se ecualizan a él (herramientas/timbre.py)
+        ref_perfil = None
+        if os.path.exists(ref_wav):
+            run("ffmpeg", "-y", "-i", ref_wav, "-ar", "48000", "-ac", "1", os.path.join(tmp, "_ref.wav"))
+            ref_perfil = timbre.perfil(*timbre.leer(os.path.join(tmp, "_ref.wav")))
         sil = lambda d, n: (run("ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono",
                                 "-t", f"{d:.3f}", n), n)[1]
         piezas.append(sil(INICIO, os.path.join(tmp, "ini.wav")))
@@ -81,10 +102,13 @@ def main():
                 guia += 1
                 run("espeak-ng", "-v", "en-us+m3", "-s", "168", "-p", "45", "-w", crudo, ln["texto"])
             fin = os.path.join(tmp, ln["id"] + ".wav")
-            emo = "normal" if sin_tono else ln.get("emo", "normal")
             quien = ln.get("habla")
             # voz propia del personaje (clonar_voz.py deja <id>.propia): ya suena como él, sin filtro de tono
             propia_pj = os.path.exists(os.path.join(out, "voz", ln["id"] + ".propia"))
+            # las emociones ya no cambian tono ni timbre (tono.py): solo velocidad, volumen y temblor/tartamudeo
+            emo = "normal" if sin_tono else ln.get("emo", "normal")
+            if propio and not propia_pj and ref_perfil is not None:
+                y, sr_ = timbre.leer(crudo); timbre.escribir(crudo, timbre.igualar(y, sr_, ref_perfil), sr_)
             if quien and quien not in VOCES and not propia_pj:
                 sys.exit(f"línea {ln['id']}: habla '{quien}' no tiene voz (tono.VOCES o assets/voz/{quien}.wav)")
             # misma voz en todas las frases: tono corregido al de la referencia (<id>.tono, lo deja clonar_voz.py;
@@ -102,6 +126,8 @@ def main():
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                 + (VOCES[quien] + "," if quien and not propia_pj else "") + filtro(emo, 10),
                 "-ar", "48000", "-ac", "1", "-sample_fmt", "s16", fin)
+            if emo == "nervioso" or ln.get("tartamudeo"):
+                tartamudear(fin)
             p = ln.get("pausa_antes", 0)
             if p:
                 piezas.append(sil(p, os.path.join(tmp, ln["id"] + "_p.wav"))); t += p

@@ -146,6 +146,12 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   de TikTok (verificación web tiktokSBLE8….txt, herramientas/tiktok.py, workflow «Conectar TikTok», docs/tiktok.md). Guía: docs/tiktok.md.
 - 2026-12-06 — **TikTok conectado** (sandbox; permisos user.info.basic, video.publish, video.upload; token guardado en
   TT_REFRESH_TOKEN). Los vídeos subirán en PRIVADO hasta pedir la revisión/auditoría de TikTok.
+- 2026-12-06 — En el 012 **la voz se sigue notando que cambia** entre frases: «que no cambie». Aclara: que no sea
+  monótona, pero **los Hz (tono) y el timbre no cambian nunca**; solo efectos de situación cuando la historia lo pida
+  (ej. **frío → tiembla, nervioso → tartamudea**; «si se necesitan más, más»). Hecho: herramientas/timbre.py (ecualiza
+  cada frase al timbre de narrador.wav, solo >250 Hz), emociones sin cambio de tono/EQ (solo velocidad y volumen),
+  efectos nuevos frio, nervioso (tartamudeo), llorando, jadeando, gritando, borracho, radio, lejos, eco; el clonador
+  elige la toma por timbre (≤2.5 dB) y con semilla fija.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e

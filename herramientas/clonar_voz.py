@@ -97,6 +97,8 @@ def main() -> int:
     continuar = ref_lang == lang
     print(f"referencia en '{ref_lang}', guion en '{lang}' → {'continuar la referencia' if continuar else 'solo timbre'}", flush=True)
     ref_p = median_pitch(ref, rsr)
+    sys.path.insert(0, str(ROOT / "herramientas")); import timbre
+    ref_tim = timbre.perfil(np.asarray(ref, dtype=np.float32), rsr)
 
     import warnings
     warnings.filterwarnings("ignore")
@@ -119,10 +121,15 @@ def main() -> int:
             rr, rs = sf.read(str(pw), dtype="float32"); r_p = median_pitch(rr if rr.ndim == 1 else rr.mean(1), rs)
         else:
             r_wav, r_txt, r_cont, r_p = REF_WAV, ref_text, continuar, ref_p
+        r_tim = None if propia else ref_tim
         # 5 intentos: se exige el texto (Whisper), el MISMO tono que la referencia (±15 %) y voz normal (no
         # susurrada). Cada frase se genera por separado y el modelo a veces cambia de tono o susurra: así no se nota.
         tol = 0.25 if propia else 0.15
         for i in range(5):
+            try:   # semilla fija por intento: tomas más parecidas entre frases
+                import torch; torch.manual_seed(1234 + i)
+            except Exception:
+                pass
             kw = dict(text=text, cfg_value=2.0, inference_timesteps=10, max_len=1200, retry_badcase=False,
                       reference_wav_path=str(r_wav))
             if r_cont:
@@ -132,21 +139,23 @@ def main() -> int:
             score = similarity(text, heard)
             p, voiced = pitch_info(wav, sr)
             dev = abs(p - r_p) / r_p if (r_p and p) else 1.0
-            same = dev <= tol and voiced >= 0.25
-            rank = score - dev - (0.5 if voiced < 0.25 else 0) - (0 if same else 0.5)
+            # timbre (color de la voz) frente a la grabación del usuario: >2.5 dB ya suena a otra persona
+            td = timbre.distancia(timbre.perfil(np.asarray(wav, dtype=np.float32), sr), r_tim) if r_tim is not None else 0.0
+            same = dev <= tol and voiced >= 0.25 and td <= 2.5
+            rank = score - dev - 0.1 * td - (0.5 if voiced < 0.25 else 0) - (0 if same else 0.5)
             if best is None or rank > best[0]:
-                best = (rank, score, same, wav, heard, p, voiced)
+                best = (rank, score, same, wav, heard, p, voiced, td)
             if score >= 0.92 and same:
                 break
-            print(f"  reintento {ln['id']} ({score:.0%}, tono {p or 0:.0f}/{r_p or 0:.0f} Hz, voz {voiced:.0%})", flush=True)
-        _, score, same, wav, heard, p, voiced = best
+            print(f"  reintento {ln['id']} ({score:.0%}, tono {p or 0:.0f}/{r_p or 0:.0f} Hz, voz {voiced:.0%}, timbre {td:.1f} dB)", flush=True)
+        _, score, same, wav, heard, p, voiced, td = best
         # voz.py corrige lo que quede: lleva el tono de la frase al de la referencia (rubberband, timbre intacto)
         if p and r_p and voiced >= 0.15:
             (out / "voz" / f"{ln['id']}.tono").write_text(f"{r_p / p:.4f}\n", encoding="utf-8")
         sf.write(str(out / "voz" / f"{ln['id']}.wav"), np.asarray(wav, dtype=np.float32), sr)
         if propia:  # marca: esta frase ya tiene la voz del personaje (voz.py no le aplica el filtro de tono.VOCES)
             (out / "voz" / f"{ln['id']}.propia").write_text(pj + "\n", encoding="utf-8")
-        linea = f"{ln['id']}  {score:.0%}{'' if same else '  TONO DISTINTO'}  {p or 0:.0f} Hz  {time.time() - t0:.0f}s  «{heard.strip()}»"
+        linea = f"{ln['id']}  {score:.0%}{'' if same else '  TONO DISTINTO'}  {p or 0:.0f} Hz  timbre {td:.1f} dB  {time.time() - t0:.0f}s  «{heard.strip()}»"
         print(linea, flush=True)
         informe.append(linea)
     (out / "voz" / ("informe.txt" if partes == 1 else f"informe-{parte:02d}.txt")).write_text("\n".join(informe) + "\n", encoding="utf-8")
