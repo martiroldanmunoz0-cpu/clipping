@@ -272,7 +272,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] 015 océano en producción → revisar voz/fotogramas; publicar lun. 7-dic. Siguiente largo: mié. 9-dic (mirar calendario).
+- [x] 015 océano producido y revisado (voz 100–128 Hz, planos arreglados). Usuario: publicar lun. 7-dic. Siguiente largo: mié. 9-dic (mirar calendario).
 - [ ] Series: 3 abiertas (trabajo, brainrot, chico nuevo). A las 24–48 h comparar vistas/votos y cerrar la más floja.
 - [ ] 011 «La carta» parte 1 en producción → revisar, aprobar. A las 24 h contar votos A/B y escribir la parte 2 (012) con la
       opción ganadora. Comparar «visto vs. deslizado» y comentarios con los Shorts de ciencia. Si funciona: largos de historias.
