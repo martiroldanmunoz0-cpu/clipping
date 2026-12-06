@@ -19,7 +19,11 @@ REDIRECT = os.environ.get("TT_REDIRECT", "https://martiroldanmunoz0-cpu.github.i
 SCOPES = "user.info.basic,video.publish,video.upload"
 
 
-def pedir(url, data=None, token=None, form=False, metodo=None, cab=None):
+class ErrorTikTok(Exception):
+    pass
+
+
+def pedir(url, data=None, token=None, form=False, metodo=None, cab=None, lanzar=False):
     h = dict(cab or {})
     if token:
         h["Authorization"] = f"Bearer {token}"
@@ -34,7 +38,10 @@ def pedir(url, data=None, token=None, form=False, metodo=None, cab=None):
             txt = r.read().decode() or "{}"
     except urllib.error.HTTPError as e:
         txt = e.read().decode()
-        print(f"TikTok respondió {e.code}: {txt[:500]}"); raise SystemExit(1)
+        print(f"TikTok respondió {e.code}: {txt[:500]}")
+        if lanzar:
+            raise ErrorTikTok(txt)
+        raise SystemExit(1)
     return json.loads(txt)
 
 
@@ -73,9 +80,22 @@ def publicar(guion, video):
     print(f"cuenta: {info.get('creator_username')} · privacidad: {priv}")
     n = os.path.getsize(video); MB = 1024 * 1024
     trozo = n if n <= 64 * MB else 20 * MB; total = max(1, n // trozo)
-    r = pedir(f"{API}/post/publish/video/init/", {
-        "post_info": {"title": pie(ep), "privacy_level": priv, "disable_duet": False, "disable_comment": False, "disable_stitch": False, "video_cover_timestamp_ms": 1500},
-        "source_info": {"source": "FILE_UPLOAD", "video_size": n, "chunk_size": trozo, "total_chunk_count": total}}, token=tok)
+    fuente = {"source": "FILE_UPLOAD", "video_size": n, "chunk_size": trozo, "total_chunk_count": total}
+    borrador = os.environ.get("TT_MODO") == "borrador"
+    if not borrador:
+        try:
+            r = pedir(f"{API}/post/publish/video/init/", {
+                "post_info": {"title": pie(ep), "privacy_level": priv, "disable_duet": False, "disable_comment": False, "disable_stitch": False, "video_cover_timestamp_ms": 1500},
+                "source_info": fuente}, token=tok, lanzar=True)
+        except ErrorTikTok as e:
+            # sin auditar y con la cuenta pública, TikTok no deja publicar directo: se manda a la bandeja de
+            # borradores de la app (notificación en TikTok → editar → publicar, con sonido y texto si quieres)
+            if "unaudited" not in str(e):
+                raise SystemExit(1)
+            borrador = True
+    if borrador:
+        print("→ se manda a tu bandeja de TikTok (borrador). Pie para pegar:\n" + pie(ep))
+        r = pedir(f"{API}/post/publish/inbox/video/init/", {"source_info": fuente}, token=tok)
     d = r.get("data", {}); pid, up = d.get("publish_id"), d.get("upload_url")
     if not up:
         sys.exit(f"TikTok no dio dirección de subida: {r}")
@@ -89,7 +109,8 @@ def publicar(guion, video):
         s = pedir(f"{API}/post/publish/status/fetch/", {"publish_id": pid}, token=tok).get("data", {})
         print("  estado:", s.get("status"), s.get("fail_reason", ""))
         if s.get("status") in ("PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"):
-            print("OK: en TikTok" + (" (en PRIVADO: pásalo a público desde la app)" if priv == "SELF_ONLY" else "")); return 0
+            print("OK: en TikTok" + (" — abre la notificación de TikTok («bandeja»), pega el pie y publica" if borrador
+                  else " (en PRIVADO: pásalo a público desde la app)" if priv == "SELF_ONLY" else "")); return 0
         if s.get("status") == "FAILED":
             sys.exit(f"TikTok rechazó el vídeo: {s}")
     print("::warning::TikTok sigue procesando el vídeo; mira la app en unos minutos"); return 0

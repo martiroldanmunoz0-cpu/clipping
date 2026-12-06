@@ -156,6 +156,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   (rubberband) y la ralentización de «misterio» la bajaban, y el clonador mete tramos roncos/graves. Hecho: fuera la
   corrección de tono y las ralentizaciones; clonar_voz.py rechaza tomas con >12 % de tramos graves (<80 % del tono de
   la referencia), 7 intentos. Regeneradas las frases malas del 012 (7) y del 013 (9).
+- 2026-12-06 — Publica 012 y 013 pero **no aparecen en TikTok**. Causa: TikTok responde
+  «unaudited_client_can_only_post_to_private_accounts» (app sin auditar + cuenta pública). Hecho: si pasa eso,
+  tiktok.py manda el vídeo a la **bandeja de borradores** de TikTok (inbox) y el usuario lo publica desde la app;
+  «Conectar TikTok» tiene campo «guion» para subir solo un vídeo a TikTok.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
