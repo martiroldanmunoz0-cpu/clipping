@@ -326,6 +326,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-06 (4): **Voz de largos sin perder trabajo**: la voz de 015 se canceló (2 de 10 partes pasaron de 120 min por
+  los reintentos de tono). Ahora la voz va en **20 partes** (240 min máx.), cada parte **sube lo hecho aunque se pase de
+  tiempo**, y producir.yml tiene `voz_de_run` (id de un run anterior) para aprovechar las frases ya generadas.
 - 2026-12-06 (3): **Largo 015 océano**: motor nuevo `ep/oceano.js` (laboratorio, barco con grúa, bajada con color y luz
   según profundidad, medidor a la derecha, buceador, medusas, rape, cachalote, pecio, esqueleto de ballena, pepino de
   mar, fosa, vasos de corcho, pez caracol, anfípodos, bolsa de plástico). Portada estilo **duelo** «40 M FINE → 10,900 M

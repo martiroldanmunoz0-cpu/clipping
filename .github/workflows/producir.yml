@@ -2,12 +2,13 @@ name: Producir vídeo
 run-name: "Producir ${{ inputs.guion }}"
 
 # Guion → voz clonada (si falta, en paralelo) → efectos → animación 3D (en trozos paralelos) → vídeo en el panel.
-# Los vídeos largos (8+ min) no caben en un solo runner: la voz se reparte en 10 runners y el render en ~1 runner cada 8 s de vídeo (máx. 30; un short de 70 s → 9).
+# Los vídeos largos (8+ min) no caben en un solo runner: la voz se reparte en 20 runners y el render en ~1 runner cada 8 s de vídeo (máx. 30; un short de 70 s → 9).
 on:
   workflow_dispatch:
     inputs:
       guion: { description: "Guion (ej. 001-kola-superdeep)", required: true }
       solo_voz: { description: "Solo generar la voz (sin animación)", required: false, default: "no" }
+      voz_de_run: { description: "Aprovechar las frases de voz ya hechas en otra ejecución (id del run)", required: false, default: "" }
 
 permissions:
   contents: write
@@ -65,10 +66,10 @@ jobs:
     needs: [prep, voces]
     if: needs.prep.outputs.falta_voz != '0'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     strategy:
       fail-fast: false
-      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
+      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -81,8 +82,15 @@ jobs:
         with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
       - uses: actions/download-artifact@v4
         with: { name: voces-personajes, path: assets/voz }
-      - run: python herramientas/clonar_voz.py "${{ needs.prep.outputs.f }}" "salida/${{ needs.prep.outputs.ep }}" --parte ${{ matrix.parte }}/10
+      # frases ya hechas en una ejecución anterior (se saltan; clonar_voz.py no rehace las que existen)
+      - uses: actions/download-artifact@v4
+        if: inputs.voz_de_run != ''
+        continue-on-error: true
+        with: { pattern: "voz-*", path: "salida/${{ needs.prep.outputs.ep }}/voz", merge-multiple: true, run-id: "${{ inputs.voz_de_run }}", github-token: "${{ github.token }}" }
+      - run: python herramientas/clonar_voz.py "${{ needs.prep.outputs.f }}" "salida/${{ needs.prep.outputs.ep }}" --parte ${{ matrix.parte }}/20
+      # se sube siempre (también si se pasa de tiempo): así lo hecho no se pierde y se puede aprovechar con voz_de_run
       - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: "voz-${{ matrix.parte }}", path: "salida/${{ needs.prep.outputs.ep }}/voz/", if-no-files-found: ignore, retention-days: 3 }
 
   montaje:
@@ -94,6 +102,10 @@ jobs:
     env: { EP: "${{ needs.prep.outputs.ep }}", F: "${{ needs.prep.outputs.f }}" }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: inputs.voz_de_run != ''
+        continue-on-error: true
+        with: { pattern: "voz-*", path: "salida/${{ needs.prep.outputs.ep }}/voz", merge-multiple: true, run-id: "${{ inputs.voz_de_run }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
         continue-on-error: true
         with: { pattern: "voz-*", path: "salida/${{ needs.prep.outputs.ep }}/voz", merge-multiple: true }

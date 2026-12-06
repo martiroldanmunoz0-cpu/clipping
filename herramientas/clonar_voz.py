@@ -12,7 +12,7 @@ Mismo método que el repo Youtube-auto (pipeline/voxtts.py):
 Uso (lo ejecuta el workflow .github/workflows/voz.yml, necesita ~5 GB de modelo):
     python herramientas/clonar_voz.py guiones/shorts/001-kola-superdeep.json salida/001
 Salida: salida/001/voz/01.wav, 02.wav, ... (las recoge herramientas/voz.py) + informe.txt
-Vídeos largos: --parte 3/10 genera solo una de cada 10 frases (el workflow lanza 10 a la vez).
+Vídeos largos: --parte 3/20 genera solo una de cada 20 frases (el workflow lanza 20 a la vez).
 Las frases que ya tienen .wav se saltan.
 """
 from __future__ import annotations
