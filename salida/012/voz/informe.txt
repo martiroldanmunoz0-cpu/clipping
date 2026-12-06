@@ -1,17 +1,11 @@
-01  100%  120 Hz  510s  «Dummy's first day at work, the kitchen is under a foot of milkshake.»
-02  100%  112 Hz  27s  «But his boss gets back from her break in 10 seconds.»
-03  100%  109 Hz  127s  «This morning, he showed up 20 minutes early. Name tag spelled wrong, still proud.»
-04  100%  120 Hz  279s  «His boss, Brenda, gives him exactly one rule, never touch the shake machine.»
-05  100%  103 Hz  231s  «It's older than she is, and it growls when nobody's near it.»
-06  100%  122 Hz  517s  «Then the lunch rush hits, 40 people, one register, one dummy.»
-07  100%  104 Hz  83s  «He's doing great. He only gave one guy a fish burger by mistake. Twice.»
-08  100%  118 Hz  49s  «Then a little kid at the front orders a large chocolate shake.»
-09  100%  107 Hz  309s  «Dummy looks at the machine. The machine looks at Dummy.»
-10  100%  112 Hz  401s  «He presses one button, just one.»
-11  92%  102 Hz  801s  «It starts shaking and rumbling then it sounds like a very sad whale»
-12  100%  96 Hz  70s  «Chocolate shake everywhere, the ceiling, the fryer. Dummy.»
-13  100%  98 Hz  56s  «40 customers, 40 phones, all filming.»
-14  100%  102 Hz  236s  «Then Brenda walks back in dummy gives her a tiny wave»
-15  100%  110 Hz  243s  «She stares at the machine because that thing hasn't worked in six years»
-16  94%  110 Hz  135s  «But outside the line already goes around the block. Everyone wants to shake from the video.»
-17  100%  101 Hz  64s  «So, what does dummy do? A. Admit. He has no idea how. B. Call it his secret recipe. Comment below. A or B.»
+
+
+
+
+01  100%  TONO DISTINTO  134 Hz  grave 0%  timbre 9.6 dB  1744s  «Dummy's first day at work. The kitchen is under a foot of milkshake.»
+03  100%  TONO DISTINTO  124 Hz  grave 0%  timbre 8.9 dB  334s  «This morning, he showed up 20 minutes early. Name tag spelled wrong, still proud.»
+05  100%  TONO DISTINTO  119 Hz  grave 0%  timbre 8.6 dB  1727s  «It's older than she is, and it growls when nobody's near it.»
+08  100%  TONO DISTINTO  123 Hz  grave 0%  timbre 9.5 dB  273s  «Then a little kid at the front orders a large chocolate shake.»
+12  100%  TONO DISTINTO  103 Hz  grave 0%  timbre 8.6 dB  423s  «Chocolate shake everywhere. The ceiling, the fryer, dummy.»
+13  100%  TONO DISTINTO  115 Hz  grave 0%  timbre 10.1 dB  267s  «40 customers, 40 phones, all filming.»
+14  100%  TONO DISTINTO  110 Hz  grave 3%  timbre 9.1 dB  226s  «Then Brenda walks back in. Dummy gives her a tiny wave.»
