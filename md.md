@@ -160,6 +160,11 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   «unaudited_client_can_only_post_to_private_accounts» (app sin auditar + cuenta pública). Hecho: si pasa eso,
   tiktok.py manda el vídeo a la **bandeja de borradores** de TikTok (inbox) y el usuario lo publica desde la app;
   «Conectar TikTok» tiene campo «guion» para subir solo un vídeo a TikTok.
+- 2026-12-06 — TikTok: el usuario pone la cuenta en **privado** al publicar; así salen en su perfil en privado
+  (PUBLISH_COMPLETE, ya funciona: 012 y 013 subidos) y él los pasa a público. **No quiere pagar nada más.**
+- 2026-12-06 — **Series largas**: cada serie no dura 5 vídeos, sino **muchas partes (20+)** para que la gente siga
+  entrando. Y en «In this town…» **no explicar el juego** (ya lo conocen): empezar con **«In this town, to survive you
+  have to…»** y crear sensación de peligro/supervivencia. Reglas y mapas de las dos series en docs/formato-historias.md.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e

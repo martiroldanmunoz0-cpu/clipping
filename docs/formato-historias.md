@@ -69,3 +69,41 @@ bocadillos (`dice`) pueden mostrar sus frases en pantalla. `gancho.py` avisa si 
 - Lista «Short Animated Storytime» por partes: https://www.youtube.com/playlist?list=PLXJKRZz3czwc
 - TikTok, storytime animado: https://www.tiktok.com/discover/every-storytime-animation · https://www.tiktok.com/discover/short-drama-animation-american
 - Snapchat, «animated crush story»: https://www.snapchat.com/topic/animated-crush-story
+
+## Series LARGAS (6 dic. 2026, instrucción del usuario)
+- Una serie **no se acaba en 5 vídeos**: se planea para **20+ partes**, para que la gente vuelva a por la siguiente.
+  Cada parte cierra una pregunta y abre otra más grande (nunca un final cerrado); el A/B decide CÓMO sigue, no SI sigue.
+- Cada serie tiene un **mapa** (abajo): el objetivo final de Dummy, el enemigo, y 3–4 «temporadas» de ~6 partes que
+  suben de nivel. El voto cambia el camino dentro de la temporada; el mapa se ajusta al voto ganador.
+- Las partes se encadenan: «Part N» en el título, la frase 1 recuerda en ≤ 1 frase dónde lo dejamos.
+
+## «In this town…» = SUPERVIVENCIA, no explicar el juego (6 dic. 2026, instrucción del usuario)
+- La gente ya conoce el juego de moda (Steal a Brainrot, etc.): **no se explican las reglas ni el juego**.
+- La frase 1 es una **regla para sobrevivir** que da miedo/presión: «In this town, to survive, you need a brainrot.»
+  / «In this town, if your base is empty at midnight, you disappear.» → **sensación de peligro y de que el reloj corre**.
+- Lo que se cuenta es lo que le PASA a Dummy por esa regla (presión, trampas, traiciones), no cómo funciona el mundo.
+  Datos del mundo, solo los imprescindibles y metidos en la acción («His potato is worth one coin. Rent is ten.»).
+
+## Mapa — «In this town, you have to steal a brainrot» (013 = parte 1)
+Regla de supervivencia desde la parte 2: **«In this town, if your base is empty at sunrise, the town takes your house.»**
+Objetivo final: que Dummy pase de tener una patata triste a tener la mejor base del pueblo. Enemigo: Chad (y luego algo peor).
+- **T1 · Robar para sobrevivir (partes 1–6):** la pizza dorada (1) → el viaje lento a casa con todo el pueblo mirando (2)
+  → Chad descubre el robo y jura venganza (3) → primera noche defendiendo la base sin láser (4) → Chad le roba la patata,
+  lo único que tenía (5) → amanecer: base vacía, la casa empieza a hundirse (6, cliffhanger).
+- **T2 · El ladrón del pueblo (7–12):** Dummy aprende a robar de verdad (7) → la primera banda de ladrones lo quiere dentro
+  (8) → traición: le usan de cebo (9) → brainrot SECRETO que nadie ha visto nunca (10) → todo el pueblo va a por él (11) →
+  Chad y Dummy tienen que aliarse (12).
+- **T3 · El Coleccionista (13–18):** alguien vacía las bases de noche sin abrir los láseres (13) → nadie le ha visto la
+  cara (14) → la cinta transportadora se para (15) → los brainrots empiezan a desaparecer solos (16) → Dummy le sigue (17)
+  → la revelación (18).
+- **T4 · El final de temporada (19–24+):** guerra de bases, el pueblo elige bando, y la regla del pueblo cambia.
+
+## Mapa — «His first day at work» (012 = parte 1)
+Regla: **«At Mega Burger, one mistake and you're fired. Dummy has made 40.»** Objetivo: que no le despidan y llegar a
+«Employee of the Month». Enemigo: Brenda (la jefa) y luego el «Inspector».
+- **T1 · Sobrevivir a la primera semana (1–6):** el batido (1) → se hace viral, cola en la calle (2) → la receta secreta que
+  no sabe repetir (3) → la máquina 1987 tiene «personalidad» (4) → un rival de Burger Kingdom quiere la receta (5) →
+  llega el Inspector de Sanidad (6).
+- **T2 · El empleado viral (7–12):** fama, críticos de comida, el turno de noche (algo pasa en la cocina a las 3 AM), Brenda
+  oculta algo de la máquina.
+- **T3 · La verdad de la máquina (13–18)** y **T4 · El restaurante en peligro (19–24+)**.
