@@ -1,0 +1,581 @@
+{
+  "titulo": "What If Dummy Sank to the Bottom of the Ocean?",
+  "tipo": "largo",
+  "motor": "oceano",
+  "formato": "que-pasaria-si",
+  "idioma": "en",
+  "descripcion": "What really happens if you sink to the deepest point of the ocean? A crash test dummy is lowered 10,935 meters into the Mariana Trench: where red light disappears, the twilight zone, glowing animals, the Titanic depth, a whale fall, the deepest fish ever filmed, crushed foam cups and a plastic bag at the very bottom.",
+  "tags": [
+    "what if you sank to the bottom of the ocean",
+    "mariana trench",
+    "challenger deep",
+    "deep sea",
+    "ocean zones",
+    "how deep is the ocean",
+    "snailfish",
+    "bioluminescence",
+    "crash test dummy",
+    "science animation",
+    "3d animation",
+    "dummy tries it"
+  ],
+  "busquedas": [
+    "what if you sank to the bottom of the ocean",
+    "how deep is the ocean",
+    "mariana trench animation"
+  ],
+  "gancho": "Dummy is ten kilometers under the ocean, and his helmet just made a cracking sound.",
+  "fuentes": [
+    "NOAA Ocean Exploration, Ocean zones and light — https://oceanexplorer.noaa.gov/facts/light_travel.html",
+    "NOAA, How deep is the ocean? (average ~3,688 m) — https://oceanservice.noaa.gov/facts/oceandepth.html",
+    "NOAA, Pressure at the bottom of the Mariana Trench (>8 tons per square inch) — https://oceanservice.noaa.gov/facts/oceandepth.html",
+    "NOAA, Diel vertical migration — https://oceanexplorer.noaa.gov/facts/daily-migration.html",
+    "MBARI, Martini & Haddock 2017: ~76% of deep-sea animals bioluminescent — https://www.nature.com/articles/srep45750",
+    "Schorr et al. 2014, Cuvier's beaked whale dive to 2,992 m — https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0092633",
+    "Guinness, deepest scuba dive 332.35 m (Ahmed Gabr, 2014) — https://www.guinnessworldrecords.com/world-records/deepest-scuba-dive-(male)",
+    "University of Western Australia/Minderoo, deepest fish filmed 8,336 m (2022) — https://www.uwa.edu.au/news/article/2023/april/scientists-film-and-catch-worlds-deepest-fish",
+    "Yancey et al. 2014, TMAO limit for fish ~8,200 m — https://www.pnas.org/doi/10.1073/pnas.1322003111",
+    "Chiba et al. 2018, plastic bag at 10,898 m (JAMSTEC) — https://doi.org/10.1016/j.marpol.2018.03.022",
+    "Smithsonian, Whale falls — https://ocean.si.edu/ecosystems/deep-sea/whale-fall",
+    "Trieste dive, 23 Jan 1960 (Piccard and Walsh) — https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)",
+    "Deepsea Challenger, 26 Mar 2012 (James Cameron) — https://en.wikipedia.org/wiki/Deepsea_Challenger",
+    "Woods Hole, Titanic wreck depth ~3,800 m — https://www.whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-exploration/titanic/"
+  ],
+  "lineas": [
+    {
+      "id": "01",
+      "emo": "sorpresa",
+      "escena": "hundir",
+      "prof": 10900,
+      "accion": "crujir",
+      "pantalla": "-10,900 M",
+      "capitulo": "The plan",
+      "texto": "Dummy is ten kilometers under the ocean, and his helmet just made a cracking sound."
+    },
+    {
+      "id": "02",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 10900,
+      "accion": "crujir",
+      "texto": "Above him, there is more water than the height of Mount Everest. And all of it is pushing down on him at once."
+    },
+    {
+      "id": "03",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "zonas",
+      "texto": "Here's the plan. The Professor is going to lower Dummy all the way to the deepest point on Earth. The Challenger Deep, in the Mariana Trench."
+    },
+    {
+      "id": "04",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "pizarra",
+      "monitor": "zonas",
+      "texto": "On the way down he'll pass through five different worlds, each one darker, colder and heavier than the last."
+    },
+    {
+      "id": "05",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "escribe",
+      "monitor": "zonas",
+      "texto": "Dummy asked how they're getting him back up. The Professor said that's a problem for future Dummy."
+    },
+    {
+      "id": "06",
+      "emo": "tension",
+      "escena": "barco",
+      "accion": "colgar",
+      "texto": "So here he is, hanging from a crane in the middle of the Pacific Ocean, in a diving helmet and a lot of hope."
+    },
+    {
+      "id": "07",
+      "emo": "sorpresa",
+      "escena": "barco",
+      "accion": "bajar",
+      "texto": "Then the cable starts to unroll. And Dummy goes under."
+    },
+    {
+      "id": "08",
+      "emo": "normal",
+      "escena": "hundir",
+      "prof": 10,
+      "accion": "mirar",
+      "capitulo": "10 m: The red disappears",
+      "texto": "The first thing that happens is the water gets heavier. Every ten meters you sink, you add the weight of the whole atmosphere again."
+    },
+    {
+      "id": "09",
+      "emo": "sorpresa",
+      "escena": "hundir",
+      "prof": 12,
+      "accion": "rojo",
+      "pantalla": "WHERE'S THE RED?",
+      "texto": "And at just ten meters, something strange. The red flag on Dummy's helmet isn't red anymore. It looks almost black."
+    },
+    {
+      "id": "10",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "pizarra",
+      "monitor": "luz",
+      "texto": "That's because water eats light, one color at a time. Red goes first, in the first few meters. Then orange, then yellow. Blue survives the longest."
+    },
+    {
+      "id": "11",
+      "emo": "humor",
+      "escena": "hundir",
+      "prof": 30,
+      "accion": "mirar",
+      "texto": "Which is why everything down here looks blue. Including Dummy, who now looks like a sad blueberry."
+    },
+    {
+      "id": "12",
+      "emo": "normal",
+      "escena": "hundir",
+      "prof": 40,
+      "accion": "buzo",
+      "pantalla": "SCUBA LIMIT 40 M",
+      "texto": "At forty meters, Dummy passes the limit for most recreational scuba divers. Past this, regular air starts doing strange things to your brain."
+    },
+    {
+      "id": "13",
+      "emo": "normal",
+      "escena": "hundir",
+      "prof": 120,
+      "accion": "mirar",
+      "texto": "But some people go much deeper. The deepest scuba dive ever recorded is three hundred and thirty two meters. It took about twelve minutes to go down, and about fifteen hours to come back up."
+    },
+    {
+      "id": "14",
+      "emo": "misterio",
+      "escena": "hundir",
+      "prof": 200,
+      "accion": "mirar",
+      "capitulo": "200 m: The last light",
+      "pantalla": "-200 M",
+      "texto": "At two hundred meters, Dummy leaves the sunlight zone. This is the last place where there's enough light for plants to grow."
+    },
+    {
+      "id": "15",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 400,
+      "accion": "mirar",
+      "texto": "Below this, it's the twilight zone. A deep, dark blue that slowly fades to nothing, like someone turning down a dimmer switch."
+    },
+    {
+      "id": "16",
+      "emo": "sorpresa",
+      "escena": "hundir",
+      "prof": 500,
+      "accion": "peces",
+      "texto": "But it's not empty. It's the busiest place on the planet. Every night, billions of animals swim up from down here to eat, and swim back down before sunrise."
+    },
+    {
+      "id": "17",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "migracion",
+      "texto": "It's called the diel vertical migration, and it's the biggest migration on Earth. It happens every single night, and almost nobody sees it."
+    },
+    {
+      "id": "18",
+      "emo": "humor",
+      "escena": "hundir",
+      "prof": 600,
+      "accion": "peces",
+      "texto": "Dummy tries to say hi to a lanternfish. The lanternfish has somewhere to be."
+    },
+    {
+      "id": "19",
+      "emo": "misterio",
+      "escena": "hundir",
+      "prof": 1000,
+      "accion": "apagar",
+      "capitulo": "1,000 m: Midnight",
+      "pantalla": "NO SUNLIGHT",
+      "texto": "At one thousand meters, the last trace of sunlight is gone. From here to the bottom, it is completely dark. Forever."
+    },
+    {
+      "id": "20",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 1100,
+      "accion": "oscuro",
+      "texto": "The Professor turns off Dummy's lamp for a second. And Dummy sees, nothing at all. Then something blinks."
+    },
+    {
+      "id": "21",
+      "emo": "sorpresa",
+      "escena": "hundir",
+      "prof": 1200,
+      "accion": "brillo",
+      "texto": "And then lights start appearing everywhere. Blue sparks, green flashes, glowing jellyfish. The animals down here make their own light."
+    },
+    {
+      "id": "22",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "pizarra",
+      "monitor": "brillo",
+      "texto": "Scientists who filmed the deep sea for years found that about three out of four animals down there can glow. Light is how they hunt, hide and find each other."
+    },
+    {
+      "id": "23",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 1500,
+      "accion": "rape",
+      "texto": "Then one light comes closer than the others. It's hanging from the head of an anglerfish. And behind the light, there's a mouth full of glass teeth."
+    },
+    {
+      "id": "24",
+      "emo": "humor",
+      "escena": "hundir",
+      "prof": 1500,
+      "accion": "rape",
+      "texto": "Dummy decides he is not a fish, and does not want to find out what happens if he follows the light."
+    },
+    {
+      "id": "25",
+      "emo": "normal",
+      "escena": "hundir",
+      "prof": 2000,
+      "accion": "frio",
+      "pantalla": "2 °C",
+      "texto": "It's also getting cold. The water down here is only a few degrees above freezing, and it stays that way all the way to the bottom."
+    },
+    {
+      "id": "26",
+      "emo": "sorpresa",
+      "escena": "hundir",
+      "prof": 2200,
+      "accion": "ballena",
+      "texto": "Then something huge goes past in the dark. Two thousand meters down, a sperm whale, holding its breath, hunting giant squid."
+    },
+    {
+      "id": "27",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "pizarra",
+      "monitor": "buceadores",
+      "texto": "Sperm whales dive past two kilometers. And the champion is the Cuvier's beaked whale, recorded at almost three thousand meters on a single breath."
+    },
+    {
+      "id": "28",
+      "emo": "misterio",
+      "escena": "hundir",
+      "prof": 3800,
+      "accion": "barco",
+      "capitulo": "3,800 m: The Titanic depth",
+      "pantalla": "-3,800 M",
+      "texto": "At three thousand eight hundred meters, Dummy is at the depth of the Titanic. It's been lying in the dark down here since nineteen twelve."
+    },
+    {
+      "id": "29",
+      "emo": "normal",
+      "escena": "hundir",
+      "prof": 3800,
+      "accion": "barco",
+      "texto": "And this is still not deep. This is about the average depth of the ocean. Most of the sea floor on Earth is around here, flat, dark and quiet."
+    },
+    {
+      "id": "30",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 3900,
+      "accion": "aplastar",
+      "texto": "The pressure is now nearly four hundred times what Dummy feels on the surface. Enough to flatten almost anything that has air inside it."
+    },
+    {
+      "id": "31",
+      "emo": "misterio",
+      "escena": "hundir",
+      "prof": 4200,
+      "accion": "nieve",
+      "capitulo": "4,000 m: The abyss",
+      "pantalla": "MARINE SNOW",
+      "texto": "At four thousand meters, Dummy enters the abyss. It's snowing. But it isn't snow. It's tiny pieces of dead things, falling from above, for weeks."
+    },
+    {
+      "id": "32",
+      "emo": "sorpresa",
+      "escena": "fondo",
+      "accion": "esqueleto",
+      "prof": 4300,
+      "texto": "And then he finds something on the sea floor. A whale skeleton, covered in creatures having the meal of their lives."
+    },
+    {
+      "id": "33",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "ballena",
+      "texto": "It's called a whale fall. When a whale dies and sinks, its body can feed an entire neighborhood of deep sea animals for decades."
+    },
+    {
+      "id": "34",
+      "emo": "humor",
+      "escena": "fondo",
+      "accion": "pepino",
+      "prof": 4300,
+      "texto": "A sea cucumber walks past Dummy. Slowly. Dummy waves. The sea cucumber does not wave back."
+    },
+    {
+      "id": "35",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 6000,
+      "accion": "borde",
+      "texto": "But the bottom here isn't the bottom of the world. Right in front of him, the floor just ends, and drops into a trench that goes down another six kilometers."
+    },
+    {
+      "id": "36",
+      "emo": "sorpresa",
+      "escena": "everest",
+      "pantalla": "EVEREST 8,849 M",
+      "texto": "How deep is that? If you dropped Mount Everest into the Mariana Trench, its peak would still be two kilometers underwater."
+    },
+    {
+      "id": "37",
+      "emo": "misterio",
+      "escena": "hundir",
+      "prof": 6500,
+      "accion": "paredes",
+      "capitulo": "8,000 m: The deepest fish",
+      "pantalla": "HADAL ZONE",
+      "texto": "At six thousand meters, Dummy enters the hadal zone, named after Hades, the Greek god of the underworld. Here, the walls of the trench close in."
+    },
+    {
+      "id": "38",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 7000,
+      "accion": "vaso",
+      "texto": "The pressure is so high now that the cups Dummy brought, regular foam cups, start to shrink in his hand."
+    },
+    {
+      "id": "39",
+      "emo": "sorpresa",
+      "escena": "vaso",
+      "fase": "encoge",
+      "texto": "That's a real experiment. Scientists send foam cups down on their submarines, and the pressure squeezes out all the air. They come back tiny."
+    },
+    {
+      "id": "40",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "vasos",
+      "texto": "Here's a big cup. And here's the same cup, after a trip to the bottom. Dummy is starting to understand why his helmet is making noises."
+    },
+    {
+      "id": "41",
+      "emo": "sorpresa",
+      "escena": "hundir",
+      "prof": 8200,
+      "accion": "caracol",
+      "pantalla": "8,336 M",
+      "texto": "At eight thousand meters, something swims into the light. Pale, soft, almost see-through. A snailfish."
+    },
+    {
+      "id": "42",
+      "emo": "normal",
+      "escena": "hundir",
+      "prof": 8300,
+      "accion": "caracol",
+      "texto": "In twenty twenty two, a snailfish was filmed at eight thousand three hundred and thirty six meters. The deepest fish ever seen alive."
+    },
+    {
+      "id": "43",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "pizarra",
+      "monitor": "caracol",
+      "texto": "And it doesn't have to fight the pressure. Its body is mostly soft and full of water, and water barely squeezes. So the pressure has nothing to crush."
+    },
+    {
+      "id": "44",
+      "emo": "humor",
+      "escena": "hundir",
+      "prof": 8500,
+      "accion": "crujir",
+      "texto": "Dummy, who is full of air and plastic, does not have this advantage."
+    },
+    {
+      "id": "45",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 9000,
+      "accion": "mirar",
+      "texto": "Below eight thousand meters, even fish give up. Scientists think the pressure messes with the proteins in their bodies, so fish simply can't live any deeper."
+    },
+    {
+      "id": "46",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 10000,
+      "accion": "crujir",
+      "capitulo": "10,935 m: The bottom",
+      "pantalla": "-10,000 M",
+      "texto": "Nine kilometers. Ten. The helmet is groaning. And there's a sound, like a crack running through glass."
+    },
+    {
+      "id": "47",
+      "emo": "misterio",
+      "escena": "hundir",
+      "prof": 10935,
+      "accion": "llegar",
+      "pantalla": "-10,935 M",
+      "texto": "Then the cable stops. Dummy is standing on the deepest place on planet Earth. Ten thousand nine hundred and thirty five meters down."
+    },
+    {
+      "id": "48",
+      "emo": "normal",
+      "escena": "fondo",
+      "accion": "mirar",
+      "prof": 10935,
+      "pantalla": "1,000+ ATM",
+      "texto": "The pressure here is more than one thousand times the surface. Over eight tons pushing on every square inch of Dummy."
+    },
+    {
+      "id": "49",
+      "emo": "sorpresa",
+      "escena": "fondo",
+      "accion": "anfipodos",
+      "prof": 10935,
+      "texto": "And he's not alone. Shrimp-like animals, called amphipods, crawl all over the floor, eating anything that falls down here."
+    },
+    {
+      "id": "50",
+      "emo": "tension",
+      "escena": "fondo",
+      "accion": "bolsa",
+      "prof": 10935,
+      "texto": "Then Dummy's lamp catches something white, waving in the current. He gets closer. It's a plastic bag."
+    },
+    {
+      "id": "51",
+      "emo": "revelacion",
+      "escena": "fondo",
+      "accion": "bolsa",
+      "prof": 10935,
+      "texto": "Nearly eleven kilometers down, in the most remote place on Earth, there's a plastic shopping bag. We got here before Dummy did."
+    },
+    {
+      "id": "52",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "bolsa",
+      "texto": "That's real. A plastic bag was recorded at almost eleven kilometers deep in the Mariana Trench. The deepest piece of trash ever found."
+    },
+    {
+      "id": "53",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "pizarra",
+      "monitor": "visitantes",
+      "texto": "And here's the craziest part. Fewer than thirty people have ever been to the bottom of the Challenger Deep. That's only about twice the number of people who have walked on the Moon."
+    },
+    {
+      "id": "54",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "trieste",
+      "capitulo": "Real proof",
+      "texto": "The first two went down in nineteen sixty, in a submarine called the Trieste. During the dive, a window cracked. They kept going anyway."
+    },
+    {
+      "id": "55",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "challenger",
+      "texto": "In twenty twelve, the filmmaker James Cameron went down alone, in a bright green submarine called the Deepsea Challenger."
+    },
+    {
+      "id": "56",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "vasos",
+      "texto": "These are the foam cups after the trip. Same cups, same drawings, just squeezed by the deep sea."
+    },
+    {
+      "id": "57",
+      "emo": "normal",
+      "escena": "estudio",
+      "foto": "caracol",
+      "texto": "And this is a real snailfish, filmed by a camera robot more than eight kilometers down. It looks like a ghost, and it's completely calm."
+    },
+    {
+      "id": "58",
+      "emo": "tension",
+      "escena": "hundir",
+      "prof": 10935,
+      "accion": "subir",
+      "capitulo": "The way back",
+      "texto": "Back at the bottom, the cable gives a tug. The Professor is finally bringing Dummy back up. It's going to take about four hours."
+    },
+    {
+      "id": "59",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "final",
+      "monitor": "vasos",
+      "texto": "Four hours later, Dummy is back on the ship. His helmet is fine. His cup is the size of a thimble. And he wants to know who left that bag."
+    },
+    {
+      "id": "60",
+      "emo": "normal",
+      "escena": "lab",
+      "gesto": "presenta",
+      "monitor": "comentarios",
+      "texto": "Which part of the ocean would you never want to visit? Tell us in the comments, and where Dummy should go next."
+    },
+    {
+      "id": "61",
+      "emo": "humor",
+      "escena": "lab",
+      "gesto": "final",
+      "texto": "Dummy has one request. Somewhere with air."
+    }
+  ],
+  "miniatura": {
+    "duelo": [
+      {
+        "linea": "12",
+        "momento": 0.5,
+        "etiqueta": "40 M",
+        "color": "#1fb5ff",
+        "abajo": "FINE",
+        "cerca": 2.4
+      },
+      {
+        "linea": "01",
+        "momento": 0.15,
+        "etiqueta": "10,900 M",
+        "color": "#ff3b3b",
+        "abajo": "CRACK",
+        "cam": {
+          "pos": [
+            0.5,
+            1.75,
+            3.0
+          ],
+          "look": [
+            0,
+            1.75,
+            0
+          ],
+          "fov": 42
+        }
+      }
+    ],
+    "centro": "→"
+  }
+}

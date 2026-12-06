@@ -174,6 +174,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   (trabajo, brainrot, chico nuevo) para que cada una tenga sus votos antes de su parte siguiente.
 - 2026-12-06 — **Antes de hacer nada, mirar el CALENDARIO** (data/publicados.json en main, campo «publica») para saber
   si hace falta ese vídeo y qué hueco ocupa. No generar vídeos que no tengan hueco.
+- 2026-12-06 — «Vale el del océano y el de hoy de la escuela también»: 015 «What If Dummy Sank to the Bottom of the
+  Ocean?» (largo, para el lun. 7-dic) y 014 (escuela, hoy). **Vigilar las series abiertas**: hay 3 (trabajo, brainrot,
+  chico nuevo) → no abrir ninguna más; con los datos de 24–48 h cerrar la más floja con una parte final.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -269,6 +272,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] 015 océano en producción → revisar voz/fotogramas; publicar lun. 7-dic. Siguiente largo: mié. 9-dic (mirar calendario).
+- [ ] Series: 3 abiertas (trabajo, brainrot, chico nuevo). A las 24–48 h comparar vistas/votos y cerrar la más floja.
 - [ ] 011 «La carta» parte 1 en producción → revisar, aprobar. A las 24 h contar votos A/B y escribir la parte 2 (012) con la
       opción ganadora. Comparar «visto vs. deslizado» y comentarios con los Shorts de ciencia. Si funciona: largos de historias.
 - [ ] **Usuario: activar la YouTube Analytics API** (https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=694042903098)
@@ -321,6 +326,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-06 (3): **Largo 015 océano**: motor nuevo `ep/oceano.js` (laboratorio, barco con grúa, bajada con color y luz
+  según profundidad, medidor a la derecha, buceador, medusas, rape, cachalote, pecio, esqueleto de ballena, pepino de
+  mar, fosa, vasos de corcho, pez caracol, anfípodos, bolsa de plástico). Portada estilo **duelo** «40 M FINE → 10,900 M
+  CRACK» (alterna con paneles-3 de 008). gancho.py OK.
 - 2026-12-05 (6): **Pelo arreglado + 3 referencias nuevas** (historias largas de TikTok con personajes de bloques):
   pelo en una carcasa que encaja en la cabeza (antes quedaba dentro y asomaba piel) para los 7 peinados; **subtítulos de
   UNA palabra grande en el centro** (`window.CAP_PALABRA`); **etalonaje de cine** (brillo/bloom suave, viñeta, saturación
