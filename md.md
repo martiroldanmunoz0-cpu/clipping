@@ -172,6 +172,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   «Genera el Short que creas conveniente» → 014 «What if Dummy was the new kid? (Part 1)» (serie chico-nuevo, motor
   escuela; etiqueta «TEST: NEW KID · PART 1» arriba; A: sentarse con Lily / B: con Chad). 3 series de Shorts en rotación
   (trabajo, brainrot, chico nuevo) para que cada una tenga sus votos antes de su parte siguiente.
+- 2026-12-06 — **Antes de hacer nada, mirar el CALENDARIO** (data/publicados.json en main, campo «publica») para saber
+  si hace falta ese vídeo y qué hueco ocupa. No generar vídeos que no tengan hueco.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
