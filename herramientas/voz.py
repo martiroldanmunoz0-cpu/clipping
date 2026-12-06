@@ -142,7 +142,7 @@ def main():
             "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2",
             os.path.join(out, "voz.wav"))
     total = round(t + 0.6, 3)
-    json.dump({"titulo": ep["titulo"], "total": total, "lineas": timeline},
+    json.dump({"titulo": ep["titulo"], "total": total, **({"etiqueta": ep["etiqueta"]} if ep.get("etiqueta") else {}), "lineas": timeline},
               open(os.path.join(out, "timeline.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     for x in timeline:

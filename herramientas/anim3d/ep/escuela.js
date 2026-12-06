@@ -3,9 +3,10 @@
 // cocinera y cola, máquinas de bebidas, tablón, banderines), 16 alumnos con ropa, cejas y cosas en la mano que COMEN,
 // BEBEN, CHARLAN, MIRAN EL MÓVIL y, cuando pasa algo, REACCIONAN (se tapan la boca, señalan, graban con el móvil,
 // cuchichean, se levantan). Planos propios: cada corte alterna el plano de la frase con primeros planos de reacción.
-// Escenas: comedor, pasillo ("recuerdo": true = flash atrás), eleccion (A/B: "a" y "b").
+// Escenas: comedor, pasillo ("recuerdo": true = flash atrás; "pas": "perdido" = el nuevo cruzando el pasillo), habitacion ("hoja": "lista"),
+//          eleccion (A/B: "a" y "b"; "lily"/"chad" = su pose congelada).
 // Línea: accion (dummy: quieto | panico), lily (sentada | levantarse | caminar | nota), chad (leer | reir | sentado),
-//        mirar (dummy | lily | chad), cam (general | frente | cerca | lily | chad), dice (bocadillo; de Lily, o de Chad con "dice_quien": "chad"); lily: sentada | levantarse | caminar | frente | nota.
+//        mirar (dummy | lily | chad), cam (general | frente | cerca | lily | chad | trio); chad también «invita» (se acerca y le hace «ven»), dice (bocadillo; de Lily, o de Chad con "dice_quien": "chad"); lily: sentada | levantarse | caminar | frente | nota.
 import { THREE, rnd, V, std, mesh, group, canvasTex, noise, INK, WHITE, dummy, makeDummy, vestir, poseDummy,
   put, camAt, cam, screen, registrar, pick, HORIZ, walk, CUR, TXR, ambiente } from '../nucleo.js';
 
@@ -24,6 +25,10 @@ vestir(dummy, { camiseta: '#2b3a67', patron: 'sudadera', largas: true, pantalon:
 const NOTA = mesh(new THREE.BoxGeometry(.16, .015, .11), std('#ffe36b', { r: .6 }), V(0, -.05, .05), lily.armR.hand); NOTA.visible = false;
 const CARTA_TEX = canvasTex(256, 192, (g, w, h) => { g.fillStyle = '#fff6f8'; g.fillRect(0, 0, w, h); g.strokeStyle = '#e8b9c7'; g.lineWidth = 3; for (let k = 1; k < 7; k++) { g.beginPath(); g.moveTo(14, k * 26); g.lineTo(w - 14, k * 26); g.stroke(); }
   g.fillStyle = '#e0233f'; g.font = '900 70px Inter'; g.textAlign = 'center'; g.fillText('♥', w / 2, h / 2 + 24); g.fillStyle = '#3a2a6a'; g.font = 'italic 700 22px Inter'; g.fillText('Dear Lily...', w / 2 - 40, 30); });
+// hoja «lista» (serie NEW KID): lo que Dummy ensayó la noche antes
+const LISTA_TEX = canvasTex(256, 192, (g, w, h) => { g.fillStyle = '#fffdf2'; g.fillRect(0, 0, w, h); g.strokeStyle = '#b9d4ef'; g.lineWidth = 2; for (let k = 1; k < 8; k++) { g.beginPath(); g.moveTo(10, k * 24); g.lineTo(w - 10, k * 24); g.stroke(); }
+  g.fillStyle = '#1d2a6a'; g.font = '900 20px Inter'; g.fillText('HOW TO BE COOL', 20, 22); g.font = 'italic 600 17px Inter';
+  ['1. say "sup"', '2. NO jokes', '3. sit with cool kids', '4. do NOT drop tray'].forEach((x, k) => g.fillText(x, 22, 52 + k * 26)); g.strokeStyle = '#e0233f'; g.lineWidth = 3; g.beginPath(); g.moveTo(18, 74); g.lineTo(150, 70); g.stroke(); });
 const CARTA = mesh(new THREE.PlaneGeometry(.42, .32), new THREE.MeshStandardMaterial({ map: CARTA_TEX, side: THREE.DoubleSide, roughness: .7 }), V(0, .2, .05), chad.armR.hand, { cast: false });
 
 const PIELES = [['#ffd9c2', '#e8ae92'], ['#e9b48e', '#c98d66'], ['#c68a5e', '#a06a42'], ['#8d5a3b', '#6b4029'], ['#f4c9a8', '#d9a383'], ['#ffe0cc', '#ecb79b']];
@@ -222,6 +227,10 @@ function sceneComedor(lt, d, t, line, i) {
   if (cm === 'asomar') { chadP = [DUMMY_P[0] - .5, 0, DUMMY_P[2] + .45]; const k = easeOut(clamp(lt / 1.2));
     poseDummy(chad, { t, pos: [lerp(chadP[0] - .8, chadP[0], k), 0, lerp(chadP[2] + .9, chadP[2], k)], yaw: yawTo(chadP, [DUMMY_P[0] + .3, 0, DUMMY_P[2] - .4]), lean: .32 * k, nod: .25 * k,
       armL: .3, armR: .3, fwdL: .3, fwdR: .3, mood: 'happy', mouth: 'smile', legL: walk(t, 1 - k), legR: -walk(t, 1 - k) }); gesto(chad, 'duda'); CARTA.visible = false; }
+  else if (cm === 'invita') { // NEW KID: Chad se acerca por la izquierda de Dummy y le hace «ven» con la mano
+    const k = easeOut(clamp(lt / 1.1)); chadP = [DUMMY_P[0] - 1.1, 0, DUMMY_P[2] - .7]; const p = [lerp(chadP[0] - 1.2, chadP[0], k), 0, lerp(chadP[2] - .6, chadP[2], k)], w = walk(t, 1 - k);
+    poseDummy(chad, { t, pos: p, yaw: yawTo(p, DUMMY_P), legL: w, legR: -w, kneeL: Math.max(0, -w) * .8, kneeR: Math.max(0, w) * .8, armR: .3, fwdR: 1.2 + Math.sin(t * 6) * .35 * k, elR: 1.3 + Math.sin(t * 6) * .4 * k,
+      armL: .2, fwdL: .1, mood: 'happy', mouth: 'smile', nod: -.08, headRoll: .1 }); gesto(chad, 'duda'); CARTA.visible = false; chadP = p; }
   else if (cm === 'sentado') { chadP = [.2, 0, -2 + 1.18]; sentado(chad, chadP, Math.PI, { mood: 'happy', mouth: 'smile', headYaw: -.6, t }); gesto(chad, 'enfado'); CARTA.visible = false; }
   else { const r = cm === 'reir'; CARTA.visible = !r;
     poseDummy(chad, { t, pos: chadP, yaw: -.35, armR: r ? .4 : .25, fwdR: r ? .4 : 1.9 + Math.sin(t * 3) * .1, elR: r ? .3 : .7, armL: r ? 2.7 + Math.sin(t * 9) * .15 : .9, fwdL: r ? .2 : .3, elL: r ? .3 : 1.2,
@@ -240,7 +249,7 @@ function sceneComedor(lt, d, t, line, i) {
       mood: lm === 'nota' ? 'happy' : 'normal', mouth: lm === 'nota' ? 'smile' : 'flat', nod: lm === 'nota' ? -.12 : 0, headRoll: lm === 'nota' ? .12 : 0 });
     gesto(lily, lm === 'nota' ? 'arriba' : 'normal', lm === 'nota' ? 1 : .5); NOTA.visible = lm === 'nota'; lp = p; }
   // Dummy
-  const objetivo = lm === 'sentada' || lm === 'levantarse' ? (cm === 'sentado' ? lp : chadP) : lp, dyaw = yawTo(DUMMY_P, objetivo), pan = ac === 'panico';
+  const objetivo = cm === 'invita' && line.mirar === 'chad' ? chadP : lm === 'sentada' || lm === 'levantarse' ? (cm === 'sentado' ? lp : chadP) : lp, dyaw = yawTo(DUMMY_P, objetivo), pan = ac === 'panico';
   poseDummy(dummy, { t, pos: DUMMY_P, yaw: dyaw, mood: 'scared', mouth: pan ? 'wobbly' : lm === 'nota' ? 'o' : 'o', sweat: pan ? 1 : .5,
     armL: pan ? 1.1 + Math.sin(t * 9) * .2 : .2, armR: pan ? 1.1 - Math.sin(t * 9) * .2 : .2, fwdL: pan ? 1.3 : 0, fwdR: pan ? 1.3 : lm === 'nota' ? .7 : 0, elL: pan ? 1.9 : .2, elR: pan ? 1.9 : .5,
     nod: pan ? .1 : -.05, headRoll: pan ? Math.sin(t * 7) * .05 : 0 });
@@ -250,10 +259,11 @@ function sceneComedor(lt, d, t, line, i) {
   extras.forEach((e, k) => vida(e, k, t, lt, line, quien));
   // ---- cámara: el plano de la frase (k = 0), luego reacción / otro ángulo ----
   const k = CUR.k || 0;
-  if (k % 2 === 1 && line.mirar) return planoReaccion(CUR.gid, lt - CUR.a);
-  const tipo = k === 0 ? (line.cam || 'general') : pick(CUR.gid, ['alto', 'lateral', line.cam === 'lily' ? 'lily' : 'cerca']);
+  if (k % 2 === 1 && line.mirar && line.cam !== 'trio') return planoReaccion(CUR.gid, lt - CUR.a);
+  const tipo = k === 0 || line.cam === 'trio' ? (line.cam || 'general') : pick(CUR.gid, ['alto', 'lateral', line.cam === 'lily' ? 'lily' : 'cerca']);
   const u = lt - (CUR.a || 0);
   if (cm === 'asomar' && k === 0) camAt([1.2 - u * .08, 1.8, 4.1 - u * .1], [-1.05, 1.3, 1.2], FOV(50));
+  else if (tipo === 'trio') camAt([DUMMY_P[0] - .05 + (k % 2 ? .5 : 0), 2.0, DUMMY_P[2] - 4.2 + u * .1], [DUMMY_P[0] - .05, 1.2, DUMMY_P[2] - .6], FOV(52)); // Chad · Dummy · Lily, desde la mesa (detrás, el corro mirando)
   else if (tipo === 'frente') camAt([.15 - u * .05, 2.05, -1.0 + u * .25], [-1.4, 1.35, 1.6], FOV(42));
   else if (tipo === 'cerca') camAt([DUMMY_P[0] + 1.1, 1.85, DUMMY_P[2] + 2.6 - u * .12], [DUMMY_P[0] + .4, 1.5, DUMMY_P[2] - .6], FOV(38));
   else if (tipo === 'lily') camAt([lp[0] - 1.1, 1.65, lp[2] + 2.8 - u * .15], [lp[0], 1.2, lp[2]], FOV(38));
@@ -299,11 +309,28 @@ const PAS_EXTRAS = [4, 6, 9, 12]; // reutilizamos 4 alumnos en el pasillo
 function scenePasillo(lt, d, t, line, i) {
   if (line.exterior && !(CUR.k || 0)) { sceneInsti(lt - (CUR.a || 0), (CUR.b || d) - (CUR.a || 0), t, line); return rotulo(line, 'THIS MORNING'); }
   put(PAS, { hazel: false, bolt: false }); for (const c of [chad, lily, cocinera, ...extras]) { PAS.add(c.root); c.root.visible = false; }
-  const k = clamp(lt / Math.max(1.5, d * .7)), xL = -.8, xC = 0;
-  poseDummy(dummy, { t, pos: [lerp(-2.6, xC + .1, easeOut(clamp(k * 1.6))), 0, .45], yaw: Math.PI + .25, fwdR: 1.6 * clamp(k * 2 - .4), elR: .4, armR: .1,
+  const k = clamp(lt / Math.max(1.5, d * .7)), xL = -.8, xC = 0, perdido = line.pas === 'perdido';
+  pas.carta.visible = !perdido;
+  if (perdido) { // el nuevo: cruza el pasillo despacio, mirando a todos lados, abrazado a la mochila
+    const w = walk(t * .7, 1), x = lerp(-6, 4, clamp(lt / Math.max(2, d)));
+    poseDummy(dummy, { t, pos: [x, 0, 1.4], yaw: Math.PI / 2 + .2, legL: w * .7, legR: -w * .7, kneeL: Math.max(0, -w) * .6, kneeR: Math.max(0, w) * .6, fwdL: 1.3, elL: 1.6, fwdR: 1.3, elR: 1.6, armL: .25, armR: .25,
+      headYaw: Math.sin(t * 1.6) * .9, mood: 'scared', mouth: 'o', sweat: .4, nod: .08 }); gesto(dummy, 'triste', .5);
+  } else poseDummy(dummy, { t, pos: [lerp(-2.6, xC + .1, easeOut(clamp(k * 1.6))), 0, .45], yaw: Math.PI + .25, fwdR: 1.6 * clamp(k * 2 - .4), elR: .4, armR: .1,
     mood: 'happy', mouth: 'smile', legL: walk(t, 1 - clamp(k * 1.6)), legR: -walk(t, 1 - clamp(k * 1.6)), headRoll: .1 }); gesto(dummy, 'arriba', 1);
+  if (perdido) { pasilloGente(t); const u = lt - (CUR.a || 0), dx = dummy.root.position.x;
+    if ((CUR.k || 0) % 2 === 1) camAt([dx + 2.2, 1.6, 3.6 - u * .1], [dx, 1.45, 1.2], FOV(38)); else camAt([dx - 1.5 + u * .1, 1.8, 5.4], [dx + .8, 1.3, .8], FOV(46));
+    return rotulo(line, 'THIS MORNING'); }
   dummy.armR.hand.updateWorldMatrix(true, false); const hp = dummy.armR.hand.getWorldPosition(V(0, 0, 0));
   const dentro = clamp((k - .62) * 4); pas.carta.position.set(lerp(hp.x, xC + .01, dentro), lerp(hp.y + .08, 2.18, dentro), lerp(hp.z - .1, -.78, dentro)); pas.carta.rotation.set(0, 0, 0); pas.carta.scale.setScalar(1 - dentro * .7);
+  pasilloGente(t);
+  const u = lt - (CUR.a || 0);
+  if ((CUR.k || 0) % 2 === 1) camAt([1.6 - u * .1, 1.5, 1.6], [-.2, 1.7, -.8], FOV(36)); // detalle: la mano con la carta entrando por la rejilla
+  else camAt([-.8 + u * .08, 1.7, 4.2], [-.3, 1.45, -.9], FOV(46));
+  despues(() => { for (const [x, txt, col] of [[xL, 'LILY', '#ff7aa8'], [xC, 'CHAD', '#7fb2ff']]) { const p = new THREE.Vector3(x + .01, 1.85, -.78).project(cam); const sx = (p.x + 1) / 2 * W, sy = (1 - p.y) / 2 * H;
+      if (p.z > 1) continue; ctx.save(); ctx.font = `900 ${HORIZ ? 44 : 58}px Inter`; ctx.textAlign = 'center'; ctx.lineWidth = 11; ctx.strokeStyle = C.ink; ctx.strokeText(txt, sx, sy - 60); ctx.fillStyle = col; ctx.fillText(txt, sx, sy - 60); ctx.restore(); } });
+  if (line.recuerdo) rotulo(line, 'THIS MORNING');
+}
+function pasilloGente(t) {
   // alumnos del pasillo: uno abre su taquilla, dos charlan, uno pasa andando
   const P = [[-5.2, .5, Math.PI, 'taquilla'], [3.4, 1.2, -1.9, 'charla'], [4.3, 1.4, 1.2, 'charla'], [lerp(9, -9, ((t * .5) % 18) / 18), 2.6, -Math.PI / 2, 'camina']];
   PAS_EXTRAS.forEach((n, j) => { const c = extras[n]; c.root.visible = true; const [x, z, yaw, r] = P[j], w = r === 'camina' ? walk(t, 1) : 0, s2 = (Math.sin(t * 7 + j) + 1) / 2;
@@ -311,15 +338,6 @@ function scenePasillo(lt, d, t, line, i) {
     poseDummy(c, { t, pos: [x, 0, z], yaw, legL: w, legR: -w, kneeL: Math.max(0, -w) * .8, kneeR: Math.max(0, w) * .8, fwdR: r === 'taquilla' ? 1.5 : r === 'camina' ? 1.2 : .2, elR: r === 'camina' ? 1.3 : .3,
       fwdL: r === 'charla' ? 1 + s2 * .3 : 0, elL: r === 'charla' ? 1.2 : .15, armL: r === 'charla' ? .4 : .15, mouth: r === 'charla' && s2 > .5 ? 'open' : 'smile', mood: 'normal' }); gesto(c, r === 'charla' ? 'arriba' : 'normal'); });
   pas.puertas[20 - 7].rotation.y = -1.3; // la taquilla abierta del alumno
-  const u = lt - (CUR.a || 0);
-  if ((CUR.k || 0) % 2 === 1) camAt([1.6 - u * .1, 1.5, 1.6], [-.2, 1.7, -.8], FOV(36)); // detalle: la mano con la carta entrando por la rejilla
-  else camAt([-.8 + u * .08, 1.7, 4.2], [-.3, 1.45, -.9], FOV(46));
-  despues(() => { for (const [x, txt, col] of [[xL, 'LILY', '#ff7aa8'], [xC, 'CHAD', '#7fb2ff']]) { const p = new THREE.Vector3(x + .01, 1.85, -.78).project(cam); const sx = (p.x + 1) / 2 * W, sy = (1 - p.y) / 2 * H;
-      if (p.z > 1) continue; ctx.save(); ctx.font = `900 ${HORIZ ? 44 : 58}px Inter`; ctx.textAlign = 'center'; ctx.lineWidth = 11; ctx.strokeStyle = C.ink; ctx.strokeText(txt, sx, sy - 60); ctx.fillStyle = col; ctx.fillText(txt, sx, sy - 60); ctx.restore(); } });
-  if (line.recuerdo) despues(() => { ctx.save(); ctx.fillStyle = 'rgba(120,80,30,.2)'; ctx.fillRect(0, 0, W, H); const gr = ctx.createRadialGradient(W / 2, H / 2, H * .3, W / 2, H / 2, H * .75);
-    gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(40,25,10,.5)'); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
-    ctx.font = `900 ${HORIZ ? 52 : 68}px Inter`; const ROT = line.rotulo || 'THIS MORNING', w = ctx.measureText(ROT).width + 60; ctx.fillStyle = '#fff'; ctx.strokeStyle = C.ink; ctx.lineWidth = 7; rr(W / 2 - w / 2, HORIZ ? 40 : 250, w, HORIZ ? 84 : 104, 22); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(ROT, W / 2, (HORIZ ? 40 : 250) + (HORIZ ? 44 : 54)); ctx.restore(); });
 }
 
 // =====================================================================================
@@ -389,6 +407,7 @@ const HAB = new THREE.Scene(); const hab = {};
 function sceneHabitacion(lt, d, t, line, i) {
   if (line.exterior && !(CUR.k || 0)) { sceneCalle(lt - (CUR.a || 0), (CUR.b || d) - (CUR.a || 0), t, line); return rotulo(line, 'LAST NIGHT'); }
   put(HAB, { hazel: false, bolt: false }); for (const c of [chad, lily, cocinera, ...extras]) { HAB.add(c.root); c.root.visible = false; }
+  hab.hoja.material.map = line.hoja === 'lista' ? LISTA_TEX : CARTA_TEX;
   const esc = Math.sin(t * 14) * .12; // escribe deprisa
   poseDummy(dummy, { t, pos: [.05, -.42, -.62], yaw: Math.PI, legL: 1.45, legR: 1.45, kneeL: -1.5, kneeR: -1.5, armR: .2, fwdR: .75 + esc, elR: 1.5, armL: .2, fwdL: .7, elL: 1.6,
     bend: .25, nod: .22 + Math.sin(t * 2) * .03, mood: line.habla ? 'normal' : 'scared', mouth: 'o', sweat: .4 });
@@ -396,6 +415,7 @@ function sceneHabitacion(lt, d, t, line, i) {
   hab.flexo.intensity = 9 + Math.sin(t * 30) * .3; window.__tinte = [.98, .94, 1.1]; window.__brillo = .3;
   const u = lt - (CUR.a || 0), k = CUR.k || 0;
   if (line.habla && k === 0) camAt([-.55 + u * .03, 1.6, -1.72], [.05, 1.42, -.6], FOV(44)); // de frente, entre el flexo y la estantería
+  else if (k % 2 === 1 && line.hoja === 'lista') camAt([.62 + u * .02, 1.5, -.78], [.12, .98, -1.18], FOV(34)); // la lista, por encima del hombro derecho
   else if (k % 2 === 1) camAt([-1.0 + u * .05, 1.8, -1.7], [.15, 1.05, -.9], FOV(50)); // desde la pared: su cara sobre la carta, el móvil (2:07) y las bolas de papel
   else camAt([2.1 - u * .08, 1.45, .1 - u * .06], [-.2, 1.1, -1.0], FOV(48)); // de lado: el flexo le ilumina la cara
   despues(() => { ctx.save(); ctx.fillStyle = 'rgba(40,20,80,.08)'; ctx.fillRect(0, 0, W, H);
@@ -501,7 +521,7 @@ function sceneInsti(lt, d, t, line) {
 // ELECCIÓN A/B
 // =====================================================================================
 function sceneEleccion(lt, d, t, line, i) {
-  const fake = { ...line, lily: 'nota', chad: 'sentado', mirar: 'lily', cam: 'cerca', dice: null }; const k0 = CUR.k; CUR.k = 0;
+  const fake = { ...line, lily: line.lily || 'nota', chad: line.chad || 'sentado', mirar: 'lily', cam: 'cerca', dice: null }; const k0 = CUR.k; CUR.k = 0;
   sceneComedor(Math.min(lt, .9) + 2, d, t, fake, i); CUR.k = k0;
   camAt([DUMMY_P[0] + .2, 1.9, DUMMY_P[2] + 2.6], [DUMMY_P[0] + .5, 1.55, DUMMY_P[2] - .4], FOV(36));
   const a = line.a || 'A', b = line.b || 'B';

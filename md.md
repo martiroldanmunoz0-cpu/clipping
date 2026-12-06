@@ -168,6 +168,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-06 — **No mezclar**: los **vídeos largos siguen siendo de ciencia/experimentos**; los **Shorts = Dummy como
   sujeto de prueba en la vida** («What if Dummy got a job?»): le pasan cosas y va tomando decisiones (A/B) parte a
   parte. Los Shorts ya hechos se quedan. Ver docs/formato-historias.md «Reparto del canal».
+- 2026-12-06 — **Ritmo**: un **vídeo largo cada 2 días** (ayer se subió uno → hoy no); los días sin largo, **2 Shorts**.
+  «Genera el Short que creas conveniente» → 014 «What if Dummy was the new kid? (Part 1)» (serie chico-nuevo, motor
+  escuela; etiqueta «TEST: NEW KID · PART 1» arriba; A: sentarse con Lily / B: con Chad). 3 series de Shorts en rotación
+  (trabajo, brainrot, chico nuevo) para que cada una tenga sus votos antes de su parte siguiente.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e

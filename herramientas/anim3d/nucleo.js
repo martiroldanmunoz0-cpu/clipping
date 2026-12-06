@@ -559,6 +559,14 @@ function chapterCard(text, lt) {
   ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, x + w / 2, y + h / 2 + 2); ctx.restore();
 }
 
+// etiqueta de la serie de Shorts («TEST: NEW KID · PART 1», campo "etiqueta" del guion): arriba, pequeña, siempre igual
+function etiquetaSerie(txt, t) {
+  ctx.save(); ctx.globalAlpha = clamp((t - .9) * 3); ctx.font = `900 ${HORIZ ? 30 : 40}px Inter`;
+  const label = txt.toUpperCase(), w = ctx.measureText(label).width + 44, h = HORIZ ? 52 : 62, x = HORIZ ? 36 : W / 2 - w / 2, y = HORIZ ? 30 : 150;
+  ctx.fillStyle = C.ink; rr(x, y, w, h, 16); ctx.fill(); ctx.fillStyle = '#ff3b30'; ctx.beginPath(); ctx.arc(x + 26, y + h / 2, 8, 0, 7); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(label, x + 42, y + h / 2 + 2); ctx.restore();
+}
+
 window.render = function (t) {
   const L = TL.lineas; let i = 0;
   for (let j = 0; j < L.length; j++) if (t >= L[j].inicio - (L[j].pausa_antes || 0) - .05) i = j;
@@ -598,6 +606,7 @@ window.render = function (t) {
     if (line.capitulo && i > 0) chapterCard(line.capitulo, lt);
   }
   if (EPI.hud) EPI.hud(t, L, line);
+  if (TL.etiqueta && line.escena !== 'eleccion') etiquetaSerie(TL.etiqueta, t);
   captions(t >= line.inicio - .05 ? line : null, t, HORIZ ? H - 110 : 1660);
 };
 let TL = null; window.setTimeline = tl => { TL = tl; window.__TL = tl; planificar(tl.lineas, tl.total); };
