@@ -70,6 +70,16 @@ bocadillos (`dice`) pueden mostrar sus frases en pantalla. `gancho.py` avisa si 
 - TikTok, storytime animado: https://www.tiktok.com/discover/every-storytime-animation · https://www.tiktok.com/discover/short-drama-animation-american
 - Snapchat, «animated crush story»: https://www.snapchat.com/topic/animated-crush-story
 
+## Reparto del canal (6 dic. 2026, instrucción del usuario) — NO mezclar
+- **Vídeos largos = ciencia y experimentos** (como siempre: «What if…», supervivencia científica, el profesor, el dron).
+- **Shorts = Dummy como SUJETO DE PRUEBA de la vida real**: «What if Dummy got a job?», «What if Dummy lived in a
+  town where…». Le pasan cosas y **va tomando decisiones (A/B del público)**, parte tras parte. Así las dos cosas son la
+  misma idea del canal: Dummy es el muñeco de pruebas — en los largos le prueban la ciencia, en los Shorts la vida.
+- Títulos y ganchos de Shorts en clave de prueba: «What if Dummy got his first job? (Part 1)», «Dummy's first job,
+  day 2…». En pantalla, una etiqueta tipo «TEST: FIRST JOB · PART 3» para que se reconozca la serie.
+- Los Shorts ya hechos (011 carta, 012 trabajo, 013 brainrot) se quedan; el 013 fue idea del usuario y vale como
+  «What if Dummy lived in a brainrot town».
+
 ## Series LARGAS (6 dic. 2026, instrucción del usuario)
 - Una serie **no se acaba en 5 vídeos**: se planea para **20+ partes**, para que la gente vuelva a por la siguiente.
   Cada parte cierra una pregunta y abre otra más grande (nunca un final cerrado); el A/B decide CÓMO sigue, no SI sigue.

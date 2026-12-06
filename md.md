@@ -165,6 +165,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-06 — **Series largas**: cada serie no dura 5 vídeos, sino **muchas partes (20+)** para que la gente siga
   entrando. Y en «In this town…» **no explicar el juego** (ya lo conocen): empezar con **«In this town, to survive you
   have to…»** y crear sensación de peligro/supervivencia. Reglas y mapas de las dos series en docs/formato-historias.md.
+- 2026-12-06 — **No mezclar**: los **vídeos largos siguen siendo de ciencia/experimentos**; los **Shorts = Dummy como
+  sujeto de prueba en la vida** («What if Dummy got a job?»): le pasan cosas y va tomando decisiones (A/B) parte a
+  parte. Los Shorts ya hechos se quedan. Ver docs/formato-historias.md «Reparto del canal».
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
