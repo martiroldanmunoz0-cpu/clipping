@@ -1,16 +1,11 @@
-01  86%  106 Hz  304s  «In this town, everyone owns a brain rot, but someone is always stealing yours.»
-02  89%  111 Hz  336s  «Every morning new brain rods roll down the belt, but you have to lock yours in your base.»
-03  100%  100 Hz  44s  «The common ones are cheap, like tostini bananini, a toaster with banana legs.»
-04  93%  117 Hz  150s  «But the rare ones cost a fortune, like Charco Cappuccino, a coffee cup that bites.»
-05  87%  111 Hz  1542s  «But dummy owns exactly one brain rot a sad potato in sunglasses worth one coin»
-06  100%  120 Hz  164s  «and his neighbor Chad owns the only Golden Pizarotti in town.»
-07  100%  109 Hz  84s  «It makes 10,000 coins a second. Chad will not stop talking about it.»
-08  88%  98 Hz  695s  «But there's one rule, if you steal a brain rot, you carry it home on foot.»
-09  100%  115 Hz  287s  «And while you carry it, you walk super slowly, the whole town can see you.»
-10  80%  99 Hz  148s  «So at midnight, film me sneaks into Chad's base.»
-11  100%  122 Hz  115s  «Then he finds the laser door switched off. Chad forgot to lock it again.»
-12  100%  116 Hz  112s  «Dummy grabs the Golden Pizarotti. It weighs as much as a fridge.»
-13  100%  110 Hz  33s  «He starts walking, very slowly.»
-14  100%  93 Hz  125s  «Then the Golden Pizarotti starts singing loudly in Italian»
-15  100%  105 Hz  228s  «Then every light on the street turns on and Chad's front door opens.»
-16  86%  105 Hz  430s  «But Dummy is 10 steps from his base a drop it and run be keep walking and pray commenta or be»
+
+
+03  92%  TONO DISTINTO  109 Hz  grave 6%  timbre 9.0 dB  322s  «The common ones are cheap, like Tostini Beninini, a toaster with banana legs.»
+04  93%  TONO DISTINTO  109 Hz  grave 6%  timbre 8.4 dB  332s  «But the rare ones cost a fortune like Charco Cappuccino a coffee cup that bites»
+05  87%  TONO DISTINTO  107 Hz  grave 7%  timbre 8.5 dB  2238s  «But dummy owns exactly one brain rot, a sad potato in sunglasses worth one coin.»
+08  88%  TONO DISTINTO  110 Hz  grave 9%  timbre 8.2 dB  315s  «But there's one rule. If you steal a brain rot, you carry it home on foot.»
+09  100%  TONO DISTINTO  119 Hz  grave 1%  timbre 9.2 dB  421s  «And while you carry it, you walk super slowly, the whole town can see you.»
+10  100%  TONO DISTINTO  115 Hz  grave 3%  timbre 9.6 dB  353s  «So at midnight, dummy sneaks into Chad's base.»
+11  100%  TONO DISTINTO  114 Hz  grave 0%  timbre 8.5 dB  1811s  «Then he finds the laser door switched off. Chad forgot to lock it again.»
+12  92%  TONO DISTINTO  109 Hz  grave 1%  timbre 8.6 dB  1775s  «Dummy grabs the golden pizzerati. It weighs as much as a fridge.»
+13  100%  TONO DISTINTO  96 Hz  grave 6%  timbre 9.9 dB  253s  «He starts walking very slowly.»

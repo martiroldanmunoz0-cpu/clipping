@@ -1,6 +1,6 @@
 {
  "titulo": "In this town, you have to STEAL a brainrot (Part 1)",
- "total": 75.548,
+ "total": 74.056,
  "lineas": [
   {
    "id": "01",
@@ -10,7 +10,7 @@
    "pantalla": "LOCK YOUR BASE",
    "texto": "In this town, everyone owns a brainrot. But someone is always stealing yours.",
    "inicio": 0.05,
-   "fin": 4.809,
+   "fin": 4.476,
    "voz": "propia"
   },
   {
@@ -19,8 +19,8 @@
    "escena": "pueblo",
    "plano": "cinta",
    "texto": "Every morning, new brainrots roll down the belt. But you have to lock yours in your base.",
-   "inicio": 5.029,
-   "fin": 9.886,
+   "inicio": 4.696,
+   "fin": 9.553,
    "voz": "propia"
   },
   {
@@ -30,8 +30,8 @@
    "plano": "criatura",
    "bicho": "toastini",
    "texto": "The common ones are cheap. Like Toastini Bananini. A toaster with banana legs.",
-   "inicio": 10.106,
-   "fin": 14.893,
+   "inicio": 9.773,
+   "fin": 15.156,
    "voz": "propia"
   },
   {
@@ -41,8 +41,8 @@
    "plano": "criatura",
    "bicho": "sharko",
    "texto": "But the rare ones cost a fortune. Like Sharko Cappuccino. A coffee cup that bites.",
-   "inicio": 15.113,
-   "fin": 20.423,
+   "inicio": 15.376,
+   "fin": 21.038,
    "voz": "propia"
   },
   {
@@ -51,8 +51,8 @@
    "escena": "pueblo",
    "plano": "base_dummy",
    "texto": "But Dummy owns exactly one brainrot. A sad potato in sunglasses. Worth one coin.",
-   "inicio": 20.643,
-   "fin": 27.694,
+   "inicio": 21.258,
+   "fin": 27.595,
    "voz": "propia"
   },
   {
@@ -61,8 +61,8 @@
    "escena": "pueblo",
    "plano": "base_chad",
    "texto": "And his neighbor Chad owns the only Golden Pizzarotti in town.",
-   "inicio": 27.914,
-   "fin": 31.349,
+   "inicio": 27.815,
+   "fin": 31.112,
    "voz": "propia"
   },
   {
@@ -71,8 +71,8 @@
    "escena": "pueblo",
    "plano": "contador",
    "texto": "It makes ten thousand coins a second. Chad will not stop talking about it.",
-   "inicio": 31.569,
-   "fin": 35.581,
+   "inicio": 31.332,
+   "fin": 35.465,
    "voz": "propia"
   },
   {
@@ -81,8 +81,8 @@
    "escena": "pueblo",
    "plano": "regla",
    "texto": "But there's one rule. If you steal a brainrot, you carry it home. On foot.",
-   "inicio": 35.801,
-   "fin": 40.096,
+   "inicio": 35.685,
+   "fin": 40.561,
    "voz": "propia"
   },
   {
@@ -91,8 +91,8 @@
    "escena": "pueblo",
    "plano": "regla",
    "texto": "And while you carry it, you walk super slowly. The whole town can see you.",
-   "inicio": 40.316,
-   "fin": 45.036,
+   "inicio": 40.781,
+   "fin": 44.827,
    "voz": "propia"
   },
   {
@@ -103,8 +103,8 @@
    "plano": "colarse",
    "rotulo": "MIDNIGHT",
    "texto": "So at midnight, Dummy sneaks into Chad's base.",
-   "inicio": 45.256,
-   "fin": 48.675,
+   "inicio": 45.047,
+   "fin": 47.669,
    "voz": "propia"
   },
   {
@@ -114,8 +114,8 @@
    "noche": true,
    "plano": "laser",
    "texto": "Then he finds the laser door switched off. Chad forgot to lock it. Again.",
-   "inicio": 48.895,
-   "fin": 52.707,
+   "inicio": 47.889,
+   "fin": 51.745,
    "voz": "propia"
   },
   {
@@ -125,8 +125,8 @@
    "noche": true,
    "plano": "coger",
    "texto": "Dummy grabs the Golden Pizzarotti. It weighs as much as a fridge.",
-   "inicio": 52.927,
-   "fin": 56.955,
+   "inicio": 51.965,
+   "fin": 55.773,
    "voz": "propia"
   },
   {
@@ -136,8 +136,8 @@
    "noche": true,
    "plano": "andar",
    "texto": "He starts walking. Very. Slowly.",
-   "inicio": 57.175,
-   "fin": 59.724,
+   "inicio": 55.993,
+   "fin": 58.399,
    "voz": "propia"
   },
   {
@@ -147,8 +147,8 @@
    "noche": true,
    "plano": "cantar",
    "texto": "Then the Golden Pizzarotti starts singing. Loudly. In Italian.",
-   "inicio": 59.944,
-   "fin": 63.682,
+   "inicio": 58.619,
+   "fin": 62.534,
    "voz": "propia"
   },
   {
@@ -158,8 +158,8 @@
    "noche": true,
    "plano": "luces",
    "texto": "Then every light on the street turns on. And Chad's front door opens.",
-   "inicio": 63.902,
-   "fin": 66.975,
+   "inicio": 62.754,
+   "fin": 66.011,
    "voz": "propia"
   },
   {
@@ -169,8 +169,8 @@
    "a": "DROP IT AND RUN",
    "b": "KEEP WALKING",
    "texto": "But Dummy is ten steps from his base. A: drop it and run. B: keep walking and pray. Comment A or B.",
-   "inicio": 67.195,
-   "fin": 74.728,
+   "inicio": 66.231,
+   "fin": 73.236,
    "voz": "propia"
   }
  ]
