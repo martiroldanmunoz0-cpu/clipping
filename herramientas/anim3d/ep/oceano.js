@@ -266,7 +266,7 @@ function sceneHundir(lt, d, t, line, i) {
   else if (ac === 'rojo' && kk % 2 === 0) camAt([.9, 2.2, 2.4], [.15, 2.1, 0], FOV(34));
   else if (ac === 'ballena') camAt([2.5, 1.3, 6.5], [-1, 2, -3], FOV(50));
   else if (ac === 'barco') camAt([3.5 - u * .1, 1.8, 6.2], [-1, 1.2, -5], FOV(48));
-  else if (ac === 'borde') camAt(kk % 2 ? [3.4, 1.3, -.4] : [1.4, 2.6, 3.4 - u * .1], kk % 2 ? [0, -.3, -1.0] : [0, .2, -2.5], FOV(50));
+  else if (ac === 'borde') camAt(kk % 2 ? [4.4, 1.7, .9] : [1.4, 2.6, 3.4 - u * .1], kk % 2 ? [0, .5, -.7] : [0, .2, -2.5], FOV(52));
   else if (ac === 'buzo' || ac === 'caracol') camAt([-.6, 1.5, 4.6 - u * .08], [-.9, 1.25, -.3], FOV(46));
   else if (ac === 'vaso') camAt([1.5, 1.55, 3.3], [.3, 1.3, 0], FOV(40));
   else if (ac === 'crujir' && kk % 2 === 0) camAt([.5 + shake, 2.0, 2.6], [0, 1.85, 0], FOV(36));
@@ -299,7 +299,7 @@ function sceneFondo(lt, d, t, line, i) {
   if (ac === 'esqueleto') camAt(kk % 2 ? [3.5, 2.2, 3.6] : [-4.8 + u * .1, 2.0, 5.0], [0, .4, -2], FOV(48));
   else if (ac === 'pepino') camAt([.9, 1.5, 4.0], [.1, .8, 0], FOV(46));
   else if (ac === 'anfipodos') camAt(kk % 2 ? [1.9, .45, 2.2] : [.6, 1.3, 3.8 - u * .05], kk % 2 ? [-.5, .6, 0] : [-.4, .7, -.3], FOV(kk % 2 ? 50 : 46));
-  else if (ac === 'bolsa' && kk % 2) camAt([1.6, 1.0, 1.4], [.9, .7, -.6], FOV(36));
+  else if (ac === 'bolsa' && kk % 2) camAt([2.6, 1.3, 2.6], [.6, .8, -.6], FOV(40));
   else camAt([-.2 + u * .03, 1.4, 4.4], [.2, .7, -.3], FOV(46));
   medidor(m);
   if (ac === 'bolsa' && k > .5 && kk % 2 === 0) bigText('?!', W * .62, HORIZ ? 260 : 520, HORIZ ? 120 : 160, C.yellow, 1, .1, back((k - .5) * 6));
