@@ -177,6 +177,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-06 — «Vale el del océano y el de hoy de la escuela también»: 015 «What If Dummy Sank to the Bottom of the
   Ocean?» (largo, para el lun. 7-dic) y 014 (escuela, hoy). **Vigilar las series abiertas**: hay 3 (trabajo, brainrot,
   chico nuevo) → no abrir ninguna más; con los datos de 24–48 h cerrar la más floja con una parte final.
+- 2026-12-07 — «¿Por qué no se sube el vídeo largo?» (015 falló 3 veces al publicar). Causa: YouTube rechaza
+  descripciones con `<` o `>` (había «>8 tons» en las fuentes). Arreglado en `publicar.py` (`limpiar()`) y relanzado.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -272,7 +274,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [x] 015 océano producido y revisado (voz 100–128 Hz, planos arreglados). Usuario: publicar lun. 7-dic. Siguiente largo: mié. 9-dic (mirar calendario).
+- [x] 015 océano producido y revisado (voz 100–128 Hz, planos arreglados). Publicación relanzada el 7-dic (fallaba por «>» en la descripción). Siguiente largo: mié. 9-dic (mirar calendario).
 - [ ] Series: 3 abiertas (trabajo, brainrot, chico nuevo). A las 24–48 h comparar vistas/votos y cerrar la más floja.
 - [ ] 011 «La carta» parte 1 en producción → revisar, aprobar. A las 24 h contar votos A/B y escribir la parte 2 (012) con la
       opción ganadora. Comparar «visto vs. deslizado» y comentarios con los Shorts de ciencia. Si funciona: largos de historias.
@@ -326,6 +328,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-07: **015 no se subía**: `HttpError 400 invalidDescription` por el carácter «>» («>8 tons per square inch») en las
+  fuentes. `publicar.py` ahora limpia `<`/`>` (→ ‹ ›, ≤ ≥) en título y descripción y la recorta a 5.000 bytes (también vale
+  para `reempaquetar.py`); guion 015 corregido («over 8 tons»). Rama `claude/affectionate-bohr-j8gdn7` = rama de trabajo + main.
 - 2026-12-06 (4): **Voz de largos sin perder trabajo**: la voz de 015 se canceló (2 de 10 partes pasaron de 120 min por
   los reintentos de tono). Ahora la voz va en **20 partes** (240 min máx.), cada parte **sube lo hecho aunque se pase de
   tiempo**, y producir.yml tiene `voz_de_run` (id de un run anterior) para aprovechar las frases ya generadas.
