@@ -52,6 +52,25 @@ for r in reg:
                           "publicado": v["snippet"].get("publishedAt"), "estadisticas": v.get("statistics"),
                           "problemas": problemas})
 
+# ── Comentarios y votos A/B de las series (la parte siguiente sigue la opción ganadora).
+import re
+for v in out["videos"]:
+    if int((v.get("estadisticas") or {}).get("commentCount", 0) or 0) == 0:
+        continue
+    try:
+        hilos = yt.commentThreads().list(part="snippet", videoId=v["video_id"], maxResults=100,
+                                         textFormat="plainText").execute().get("items", [])
+    except Exception as e:  # noqa: BLE001
+        v["comentarios_error"] = str(e)[:200]
+        continue
+    v["comentarios"] = [h["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:300] for h in hilos]
+    votos = {"A": 0, "B": 0}
+    for t in v["comentarios"]:
+        m = re.findall(r"(?<![A-Za-z])([AaBb])(?![A-Za-z])", t)
+        if len(set(x.upper() for x in m)) == 1:
+            votos[m[0].upper()] += 1
+    v["votos"] = votos
+
 # ── Analítica (retención, vistas "enganchadas", de dónde vienen). Con el scope "youtube" basta, pero hace falta
 #    tener activada la "YouTube Analytics API" en Google Cloud. Si falla, se guarda el error y se sigue.
 def analitica():
