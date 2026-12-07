@@ -1,0 +1,177 @@
+{
+ "titulo": "What if Dummy was the new kid? (Part 2)",
+ "tipo": "short",
+ "motor": "escuela",
+ "formato": "historia",
+ "serie": "chico-nuevo",
+ "parte": 2,
+ "etiqueta": "TEST: NEW KID · PART 2",
+ "eleccion": {
+  "a": "GO TO THE PARTY",
+  "b": "STAY WITH LILY"
+ },
+ "descripcion": "Test: what if Dummy was the new kid? You voted A, so Dummy sat with Lily's quiet table: three people and a plant called Kevin. Then Chad walked over with an invitation. Chad's party, Friday night. Dummy is invited. Lily is not. Should Dummy go to the party (A) or stay with Lily (B)? Comment A or B: the most voted answer is Part 3.",
+ "tags": [
+  "animated story",
+  "new kid at school",
+  "school story",
+  "storytime animation",
+  "3d animation",
+  "choose the ending",
+  "part 2",
+  "dummy tries it"
+ ],
+ "gancho": "You voted A. So the new kid sat with Lily. Chad took it personally.",
+ "pantalla_gancho": "HE PICKED LILY",
+ "idioma": "en",
+ "busquedas": [
+  "new kid at school story part 2",
+  "animated school story",
+  "choose the ending story"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "mirar": "dummy",
+   "cam": "mesa",
+   "pantalla": "HE PICKED LILY",
+   "texto": "You voted A. So the new kid sat with Lily. Chad took it personally."
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "cam": "chad",
+   "texto": "But nobody says no to Chad. Not on day one. Not ever."
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "cam": "kevin",
+   "texto": "Then Dummy meets his new table. Three people and a plant called Kevin."
+  },
+  {
+   "id": "04",
+   "emo": "humor",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "cam": "sam",
+   "texto": "But Sam hasn't said a single word since sixth grade."
+  },
+  {
+   "id": "05",
+   "emo": "misterio",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "cam": "priya",
+   "texto": "And Priya? She knows every secret in this school."
+  },
+  {
+   "id": "06",
+   "emo": "normal",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "lily": "da",
+   "cam": "mesa",
+   "dice": "Here. Half.",
+   "texto": "Then Lily slides him half her pizza. Because his lunch is still on the floor."
+  },
+  {
+   "id": "07",
+   "emo": "lento",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "media": true,
+   "feliz": true,
+   "cam": "lily",
+   "texto": "For ten seconds, nothing goes wrong. Until Chad stands up."
+  },
+  {
+   "id": "08",
+   "emo": "tension",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "carta",
+   "media": true,
+   "mirar": "chad",
+   "cam": "chadmesa",
+   "texto": "He walks over slowly. And every phone comes back out."
+  },
+  {
+   "id": "09",
+   "emo": "sorpresa",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "media": true,
+   "mirar": "chad",
+   "cam": "carta",
+   "texto": "He drops a card on the table. It's an invitation. Chad's party. Friday night."
+  },
+  {
+   "id": "10",
+   "emo": "revelacion",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "media": true,
+   "cam": "carta",
+   "texto": "The whole school is going. Dummy's name is on it. But Lily's isn't."
+  },
+  {
+   "id": "11",
+   "emo": "susurro",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "lily": "triste",
+   "media": true,
+   "cam": "lily",
+   "texto": "Lily just stares at her tray. Like she already knows how this ends."
+  },
+  {
+   "id": "12",
+   "emo": "misterio",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "lily": "triste",
+   "media": true,
+   "cam": "priya",
+   "texto": "Then Priya leans in. Last year, Lily had a best friend. He went to that party."
+  },
+  {
+   "id": "13",
+   "emo": "tension",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "lily": "triste",
+   "media": true,
+   "cam": "mesa",
+   "texto": "And he never sat with her again."
+  },
+  {
+   "id": "14",
+   "emo": "misterio",
+   "escena": "eleccion",
+   "mesa": true,
+   "a": "GO TO THE PARTY",
+   "b": "STAY WITH LILY",
+   "texto": "So does Dummy go? A: go to the party. B: stay with Lily. Comment A or B."
+  }
+ ]
+}

@@ -220,6 +220,8 @@ function planoReaccion(gid, lt) {
   camAt([p.x, p.y, p.z], [h.x, h.y - .28, h.z], FOV(36));
 }
 function sceneComedor(lt, d, t, line, i) {
+  if (line.mesa) return sceneMesa(lt, d, t, line, i);
+  sam.root.visible = priya.root.visible = kevin.visible = INV.visible = MEDIA.visible = false; extras.forEach(e => e.root.visible = true);
   put(COM, { hazel: false, bolt: false }); for (const c of [lily, chad, cocinera, ...extras]) { COM.add(c.root); c.root.visible = true; }
   const ac = line.accion || 'quieto', lm = line.lily || 'sentada', cm = line.chad || (line.lily && line.lily !== 'sentada' ? 'sentado' : 'leer');
   // Chad: subido a la mesa leyendo la carta, o riéndose, o ya sentado
@@ -271,6 +273,72 @@ function sceneComedor(lt, d, t, line, i) {
   else if (tipo === 'alto') camAt([4.5 - u * .2, 5.6, 8.5], [-1, .9, -2], FOV(46));
   else if (tipo === 'lateral') camAt([-6.5 + u * .2, 1.6, 2.6], [.5, 1.3, -1.2], FOV(40));
   else { const a = pick(i, [[1.4, 1.75, 6.4], [-2.6, 1.9, 6.1], [.2, 2.6, 7]]); camAt([a[0], a[1], a[2] - Math.min(u, 4) * .25], [-.4, 1.35, -1.2], FOV(42)); }
+  if (line.dice) { const qh = line.dice_quien === 'chad' ? chad.head : lily.head; qh.updateWorldMatrix(true, false); const [bx, by] = screen(qh, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
+}
+
+// =====================================================================================
+// NEW KID · PARTE 2: la mesa de Lily (tres personas y una planta). Línea con "mesa": true.
+// chad: sentado | carta (cruza y deja la invitación) | mesa (de pie junto a la mesa) ; lily: mesa | da (le pasa media pizza) | triste
+// cam: mesa | sam | priya | kevin | carta | chadmesa | chad | alto
+// =====================================================================================
+const sam = persona({ piel: '#c98d66', piel2: '#a86f4c', pelo: 'gorra', peloCol: '#2f7a4a', camiseta: '#5c6b7a', patron: 'sudadera', capucha: true, pantalon: '#3a3550', zapas: '#1d1b26', seed: 41 });
+const priya = persona({ piel: '#b87a50', piel2: '#93603d', pelo: 'melena', peloCol: '#1d1b26', camiseta: '#ffcc1f', patron: 'liso', estilo: 'chica', falda: '#1d1b26', pantalon: '#b87a50', zapas: '#ff4f7b', gafas: true, seed: 43 });
+const M = { lily: [3.2, -3.18], dummy: [4.35, -3.18], sam: [2.05, -3.18], priya: [5.5, -3.18], carta: [4.45, .9, -1.75], chad: [5.45, 0, -.4] };
+const kevin = group(V(6.5, .89, -2.3), COM); kevin.visible = false;
+mesh(new THREE.CylinderGeometry(.2, .15, .32, 16), std('#c9573a', { r: .7 }), V(0, .16, 0), kevin); mesh(new THREE.SphereGeometry(.24, 14, 10), std('#3f9a3a', { r: .8 }), V(0, .58, 0), kevin, { scale: [1, 1.2, 1] }); for (const a of [0, 2.1, 4.2]) mesh(new THREE.SphereGeometry(.1, 8, 6), std('#57b84e', { r: .8 }), V(Math.sin(a) * .2, .75, Math.cos(a) * .2 - .05), kevin);
+mesh(new THREE.PlaneGeometry(.3, .13), new THREE.MeshStandardMaterial({ map: canvasTex(256, 110, (g, w, h) => { g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.fillStyle = '#1d1b26'; g.font = '900 68px Inter'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('KEVIN', w / 2, h / 2 + 4); }) }), V(0, .16, .21), kevin, { cast: false });
+const INV_TEX = canvasTex(256, 352, (g, w, h) => { g.fillStyle = '#1d1b26'; g.fillRect(0, 0, w, h); g.strokeStyle = '#ffcc1f'; g.lineWidth = 8; g.strokeRect(10, 10, w - 20, h - 20);
+  g.textAlign = 'center'; g.fillStyle = '#ffcc1f'; g.font = '900 62px Inter'; g.fillText('PARTY', w / 2, 80); g.fillStyle = '#fff'; g.font = '800 30px Inter'; g.fillText("CHAD'S HOUSE", w / 2, 122); g.fillText('FRIDAY 8PM', w / 2, 158);
+  g.fillStyle = '#ff9fc4'; g.font = '700 26px Inter'; ['CHAD', 'MIA', 'JAKE', 'DUMMY ✓'].forEach((s, k) => g.fillText(s, w / 2, 210 + k * 34)); });
+const INV = mesh(new THREE.PlaneGeometry(.26, .36), new THREE.MeshStandardMaterial({ map: INV_TEX, side: THREE.DoubleSide, roughness: .6 }), V(0, 0, 0), COM, { cast: false }); INV.visible = false;
+const MEDIA = PIZZA.clone(); COM.add(MEDIA); MEDIA.visible = false;
+for (const c of [sam, priya]) c.root.visible = false;
+
+function sceneMesa(lt, d, t, line, i) {
+  put(COM, { hazel: false, bolt: false }); for (const c of [lily, chad, cocinera, sam, priya, ...extras]) { COM.add(c.root); c.root.visible = true; }
+  kevin.visible = true; CARTA.visible = false; NOTA.visible = false; extras.forEach((e, k) => { if (k >= 16 || k === 8) e.root.visible = false; });
+  const cm = line.chad || 'sentado', lm = line.lily || 'mesa', u = lt - (CUR.a || 0), dp = [M.dummy[0], 0, M.dummy[1]];
+  // Chad
+  let chadP = [.2, 0, -.82];
+  if (cm === 'sentado') { sentado(chad, chadP, Math.PI, { mood: line.mirar === 'dummy' ? 'squint' : 'happy', mouth: 'flat', headYaw: -.9, t }); gesto(chad, 'enfado'); }
+  else { const k = cm === 'carta' ? easeOut(clamp(lt / Math.max(1.6, d * .8))) : 1, a = [.2, 0, .1], b = M.chad, p = [lerp(a[0], b[0], k), 0, lerp(a[2], b[2], k)], w = k < 1 ? walk(t, 1) : 0, deja = cm === 'mesa' ? 1 : clamp((k - .85) * 6);
+    poseDummy(chad, { t, pos: p, yaw: k < .9 ? yawTo(p, b) * (1 - k) + Math.PI * k : Math.PI, legL: w, legR: -w, kneeL: Math.max(0, -w) * .8, kneeR: Math.max(0, w) * .8, armR: .2, fwdR: lerp(.6, 1.5, deja), elR: lerp(1.4, .3, deja), bend: .25 * deja,
+      mood: 'happy', mouth: 'smile', nod: .1 * deja, headRoll: .08 }); gesto(chad, 'duda'); chadP = p;
+    chad.armR.hand.updateWorldMatrix(true, false); const hp = chad.armR.hand.getWorldPosition(V(0, 0, 0));
+    INV.visible = true; INV.position.set(lerp(hp.x, M.carta[0], deja), lerp(hp.y, M.carta[1] + .005, deja), lerp(hp.z, M.carta[2], deja)); INV.rotation.set(-Math.PI / 2 * deja, 0, .3 * deja); }
+  if (cm === 'sentado' && line.invitacion) { INV.visible = true; INV.position.set(M.carta[0], M.carta[1] + .005, M.carta[2]); INV.rotation.set(-Math.PI / 2, 0, .3); }
+  // cocinera
+  poseDummy(cocinera, { t, pos: [-12.3, 0, -3.2 + Math.sin(t * .4) * .6], yaw: Math.PI / 2, fwdR: 1.2 + Math.sin(t * 2) * .3, elR: .9, mood: 'normal', mouth: 'smile' }); gesto(cocinera, 'normal');
+  // Lily, Sam, Priya y Dummy, sentados en fila de cara a cámara
+  const lp = [M.lily[0], 0, M.lily[1]], haciaD = clamp(angDiff(yawTo(lp, dp)), -1.2, 1.2) * .7, da = lm === 'da' ? easeOut(clamp(lt / 1.0)) : 0, triste = lm === 'triste';
+  const mira = line.mirar === 'chad' ? chadP : null;
+  sentado(lily, lp, 0, { t, mood: triste ? 'normal' : 'happy', mouth: triste ? 'flat' : 'smile', headYaw: mira ? clamp(angDiff(yawTo(lp, mira)), -1.2, 1.2) * .6 : triste ? 0 : haciaD, nod: triste ? .35 : 0,
+    fwdR: lm === 'da' ? lerp(.7, 1.5, da) : .7, elR: lm === 'da' ? lerp(.9, .3, da) : .9, armR: lm === 'da' ? -.5 * da : .15 }); gesto(lily, triste ? 'triste' : 'arriba', triste ? 1 : .4);
+  MEDIA.visible = lm === 'da' || !!line.media; if (MEDIA.visible) { lily.armR.hand.updateWorldMatrix(true, false); const hp = lily.armR.hand.getWorldPosition(V(0, 0, 0)), fin = [dp[0] - .15, .93, dp[2] + .6], q = lm === 'da' ? clamp((da - .6) * 2.5) : 1;
+    MEDIA.position.set(lerp(hp.x, fin[0], q), lerp(hp.y, fin[1], q), lerp(hp.z, fin[2], q)); MEDIA.rotation.set(-Math.PI / 2 * q, 0, .8); }
+  const sp = [M.sam[0], 0, M.sam[1]], pp = [M.priya[0], 0, M.priya[1]], hab = c => (Math.sin(t * 9) > 0 ? 'open' : 'smile');
+  sentado(sam, sp, 0, { t, mood: 'normal', mouth: 'flat', nod: line.cam === 'sam' ? -.05 : .3, headYaw: mira ? .6 : .1, fwdR: .9, elR: 1.3 }); gesto(sam, 'normal');
+  sentado(priya, pp, 0, { t, mood: line.cam === 'priya' ? 'squint' : 'happy', mouth: line.cam === 'priya' ? hab() : 'smile', headYaw: mira ? -.8 : -.5, fwdL: 1.3, elL: 2.2, armL: .3, nod: -.05 }); gesto(priya, line.cam === 'priya' ? 'duda' : 'normal');
+  const susto = !!mira;
+  sentado(dummy, dp, 0, { t, mood: susto ? 'scared' : lm === 'da' || line.feliz ? 'happy' : 'normal', mouth: susto ? 'o' : lm === 'da' || line.feliz ? 'smile' : 'flat', sweat: susto ? .8 : 0,
+    headYaw: mira ? clamp(angDiff(yawTo(dp, mira)), -1.2, 1.2) * .5 : lm === 'da' || triste ? -.6 : -.2, nod: line.cam === 'carta' ? .45 : 0 }); gesto(dummy, susto ? 'arriba' : lm === 'da' ? 'arriba' : 'normal', .5);
+  // el resto del comedor: rutina, y si pasa algo, miran
+  const quien = mira ? chadP : dp; extras.forEach((e, k) => { if (e.root.visible) vida(e, k, t, lt, line, quien); });
+  // cámaras
+  const k = CUR.k || 0;
+  if (k % 2 === 1 && line.mirar && !['carta', 'kevin'].includes(line.cam)) return planoReaccion(CUR.gid, u);
+  const tipo = k === 0 ? (line.cam || 'mesa') : pick(CUR.gid, line.chad === 'carta' || line.chad === 'mesa' ? ['chadmesa', 'carta'] : ['mesa', 'lateral', 'lily']);
+  if (tipo === 'mesa') camAt([3.0 + u * .06, 1.85, 1.3 - u * .12], [3.9, 1.05, -3.0], FOV(44));
+  else if (tipo === 'sam') camAt([2.5, 1.75, -.1 - u * .05], [2.05, 1.3, -3.18], FOV(38));
+  else if (tipo === 'priya') camAt([5.0, 1.75, -.1 - u * .05], [5.5, 1.3, -3.18], FOV(38));
+  else if (tipo === 'kevin') camAt([5.8, 1.5, .2 - u * .06], [6.35, .95, -2.4], FOV(40));
+  else if (tipo === 'carta') camAt([M.carta[0] - .5, 2.15 - u * .04, M.carta[2] + .55], [M.carta[0], .9, M.carta[2] - .05], FOV(36));
+  else if (tipo === 'chadmesa') camAt([3.75, 1.9, -4.3], [chadP[0], 1.45, chadP[2]], FOV(44));
+  else if (tipo === 'chad') camAt([chadP[0] - .6, 1.75, chadP[2] - 3.0 + u * .1], [chadP[0], 1.35, chadP[2]], FOV(42));
+  else if (tipo === 'lily') camAt([3.3, 1.75, -.1 - u * .05], [3.75, 1.25, -3.18], FOV(40));
+  else if (tipo === 'alto') camAt([7.5 - u * .2, 5.2, 5.5], [3.5, .9, -2.5], FOV(44));
+  else if (tipo === 'lateral') camAt([9.5, 2.6, .2 + u * .1], [3.8, 1.1, -3.0], FOV(42));
+  else camAt([3.8, 1.75, 1.4], [3.85, 1.05, -3.0], FOV(44));
   if (line.dice) { const qh = line.dice_quien === 'chad' ? chad.head : lily.head; qh.updateWorldMatrix(true, false); const [bx, by] = screen(qh, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
 }
 
@@ -521,9 +589,11 @@ function sceneInsti(lt, d, t, line) {
 // ELECCIÓN A/B
 // =====================================================================================
 function sceneEleccion(lt, d, t, line, i) {
+  if (line.mesa) { const fk = { ...line, cam: 'mesa', mirar: null, dice: null }; const k0 = CUR.k; CUR.k = 0; sceneMesa(Math.min(lt, .9) + 2, d, t, fk, i); CUR.k = k0;
+    camAt([3.9, 1.55, -.6], [3.8, 1.2, -3.1], FOV(40)); } else {
   const fake = { ...line, lily: line.lily || 'nota', chad: line.chad || 'sentado', mirar: 'lily', cam: 'cerca', dice: null }; const k0 = CUR.k; CUR.k = 0;
   sceneComedor(Math.min(lt, .9) + 2, d, t, fake, i); CUR.k = k0;
-  camAt([DUMMY_P[0] + .2, 1.9, DUMMY_P[2] + 2.6], [DUMMY_P[0] + .5, 1.55, DUMMY_P[2] - .4], FOV(36));
+  camAt([DUMMY_P[0] + .2, 1.9, DUMMY_P[2] + 2.6], [DUMMY_P[0] + .5, 1.55, DUMMY_P[2] - .4], FOV(36)); }
   const a = line.a || 'A', b = line.b || 'B';
   despues(() => { ctx.save(); ctx.fillStyle = `rgba(10,10,20,${.45 * clamp(lt * 3)})`; ctx.fillRect(0, 0, W, H);
     const card = (y, letra, txt, col, k) => { const e = back(clamp(k)); if (e <= 0) return; const w = W * .92, h = HORIZ ? 140 : 240; ctx.save(); ctx.translate(W / 2, y); ctx.scale(e, e);
