@@ -166,6 +166,8 @@ function sceneNotas(obj, t, a) { despues(() => { obj.updateWorldMatrix(true, fal
   ctx.save(); ctx.globalAlpha = a * (1 - q); ctx.font = `900 ${HORIZ ? 60 : 84}px Inter`; ctx.textAlign = 'center'; ctx.lineWidth = 8; ctx.strokeStyle = '#1d1b26'; const s = k % 2 ? '♪' : '♫'; const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H; ctx.strokeText(s, x, y); ctx.fillStyle = ['#ffcc1f', '#ff4f7b', '#58e1ff'][k % 3]; ctx.fillText(s, x, y); ctx.restore(); } }); }
 
 function scenePueblo(lt, d, t, line, i) {
+  if (NUEVOS.includes(line.plano)) return sceneNoche2(lt, d, t, line, i);
+  PLATANO.visible = false;
   put(PUE, { hazel: false, bolt: false }); for (const c of [chad, ...gente]) { PUE.add(c.root); c.root.visible = false; }
   const noche = !!line.noche, pl = line.plano || 'general', u = lt - (CUR.a || 0), k = CUR.k || 0;
   dia(noche); window.__tinte = noche ? [.9, .95, 1.15] : [1.04, 1.01, .96]; window.__brillo = noche ? .45 : .2;
@@ -259,12 +261,97 @@ function scenePueblo(lt, d, t, line, i) {
     ctx.save(); ctx.font = `900 ${HORIZ ? 44 : 60}px Inter`; ctx.textAlign = 'center'; ctx.lineWidth = 10; ctx.strokeStyle = '#1d1b26'; ctx.strokeText('LASER: OFF', x, y); ctx.fillStyle = '#ff4f4f'; ctx.fillText('LASER: OFF', x, y); ctx.restore(); });
   if (pl === 'colarse' && line.rotulo && k === 0) rotulo(line);
 }
+// =====================================================================================
+// PARTE 2 (ganó B: KEEP WALKING): la persecución nocturna. Planos nuevos, todos de noche:
+// persecucion (dq: [q0, q1] avance de Dummy en la calle, gap: [g0, g1] metros a los que va Chad detrás; cam: dummy | pizza | multitud | chad | general)
+// resbalon (Chad pisa un plátano) | llegar (Dummy entra en su base y deja la pizza) | contador_d (la pizza ya es suya)
+// chad_laser (Chad se estampa contra el láser) | chad_sonrie | reloj (amanecer: los láseres se apagan 1 minuto)
+// =====================================================================================
+const NUEVOS = ['persecucion', 'resbalon', 'llegar', 'contador_d', 'chad_laser', 'chad_sonrie', 'reloj'];
+const SITIO_D = [BASE_D[0], .68, BASE_D[2] + .2]; // pedestal central delantero de la base de Dummy
+const PLATANO = group(V(0, 0, 0), PUE); { const m = std('#ffd94a', { r: .5 }); for (let k = 0; k < 6; k++) { const a = -.9 + k * .36; mesh(new THREE.BoxGeometry(.09, .07, .1), m, V(Math.sin(a) * .25, .05 + (1 - Math.cos(a)) * .25, 0), PLATANO, { rot: [0, 0, a] }); }
+  mesh(new THREE.BoxGeometry(.05, .05, .05), std('#5a3a1a'), V(-.2, .15, 0), PLATANO); } PLATANO.visible = false;
+const xCalle = q => lerp(BASE_C[0] - 1, BASE_D[0] + 1, q);
+function cargar(o, pos, yaw, t, andando, extra = {}) { // Dummy con la pizza en brazos
+  const w = walk(t * .32, andando ? 1 : 0) * .7;
+  poseDummy(dummy, { t, pos, yaw, mood: 'squint', mouth: 'wobbly', sweat: 1, fwdL: 3.0, fwdR: 3.0, elL: .3, elR: .3, legL: w, legR: -w, kneeL: Math.max(0, -w) * .6, kneeR: Math.max(0, w) * .6, squash: .05, ...extra });
+  dummy.root.updateWorldMatrix(true, true); const hL = dummy.armL.hand.getWorldPosition(V(0, 0, 0)), hR = dummy.armR.hand.getWorldPosition(V(0, 0, 0)), pz = pue.pizza;
+  pz.position.set((hL.x + hR.x) / 2, (hL.y + hR.y) / 2 - .1, (hL.z + hR.z) / 2); pz.rotation.set(0, yaw, Math.sin(t * 2) * .05 + Math.sin(t * 9) * .08); }
+function correr(c, pos, yaw, t, extra = {}) { const w = walk(t * 1.7, 1) * 1.25;
+  poseDummy(c, { t, pos, yaw, legL: w, legR: -w, kneeL: Math.max(0, -w) * 1.1, kneeR: Math.max(0, w) * 1.1, fwdL: -w * .9, fwdR: w * .9, elL: 1.4, elR: 1.4, lean: .25, mood: 'squint', mouth: 'open', ...extra }); gesto(c, 'enfado'); }
+function sceneNoche2(lt, d, t, line, i) {
+  put(PUE, { hazel: false, bolt: false }); for (const c of [chad, ...gente]) { PUE.add(c.root); c.root.visible = false; }
+  const pl = line.plano, u = lt - (CUR.a || 0), k = CUR.k || 0, q = clamp(lt / Math.max(1, d));
+  dia(true); window.__tinte = [.9, .95, 1.15]; window.__brillo = .45;
+  pue.cinta.forEach(c => c.visible = false); pue.vitrina.visible = pue.vitrina2.visible = false; PLATANO.visible = false;
+  pue.farolas.forEach(([b, l]) => { b.material.emissiveIntensity = 4; l.intensity = 14; }); pue.ventanas.forEach(v => v.material.emissiveIntensity = 2);
+  pue.puerta.rotation.y = -1.4; pue.luzPuerta.intensity = 8; pue.hueco.visible = true;
+  // láseres: el de Chad apagado (se lo dejó abierto); el de Dummy encendido salvo mientras él entra
+  const dentroD = pl !== 'persecucion' && pl !== 'resbalon';
+  pue.bC.userData.rayos.forEach(r => r.visible = false);
+  pue.bD.userData.rayos.forEach((r, j) => { r.visible = pl === 'llegar' ? q > .45 : pl === 'reloj' && line.apagado ? false : true; r.material.opacity = .6 + Math.sin(t * 20 + j) * .25; });
+  for (const b of [pue.bD, pue.bC]) { const off = b === pue.bC; b.userData.interruptor.material.color.set(off ? '#e0233f' : '#2ecc71'); b.userData.interruptor.material.emissive.set(off ? '#e0233f' : '#2ecc71'); }
+  anda(pue.patata, t * .3, .3); pue.otros.forEach((c, j) => anda(c, t * .5, .4, j));
+  const pz = pue.pizza; pz.userData.luz.intensity = 4; pz.userData.boca.visible = false; pz.userData.cantar.visible = true; pz.userData.cantar.scale.y = 1 + Math.abs(Math.sin(t * 9)) * .4;
+  pz.userData['a-1'].rotation.z = -1.2 + Math.sin(t * 6) * .4; pz.userData['a1'].rotation.z = 1.2 - Math.sin(t * 6) * .4; pz.userData.b.rotation.y = 0;
+  let dp, dyaw = -Math.PI / 2, cp = null, cyaw = -Math.PI / 2;
+  // ---- Dummy ----
+  if (pl === 'persecucion' || pl === 'resbalon') { const [a, b] = line.dq || [.5, .6]; dp = [xCalle(lerp(a, b, q)), 0, -2.6];
+    cargar(dummy, dp, dyaw, t, true, { headYaw: line.cam === 'chad' || pl === 'resbalon' ? 1.1 : 0, mood: pl === 'resbalon' ? 'scared' : 'squint' });
+    const [g0, g1] = line.gap || [12, 9]; if (pl === 'persecucion') { cp = [dp[0] + lerp(g0, g1, q), 0, -2.3]; chad.root.visible = true; correr(chad, cp, cyaw, t); } }
+  else if (pl === 'llegar') { const e = clamp(lt / Math.max(1, d * .65)), A = [xCalle(.98), 0, -2.6], B = [BASE_D[0], 0, -3.6], Cc = [BASE_D[0], 0, SITIO_D[2] + .9];
+    dp = e < .3 ? [lerp(A[0], B[0], e / .3), 0, lerp(A[2], B[2], e / .3)] : [B[0], 0, lerp(B[2], Cc[2], (e - .3) / .7)]; dyaw = e < .3 ? yawTo(A, B) : Math.PI;
+    if (e < 1) cargar(dummy, dp, dyaw, t, true); else { const s = clamp((lt - d * .65) / .6); poseDummy(dummy, { t, pos: dp, yaw: Math.PI, mood: 'happy', mouth: 'open', fwdL: lerp(3, 1.6, s), fwdR: lerp(3, 1.6, s), elL: .3, elR: .3, bend: .3 * (1 - s), sweat: 1 });
+      pz.position.set(...SITIO_D); pz.rotation.set(0, 0, Math.sin(t * 9) * .08); } }
+  else { dp = [BASE_D[0] + 1.1, 0, SITIO_D[2] + .7]; dyaw = pl === 'contador_d' ? -.4 : Math.PI * .85; pz.position.set(...SITIO_D); pz.rotation.set(0, 0, Math.sin(t * 9) * .08);
+    const feliz = pl === 'contador_d', susto = pl === 'chad_sonrie' || pl === 'reloj';
+    poseDummy(dummy, { t, pos: dp, yaw: susto ? yawTo(dp, [BASE_D[0], 0, -1.5]) : dyaw, mood: feliz ? 'happy' : susto ? 'scared' : 'happy', mouth: feliz ? 'open' : susto ? 'wobbly' : 'smile', sweat: susto ? 1 : 0,
+      armL: feliz ? 2.6 + Math.sin(t * 8) * .2 : .2, armR: feliz ? 2.6 - Math.sin(t * 8) * .2 : .2, elL: feliz ? .3 : .4, elR: feliz ? .3 : .4, fwdL: susto ? .6 : 0, fwdR: susto ? .6 : 0 }); gesto(dummy, susto ? 'triste' : 'arriba'); }
+  // ---- Chad ----
+  if (pl === 'resbalon') { const f = easeOut(clamp((lt - .5) / .7)); cp = [dp[0] + lerp(3.2, 2.2, clamp(lt / .5)) , 0, -2.3]; chad.root.visible = true;
+    if (f <= 0) correr(chad, cp, cyaw, t); else { poseDummy(chad, { t, pos: [cp[0], .15 + Math.sin(f * Math.PI) * .9, cp[2]], yaw: cyaw, legL: 1.3 * f, legR: 1.6 * f, armL: 2.4 * f, armR: 2.2 * f, mood: 'scared', mouth: 'o' }); gesto(chad, 'arriba');
+      chad.root.rotation.z = 0; chad.root.rotateX(-1.35 * f); }
+    PLATANO.visible = true; PLATANO.position.set(cp[0] - .5 + f * .4, .02, -2.3); PLATANO.rotation.set(0, f * 3, 0); }
+  else if (pl === 'chad_laser') { const ida = clamp(lt / .7), golpe = clamp((lt - .7) / .5); const z = golpe > 0 ? lerp(-3.0, -.6, easeOut(golpe)) : lerp(-.2, -3.0, ida); cp = [BASE_D[0] + .3, 0, z]; chad.root.visible = true; cyaw = Math.PI;
+    if (golpe <= 0) correr(chad, cp, cyaw, t); else { poseDummy(chad, { t, pos: [cp[0], Math.sin(golpe * Math.PI) * .6, cp[2]], yaw: cyaw, armL: 2.5, armR: 2.5, legL: .6, legR: -.3, mood: 'scared', mouth: 'o', lean: -.4 * golpe }); gesto(chad, 'arriba'); }
+    if (golpe > 0 && golpe < 1) despues(() => { const v = V(cp[0], 1.4, -3.15); v.project(cam); if (v.z > 1) return; const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H; ctx.save(); ctx.globalAlpha = 1 - golpe * .6; ctx.font = `900 ${HORIZ ? 110 : 150}px Inter`; ctx.textAlign = 'center'; ctx.lineWidth = 16; ctx.strokeStyle = C.ink; ctx.strokeText('ZAP!', x, y); ctx.fillStyle = '#ff3b3b'; ctx.fillText('ZAP!', x, y); ctx.restore(); });
+    pue.bD.userData.rayos.forEach(r => r.material.opacity = golpe > 0 && golpe < .5 ? 1 : r.material.opacity); }
+  else if (pl === 'chad_sonrie' || pl === 'reloj') { cp = pl === 'reloj' ? [BASE_D[0] + 1.2, -.38, -.9] : [BASE_D[0] - .4, 0, -1.9]; chad.root.visible = true; cyaw = Math.PI;
+    if (pl === 'reloj') { poseDummy(chad, { t, pos: cp, yaw: cyaw, legL: 1.45, legR: 1.45, kneeL: -1.5, kneeR: -1.5, fwdL: 1.1, elL: 1.9, fwdR: .5, elR: .6, mood: 'squint', mouth: 'smile', nod: -.05 }); gesto(chad, 'enfado'); }
+    else { poseDummy(chad, { t, pos: cp, yaw: cyaw, mood: 'squint', mouth: 'smile', armL: .4, armR: .4, fwdL: .2, fwdR: .2, elL: 2.2, elR: 2.2, nod: -.1, headRoll: .1 }); gesto(chad, 'enfado'); } }
+  // ---- gente: en la acera de enfrente, grabando con el móvil ----
+  if (pl === 'persecucion' || pl === 'resbalon' || pl === 'chad_laser') gente.slice(0, 8).forEach((c, j) => { c.root.visible = true; const p = [dp[0] - 7 + j * 2.1 + (j % 2) * .4, 0, 4.4 + (j % 3) * .5]; const graba = j % 3 !== 2;
+    poseDummy(c, { t, pos: p, yaw: yawTo(p, [dp[0], 0, dp[2]]), mood: j % 2 ? 'scared' : 'happy', mouth: 'o', fwdR: graba ? 1.75 : 2.3, elR: graba ? .35 : 2.5, armR: .05, fwdL: graba ? 0 : 2.3, elL: graba ? 0 : 2.5, armL: graba ? 0 : .35 }); gesto(c, 'arriba'); });
+  // ---- cámaras ----
+  const h = dummy.head.getWorldPosition(V(0, 0, 0)); let tipo = line.cam || { persecucion: 'general', resbalon: 'resbalon', llegar: 'llegar', contador_d: 'contador_d', chad_laser: 'laser_dentro', chad_sonrie: 'chad_cara', reloj: 'reloj' }[pl];
+  if (k > 0) tipo = pick(CUR.gid, { persecucion: ['dummy', 'chad', 'multitud'], resbalon: ['resbalon', 'dummy'], llegar: ['llegar', 'dummy'], contador_d: ['contador_d', 'dummy'], chad_laser: ['laser_dentro', 'laser_fuera'], chad_sonrie: ['chad_cara', 'dummy'], reloj: ['reloj', 'dummy'] }[pl]);
+  if (tipo === 'general') camAt([h.x + 5 - u * .3, 2.8, 2.6], [h.x + 1.8, 1.3, -2.6], FOV(52));
+  else if (tipo === 'dummy') { const f = [Math.sin(dyaw), Math.cos(dyaw)]; camAt([h.x + f[0] * 3.2 + f[1] * .8, h.y + .2, h.z + f[1] * 3.2 - f[0] * .8], [h.x, h.y - .05, h.z], FOV(44)); }
+  else if (tipo === 'pizza') { const p = pz.getWorldPosition(V(0, 0, 0)); camAt([p.x - 2.4, p.y + .3, p.z + 2.6], [p.x, p.y + .1, p.z], FOV(44)); }
+  else if (tipo === 'chad' && cp) camAt([cp[0] - 3.2, 1.7, cp[2] + 1.8], [cp[0], 1.4, cp[2]], FOV(40));
+  else if (tipo === 'multitud') camAt([dp[0] + 1, 1.7, -.4], [dp[0] + .5, 1.6, 4.6], FOV(48));
+  else if (tipo === 'resbalon') camAt([dp[0] + 1.8, 1.8, 4.2], [dp[0] + 2.0, .9, -2.3], FOV(56));
+  else if (tipo === 'llegar') camAt([BASE_D[0] + 3.2, 2.6, 1.8 - u * .1], [BASE_D[0] - .3, 1, -5.2], FOV(46));
+  else if (tipo === 'contador_d') camAt([BASE_D[0] + 1.2, 2.4, 1.2 - u * .15], [BASE_D[0] + .3, 1.3, -6.3], FOV(42));
+  else if (tipo === 'laser_dentro') camAt([BASE_D[0] - 1.3, 1.8, -5.3], [BASE_D[0] + .3, 1.3, -2.0], FOV(48));
+  else if (tipo === 'laser_fuera') camAt([BASE_D[0] + 4, 1.6, 1.8], [BASE_D[0], 1.2, -3.2], FOV(46));
+  else if (tipo === 'chad_cara') camAt([BASE_D[0] - .6, 1.75, -4.6 + u * .1], [cp[0], 1.55, cp[2]], FOV(38));
+  else if (tipo === 'reloj') camAt([BASE_D[0] + 4.5, 5.2, 5.5], [BASE_D[0], .6, -4.5], FOV(48));
+  else camAt([h.x + 7, 3.2, 6.5], [h.x + 2.5, 1.2, -2.6], FOV(50));
+  // textos
+  if (pl === 'contador_d' || pl === 'llegar' && lt > d * .7) { etiqueta(pz, 2.45, FICHA.pizza, clamp((lt - (pl === 'llegar' ? d * .7 : 0)) * 3));
+    if (pl === 'contador_d') despues(() => { const v = pz.getWorldPosition(V(0, 0, 0)); v.y += 1.2; v.project(cam); if (v.z > 1) return; const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H;
+      for (let j = 0; j < 4; j++) { const qq = (lt * .9 + j / 4) % 1; ctx.save(); ctx.globalAlpha = 1 - qq; ctx.font = `900 ${HORIZ ? 44 : 60}px Inter`; ctx.textAlign = 'center'; ctx.lineWidth = 9; ctx.strokeStyle = '#1d1b26'; const s = '+$10,000'; ctx.strokeText(s, x + (j % 2 ? 90 : -90), y - qq * 260); ctx.fillStyle = '#7dff6a'; ctx.fillText(s, x + (j % 2 ? 90 : -90), y - qq * 260); ctx.restore(); } }); }
+  if (pl === 'reloj') despues(() => { ctx.save(); const y = HORIZ ? 160 : 420, w = HORIZ ? 520 : 640, hh = HORIZ ? 150 : 190; ctx.fillStyle = '#1d1b26'; ctx.strokeStyle = '#ff3b3b'; ctx.lineWidth = 10; rr(W / 2 - w / 2, y, w, hh, 30); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = Math.sin(t * 6) > -.3 ? '#ff3b3b' : '#7a1a1a'; ctx.font = `900 ${HORIZ ? 110 : 140}px Inter`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(line.hora || '5:50 AM', W / 2, y + hh / 2 + 6); ctx.restore(); });
+  if (pl !== 'llegar' || lt < d * .65) sceneNotas(pz, t, 1); else sceneNotas(pz, t, .6);
+}
 function rotulo(line) { despues(() => { ctx.save(); ctx.font = `900 ${HORIZ ? 52 : 68}px Inter`; const ROT = line.rotulo, w = ctx.measureText(ROT).width + 60; ctx.fillStyle = '#fff'; ctx.strokeStyle = C.ink; ctx.lineWidth = 7;
   rr(W / 2 - w / 2, HORIZ ? 40 : 250, w, HORIZ ? 84 : 104, 22); ctx.fill(); ctx.stroke(); ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(ROT, W / 2, (HORIZ ? 40 : 250) + (HORIZ ? 44 : 54)); ctx.restore(); }); }
 
 function sceneEleccion(lt, d, t, line, i) {
-  const k0 = CUR.k; CUR.k = 0; scenePueblo(2.2, d, t, { ...line, noche: true, plano: 'luces' }, i); CUR.k = k0;
-  const h = dummy.head.getWorldPosition(V(0, 0, 0)); camAt([h.x - 2.6, 2.3, 3.2], [h.x + 1.5, 2.1, -5], FOV(48));
+  const k0 = CUR.k; CUR.k = 0; scenePueblo(2.2, d, t, { ...line, noche: true, plano: line.fondo || 'luces', cam: null }, i); CUR.k = k0;
+  const h = dummy.head.getWorldPosition(V(0, 0, 0)); if (!line.fondo) camAt([h.x - 2.6, 2.3, 3.2], [h.x + 1.5, 2.1, -5], FOV(48)); else camAt([h.x + 1.6, 2.4, h.z + 3.4], [h.x - .6, 1.4, h.z - 1.2], FOV(46));
   const a = line.a || 'A', b = line.b || 'B';
   despues(() => { ctx.save(); ctx.fillStyle = `rgba(10,10,20,${.45 * clamp(lt * 3)})`; ctx.fillRect(0, 0, W, H);
     const card = (y, letra, txt, col, k) => { const e = back(clamp(k)); if (e <= 0) return; const w = W * .92, h = HORIZ ? 140 : 240; ctx.save(); ctx.translate(W / 2, y); ctx.scale(e, e);
