@@ -1,0 +1,20 @@
+
+
+
+
+
+
+01  76%  110 Hz  grave 4%  timbre 1.4 dB  1016s  «You voted all at your mouth. So the new kids sat with Lily Chad took it personally»
+02  100%  111 Hz  grave 3%  timbre 1.3 dB  198s  «But nobody says no to Chad, not on day one, not ever.»
+03  100%  116 Hz  grave 11%  timbre 2.3 dB  137s  «Then Dummy meets his new table three people and a plant called Kevin»
+04  100%  TONO DISTINTO  117 Hz  grave 0%  timbre 3.8 dB  219s  «But Sam hasn't said a single word since sixth grade.»
+05  89%  TONO DISTINTO  121 Hz  grave 0%  timbre 4.3 dB  361s  «And Priya, she knows every secret in the school.»
+06  100%  108 Hz  grave 0%  timbre 2.1 dB  356s  «Then Lily slides him half her pizza, because his lunch is still on the floor.»
+07  100%  TONO DISTINTO  126 Hz  grave 0%  timbre 1.3 dB  1178s  «For 10 seconds, nothing goes wrong until Chad stands up.»
+08  100%  115 Hz  grave 0%  timbre 1.4 dB  651s  «He walks over slowly and every phone comes back out.»
+09  100%  95 Hz  grave 7%  timbre 1.9 dB  323s  «He drops a card on the table. It's an invitation. Chad's party, Friday night.»
+10  100%  124 Hz  grave 0%  timbre 2.4 dB  1263s  «The whole school is going. Dummy's name is on it, but Lily's isn't.»
+11  100%  109 Hz  grave 0%  timbre 2.4 dB  392s  «Lily just stares at her tray, like she already knows how this ends.»
+12  100%  119 Hz  grave 9%  timbre 1.9 dB  151s  «Then Priya leans in. Last year, Lily had a best friend. He went to that party.»
+13  100%  124 Hz  grave 0%  timbre 1.7 dB  75s  «And he never sat with her again.»
+14  82%  111 Hz  grave 9%  timbre 2.2 dB  503s  «So does dummy go a go to the party be stay with Lily commenta or be»
