@@ -1,0 +1,575 @@
+{
+ "titulo": "Dropping a Crash Test Dummy Into a Tornado",
+ "tipo": "largo",
+ "motor": "tornado",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "What really happens if you stand in the path of a tornado? A crash test dummy is tied to a fence post in Tornado Alley and feels every level of the Enhanced Fujita scale: EF0 to EF5, flying debris, straw driven into wood, record hail, the pressure drop, the hollow core that Will Keller saw in 1928, the fastest wind ever measured (about 302 mph) and the record for being thrown by a tornado. Plus three tornado myths that can get you hurt.",
+ "tags": [
+  "what if you got sucked into a tornado",
+  "tornado",
+  "inside a tornado",
+  "EF5 tornado",
+  "tornado alley",
+  "Enhanced Fujita scale",
+  "supercell",
+  "hail",
+  "tornado myths",
+  "crash test dummy",
+  "science animation",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what if you got sucked into a tornado",
+  "inside a tornado",
+  "EF scale explained"
+ ],
+ "gancho": "Dummy is tied to a fence post in Oklahoma, and the tornado coming at him has winds of three hundred miles an hour.",
+ "fuentes": [
+  "NOAA Storm Prediction Center, The Enhanced Fujita Scale — https://www.spc.noaa.gov/efscale/",
+  "NOAA NSSL, Severe Weather 101: Tornado basics — https://www.nssl.noaa.gov/education/svrwx101/tornadoes/",
+  "NOAA NSSL, Hail basics (large hail can fall faster than 100 mph) — https://www.nssl.noaa.gov/education/svrwx101/hail/",
+  "NWS Aberdeen, Vivian SD record hailstone (8 in, 1.94 lb, 23 July 2010) — https://www.weather.gov/abr/vivianhailstone",
+  "Guinness World Records, fastest wind speed measured by Doppler radar (about 302 mph, Bridge Creek OK, 3 May 1999) — https://www.guinnessworldrecords.com/world-records/73283-fastest-wind-speed-not-surface-speed",
+  "NWS Norman, El Reno tornado of 31 May 2013 (2.6 miles wide) — https://www.weather.gov/oun/events-20130531",
+  "Guinness World Records, farthest distance survived in a tornado (398 m / 1,307 ft, Missouri, 2006) — https://www.guinnessworldrecords.com/world-records/furthest-distance-survived-in-a-tornado",
+  "Kansas Historical Society, tornado eyewitness accounts (Will Keller, Greensburg, 1928) — https://www.kansashistory.gov/kansapedia/tornado-eyewitness-accounts/15170",
+  "NWS Sioux Falls, Manchester SD tornado probe, 24 June 2003 (about 100 mb pressure drop) — https://www.weather.gov/fsd/20030624-tornadosamaras",
+  "NWS, Tornado safety (windows and overpasses myths) — https://www.weather.gov/safety/tornado",
+  "Snow et al. 1995, long-distance debris transport by tornadoes, Bulletin of the American Meteorological Society",
+  "Hybrid III 50th percentile male crash test dummy: about 78 kg"
+ ],
+ "miniatura": {
+  "paneles": [
+   {
+    "linea": "14",
+    "momento": 0.95,
+    "etiqueta": "65 MPH",
+    "color": "#2fa84f",
+    "abajo": "FINE",
+    "cam": {
+     "pos": [
+      -2.2,
+      1.2,
+      3.0
+     ],
+     "look": [
+      5,
+      3.6,
+      -14
+     ],
+     "fov": 58
+    }
+   },
+   {
+    "linea": "01",
+    "momento": 0.6,
+    "etiqueta": "300 MPH",
+    "color": "#7a3cff",
+    "abajo": "GONE?",
+    "cam": {
+     "pos": [
+      -2.0,
+      0.8,
+      3.4
+     ],
+     "look": [
+      1.6,
+      3.6,
+      -8
+     ],
+     "fov": 60
+    }
+   }
+  ]
+ },
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 300,
+   "pantalla": "300 MPH",
+   "capitulo": "The plan",
+   "texto": "Dummy is tied to a fence post in Oklahoma, and the tornado coming at him has winds of three hundred miles an hour."
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 0,
+   "texto": "He weighs as much as a grown man. In about ten seconds, that won't matter at all."
+  },
+  {
+   "id": "03",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "ef",
+   "texto": "Here's the plan. The Professor wants to know exactly what a tornado does to a body, one wind speed at a time."
+  },
+  {
+   "id": "04",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "ef",
+   "texto": "So Dummy is going to stand in the path of a tornado and feel every level of the scale, from a wind that snaps branches to the fastest wind ever measured on Earth."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "ef",
+   "texto": "Dummy asked if anyone has done this before. The Professor said nobody has done it on purpose."
+  },
+  {
+   "id": "06",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "mapa",
+   "texto": "They're going to Tornado Alley, in the middle of the United States. The country gets more tornadoes than anywhere else on the planet, about twelve hundred a year."
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "llegar",
+   "texto": "Here's the spot. A wheat field in Oklahoma, one fence, one red barn, and a weather radio that has not stopped beeping."
+  },
+  {
+   "id": "08",
+   "emo": "misterio",
+   "escena": "campo",
+   "accion": "nube",
+   "capitulo": "How it starts",
+   "texto": "It starts with the sky. Warm, wet air from the Gulf of Mexico slides in low, and cold, dry air rushes over the top of it."
+  },
+  {
+   "id": "09",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "cizalla",
+   "texto": "Up high, the wind blows faster and from a different direction. That difference rolls the air into an invisible spinning tube, lying on its side."
+  },
+  {
+   "id": "10",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "nube",
+   "texto": "Then a giant thunderstorm punches upward, tips that tube on its end, and the whole storm starts to turn. That's a supercell."
+  },
+  {
+   "id": "11",
+   "emo": "misterio",
+   "escena": "campo",
+   "accion": "muro",
+   "texto": "Under it, a piece of the cloud drops lower and starts to rotate, like a slow carousel the size of a town. That's the wall cloud."
+  },
+  {
+   "id": "12",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "muro",
+   "texto": "Bolt flies up to film it and comes straight back down. Clouds are not supposed to spin."
+  },
+  {
+   "id": "13",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "muro",
+   "texto": "But here's the strange part. Most supercells never make a tornado at all, and scientists still can't say for sure which ones will."
+  },
+  {
+   "id": "14",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 0,
+   "texto": "This one does. A thin gray funnel slides down out of the cloud, and the moment it touches the dirt, it becomes a tornado."
+  },
+  {
+   "id": "15",
+   "emo": "misterio",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 0,
+   "texto": "And it's loud. People who have heard one say it sounds like a freight train that never finishes passing."
+  },
+  {
+   "id": "16",
+   "emo": "normal",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 65,
+   "capitulo": "EF0 and EF1",
+   "texto": "The Professor uses the Enhanced Fujita scale, from EF zero to EF five. At the very edge, Dummy feels EF zero. Sixty-five miles an hour."
+  },
+  {
+   "id": "17",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 75,
+   "texto": "That's enough to snap branches and peel shingles off a roof. Dummy's arms flap around like flags. He's fine. Mostly."
+  },
+  {
+   "id": "18",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 90,
+   "pantalla": "EF1",
+   "texto": "Ninety miles an hour, EF one. Now mobile homes can roll over, and the barn door just left without saying goodbye."
+  },
+  {
+   "id": "19",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 100,
+   "texto": "And now the real danger shows up. It's not the wind itself. It's everything the wind is carrying."
+  },
+  {
+   "id": "20",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 110,
+   "texto": "Boards, fence wire, gravel, pieces of the barn. In a tornado, all of it becomes a flying object, and most of the damage comes from them."
+  },
+  {
+   "id": "21",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 120,
+   "pantalla": "EF2",
+   "capitulo": "EF2",
+   "texto": "One hundred and twenty miles an hour. EF two. Roofs come off houses, and big trees snap in half."
+  },
+  {
+   "id": "22",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 130,
+   "texto": "Dummy weighs seventy-eight kilograms, about as much as a grown man. His feet start sliding across the dirt."
+  },
+  {
+   "id": "23",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "texto": "Then something hits the fence post next to his head. It's a piece of straw. And it's stuck inside the wood."
+  },
+  {
+   "id": "24",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "clave": "STRAW",
+   "texto": "People have found straw driven into trees and boards after tornadoes. The wind bends the wood for a split second, tiny gaps open, and the straw slips in before they close."
+  },
+  {
+   "id": "25",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 150,
+   "pantalla": "EF3",
+   "capitulo": "EF3 and hail",
+   "texto": "One hundred and fifty miles an hour, EF three. And then it starts raining ice."
+  },
+  {
+   "id": "26",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "granizo",
+   "texto": "Supercells make the biggest hail on Earth. The updraft holds the ice up so long that it keeps growing, layer after layer, like an onion."
+  },
+  {
+   "id": "27",
+   "emo": "sorpresa",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "granizo",
+   "clave": "8 INCHES",
+   "texto": "The record hailstone fell in Vivian, South Dakota. Eight inches across, almost two pounds. About the size of a volleyball."
+  },
+  {
+   "id": "28",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 150,
+   "texto": "Big hailstones can fall at more than a hundred miles an hour. Dummy's helmet now has dents inside its dents."
+  },
+  {
+   "id": "29",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 160,
+   "texto": "At EF three, cars get lifted off the ground. A pickup truck tumbles past Dummy, upside down, still playing the radio."
+  },
+  {
+   "id": "30",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 180,
+   "pantalla": "EF4",
+   "capitulo": "EF4",
+   "texto": "One hundred and eighty miles an hour. EF four. Even well-built houses can be flattened."
+  },
+  {
+   "id": "31",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 190,
+   "texto": "The rope holding Dummy is stretched like a guitar string, and the fence post is starting to lean."
+  },
+  {
+   "id": "32",
+   "emo": "misterio",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "presion",
+   "clave": "100 MB",
+   "texto": "And the air pressure is falling too. Scientists once put a probe right in a tornado's path and measured a drop of one hundred millibars, in seconds."
+  },
+  {
+   "id": "33",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "presion",
+   "texto": "That's like being carried almost a kilometer up a mountain in a few seconds. Dummy's ears would pop, if he had ears."
+  },
+  {
+   "id": "34",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "romper",
+   "viento": 200,
+   "texto": "Then the post snaps."
+  },
+  {
+   "id": "35",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "subir",
+   "viento": 220,
+   "capitulo": "Inside the tornado",
+   "texto": "Dummy is pulled into the tornado. He's spinning upward with boards, gravel and half a fence."
+  },
+  {
+   "id": "36",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "subir",
+   "viento": 240,
+   "texto": "Most tornadoes in this half of the world spin counterclockwise. So does Dummy now, faster and faster."
+  },
+  {
+   "id": "37",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "mirar",
+   "viento": 240,
+   "texto": "And then he looks up. Nearly a hundred years ago, a Kansas farmer named Will Keller did exactly that, as a tornado passed right over him."
+  },
+  {
+   "id": "38",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "mirar",
+   "viento": 240,
+   "texto": "He said the middle was hollow, like a giant tube going up half a mile, with lightning zigzagging from side to side inside it."
+  },
+  {
+   "id": "39",
+   "emo": "revelacion",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "texto": "Dummy sees the same thing. A quiet tunnel of air in the middle, a wall of spinning dirt all around, and lightning flickering inside the walls."
+  },
+  {
+   "id": "40",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "rapido",
+   "viento": 300,
+   "pantalla": "EF5",
+   "texto": "This is where the fastest winds ever measured on Earth live. A radar truck in Oklahoma once clocked a tornado at about three hundred miles an hour."
+  },
+  {
+   "id": "41",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "rapido",
+   "viento": 300,
+   "texto": "At that speed, cars can fly more than a hundred meters. That's EF five, the top of the scale. There is no EF six."
+  },
+  {
+   "id": "42",
+   "emo": "sorpresa",
+   "escena": "vuelo",
+   "accion": "volar",
+   "capitulo": "The flight",
+   "texto": "Then the tornado spits Dummy out of its side, and he's flying over Oklahoma."
+  },
+  {
+   "id": "43",
+   "emo": "misterio",
+   "escena": "vuelo",
+   "accion": "volar",
+   "texto": "So how far can a tornado throw a person who survives? The record belongs to a teenager in Missouri."
+  },
+  {
+   "id": "44",
+   "emo": "revelacion",
+   "escena": "vuelo",
+   "accion": "volar",
+   "clave": "400 M",
+   "texto": "He was carried thirteen hundred feet, about four hundred meters, over fields and fences, and landed with cuts and bruises. Guinness checked."
+  },
+  {
+   "id": "45",
+   "emo": "sorpresa",
+   "escena": "vuelo",
+   "accion": "papeles",
+   "texto": "Paper goes even farther. After some tornadoes, photos and letters have been found more than two hundred miles from home."
+  },
+  {
+   "id": "46",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "caer",
+   "pantalla": "412 M",
+   "texto": "Dummy lands in a pile of hay, four hundred and twelve meters from his fence post. A new record. For dummies."
+  },
+  {
+   "id": "47",
+   "emo": "normal",
+   "escena": "campo",
+   "accion": "alejar",
+   "texto": "Behind him, the tornado lifts back into the cloud. The whole thing lasted eight minutes. Most tornadoes are over in less than ten."
+  },
+  {
+   "id": "48",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "mitos",
+   "capitulo": "Three myths",
+   "texto": "Back at the lab, the Professor has three tornado myths that could actually get someone hurt."
+  },
+  {
+   "id": "49",
+   "emo": "normal",
+   "escena": "casa",
+   "accion": "ventana",
+   "pantalla": "MYTH 1",
+   "texto": "Myth one. Open the windows so the pressure inside the house can even out. Wrong. It wastes time, and flying debris breaks the windows anyway."
+  },
+  {
+   "id": "50",
+   "emo": "tension",
+   "escena": "puente",
+   "accion": "puente",
+   "pantalla": "MYTH 2",
+   "texto": "Myth two. Hide under a highway bridge. Also wrong. The wind squeezes under it and gets even faster, and it fills with flying junk."
+  },
+  {
+   "id": "51",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "mitos",
+   "pantalla": "MYTH 3",
+   "texto": "Myth three. Tornadoes don't hit cities, mountains or rivers. They do. Tornadoes have crossed all three."
+  },
+  {
+   "id": "52",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "refugio",
+   "texto": "What actually works? A basement, or a small room with no windows on the lowest floor, as far from the outside walls as possible. And cover your head."
+  },
+  {
+   "id": "53",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "fujita",
+   "capitulo": "Real proof",
+   "texto": "Everything Dummy went through is real. In 1971, Ted Fujita made the first tornado scale by studying the damage tornadoes leave behind."
+  },
+  {
+   "id": "54",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "dow",
+   "texto": "The three-hundred-mile-an-hour reading came from a Doppler on Wheels, a radar truck that scientists drive right up to tornadoes."
+  },
+  {
+   "id": "55",
+   "emo": "sorpresa",
+   "escena": "estudio",
+   "foto": "granizo",
+   "texto": "The Vivian hailstone is real too. The man who found it kept it in his freezer until scientists could measure it."
+  },
+  {
+   "id": "56",
+   "emo": "revelacion",
+   "escena": "estudio",
+   "foto": "elreno",
+   "clave": "2.6 MILES",
+   "texto": "And the widest tornado ever measured, in El Reno, Oklahoma, in 2013, was two point six miles across. Wider than most towns."
+  },
+  {
+   "id": "57",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "final",
+   "capitulo": "The way back",
+   "texto": "Back in the hay, Dummy finally stops spinning. His helmet is dented, his rope is gone, and there is straw in places straw should never be."
+  },
+  {
+   "id": "58",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "final",
+   "monitor": "ef",
+   "texto": "The Professor asks him how it was. Dummy says the first sixty-five miles an hour were actually kind of nice."
+  },
+  {
+   "id": "59",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "comentarios",
+   "texto": "What would you rather face, a tornado, a volcano, or the bottom of the ocean? Tell us in the comments, and where Dummy should go next."
+  },
+  {
+   "id": "60",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "final",
+   "texto": "Dummy has one request for next time. Somewhere with no wind."
+  }
+ ]
+}
