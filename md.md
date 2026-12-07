@@ -179,6 +179,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   chico nuevo) → no abrir ninguna más; con los datos de 24–48 h cerrar la más floja con una parte final.
 - 2026-12-07 — «¿Por qué no se sube el vídeo largo?» (015 falló 3 veces al publicar). Causa: YouTube rechaza
   descripciones con `<` o `>` (había «>8 tons» en las fuentes). Arreglado en `publicar.py` (`limpiar()`) y relanzado.
+- 2026-12-07 — «Tienes que hacer los vídeos de **mañana y pasado**»: mirar el calendario, ver qué toca cada día y
+  empezar a hacerlos (8-dic y 9-dic).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
