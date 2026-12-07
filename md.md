@@ -281,6 +281,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Calendario 8–9 dic** (rama claude/affectionate-bohr-j8gdn7, todo en producción, revisar al acabar y aprobar):
+      8-dic: Shorts **017 new kid parte 2** (A: Lily → invitación a la fiesta; A/B: GO TO THE PARTY / STAY WITH LILY) y
+      **018 brainrot parte 2** (B: sigue andando → persecución, plátano, láser; A/B: SET A TRAP / HIDE THE PIZZA), 13:00 y 19:00 España.
+      9-dic: largo **016 tornado** (20:00 UTC) + 1 Short: **trabajo parte 2** en cuanto haya votos del 012 (se publica hoy).
+- [ ] Usuario: regenerar `YT_REFRESH_TOKEN` con el scope `youtube.force-ssl` para que el diagnóstico lea los votos solo.
 - [x] 015 océano producido y revisado (voz 100–128 Hz, planos arreglados). Publicación relanzada el 7-dic (fallaba por «>» en la descripción). Siguiente largo: mié. 9-dic (mirar calendario).
 - [ ] Series: 3 abiertas (trabajo, brainrot, chico nuevo). A las 24–48 h comparar vistas/votos y cerrar la más floja.
 - [ ] 011 «La carta» parte 1 en producción → revisar, aprobar. A las 24 h contar votos A/B y escribir la parte 2 (012) con la
@@ -335,6 +340,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-07: largo 016 «Dropping a Crash Test Dummy Into a Tornado» (motor ep/tornado.js) en producción. Shorts 017
+  (escuela: escena «mesa» con Sam, Priya, la planta Kevin e invitación) y 018 (brainrot: planos nocturnos nuevos) escritos,
+  revisados en fotogramas y en producción. Pantalla A/B: «MOST VOTES = PART N» según `parte` (voz.py la pasa al timeline).
 - 2026-12-07: **015 no se subía**: `HttpError 400 invalidDescription` por el carácter «>» («>8 tons per square inch») en las
   fuentes. `publicar.py` ahora limpia `<`/`>` (→ ‹ ›, ≤ ≥) en título y descripción y la recorta a 5.000 bytes (también vale
   para `reempaquetar.py`); guion 015 corregido («over 8 tons»). Rama `claude/affectionate-bohr-j8gdn7` = rama de trabajo + main.
