@@ -35,13 +35,6 @@
   "estado": "private"
  },
  {
-  "guion": "006-saturno-flota",
-  "video_id": "er9M5Jpmy8A",
-  "url": "https://youtube.com/shorts/er9M5Jpmy8A",
-  "publica": "2026-12-05T18:35:00+00:00",
-  "estado": "private"
- },
- {
   "guion": "007-caida-desde-el-espacio",
   "video_id": "XW1KZ9DAIiM",
   "url": "https://youtube.com/watch?v=XW1KZ9DAIiM",
@@ -53,6 +46,41 @@
   "video_id": "c-AAEumZnnU",
   "url": "https://youtube.com/watch?v=c-AAEumZnnU",
   "publica": "2026-12-05T20:00:00+00:00",
+  "estado": "private"
+ },
+ {
+  "guion": "006-saturno-flota",
+  "video_id": "QvQxut0oab0",
+  "url": "https://youtube.com/shorts/QvQxut0oab0",
+  "publica": "2026-12-05T18:35:00+00:00",
+  "estado": "private"
+ },
+ {
+  "guion": "010-salto-desde-el-espacio",
+  "video_id": "hC4BfqyGWD8",
+  "url": "https://youtube.com/shorts/hC4BfqyGWD8",
+  "publica": "2026-12-10T17:00:00+00:00",
+  "estado": "private"
+ },
+ {
+  "guion": "013-in-this-town-brainrot",
+  "video_id": "nBbQJ8WQ-gc",
+  "url": "https://youtube.com/shorts/nBbQJ8WQ-gc",
+  "publica": "2026-12-06T18:00:00+00:00",
+  "estado": "private"
+ },
+ {
+  "guion": "012-primer-dia-parte-1",
+  "video_id": "hLAzBoaiXCc",
+  "url": "https://youtube.com/shorts/hLAzBoaiXCc",
+  "publica": "2026-12-07T18:00:00+00:00",
+  "estado": "private"
+ },
+ {
+  "guion": "014-chico-nuevo-parte-1",
+  "video_id": "UiFEKCW9ebc",
+  "url": "https://youtube.com/shorts/UiFEKCW9ebc",
+  "publica": "2026-12-06T20:00:00+00:00",
   "estado": "private"
  }
 ]
