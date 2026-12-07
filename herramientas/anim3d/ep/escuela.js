@@ -536,7 +536,7 @@ function sceneEleccion(lt, d, t, line, i) {
     card(y0, 'A', a, '#ff4f7b', lt * 2.5 - .2); card(y0 + sep, 'B', b, '#3d8bff', lt * 2.5 - .6);
     const k = clamp(lt * 2 - 1.2); if (k > 0) { ctx.globalAlpha = k; ctx.font = `900 ${HORIZ ? 60 : 84}px Inter`; ctx.textAlign = 'center'; ctx.lineWidth = 14; ctx.strokeStyle = C.ink;
       const s = 'COMMENT A OR B', y = y0 + sep * 2 + (HORIZ ? 10 : 40); ctx.strokeText(s, W / 2, y); ctx.fillStyle = C.yellow; ctx.fillText(s, W / 2, y);
-      ctx.font = `800 ${HORIZ ? 44 : 60}px Inter`; ctx.lineWidth = 11; const s2 = 'MOST VOTES = PART 2'; ctx.strokeText(s2, W / 2, y + (HORIZ ? 70 : 100)); ctx.fillStyle = '#fff'; ctx.fillText(s2, W / 2, y + (HORIZ ? 70 : 100)); }
+      ctx.font = `800 ${HORIZ ? 44 : 60}px Inter`; ctx.lineWidth = 11; const s2 = 'MOST VOTES = PART ' + (((window.__TL || {}).parte || 1) + 1); ctx.strokeText(s2, W / 2, y + (HORIZ ? 70 : 100)); ctx.fillStyle = '#fff'; ctx.fillText(s2, W / 2, y + (HORIZ ? 70 : 100)); }
     ctx.restore(); });
 }
 

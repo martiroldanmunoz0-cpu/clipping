@@ -182,6 +182,11 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-07 — «Tienes que hacer los vídeos de **mañana y pasado**»: mirar el calendario, ver qué toca cada día y
   empezar a hacerlos (8-dic y 9-dic).
 
+- 2026-12-07 — **Votos A/B** (dados por el usuario): 014 chico-nuevo → **A (SIT WITH LILY)**; 013 brainrot → **B (KEEP
+  WALKING)**. Las partes 2 siguen esas opciones. «¿No puedes leer tú los comentarios?» → no: el token de YouTube no tiene
+  el permiso `youtube.force-ssl` (403); hay que regenerar `YT_REFRESH_TOKEN` con ese scope (docs/CONFIGURACION.md §3) y
+  el diagnóstico diario contará los votos solo.
+
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.

@@ -36,10 +36,11 @@ Si no, créalo:
    pega ID y secreto.
 2. En *Input your own scopes*:
    ```
-   https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube
+   https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly
    ```
 3. **Authorize APIs** → tu cuenta → **elige el canal Dummy Tries It** (no el de Curio Lab) → permitir.
 4. **Exchange authorization code for tokens** → copia el **Refresh token**.
+   (`youtube.force-ssl` hace falta para LEER LOS COMENTARIOS y contar los votos A/B; sin él la API da 403.)
 
 ## 4. Guardar los secretos en GitHub
 Abre <https://github.com/martiroldanmunoz0-cpu/clipping/settings/secrets/actions/new> y crea uno por fila:
