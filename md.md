@@ -285,7 +285,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
       8-dic: Shorts **017 new kid parte 2** (A: Lily → invitación a la fiesta; A/B: GO TO THE PARTY / STAY WITH LILY) y
       **018 brainrot parte 2** (B: sigue andando → persecución, plátano, láser; A/B: SET A TRAP / HIDE THE PIZZA), 13:00 y 19:00 España.
       9-dic: largo **016 tornado** (20:00 UTC) + 1 Short: **trabajo parte 2** en cuanto haya votos del 012 (se publica hoy).
-- [ ] Usuario: regenerar `YT_REFRESH_TOKEN` con el scope `youtube.force-ssl` para que el diagnóstico lea los votos solo.
+- [x] `YT_REFRESH_TOKEN` regenerado con `youtube.force-ssl` (8-dic): el diagnóstico ya lee comentarios y cuenta votos A/B
+      (`data/diagnostico.json` → `votos` por vídeo). 013: B 4–0 · 014: A 3–0 (coincide con lo dicho). 012: aún sin comentarios.
 - [x] 015 océano producido y revisado (voz 100–128 Hz, planos arreglados). Publicación relanzada el 7-dic (fallaba por «>» en la descripción). Siguiente largo: mié. 9-dic (mirar calendario).
 - [ ] Series: 3 abiertas (trabajo, brainrot, chico nuevo). A las 24–48 h comparar vistas/votos y cerrar la más floja.
 - [ ] 011 «La carta» parte 1 en producción → revisar, aprobar. A las 24 h contar votos A/B y escribir la parte 2 (012) con la
