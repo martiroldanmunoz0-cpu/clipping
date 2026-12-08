@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-07T21:52:50.721459+00:00",
+ "fecha": "2026-12-08T10:31:25.884405+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
   "estadisticas": {
-   "viewCount": "7362",
+   "viewCount": "7386",
    "subscriberCount": "9",
    "hiddenSubscriberCount": false,
    "videoCount": "12"
@@ -36,7 +36,13 @@
     "commentCount": "1"
    },
    "problemas": [],
-   "comentarios_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=qu0-EyDrp8U&maxResults=100&textFormat=plainText&alt=json returned \"Request had insufficient"
+   "comentarios": [
+    "Wow!"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "guion": "002-centro-de-la-tierra",
@@ -110,14 +116,20 @@
    "duracion": "PT40S",
    "publicado": "2026-12-04T18:00:23Z",
    "estadisticas": {
-    "viewCount": "1288",
+    "viewCount": "1289",
     "likeCount": "18",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "comentarios_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=VrzwaoByaVA&maxResults=100&textFormat=plainText&alt=json returned \"Request had insufficient"
+   "comentarios": [
+    "ر"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "guion": "007-caida-desde-el-espacio",
@@ -131,7 +143,7 @@
    "duracion": "PT8M8S",
    "publicado": "2026-12-04T20:00:18Z",
    "estadisticas": {
-    "viewCount": "51",
+    "viewCount": "52",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -171,7 +183,7 @@
    "duracion": "PT40S",
    "publicado": "2026-12-05T18:35:35Z",
    "estadisticas": {
-    "viewCount": "1244",
+    "viewCount": "1247",
     "likeCount": "13",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -211,14 +223,24 @@
    "duracion": "PT1M15S",
    "publicado": "2026-12-06T18:00:05Z",
    "estadisticas": {
-    "viewCount": "1400",
+    "viewCount": "1410",
     "likeCount": "21",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "5"
    },
    "problemas": [],
-   "comentarios_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=nBbQJ8WQ-gc&maxResults=100&textFormat=plainText&alt=json returned \"Request had insufficient"
+   "comentarios": [
+    "B",
+    "B B B B B B B B B B B B B B B B",
+    "Aaaaaa",
+    "B",
+    "B"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 4
+   }
   },
   {
    "guion": "012-primer-dia-parte-1",
@@ -232,8 +254,8 @@
    "duracion": "PT1M12S",
    "publicado": "2026-12-07T18:00:03Z",
    "estadisticas": {
-    "viewCount": "23",
-    "likeCount": "2",
+    "viewCount": "40",
+    "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -252,14 +274,22 @@
    "duracion": "PT1M4S",
    "publicado": "2026-12-06T20:00:11Z",
    "estadisticas": {
-    "viewCount": "1375",
+    "viewCount": "1378",
     "likeCount": "15",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "3"
    },
    "problemas": [],
-   "comentarios_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=UiFEKCW9ebc&maxResults=100&textFormat=plainText&alt=json returned \"Request had insufficient"
+   "comentarios": [
+    "A",
+    "A",
+    "A"
+   ],
+   "votos": {
+    "A": 3,
+    "B": 0
+   }
   }
  ],
  "analitica": {
@@ -281,7 +311,7 @@
     "engagedViews": 558,
     "estimatedMinutesWatched": 302,
     "averageViewDuration": 29,
-    "averageViewPercentage": 73.09,
+    "averageViewPercentage": 73.26,
     "likes": 18,
     "shares": 0,
     "subscribersGained": 3
@@ -313,8 +343,8 @@
     "views": 40,
     "engagedViews": 33,
     "estimatedMinutesWatched": 32,
-    "averageViewDuration": 52,
-    "averageViewPercentage": 10.71,
+    "averageViewDuration": 53,
+    "averageViewPercentage": 11.02,
     "likes": 0,
     "shares": 0,
     "subscribersGained": 0
@@ -375,14 +405,14 @@
    {
     "insightTrafficSourceType": "YT_SEARCH",
     "views": 133,
-    "engagedViews": 65,
+    "engagedViews": 66,
     "averageViewDuration": 23
    },
    {
     "insightTrafficSourceType": "RELATED_VIDEO",
-    "views": 61,
-    "engagedViews": 54,
-    "averageViewDuration": 60
+    "views": 60,
+    "engagedViews": 53,
+    "averageViewDuration": 61
    },
    {
     "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -392,8 +422,8 @@
    },
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 4379,
-    "engagedViews": 2171,
+    "views": 4373,
+    "engagedViews": 2169,
     "averageViewDuration": 27
    },
    {
@@ -457,15 +487,15 @@
    },
    {
     "deviceType": "TV",
-    "views": 665
+    "views": 664
    },
    {
     "deviceType": "MOBILE",
-    "views": 2831
+    "views": 2827
    },
    {
     "deviceType": "TABLET",
-    "views": 966
+    "views": 964
    }
   ],
   "retencion": {
@@ -779,12 +809,12 @@
    "005-agujero-que-atraviesa-la-tierra": [
     {
      "t": 0.01,
-     "quedan": 1.473,
+     "quedan": 1.474,
      "vs_similares": 0.63
     },
     {
      "t": 0.06,
-     "quedan": 1.38,
+     "quedan": 1.381,
      "vs_similares": 0.504
     },
     {
@@ -794,87 +824,87 @@
     },
     {
      "t": 0.16,
-     "quedan": 1.075,
+     "quedan": 1.077,
      "vs_similares": 0.496
     },
     {
      "t": 0.21,
-     "quedan": 0.97,
+     "quedan": 0.973,
      "vs_similares": 0.499
     },
     {
      "t": 0.26,
-     "quedan": 0.869,
+     "quedan": 0.873,
      "vs_similares": 0.499
     },
     {
      "t": 0.31,
-     "quedan": 0.776,
+     "quedan": 0.779,
      "vs_similares": 0.499
     },
     {
      "t": 0.36,
-     "quedan": 0.712,
+     "quedan": 0.715,
      "vs_similares": 0.5
     },
     {
      "t": 0.41,
-     "quedan": 0.685,
+     "quedan": 0.688,
      "vs_similares": 0.5
     },
     {
      "t": 0.46,
-     "quedan": 0.67,
+     "quedan": 0.673,
      "vs_similares": 0.5
     },
     {
      "t": 0.51,
-     "quedan": 0.642,
+     "quedan": 0.643,
      "vs_similares": 0.505
     },
     {
      "t": 0.56,
-     "quedan": 0.608,
-     "vs_similares": 0.517
+     "quedan": 0.609,
+     "vs_similares": 0.516
     },
     {
      "t": 0.61,
-     "quedan": 0.597,
-     "vs_similares": 0.536
+     "quedan": 0.598,
+     "vs_similares": 0.535
     },
     {
      "t": 0.66,
-     "quedan": 0.579,
-     "vs_similares": 0.572
+     "quedan": 0.58,
+     "vs_similares": 0.571
     },
     {
      "t": 0.71,
-     "quedan": 0.556,
-     "vs_similares": 0.633
+     "quedan": 0.557,
+     "vs_similares": 0.632
     },
     {
      "t": 0.76,
-     "quedan": 0.545,
-     "vs_similares": 0.709
+     "quedan": 0.546,
+     "vs_similares": 0.707
     },
     {
      "t": 0.81,
-     "quedan": 0.529,
-     "vs_similares": 0.762
+     "quedan": 0.53,
+     "vs_similares": 0.761
     },
     {
      "t": 0.86,
-     "quedan": 0.514,
-     "vs_similares": 0.791
+     "quedan": 0.515,
+     "vs_similares": 0.79
     },
     {
      "t": 0.91,
-     "quedan": 0.498,
+     "quedan": 0.499,
      "vs_similares": 0.805
     },
     {
      "t": 0.96,
-     "quedan": 0.484,
+     "quedan": 0.485,
      "vs_similares": 0.811
     }
    ],
@@ -882,101 +912,101 @@
     {
      "t": 0.01,
      "quedan": 1,
-     "vs_similares": 0.213
+     "vs_similares": 0.214
     },
     {
      "t": 0.06,
-     "quedan": 0.333,
-     "vs_similares": 0.053
+     "quedan": 0.344,
+     "vs_similares": 0.055
     },
     {
      "t": 0.11,
-     "quedan": 0.212,
-     "vs_similares": 0.053
+     "quedan": 0.219,
+     "vs_similares": 0.054
     },
     {
      "t": 0.16,
-     "quedan": 0.182,
+     "quedan": 0.188,
      "vs_similares": 0.06
     },
     {
      "t": 0.21,
-     "quedan": 0.182,
+     "quedan": 0.188,
      "vs_similares": 0.072
     },
     {
      "t": 0.26,
-     "quedan": 0.121,
+     "quedan": 0.125,
      "vs_similares": 0.06
     },
     {
      "t": 0.31,
-     "quedan": 0.091,
+     "quedan": 0.094,
      "vs_similares": 0.05
     },
     {
      "t": 0.36,
-     "quedan": 0.091,
+     "quedan": 0.094,
      "vs_similares": 0.05
     },
     {
      "t": 0.41,
-     "quedan": 0.061,
+     "quedan": 0.062,
      "vs_similares": 0.078
     },
     {
      "t": 0.46,
-     "quedan": 0.061,
+     "quedan": 0.062,
      "vs_similares": 0.208
     },
     {
      "t": 0.51,
-     "quedan": 0.061,
+     "quedan": 0.062,
      "vs_similares": 0.283
     },
     {
      "t": 0.56,
-     "quedan": 0.061,
+     "quedan": 0.062,
      "vs_similares": 0.097
     },
     {
      "t": 0.61,
-     "quedan": 0.061,
+     "quedan": 0.062,
      "vs_similares": 0.049
     },
     {
      "t": 0.66,
-     "quedan": 0.03,
+     "quedan": 0.031,
      "vs_similares": 0.049
     },
     {
      "t": 0.71,
-     "quedan": 0.03,
+     "quedan": 0.031,
      "vs_similares": 0.123
     },
     {
      "t": 0.76,
-     "quedan": 0.03,
+     "quedan": 0.031,
      "vs_similares": 0.5
     },
     {
      "t": 0.81,
-     "quedan": 0.03,
+     "quedan": 0.031,
      "vs_similares": 0.552
     },
     {
      "t": 0.86,
-     "quedan": 0.061,
+     "quedan": 0.062,
      "vs_similares": 0.59
     },
     {
      "t": 0.91,
-     "quedan": 0.091,
+     "quedan": 0.094,
      "vs_similares": 0.712
     },
     {
      "t": 0.96,
-     "quedan": 0.03,
+     "quedan": 0.031,
      "vs_similares": 0.312
     }
    ],
@@ -1171,7 +1201,7 @@
     {
      "insightTrafficSourceType": "YT_SEARCH",
      "views": 30,
-     "engagedViews": 13
+     "engagedViews": 14
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -1180,8 +1210,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1240,
-     "engagedViews": 540
+     "views": 1234,
+     "engagedViews": 538
     },
     {
      "insightTrafficSourceType": "SOUND_PAGE",
@@ -1189,23 +1219,7 @@
      "engagedViews": 2
     }
    ],
-   "007-caida-desde-el-espacio": [
-    {
-     "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 1,
-     "engagedViews": 0
-    },
-    {
-     "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 2,
-     "engagedViews": 0
-    },
-    {
-     "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 37,
-     "engagedViews": 33
-    }
-   ],
+   "007-caida-desde-el-espacio": "error: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-08&metrics=views%2CengagedViews&dimensions=insightTrafficSo",
    "008-volcan": [],
    "006-saturno-flota": [
     {
