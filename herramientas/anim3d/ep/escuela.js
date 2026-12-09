@@ -273,13 +273,14 @@ function sceneComedor(lt, d, t, line, i) {
   else if (tipo === 'alto') camAt([4.5 - u * .2, 5.6, 8.5], [-1, .9, -2], FOV(46));
   else if (tipo === 'lateral') camAt([-6.5 + u * .2, 1.6, 2.6], [.5, 1.3, -1.2], FOV(40));
   else { const a = pick(i, [[1.4, 1.75, 6.4], [-2.6, 1.9, 6.1], [.2, 2.6, 7]]); camAt([a[0], a[1], a[2] - Math.min(u, 4) * .25], [-.4, 1.35, -1.2], FOV(42)); }
-  if (line.dice) { const qh = line.dice_quien === 'chad' ? chad.head : lily.head; qh.updateWorldMatrix(true, false); const [bx, by] = screen(qh, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
+  if (line.dice) { const qh = ({ chad, sam, priya }[line.dice_quien] || lily).head; qh.updateWorldMatrix(true, false); const [bx, by] = screen(qh, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
 }
 
 // =====================================================================================
 // NEW KID · PARTE 2: la mesa de Lily (tres personas y una planta). Línea con "mesa": true.
 // chad: sentado | carta (cruza y deja la invitación) | mesa (de pie junto a la mesa) ; lily: mesa | da (le pasa media pizza) | triste
 // cam: mesa | sam | priya | kevin | carta | chadmesa | chad | alto
+// PARTE 3: dummy=devuelve (desliza la invitación hacia Chad) · chad=vuelve (se va a su mesa) · chad_cara=enfado · inv=mano · dice_quien=sam|priya
 // =====================================================================================
 const sam = persona({ piel: '#c98d66', piel2: '#a86f4c', pelo: 'gorra', peloCol: '#2f7a4a', camiseta: '#5c6b7a', patron: 'sudadera', capucha: true, pantalon: '#3a3550', zapas: '#1d1b26', seed: 41 });
 const priya = persona({ piel: '#b87a50', piel2: '#93603d', pelo: 'melena', peloCol: '#1d1b26', camiseta: '#ffcc1f', patron: 'liso', estilo: 'chica', falda: '#1d1b26', pantalon: '#b87a50', zapas: '#ff4f7b', gafas: true, seed: 43 });
@@ -303,10 +304,14 @@ function sceneMesa(lt, d, t, line, i) {
   if (cm === 'sentado') { sentado(chad, chadP, Math.PI, { mood: line.mirar === 'dummy' ? 'squint' : 'happy', mouth: 'flat', headYaw: -.9, t }); gesto(chad, 'enfado'); }
   else { const k = cm === 'carta' ? easeOut(clamp(lt / Math.max(1.6, d * .8))) : 1, a = [.2, 0, .1], b = M.chad, p = [lerp(a[0], b[0], k), 0, lerp(a[2], b[2], k)], w = k < 1 ? walk(t, 1) : 0, deja = cm === 'mesa' ? 1 : clamp((k - .85) * 6);
     poseDummy(chad, { t, pos: p, yaw: k < .9 ? yawTo(p, b) * (1 - k) + Math.PI * k : Math.PI, legL: w, legR: -w, kneeL: Math.max(0, -w) * .8, kneeR: Math.max(0, w) * .8, armR: .2, fwdR: lerp(.6, 1.5, deja), elR: lerp(1.4, .3, deja), bend: .25 * deja,
-      mood: 'happy', mouth: 'smile', nod: .1 * deja, headRoll: .08 }); gesto(chad, 'duda'); chadP = p;
+      mood: line.chad_cara === 'enfado' ? 'squint' : 'happy', mouth: line.chad_cara === 'enfado' ? 'flat' : 'smile', nod: .1 * deja, headRoll: .08 }); gesto(chad, line.chad_cara === 'enfado' ? 'enfado' : 'duda'); chadP = p;
     chad.armR.hand.updateWorldMatrix(true, false); const hp = chad.armR.hand.getWorldPosition(V(0, 0, 0));
     INV.visible = true; INV.position.set(lerp(hp.x, M.carta[0], deja), lerp(hp.y, M.carta[1] + .005, deja), lerp(hp.z, M.carta[2], deja)); INV.rotation.set(-Math.PI / 2 * deja, 0, .3 * deja); }
   if (cm === 'sentado' && line.invitacion) { INV.visible = true; INV.position.set(M.carta[0], M.carta[1] + .005, M.carta[2]); INV.rotation.set(-Math.PI / 2, 0, .3); }
+  // PARTE 3: Chad se vuelve a su mesa (de espaldas, la sonrisa se le borra) ; "inv": "mano" = la invitación en la mano de Chad
+  if (cm === 'vuelve') { const k = easeOut(clamp(lt / Math.max(1.8, d * .85))), a = M.chad, b = [.2, 0, .1], p = [lerp(a[0], b[0], k), 0, lerp(a[2], b[2], k)], w = k < 1 ? walk(t, 1) : 0;
+    poseDummy(chad, { t, pos: p, yaw: yawTo(p, b), legL: w, legR: -w, kneeL: Math.max(0, -w) * .8, kneeR: Math.max(0, w) * .8, armR: .1, fwdR: .3, elR: .4, mood: 'squint', mouth: 'flat', nod: .05 }); gesto(chad, 'enfado'); chadP = p; INV.visible = false; }
+  if (line.inv === 'mano' && cm !== 'vuelve') { chad.armR.hand.updateWorldMatrix(true, false); const hp = chad.armR.hand.getWorldPosition(V(0, 0, 0)); INV.visible = true; INV.position.set(hp.x, hp.y + .1, hp.z + .05); INV.rotation.set(0, 0, .15); }
   // cocinera
   poseDummy(cocinera, { t, pos: [-12.3, 0, -3.2 + Math.sin(t * .4) * .6], yaw: Math.PI / 2, fwdR: 1.2 + Math.sin(t * 2) * .3, elR: .9, mood: 'normal', mouth: 'smile' }); gesto(cocinera, 'normal');
   // Lily, Sam, Priya y Dummy, sentados en fila de cara a cámara
@@ -319,7 +324,9 @@ function sceneMesa(lt, d, t, line, i) {
   const sp = [M.sam[0], 0, M.sam[1]], pp = [M.priya[0], 0, M.priya[1]], hab = c => (Math.sin(t * 9) > 0 ? 'open' : 'smile');
   sentado(sam, sp, 0, { t, mood: 'normal', mouth: 'flat', nod: line.cam === 'sam' ? -.05 : .3, headYaw: mira ? .6 : .1, fwdR: .9, elR: 1.3 }); gesto(sam, 'normal');
   sentado(priya, pp, 0, { t, mood: line.cam === 'priya' ? 'squint' : 'happy', mouth: line.cam === 'priya' ? hab() : 'smile', headYaw: mira ? -.8 : -.5, fwdL: 1.3, elL: 2.2, armL: .3, nod: -.05 }); gesto(priya, line.cam === 'priya' ? 'duda' : 'normal');
-  const susto = !!mira;
+  const susto = !!mira && line.dummy !== 'devuelve', dev = line.dummy === 'devuelve' ? easeOut(clamp((lt - .2) / 1.4)) : 0;
+  if (line.dummy === 'devuelve') { INV.visible = true; INV.position.set(lerp(M.carta[0], 5.0, dev), M.carta[1] + .005, lerp(M.carta[2], -1.32, dev)); INV.rotation.set(-Math.PI / 2, 0, .3 + dev * .6); }
+  if (line.dummy === 'devuelve') sentado(dummy, dp, 0, { t, mood: 'normal', mouth: 'flat', headYaw: .35, nod: .2 * (1 - dev), fwdR: lerp(.7, 1.6, Math.sin(dev * Math.PI) * .7 + dev * .3), elR: lerp(.9, .2, dev), armR: -.25 * dev }); else
   sentado(dummy, dp, 0, { t, mood: susto ? 'scared' : lm === 'da' || line.feliz ? 'happy' : 'normal', mouth: susto ? 'o' : lm === 'da' || line.feliz ? 'smile' : 'flat', sweat: susto ? .8 : 0,
     headYaw: mira ? clamp(angDiff(yawTo(dp, mira)), -1.2, 1.2) * .5 : lm === 'da' || triste ? -.6 : -.2, nod: line.cam === 'carta' ? .45 : 0 }); gesto(dummy, susto ? 'arriba' : lm === 'da' ? 'arriba' : 'normal', .5);
   // el resto del comedor: rutina, y si pasa algo, miran
@@ -328,9 +335,13 @@ function sceneMesa(lt, d, t, line, i) {
   const k = CUR.k || 0;
   if (k % 2 === 1 && line.mirar && !['carta', 'kevin'].includes(line.cam)) return planoReaccion(CUR.gid, u);
   const tipo = k === 0 ? (line.cam || 'mesa') : pick(CUR.gid, line.chad === 'carta' || line.chad === 'mesa' ? ['chadmesa', 'carta'] : ['mesa', 'lateral', 'lily']);
+  const chadDePie = cm === 'mesa' || cm === 'carta';
   if (tipo === 'mesa') camAt([3.0 + u * .06, 1.85, 1.3 - u * .12], [3.9, 1.05, -3.0], FOV(44));
   else if (tipo === 'sam') camAt([2.5, 1.75, -.1 - u * .05], [2.05, 1.3, -3.18], FOV(38));
+  else if (tipo === 'devuelve') camAt([4.55, 3.5 - u * .08, .95], [4.8, .9, -1.85], FOV(50)); // desde arriba: Chad abajo, la invitación en medio, Dummy arriba
+  else if (tipo === 'priya' && chadDePie) camAt([6.7, 1.75, -.7 - u * .05], [5.5, 1.3, -3.18], FOV(38)); // con Chad de pie delante: desde la derecha
   else if (tipo === 'priya') camAt([5.0, 1.75, -.1 - u * .05], [5.5, 1.3, -3.18], FOV(38));
+  else if (tipo === 'kevin' && chadDePie) camAt([7.4, 1.5, -.3 - u * .06], [6.4, .95, -2.4], FOV(40));
   else if (tipo === 'kevin') camAt([5.8, 1.5, .2 - u * .06], [6.35, .95, -2.4], FOV(40));
   else if (tipo === 'carta') camAt([M.carta[0] - .5, 2.15 - u * .04, M.carta[2] + .55], [M.carta[0], .9, M.carta[2] - .05], FOV(36));
   else if (tipo === 'chadmesa') camAt([3.75, 1.9, -4.3], [chadP[0], 1.45, chadP[2]], FOV(44));
@@ -339,7 +350,7 @@ function sceneMesa(lt, d, t, line, i) {
   else if (tipo === 'alto') camAt([7.5 - u * .2, 5.2, 5.5], [3.5, .9, -2.5], FOV(44));
   else if (tipo === 'lateral') camAt([9.5, 2.6, .2 + u * .1], [3.8, 1.1, -3.0], FOV(42));
   else camAt([3.8, 1.75, 1.4], [3.85, 1.05, -3.0], FOV(44));
-  if (line.dice) { const qh = line.dice_quien === 'chad' ? chad.head : lily.head; qh.updateWorldMatrix(true, false); const [bx, by] = screen(qh, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
+  if (line.dice) { const qh = ({ chad, sam, priya }[line.dice_quien] || lily).head; qh.updateWorldMatrix(true, false); const [bx, by] = screen(qh, [0, .62, 0]); bubble(clamp(bx, 300, W - 300), clamp(by, 300, H - 340), line.dice, clamp(lt * 4) * clamp((d - lt) * 4), HORIZ ? 60 : 76); }
 }
 
 // =====================================================================================

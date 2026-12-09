@@ -1,0 +1,168 @@
+{
+ "titulo": "What if Dummy was the new kid? (Part 3)",
+ "tipo": "short",
+ "motor": "escuela",
+ "formato": "historia",
+ "serie": "chico-nuevo",
+ "parte": 3,
+ "etiqueta": "TEST: NEW KID · PART 3",
+ "eleccion": {
+  "a": "GO WITH LILY",
+  "b": "MAKE SAM TALK"
+ },
+ "descripcion": "Test: what if Dummy was the new kid? You voted B, so Dummy gave Chad's party invitation back, in front of the whole cafeteria. Nobody says no to Chad. So Chad invited Lily too. Then Sam, who hasn't said a word since sixth grade, said two: don't go. Should Dummy go to the party with Lily (A) or make Sam tell him everything (B)? Comment A or B: the most voted answer is Part 4.",
+ "tags": [
+  "animated story",
+  "new kid at school",
+  "school story",
+  "storytime animation",
+  "3d animation",
+  "choose the ending",
+  "part 3",
+  "dummy tries it"
+ ],
+ "gancho": "You voted B. So Dummy gave Chad's invitation back. In front of everyone.",
+ "pantalla_gancho": "HE SAID NO",
+ "idioma": "en",
+ "busquedas": [
+  "new kid at school story part 3",
+  "animated school story",
+  "choose the ending story"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "dummy": "devuelve",
+   "mirar": "chad",
+   "cam": "devuelve",
+   "pantalla": "HE SAID NO",
+   "texto": "You voted B. So Dummy gave Chad's invitation back. In front of everyone."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "chad_cara": "enfado",
+   "mirar": "chad",
+   "cam": "lateral",
+   "texto": "But nobody says no to Chad. The whole cafeteria goes dead quiet."
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "chad_cara": "enfado",
+   "cam": "kevin",
+   "texto": "Even Kevin the plant looks nervous."
+  },
+  {
+   "id": "04",
+   "emo": "tension",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "inv": "mano",
+   "mirar": "chad",
+   "cam": "chad",
+   "texto": "Then Chad picks the card back up. Slowly. And he smiles. That's worse."
+  },
+  {
+   "id": "05",
+   "emo": "sorpresa",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "inv": "mano",
+   "mirar": "chad",
+   "cam": "chadmesa",
+   "dice": "Bring Lily.",
+   "dice_quien": "chad",
+   "texto": "Then he says it loud enough for the whole room. Lily's invited too."
+  },
+  {
+   "id": "06",
+   "emo": "revelacion",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "inv": "mano",
+   "cam": "mesa",
+   "texto": "Priya almost drops her fork. Chad has never invited Lily to anything. Ever."
+  },
+  {
+   "id": "07",
+   "emo": "emocion",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "mesa",
+   "inv": "mano",
+   "feliz": true,
+   "cam": "lily",
+   "texto": "Then Lily looks at Dummy. And for the first time all day, she smiles."
+  },
+  {
+   "id": "08",
+   "emo": "misterio",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "vuelve",
+   "cam": "alto",
+   "texto": "But the second Chad turns around, his smile is gone."
+  },
+  {
+   "id": "09",
+   "emo": "susurro",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "cam": "priya",
+   "texto": "Then Priya leans in. That's exactly what he did last year. To Lily's best friend."
+  },
+  {
+   "id": "10",
+   "emo": "sorpresa",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "cam": "sam",
+   "texto": "Until something impossible happens. Sam speaks. For the first time since sixth grade."
+  },
+  {
+   "id": "11",
+   "emo": "tension",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "cam": "sam",
+   "dice": "Don't go.",
+   "dice_quien": "sam",
+   "texto": "Two words. Don't go."
+  },
+  {
+   "id": "12",
+   "emo": "revelacion",
+   "escena": "comedor",
+   "mesa": true,
+   "chad": "sentado",
+   "lily": "triste",
+   "cam": "lily",
+   "texto": "But Lily heard it too. And she goes pale. Like she knows exactly why."
+  },
+  {
+   "id": "13",
+   "emo": "misterio",
+   "escena": "eleccion",
+   "a": "GO WITH LILY",
+   "b": "MAKE SAM TALK",
+   "texto": "So what does Dummy do? A: go to the party with Lily. B: make Sam tell him everything. Comment A or B."
+  }
+ ]
+}
