@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+01  100%  111 Hz  grave 0%  timbre 2.2 dB  279s  «You voted B so dummy gave Chad's invitation back in front of everyone»
+02  100%  95 Hz  grave 9%  timbre 1.7 dB  728s  «But nobody says no to Chad, the whole cafeteria goes dead quiet.»
+03  100%  TONO DISTINTO  149 Hz  grave 0%  timbre 2.4 dB  1383s  «Even Kevin the plant looks nervous.»
+04  100%  106 Hz  grave 3%  timbre 1.7 dB  1715s  «Then Chad picks the card back up, slowly, and he smiles. That's worse.»
+05  100%  108 Hz  grave 0%  timbre 1.8 dB  165s  «Then he says it loud enough for the whole room. Lily's invited too.»
+06  100%  93 Hz  grave 8%  timbre 1.8 dB  118s  «Priya almost drops her fork. Chad has never invited Lily to anything, ever.»
+07  100%  113 Hz  grave 7%  timbre 1.8 dB  1927s  «Then Lily looks at dummy, and for the first time all day, she smiles.»
+08  100%  99 Hz  grave 7%  timbre 1.9 dB  156s  «But the second Chad turns around, his smile is gone.»
+09  100%  110 Hz  grave 6%  timbre 2.1 dB  1688s  «Then Priya leans in. That's exactly what he did last year to Lily's best friend.»
+10  100%  TONO DISTINTO  101 Hz  grave 3%  timbre 3.0 dB  1429s  «Until something impossible happens, Sam speaks for the first time since sixth grade.»
+11  100%  TONO DISTINTO  168 Hz  grave 0%  timbre 2.8 dB  1296s  «Two words, don't go.»
+12  100%  TONO DISTINTO  88 Hz  grave 7%  timbre 2.7 dB  621s  «But Lily heard it too, and she goes pale, like she knows exactly why.»
+13  86%  TONO DISTINTO  161 Hz  grave 0%  timbre 1.8 dB  388s  «So what does dummy do? I go to the party with Lily. B makes Sam tell him everything. Camenta or B?»
