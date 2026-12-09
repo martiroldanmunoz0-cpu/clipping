@@ -1,0 +1,92 @@
+{
+ "titulo": "You wouldn't sink in lava",
+ "tipo": "short",
+ "motor": "volcan",
+ "relacionado": "008-volcan",
+ "descripcion": "What really happens if you fall into lava? You don't sink like in the movies: lava is about three times denser than water, so you float on top. The heat is the real problem, and lava isn't even the deadliest thing about a volcano. Dummy tests 7 volcano myths in the full video.",
+ "tags": [
+  "what if you fell into lava",
+  "would you sink in lava",
+  "falling into a volcano",
+  "lava myths",
+  "volcano",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "mito-o-verdad",
+ "gancho": "Dummy just fell into lava. And he isn't sinking.",
+ "pantalla_gancho": "HE FLOATS",
+ "idioma": "en",
+ "busquedas": [
+  "what if you fell into lava",
+  "would you sink in lava",
+  "falling into a volcano"
+ ],
+ "fuentes": [
+  "USGS Volcano Hazards Program — lava and pyroclastic flows — https://www.usgs.gov/programs/VHP",
+  "Lava density ~2.6–3.1 g/cm³ (USGS Hawaiian Volcano Observatory) — https://www.usgs.gov/observatories/hvo"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "lava",
+   "accion": "flotar",
+   "pantalla": "HE FLOATS",
+   "texto": "Dummy just fell into lava. And he isn't sinking."
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "lava",
+   "accion": "flotar",
+   "texto": "But how? Lava is molten rock, almost three times denser than water. So he floats, like on a very hot mattress."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "lava",
+   "accion": "arder",
+   "texto": "Problem. Right under him, it's over a thousand degrees."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "crater",
+   "accion": "arder",
+   "habla": "dummy",
+   "texto": "Professor, my face is dripping."
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "crater",
+   "accion": "arder",
+   "texto": "Turns out, the heat gets him before the lava does. Plastic goes soft long before two hundred degrees."
+  },
+  {
+   "id": "06",
+   "emo": "misterio",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "texto": "But lava isn't even the real killer. This is. Hot gas and rock, rolling down at a hundred kilometers an hour."
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "habla": "dummy",
+   "texto": "Can we go back to the lava?"
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "crater",
+   "accion": "colgar",
+   "texto": "So the Professor hung him back over the crater. And this time,"
+  }
+ ]
+}

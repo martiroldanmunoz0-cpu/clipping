@@ -1,11 +1,12 @@
 name: Conectar TikTok
-run-name: "Conectar TikTok${{ inputs.direccion != '' && ' (guardar token)' || ' (enlace)' }}"
+run-name: "TikTok${{ inputs.guion != '' && format(' · subir {0}', inputs.guion) || (inputs.direccion != '' && ' · guardar token' || ' · enlace') }}"
 # 1.ª vez: ejecútalo SIN nada → en el resumen sale el enlace para autorizar.
 # 2.ª vez: pega en «direccion» la dirección completa a la que te llevó TikTok (o solo el código) → guarda el token.
 on:
   workflow_dispatch:
     inputs:
       direccion: { description: "Dirección completa tras autorizar (vacío = darme el enlace)", required: false, default: "" }
+      guion: { description: "Solo subir este vídeo a TikTok (ej. 013-in-this-town-brainrot); deja lo demás vacío", required: false, default: "" }
 
 permissions: { contents: read }
 
@@ -19,12 +20,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Enlace para autorizar
-        if: inputs.direccion == ''
+        if: inputs.direccion == '' && inputs.guion == ''
         run: |
           [ -n "$TT_CLIENT_KEY" ] || { echo "::error::falta el secreto TT_CLIENT_KEY"; exit 1; }
           U=$(python3 herramientas/tiktok.py url)
           echo "$U"; { echo "### Abre este enlace, acepta y copia la dirección a la que te lleva"; echo; echo "$U"; } >> "$GITHUB_STEP_SUMMARY"
       - name: Guardar el token
-        if: inputs.direccion != ''
+        if: inputs.direccion != '' && inputs.guion == ''
         env: { DIR: "${{ inputs.direccion }}" }
         run: python3 herramientas/tiktok.py conectar "$DIR"
+      - name: Subir un vídeo a TikTok
+        if: inputs.guion != ''
+        env:
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          TT_PRIVACIDAD: ${{ vars.TT_PRIVACIDAD }}
+          G: ${{ inputs.guion }}
+          GH_RELEASES: ${{ github.token }}
+        run: |
+          F=$(ls guiones/*/"$G".json | head -1)
+          GH_TOKEN="$GH_RELEASES" gh release download "video-$G" -p video3d.mp4 -D v
+          python3 herramientas/tiktok.py publicar "$F" v/video3d.mp4

@@ -27,31 +27,35 @@
   "how long could you survive on each planet"
  ],
  "miniatura": {
-  "linea": "41",
-  "momento": 0.5,
-  "texto": "WHICH ONE|IS SAFE?",
-  "amarillo": "IS SAFE?",
-  "cara": "sorpresa",
-  "casco": true,
-  "bolt": false,
-  "zoom": 1.0,
-  "dx": -300,
-  "flecha": null,
-  "cam": {
-   "pos": [
-    1.5,
-    3.2,
-    3.5
-   ],
-   "look": [
-    -2.5,
-    -1.6,
-    -12
-   ],
-   "fov": 50
-  },
-  "brillo": 1.4,
-  "halo": "90,200,255"
+  "paneles": [
+   {
+    "linea": "17",
+    "momento": 0.6,
+    "etiqueta": "VENUS",
+    "color": "#ff5a1f",
+    "abajo": "COOKED",
+    "cerca": 2.2,
+    "efecto": "calor"
+   },
+   {
+    "linea": "54",
+    "momento": 0.6,
+    "etiqueta": "URANUS",
+    "color": "#1fb5ff",
+    "abajo": "FROZEN",
+    "cerca": 2.2,
+    "efecto": "hielo"
+   },
+   {
+    "linea": "26",
+    "momento": 0.5,
+    "etiqueta": "???",
+    "color": "#2ecc40",
+    "gris": true,
+    "interrogacion": true,
+    "cerca": 2.8
+   }
+  ]
  },
  "fuentes": [
   "NASA Solar System Exploration, planet fact pages — https://science.nasa.gov/solar-system/planets/",
@@ -644,5 +648,32 @@
    "monitor": "pluton",
    "texto": "The Professor is already planning the next trip. Somebody told him Pluto doesn't count as a planet anymore. He wants to check in person."
   }
- ]
+ ],
+ "miniatura_antes": {
+  "linea": "41",
+  "momento": 0.5,
+  "texto": "WHICH ONE|IS SAFE?",
+  "amarillo": "IS SAFE?",
+  "cara": "sorpresa",
+  "casco": true,
+  "bolt": false,
+  "zoom": 1.0,
+  "dx": -300,
+  "flecha": null,
+  "cam": {
+   "pos": [
+    1.5,
+    3.2,
+    3.5
+   ],
+   "look": [
+    -2.5,
+    -1.6,
+    -12
+   ],
+   "fov": 50
+  },
+  "brillo": 1.4,
+  "halo": "90,200,255"
+ }
 }

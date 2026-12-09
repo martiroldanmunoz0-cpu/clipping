@@ -1,0 +1,94 @@
+{
+ "titulo": "He jumped from space with no parachute",
+ "tipo": "short",
+ "motor": "cielo",
+ "relacionado": "007-caida-desde-el-espacio",
+ "descripcion": "What would happen if you jumped from the International Space Station with no parachute? Re-entry turns the air into glowing plasma, the mesosphere drops to minus ninety degrees, and you break the speed of sound before you even reach the clouds. The full 400 km fall, layer by layer, is on the channel.",
+ "tags": [
+  "what if you jumped from space",
+  "jumping from the space station",
+  "falling from space",
+  "skydiving from space",
+  "reentry",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "como-funciona",
+ "gancho": "Dummy just jumped out of the space station. And now he's on fire.",
+ "pantalla_gancho": "NO PARACHUTE",
+ "idioma": "en",
+ "busquedas": [
+  "what if you jumped from space",
+  "falling from space",
+  "jumping from the space station"
+ ],
+ "fuentes": [
+  "NASA — Atmospheric re-entry and the Space Shuttle thermal protection system — https://www.nasa.gov",
+  "Red Bull Stratos (Baumgartner, 2012): 39 km, 1,357.6 km/h — https://www.redbullstratos.com"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "reentrada",
+   "accion": "arder",
+   "fase": "plasma",
+   "pantalla": "NO PARACHUTE",
+   "texto": "Dummy just jumped out of the space station. And now he's on fire."
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "reentrada",
+   "accion": "arder",
+   "fase": "plasma",
+   "texto": "But nothing is burning him. The air in front can't get out of the way, so it's squeezed until it glows."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "texto": "Then, eighty kilometers up, minus ninety degrees. From on fire to frozen in minutes."
+  },
+  {
+   "id": "04",
+   "emo": "emocion",
+   "escena": "caida",
+   "accion": "boom",
+   "texto": "Next, he breaks the speed of sound. With no plane around him."
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "tormenta",
+   "accion": "rayo",
+   "texto": "Until he falls into a thunderstorm. Lightning is five times hotter than the surface of the Sun."
+  },
+  {
+   "id": "06",
+   "emo": "humor",
+   "escena": "caida",
+   "accion": "buscar",
+   "alt": 3,
+   "texto": "Three kilometers left. Dummy opens his backpack. It's a fire extinguisher."
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "suelo",
+   "fase": "caer2",
+   "texto": "But the Professor built a net. Five seconds."
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "suelo",
+   "fase": "aterriza",
+   "texto": "He hits it, bounces once, and lands on the Professor's car. So they sent him back up. And this time,"
+  }
+ ]
+}

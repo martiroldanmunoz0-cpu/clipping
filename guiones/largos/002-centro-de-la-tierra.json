@@ -26,36 +26,38 @@
   "layers of the earth explained"
  ],
  "miniatura": {
-  "linea": "57",
-  "momento": 0.5,
-  "texto": "6,371 KM|DOWN",
-  "amarillo": "6,371 KM",
-  "cara": "miedo",
-  "bolt": false,
-  "zoom": 1.0,
-  "dx": -330,
-  "flecha": [
-   600,
-   560
-  ],
-  "cam": {
-   "pos": [
-    4.3,
-    1.9,
-    4.3
-   ],
-   "look": [
-    0,
-    -0.15,
-    0
-   ],
-   "fov": 40
-  },
-  "desde": [
-   1080,
-   600
-  ],
-  "halo": "255,110,40"
+  "paneles": [
+   {
+    "linea": "11",
+    "momento": 0.6,
+    "etiqueta": "10 KM",
+    "color": "#8a5a2b",
+    "abajo": "SWEATING",
+    "cerca": 2.2,
+    "frente": 1,
+    "efecto": "calor"
+   },
+   {
+    "linea": "49",
+    "momento": 0.6,
+    "etiqueta": "3,000 KM",
+    "color": "#e8401c",
+    "abajo": "MELTING",
+    "cerca": 2.2,
+    "frente": 1,
+    "efecto": "fuego"
+   },
+   {
+    "linea": "63",
+    "momento": 0.5,
+    "etiqueta": "CENTER",
+    "color": "#ffb300",
+    "gris": true,
+    "interrogacion": true,
+    "cerca": 2.4,
+    "frente": 1
+   }
+  ]
  },
  "fuentes": [
   "USGS, 'The Interior of the Earth' — https://pubs.usgs.gov/gip/interior/",
@@ -744,5 +746,37 @@
    "gesto": "final",
    "texto": "For now, the center of the Earth is the one place Dummy is safe from the Professor. For now."
   }
- ]
+ ],
+ "miniatura_antes": {
+  "linea": "57",
+  "momento": 0.5,
+  "texto": "6,371 KM|DOWN",
+  "amarillo": "6,371 KM",
+  "cara": "miedo",
+  "bolt": false,
+  "zoom": 1.0,
+  "dx": -330,
+  "flecha": [
+   600,
+   560
+  ],
+  "cam": {
+   "pos": [
+    4.3,
+    1.9,
+    4.3
+   ],
+   "look": [
+    0,
+    -0.15,
+    0
+   ],
+   "fov": 40
+  },
+  "desde": [
+   1080,
+   600
+  ],
+  "halo": "255,110,40"
+ }
 }

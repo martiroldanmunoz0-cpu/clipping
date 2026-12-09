@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-04T07:03:48.559857+00:00",
+ "fecha": "2026-12-08T10:31:25.884405+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
   "estadisticas": {
-   "viewCount": "1891",
-   "subscriberCount": "1",
+   "viewCount": "7386",
+   "subscriberCount": "9",
    "hiddenSubscriberCount": false,
-   "videoCount": "4"
+   "videoCount": "12"
   },
   "status": {
    "privacyStatus": "public",
@@ -29,13 +29,20 @@
    "duracion": "PT44S",
    "publicado": "2026-12-02T19:15:25Z",
    "estadisticas": {
-    "viewCount": "1346",
-    "likeCount": "22",
+    "viewCount": "1361",
+    "likeCount": "23",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
-   "problemas": []
+   "problemas": [],
+   "comentarios": [
+    "Wow!"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "guion": "002-centro-de-la-tierra",
@@ -69,7 +76,7 @@
    "duracion": "PT8M32S",
    "publicado": "2026-12-03T18:35:06Z",
    "estadisticas": {
-    "viewCount": "4",
+    "viewCount": "25",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -89,13 +96,1163 @@
    "duracion": "PT53S",
    "publicado": "2026-12-03T13:00:30Z",
    "estadisticas": {
-    "viewCount": "586",
+    "viewCount": "649",
     "likeCount": "11",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
    },
    "problemas": []
+  },
+  {
+   "guion": "005-agujero-que-atraviesa-la-tierra",
+   "video_id": "VrzwaoByaVA",
+   "titulo": "What if you jumped into a hole through the Earth?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT40S",
+   "publicado": "2026-12-04T18:00:23Z",
+   "estadisticas": {
+    "viewCount": "1289",
+    "likeCount": "18",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   },
+   "problemas": [],
+   "comentarios": [
+    "ر"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
+  },
+  {
+   "guion": "007-caida-desde-el-espacio",
+   "video_id": "XW1KZ9DAIiM",
+   "titulo": "Dropping a Crash Test Dummy From Space",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M8S",
+   "publicado": "2026-12-04T20:00:18Z",
+   "estadisticas": {
+    "viewCount": "52",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "008-volcan",
+   "video_id": "c-AAEumZnnU",
+   "titulo": "Dropping a Crash Test Dummy Into a Volcano",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M18S",
+   "publicado": "2026-12-05T20:00:13Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "006-saturno-flota",
+   "video_id": "QvQxut0oab0",
+   "titulo": "Saturn would float in your bathtub",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT40S",
+   "publicado": "2026-12-05T18:35:35Z",
+   "estadisticas": {
+    "viewCount": "1247",
+    "likeCount": "13",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "010-salto-desde-el-espacio",
+   "video_id": "hC4BfqyGWD8",
+   "titulo": "He jumped from space with no parachute",
+   "privacidad": "private",
+   "publishAt": "2026-12-10T17:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT37S",
+   "publicado": "2026-12-04T23:10:32Z",
+   "estadisticas": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "013-in-this-town-brainrot",
+   "video_id": "nBbQJ8WQ-gc",
+   "titulo": "In this town, you have to STEAL a brainrot (Part 1)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M15S",
+   "publicado": "2026-12-06T18:00:05Z",
+   "estadisticas": {
+    "viewCount": "1410",
+    "likeCount": "21",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "5"
+   },
+   "problemas": [],
+   "comentarios": [
+    "B",
+    "B B B B B B B B B B B B B B B B",
+    "Aaaaaa",
+    "B",
+    "B"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 4
+   }
+  },
+  {
+   "guion": "012-primer-dia-parte-1",
+   "video_id": "hLAzBoaiXCc",
+   "titulo": "His first day at work went VERY wrong (Part 1)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M12S",
+   "publicado": "2026-12-07T18:00:03Z",
+   "estadisticas": {
+    "viewCount": "40",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "014-chico-nuevo-parte-1",
+   "video_id": "UiFEKCW9ebc",
+   "titulo": "What if Dummy was the new kid? (Part 1)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M4S",
+   "publicado": "2026-12-06T20:00:11Z",
+   "estadisticas": {
+    "viewCount": "1378",
+    "likeCount": "15",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "3"
+   },
+   "problemas": [],
+   "comentarios": [
+    "A",
+    "A",
+    "A"
+   ],
+   "votos": {
+    "A": 3,
+    "B": 0
+   }
   }
- ]
+ ],
+ "analitica": {
+  "por_video": [
+   {
+    "video": "qu0-EyDrp8U",
+    "views": 1360,
+    "engagedViews": 708,
+    "estimatedMinutesWatched": 373,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 63.83,
+    "likes": 23,
+    "shares": 0,
+    "subscribersGained": 3
+   },
+   {
+    "video": "VrzwaoByaVA",
+    "views": 1276,
+    "engagedViews": 558,
+    "estimatedMinutesWatched": 302,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 73.26,
+    "likes": 18,
+    "shares": 0,
+    "subscribersGained": 3
+   },
+   {
+    "video": "QvQxut0oab0",
+    "views": 1250,
+    "engagedViews": 712,
+    "estimatedMinutesWatched": 312,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 58.36,
+    "likes": 13,
+    "shares": 0,
+    "subscribersGained": 1
+   },
+   {
+    "video": "uooDmz9laNA",
+    "views": 650,
+    "engagedViews": 272,
+    "estimatedMinutesWatched": 155,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 57.56,
+    "likes": 11,
+    "shares": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "XW1KZ9DAIiM",
+    "views": 40,
+    "engagedViews": 33,
+    "estimatedMinutesWatched": 32,
+    "averageViewDuration": 53,
+    "averageViewPercentage": 11.02,
+    "likes": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "vo4sYBogJto",
+    "views": 25,
+    "engagedViews": 20,
+    "estimatedMinutesWatched": 28,
+    "averageViewDuration": 75,
+    "averageViewPercentage": 14.78,
+    "likes": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "_2fqxX6_ajk",
+    "views": 1,
+    "engagedViews": 1,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 6.22,
+    "likes": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "hC4BfqyGWD8",
+    "views": 1,
+    "engagedViews": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "likes": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
+  ],
+  "trafico": [
+   {
+    "insightTrafficSourceType": "NO_LINK_OTHER",
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0
+   },
+   {
+    "insightTrafficSourceType": "SUBSCRIBER",
+    "views": 2,
+    "engagedViews": 0,
+    "averageViewDuration": 0
+   },
+   {
+    "insightTrafficSourceType": "YT_CHANNEL",
+    "views": 10,
+    "engagedViews": 2,
+    "averageViewDuration": 29
+   },
+   {
+    "insightTrafficSourceType": "YT_SEARCH",
+    "views": 133,
+    "engagedViews": 66,
+    "averageViewDuration": 23
+   },
+   {
+    "insightTrafficSourceType": "RELATED_VIDEO",
+    "views": 60,
+    "engagedViews": 53,
+    "averageViewDuration": 61
+   },
+   {
+    "insightTrafficSourceType": "YT_OTHER_PAGE",
+    "views": 15,
+    "engagedViews": 10,
+    "averageViewDuration": 28
+   },
+   {
+    "insightTrafficSourceType": "SHORTS",
+    "views": 4373,
+    "engagedViews": 2169,
+    "averageViewDuration": 27
+   },
+   {
+    "insightTrafficSourceType": "SOUND_PAGE",
+    "views": 2,
+    "engagedViews": 2,
+    "averageViewDuration": 5
+   }
+  ],
+  "pais": [
+   {
+    "country": "US",
+    "views": 2057,
+    "averageViewDuration": 24
+   },
+   {
+    "country": "GB",
+    "views": 471,
+    "averageViewDuration": 25
+   },
+   {
+    "country": "PH",
+    "views": 409,
+    "averageViewDuration": 47
+   },
+   {
+    "country": "CA",
+    "views": 148,
+    "averageViewDuration": 48
+   },
+   {
+    "country": "AU",
+    "views": 113,
+    "averageViewDuration": 23
+   },
+   {
+    "country": "IN",
+    "views": 76,
+    "averageViewDuration": 34
+   },
+   {
+    "country": "ZA",
+    "views": 70,
+    "averageViewDuration": 28
+   },
+   {
+    "country": "ID",
+    "views": 36,
+    "averageViewDuration": 17
+   },
+   {
+    "country": "DE",
+    "views": 23,
+    "averageViewDuration": 29
+   }
+  ],
+  "dispositivo": [
+   {
+    "deviceType": "DESKTOP",
+    "views": 120
+   },
+   {
+    "deviceType": "TV",
+    "views": 664
+   },
+   {
+    "deviceType": "MOBILE",
+    "views": 2827
+   },
+   {
+    "deviceType": "TABLET",
+    "views": 964
+   }
+  ],
+  "retencion": {
+   "001-kola-superdeep": [
+    {
+     "t": 0.01,
+     "quedan": 1.372,
+     "vs_similares": 0.624
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.189,
+     "vs_similares": 0.485
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.055,
+     "vs_similares": 0.414
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.888,
+     "vs_similares": 0.372
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.758,
+     "vs_similares": 0.357
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.73,
+     "vs_similares": 0.356
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.708,
+     "vs_similares": 0.362
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.684,
+     "vs_similares": 0.374
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.617,
+     "vs_similares": 0.393
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.588,
+     "vs_similares": 0.418
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.576,
+     "vs_similares": 0.45
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.552,
+     "vs_similares": 0.487
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.541,
+     "vs_similares": 0.533
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.525,
+     "vs_similares": 0.58
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.514,
+     "vs_similares": 0.616
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.506,
+     "vs_similares": 0.632
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.493,
+     "vs_similares": 0.628
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.477,
+     "vs_similares": 0.618
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.418,
+     "vs_similares": 0.612
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.388,
+     "vs_similares": 0.631
+    }
+   ],
+   "002-centro-de-la-tierra": [],
+   "003-todos-los-planetas": [
+    {
+     "t": 0.01,
+     "quedan": 1.05,
+     "vs_similares": 0.378
+    },
+    {
+     "t": 0.06,
+     "quedan": 0.6,
+     "vs_similares": 0.219
+    },
+    {
+     "t": 0.11,
+     "quedan": 0.5,
+     "vs_similares": 0.125
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.3,
+     "vs_similares": 0.061
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.2,
+     "vs_similares": 0.049
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.15,
+     "vs_similares": 0.049
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.1,
+     "vs_similares": 0.05
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.1,
+     "vs_similares": 0.05
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.1,
+     "vs_similares": 0.049
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.05,
+     "vs_similares": 0.049
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.05,
+     "vs_similares": 0.05
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.05,
+     "vs_similares": 0.106
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.05,
+     "vs_similares": 0.304
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.05,
+     "vs_similares": 0.425
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.05,
+     "vs_similares": 0.448
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.05,
+     "vs_similares": 0.45
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.05,
+     "vs_similares": 0.43
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.05,
+     "vs_similares": 0.328
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.05,
+     "vs_similares": 0.157
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.05,
+     "vs_similares": 0.473
+    }
+   ],
+   "004-fosa-de-las-marianas": [
+    {
+     "t": 0.01,
+     "quedan": 1.316,
+     "vs_similares": 0.613
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.14,
+     "vs_similares": 0.433
+    },
+    {
+     "t": 0.11,
+     "quedan": 0.893,
+     "vs_similares": 0.341
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.735,
+     "vs_similares": 0.306
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.677,
+     "vs_similares": 0.305
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.636,
+     "vs_similares": 0.321
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.625,
+     "vs_similares": 0.342
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.618,
+     "vs_similares": 0.355
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.577,
+     "vs_similares": 0.367
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.54,
+     "vs_similares": 0.377
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.515,
+     "vs_similares": 0.402
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.5,
+     "vs_similares": 0.452
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.463,
+     "vs_similares": 0.522
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.452,
+     "vs_similares": 0.597
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.441,
+     "vs_similares": 0.656
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.441,
+     "vs_similares": 0.691
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.434,
+     "vs_similares": 0.688
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.423,
+     "vs_similares": 0.657
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.412,
+     "vs_similares": 0.633
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.368,
+     "vs_similares": 0.641
+    }
+   ],
+   "005-agujero-que-atraviesa-la-tierra": [
+    {
+     "t": 0.01,
+     "quedan": 1.474,
+     "vs_similares": 0.63
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.381,
+     "vs_similares": 0.504
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.339,
+     "vs_similares": 0.492
+    },
+    {
+     "t": 0.16,
+     "quedan": 1.077,
+     "vs_similares": 0.496
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.973,
+     "vs_similares": 0.499
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.873,
+     "vs_similares": 0.499
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.779,
+     "vs_similares": 0.499
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.715,
+     "vs_similares": 0.5
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.688,
+     "vs_similares": 0.5
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.673,
+     "vs_similares": 0.5
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.643,
+     "vs_similares": 0.505
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.609,
+     "vs_similares": 0.516
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.598,
+     "vs_similares": 0.535
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.58,
+     "vs_similares": 0.571
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.557,
+     "vs_similares": 0.632
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.546,
+     "vs_similares": 0.707
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.53,
+     "vs_similares": 0.761
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.515,
+     "vs_similares": 0.79
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.499,
+     "vs_similares": 0.805
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.485,
+     "vs_similares": 0.811
+    }
+   ],
+   "007-caida-desde-el-espacio": [
+    {
+     "t": 0.01,
+     "quedan": 1,
+     "vs_similares": 0.214
+    },
+    {
+     "t": 0.06,
+     "quedan": 0.344,
+     "vs_similares": 0.055
+    },
+    {
+     "t": 0.11,
+     "quedan": 0.219,
+     "vs_similares": 0.054
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.188,
+     "vs_similares": 0.06
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.188,
+     "vs_similares": 0.072
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.125,
+     "vs_similares": 0.06
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.094,
+     "vs_similares": 0.05
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.094,
+     "vs_similares": 0.05
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.062,
+     "vs_similares": 0.078
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.062,
+     "vs_similares": 0.208
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.062,
+     "vs_similares": 0.283
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.062,
+     "vs_similares": 0.097
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.062,
+     "vs_similares": 0.049
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.031,
+     "vs_similares": 0.049
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.031,
+     "vs_similares": 0.123
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.031,
+     "vs_similares": 0.5
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.031,
+     "vs_similares": 0.552
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.062,
+     "vs_similares": 0.59
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.094,
+     "vs_similares": 0.712
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.031,
+     "vs_similares": 0.312
+    }
+   ],
+   "008-volcan": [],
+   "006-saturno-flota": [
+    {
+     "t": 0.01,
+     "quedan": 1.25,
+     "vs_similares": 0.582
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.171,
+     "vs_similares": 0.442
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.131,
+     "vs_similares": 0.394
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.906,
+     "vs_similares": 0.377
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.782,
+     "vs_similares": 0.377
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.722,
+     "vs_similares": 0.382
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.667,
+     "vs_similares": 0.387
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.629,
+     "vs_similares": 0.395
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.604,
+     "vs_similares": 0.402
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.577,
+     "vs_similares": 0.409
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.565,
+     "vs_similares": 0.417
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.522,
+     "vs_similares": 0.428
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.479,
+     "vs_similares": 0.445
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.434,
+     "vs_similares": 0.466
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.399,
+     "vs_similares": 0.498
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.372,
+     "vs_similares": 0.557
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.334,
+     "vs_similares": 0.634
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.302,
+     "vs_similares": 0.691
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.277,
+     "vs_similares": 0.734
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.267,
+     "vs_similares": 0.773
+    }
+   ],
+   "010-salto-desde-el-espacio": [],
+   "013-in-this-town-brainrot": [],
+   "012-primer-dia-parte-1": [],
+   "014-chico-nuevo-parte-1": []
+  },
+  "trafico_por_video": {
+   "001-kola-superdeep": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 50,
+     "engagedViews": 28
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 1308,
+     "engagedViews": 680
+    }
+   ],
+   "002-centro-de-la-tierra": [
+    {
+     "insightTrafficSourceType": "RELATED_VIDEO",
+     "views": 1,
+     "engagedViews": 1
+    }
+   ],
+   "003-todos-los-planetas": [
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 2,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "RELATED_VIDEO",
+     "views": 23,
+     "engagedViews": 20
+    }
+   ],
+   "004-fosa-de-las-marianas": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 5,
+     "engagedViews": 2
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 21,
+     "engagedViews": 7
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 6,
+     "engagedViews": 4
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 617,
+     "engagedViews": 259
+    }
+   ],
+   "005-agujero-que-atraviesa-la-tierra": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 30,
+     "engagedViews": 14
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 4,
+     "engagedViews": 3
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 1234,
+     "engagedViews": 538
+    },
+    {
+     "insightTrafficSourceType": "SOUND_PAGE",
+     "views": 2,
+     "engagedViews": 2
+    }
+   ],
+   "007-caida-desde-el-espacio": "error: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-08&metrics=views%2CengagedViews&dimensions=insightTrafficSo",
+   "008-volcan": [],
+   "006-saturno-flota": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 32,
+     "engagedViews": 17
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 4,
+     "engagedViews": 3
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 1214,
+     "engagedViews": 692
+    }
+   ],
+   "010-salto-desde-el-espacio": [
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 1,
+     "engagedViews": 0
+    }
+   ],
+   "013-in-this-town-brainrot": [],
+   "012-primer-dia-parte-1": [],
+   "014-chico-nuevo-parte-1": []
+  }
+ }
 }

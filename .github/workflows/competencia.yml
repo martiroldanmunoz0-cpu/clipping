@@ -1,0 +1,43 @@
+name: Competencia (miniaturas que ganan)
+
+# Baja títulos, vistas y miniaturas de los primeros vídeos de YouTube para unas búsquedas → data/competencia/.
+# Se lanza subiendo pedidos/competencia/<algo>.txt (una búsqueda por línea) o a mano.
+on:
+  push:
+    paths: ["pedidos/competencia/*.txt"]
+  workflow_dispatch:
+    inputs:
+      busquedas: { description: "Búsquedas separadas por ;", required: true }
+
+permissions:
+  contents: write
+
+jobs:
+  competencia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MANUAL: ${{ github.event.inputs.busquedas }}
+        run: |
+          if [ -n "$MANUAL" ]; then echo "$MANUAL" | tr ';' '\n' > /tmp/q.txt
+          else git diff --name-only HEAD~1 HEAD -- 'pedidos/competencia/*.txt' | xargs -r cat > /tmp/q.txt; fi
+          mapfile -t Q < <(grep -v '^\s*$' /tmp/q.txt)
+          python herramientas/competencia.py "${Q[@]}"
+      - name: Guardar
+        run: |
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          B="${GITHUB_REF_NAME}"; cp -r data/competencia /tmp/comp
+          for i in 1 2 3 4; do
+            git fetch -q origin "$B" && git reset -q --hard "origin/$B" && rm -rf data/competencia && cp -r /tmp/comp data/competencia
+            git add data/competencia && git commit -qm "Competencia: miniaturas" || break
+            git push -q origin "HEAD:$B" && break; sleep $((i * 4))
+          done

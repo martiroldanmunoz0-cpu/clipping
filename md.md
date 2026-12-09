@@ -75,6 +75,117 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   visitas) y **los largos tienen 0 visitas**. Pide investigar cómo salir y **aplicarlo** a Shorts y largos, «bien hecho y
   sin errores». Cree que tiene que ver con el **gancho**.
 - 2026-12-04 — **Fusionar en main** la rama de la jaula de las 1.000 (Shorts 005/006, gancho.py, títulos nuevos).
+- 2026-12-04 — **El canal YA ESTÁ VERIFICADO.** Pide: analizar por qué la gente **no hace clic** en los largos (la **portada es
+  muy importante**, «que te lo curres»), analizar los problemas, y hacer **2 vídeos largos nuevos**.
+- 2026-12-04 — **Los vídeos terminados tienen que salir SOLOS en «Aprobar»**, sin tener que decir «fusiónalos». **NO
+  fusionar** 007/008 en main. (Hecho: el panel lista también los guiones de las ramas de trabajo que ya tienen vídeo, y
+  Publicar/Miniatura/Rehacer se lanzan en esa rama.)
+- 2026-12-04 — Permiso para subir a main **solo** pagina.yml + web/index.html (panel automático). Hecho.
+- 2026-12-04 — **Portadas**: las de los largos actuales están bien y **NO se tocan** (002, 003, 007, 008). Pero **las de los
+  próximos largos no pueden parecerse tanto entre sí**: cambiar de diseño en cada vídeo (escena / duelo / paneles-2 /
+  paneles-3; `gancho.py` da error si se repite el del largo anterior).
+- 2026-12-04 — **URGENTE: monetizar el canal ya** («esta semana o la que viene»). La retención es nula y los Shorts nuevos
+  (005–008) van PEOR (~140 vistas). Da **permiso total** para cambiar lo que haga falta: investigar qué mira el algoritmo,
+  buscar ideas, arreglarlo todo.
+- 2026-12-04 — Ha **activado la YouTube Analytics API**. Pregunta en qué se le fueron **7 $ de Claude Platform** (créditos de la
+  API) si Claude «no ha gastado nada». Pide cambiar lo que haga falta **de los primeros segundos** de los vídeos (no el
+  estilo de animación ni el formato).
+- 2026-12-04 — **Que NADA gaste de la API de Claude.** Hecho: desactivados (GitHub → Actions → «Disable», reversible) todos
+  los workflows con `ANTHROPIC_API_KEY`: canal-simulaciones `alertas.yml`, `ideas.yml`; Youtube-auto `historia`, `largo`,
+  `miniatura`, `pedido`, `rehacer`, `rendimiento`, `retencion`, `semanal_montar`. Los que siguen activos no tienen la clave.
+  **No volver a activarlos sin que lo pida.** `clipping` no usa la API de Claude.
+- 2026-12-05 — **Idea de formato nuevo**: mismo Dummy, pero **historias de la vida** (cotilleos, amor: «¿qué pasaría si Dummy
+  se declarara a su crush?»), **sin el profesor ni el dron**, en sitios normales (**escuela**…) con **más personajes**. Al
+  final, **2 opciones para que el público elija en comentarios** (obligarles a comentar para saber qué pasa). Lo ha visto
+  en TikTok (en YouTube casi no). Pide investigarlo y decir cómo hacerlo.
+- 2026-12-05 — **Probar el formato historias** (`docs/formato-historias.md`). Si funciona, hacer también **vídeos largos de
+  historias** del mismo estilo. (No eligió nombre ni edad: se usa Lily e instituto, cambiables.)
+- 2026-12-05 — Vio el 011 y le parece **«una porquería»**: animaciones pobres, cafetería **sosa**, sin ventanas ni detalles.
+  Quiere **muchos más detalles, más escenas, mucha más gente interactuando con el ambiente** (unos comiendo, se giran,
+  expresiones), más ambiente. **Rehacerlo** mirando cómo lo hacen otros canales.
+
+- 2026-12-05 — Vio el 011 rehecho y **sigue sin gustarle**: cree que es porque **dura muy poco y el guion está mal hecho**.
+  Pide **que dure más y un guion mucho mejor**. → Historias: 45–65 s (gancho.py permite hasta 75 s en `formato: historia`),
+  con frases de la carta leídas en voz alta (humor), flash atrás con el error, giro cada ≤ 8 s y final con más tensión.
+
+- 2026-12-05 — El 011 (guion nuevo) **sigue pareciéndole malo**: (1) los personajes parecen llevar **«faldilla»**, un
+  cuadrado raro en la cintura → **quitarlo** para que estén mejor hechos; (2) **no usar siempre la misma voz**: buscar
+  **voces distintas para cada personaje y situación**; (3) guion, ambiente y detalles: **que me lo curre mucho más**.
+
+- 2026-12-05 — Mandó un vídeo de referencia (historia de instituto de TikTok hecha en un juego de bloques): **a partir de
+  ahora los personajes así, de BLOQUES** (piernas, torso y brazos de caja, cabeza cilíndrica con la cara plana dibujada,
+  pelo como accesorio, ropa como «textura» de camiseta), **adaptando a los nuestros** (no copiar a su chico de pelo verde).
+  Sigue en 3D. **Fondos con mucho detalle y aspecto realista** como en la referencia (suelo de mármol, estanterías, ladrillo,
+  tiras LED, cuadros, fondo desenfocado). «Créame un vídeo». Las voces se revisan después; primero este cambio.
+
+- 2026-12-05 — **Todos los guiones narrados por un NARRADOR EXTERNO con la voz principal** (la del usuario). Sin voces
+  de personaje: lo que dicen los personajes lo cuenta el narrador en 3ª persona (docs/formato-historias.md; gancho.py avisa).
+
+- 2026-12-05 — Vio el 011 con bloques: **arreglar el pelo** (hay sitios «medio raros»). Va a mandar **más vídeos de
+  referencia** y después **rehacer el vídeo** con ellos.
+
+- 2026-12-05 — **No solo historias de amor / de instituto.** Variedad: también los **experimentos** («¿qué pasaría si…?»
+  con Dummy, el formato original) y **otras ideas que el usuario irá diciendo**. Alternar formatos (repeticion.py vigila la
+  rotación); el estilo nuevo (bloques, fondos realistas, narrador externo, subtítulos de una palabra) vale para todos.
+
+- 2026-12-05 — **Render más rápido: repartir en 8–10 máquinas** (antes 4), siempre que el vídeo salga igual. **NO** bajar
+  la calidad del desenfoque/brillo. Hecho: producir.yml usa 1 runner cada 8 s de vídeo (máx. 30).
+
+- 2026-12-05 — Le gusta «muchísimo más» el 011 v4, pero **NO lo va a subir**: guardarlo **como guía** del estilo
+  (salida/011, Release video-011-la-carta-parte-1). **La voz cambia en algunos momentos** («raro, no parece normal»):
+  revisarlo. **Próximo vídeo: del mismo tipo (historia con narrador, bloques, fondos realistas) pero de OTRO tema.**
+
+- 2026-12-05 — Se va a crear también un **canal de TikTok** (de momento NO hacemos nada ahí). Ha visto que funcionan
+  **juegos de moda** y **memes antiguos/nuevos** (p. ej. el meme del conejo ruso «Patrick»). Pide **otro vídeo formato
+  «In this town…»** (narrador explica las reglas de un pueblo: «In this town, Dummy has to steal…») **sobre la moda de
+  «Steal a Brainrot»** (Roblox). Hacerlo con criaturas y mundo PROPIOS al estilo brainrot (no copiar el juego ni su arte).
+
+- 2026-12-05 — Pregunta si al darle a **publicar** puede salir **a la vez en TikTok y YouTube**. Respuesta: sí, añadiendo
+  TikTok (Content Posting API) al workflow publicar.yml; pendiente de que cree la cuenta de TikTok y la app de desarrollador.
+- 2026-12-05 — Crea la app de TikTok for Developers (organización «Dummy Tries It»). **Autoriza subir a main** los archivos
+  de TikTok (verificación web tiktokSBLE8….txt, herramientas/tiktok.py, workflow «Conectar TikTok», docs/tiktok.md). Guía: docs/tiktok.md.
+- 2026-12-06 — **TikTok conectado** (sandbox; permisos user.info.basic, video.publish, video.upload; token guardado en
+  TT_REFRESH_TOKEN). Los vídeos subirán en PRIVADO hasta pedir la revisión/auditoría de TikTok.
+- 2026-12-06 — En el 012 **la voz se sigue notando que cambia** entre frases: «que no cambie». Aclara: que no sea
+  monótona, pero **los Hz (tono) y el timbre no cambian nunca**; solo efectos de situación cuando la historia lo pida
+  (ej. **frío → tiembla, nervioso → tartamudea**; «si se necesitan más, más»). Hecho: herramientas/timbre.py (ecualiza
+  cada frase al timbre de narrador.wav, solo >250 Hz), emociones sin cambio de tono/EQ (solo velocidad y volumen),
+  efectos nuevos frio, nervioso (tartamudeo), llorando, jadeando, gritando, borracho, radio, lejos, eco; el clonador
+  elige la toma por timbre (≤2.5 dB) y con semilla fija.
+- 2026-12-06 — Escucha la muestra: **sigue cambiando de normal a grave** (seg. 13–18). Causa: la corrección de tono
+  (rubberband) y la ralentización de «misterio» la bajaban, y el clonador mete tramos roncos/graves. Hecho: fuera la
+  corrección de tono y las ralentizaciones; clonar_voz.py rechaza tomas con >12 % de tramos graves (<80 % del tono de
+  la referencia), 7 intentos. Regeneradas las frases malas del 012 (7) y del 013 (9).
+- 2026-12-06 — Publica 012 y 013 pero **no aparecen en TikTok**. Causa: TikTok responde
+  «unaudited_client_can_only_post_to_private_accounts» (app sin auditar + cuenta pública). Hecho: si pasa eso,
+  tiktok.py manda el vídeo a la **bandeja de borradores** de TikTok (inbox) y el usuario lo publica desde la app;
+  «Conectar TikTok» tiene campo «guion» para subir solo un vídeo a TikTok.
+- 2026-12-06 — TikTok: el usuario pone la cuenta en **privado** al publicar; así salen en su perfil en privado
+  (PUBLISH_COMPLETE, ya funciona: 012 y 013 subidos) y él los pasa a público. **No quiere pagar nada más.**
+- 2026-12-06 — **Series largas**: cada serie no dura 5 vídeos, sino **muchas partes (20+)** para que la gente siga
+  entrando. Y en «In this town…» **no explicar el juego** (ya lo conocen): empezar con **«In this town, to survive you
+  have to…»** y crear sensación de peligro/supervivencia. Reglas y mapas de las dos series en docs/formato-historias.md.
+- 2026-12-06 — **No mezclar**: los **vídeos largos siguen siendo de ciencia/experimentos**; los **Shorts = Dummy como
+  sujeto de prueba en la vida** («What if Dummy got a job?»): le pasan cosas y va tomando decisiones (A/B) parte a
+  parte. Los Shorts ya hechos se quedan. Ver docs/formato-historias.md «Reparto del canal».
+- 2026-12-06 — **Ritmo**: un **vídeo largo cada 2 días** (ayer se subió uno → hoy no); los días sin largo, **2 Shorts**.
+  «Genera el Short que creas conveniente» → 014 «What if Dummy was the new kid? (Part 1)» (serie chico-nuevo, motor
+  escuela; etiqueta «TEST: NEW KID · PART 1» arriba; A: sentarse con Lily / B: con Chad). 3 series de Shorts en rotación
+  (trabajo, brainrot, chico nuevo) para que cada una tenga sus votos antes de su parte siguiente.
+- 2026-12-06 — **Antes de hacer nada, mirar el CALENDARIO** (data/publicados.json en main, campo «publica») para saber
+  si hace falta ese vídeo y qué hueco ocupa. No generar vídeos que no tengan hueco.
+- 2026-12-06 — «Vale el del océano y el de hoy de la escuela también»: 015 «What If Dummy Sank to the Bottom of the
+  Ocean?» (largo, para el lun. 7-dic) y 014 (escuela, hoy). **Vigilar las series abiertas**: hay 3 (trabajo, brainrot,
+  chico nuevo) → no abrir ninguna más; con los datos de 24–48 h cerrar la más floja con una parte final.
+- 2026-12-07 — «¿Por qué no se sube el vídeo largo?» (015 falló 3 veces al publicar). Causa: YouTube rechaza
+  descripciones con `<` o `>` (había «>8 tons» en las fuentes). Arreglado en `publicar.py` (`limpiar()`) y relanzado.
+- 2026-12-07 — «Tienes que hacer los vídeos de **mañana y pasado**»: mirar el calendario, ver qué toca cada día y
+  empezar a hacerlos (8-dic y 9-dic).
+
+- 2026-12-07 — **Votos A/B** (dados por el usuario): 014 chico-nuevo → **A (SIT WITH LILY)**; 013 brainrot → **B (KEEP
+  WALKING)**. Las partes 2 siguen esas opciones. «¿No puedes leer tú los comentarios?» → no: el token de YouTube no tiene
+  el permiso `youtube.force-ssl` (403); hay que regenerar `YT_REFRESH_TOKEN` con ese scope (docs/CONFIGURACION.md §3) y
+  el diagnóstico diario contará los votos solo.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -93,7 +204,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   3. Búsqueda: 3 búsquedas objetivo por vídeo, en título + 2 primeras líneas de descripción +
      dichas en el primer minuto. Capítulos siempre.
   4. Evitar: consejo médico, crímenes recientes, política, tragedias. Salud = minoría y con fuente.
-  5. Ritmo: máx. 1 Short/día + 1 largo/semana al principio.
+  5. Ritmo: **2 Shorts/día** (13:00 y 19:00 España, temas distintos) + 1 largo/semana con 3–4 Shorts-tráiler (desde 2026-12-04, `docs/plan-monetizar.md`).
   6. Los Shorts sirven para crecer; el dinero lo dan los largos.
 - **Herramientas:** skills de Jake Schincariol (`youtube-agent-skill`, MIT) en
   `.claude/skills/yt-*`: `/yt-script`, `/yt-package`, `/yt-seo`, `/yt-shorts`, `/yt-chapters`,
@@ -123,6 +234,7 @@ md.md                       ← este archivo (memoria)
 CLAUDE.md                   ← obliga a leer y actualizar md.md
 docs/algoritmo.md           ← cómo funciona el algoritmo
 docs/nicho.md               ← nicho, referencia, ideas, qué evitar
+docs/plan-monetizar.md      ← requisitos reales (1.000 subs + 4.000 h o 10 M Shorts; se DOBLA el 1-feb-2027), qué mira el algoritmo, plan
 docs/jaula-1000.md          ← POR QUÉ los Shorts se paran en ~1.000 y los largos en 0 (datos reales) + reglas de gancho
 herramientas/gancho.py      ← control de gancho/retención (obligatorio; producir.yml no produce guiones nuevos que no lo pasen)
 herramientas/diagnostico.py ← vistas y estado REAL de cada vídeo (workflow diagnostico.yml → data/diagnostico.json)
@@ -169,8 +281,31 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Usuario (lo más importante): verificar el canal** (youtube.com/verify) → sin eso no hay miniaturas y los largos siguen a 0.
-      Después: panel → Vídeos → «🖼 Miniatura» en 002 y 003.
+- [ ] **Calendario 8–9 dic** (rama claude/affectionate-bohr-j8gdn7, todo en producción, revisar al acabar y aprobar):
+      8-dic: Shorts **017 new kid parte 2** (A: Lily → invitación a la fiesta; A/B: GO TO THE PARTY / STAY WITH LILY) y
+      **018 brainrot parte 2** (B: sigue andando → persecución, plátano, láser; A/B: SET A TRAP / HIDE THE PIZZA), 13:00 y 19:00 España.
+      9-dic: largo **016 tornado** (20:00 UTC) + 1 Short: **trabajo parte 2** en cuanto haya votos del 012 (se publica hoy).
+- [x] `YT_REFRESH_TOKEN` regenerado con `youtube.force-ssl` (8-dic): el diagnóstico ya lee comentarios y cuenta votos A/B
+      (`data/diagnostico.json` → `votos` por vídeo). 013: B 4–0 · 014: A 3–0 (coincide con lo dicho). 012: aún sin comentarios.
+- [x] 015 océano producido y revisado (voz 100–128 Hz, planos arreglados). Publicación relanzada el 7-dic (fallaba por «>» en la descripción). Siguiente largo: mié. 9-dic (mirar calendario).
+- [ ] Series: 3 abiertas (trabajo, brainrot, chico nuevo). A las 24–48 h comparar vistas/votos y cerrar la más floja.
+- [ ] 011 «La carta» parte 1 en producción → revisar, aprobar. A las 24 h contar votos A/B y escribir la parte 2 (012) con la
+      opción ganadora. Comparar «visto vs. deslizado» y comentarios con los Shorts de ciencia. Si funciona: largos de historias.
+- [ ] **Usuario: activar la YouTube Analytics API** (https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=694042903098)
+      → luego relanzar Diagnóstico: `diagnostico.py` ya pide retención, vistas enganchadas y tráfico por vídeo.
+- [x] Shorts 009 (lava → 008, 36 s) y 010 (espacio → 007, 37 s) producidos con zoom de entrada y revisados (rama claude/sweet-feynman-c21uwk).
+- [ ] Usuario: aprobar 009 y 010 en «Aprobar» (huecos 13:00 / 19:00 España).
+- [x] 006 rehecho (bañera legible) y re-subido: id QvQxut0oab0, se publica 5-dic 18:35 UTC (el privado viejo borrado).
+- [ ] Usuario: «Vídeo relacionado» 009 → 008 y 010 → 007. Captura de «Visto vs. deslizado» del 005 a las 48 h.
+- [ ] Objetivo: monetizar **antes del 1-feb-2027** (después piden el doble). 2 Shorts/día; 3–4 Shorts-tráiler por largo.
+- [x] Canal verificado (2026-12-04) y miniaturas nuevas de 002 y 003 (estilo paneles) puestas en YouTube.
+- [x] **007 «Dropping a Crash Test Dummy From Space»** (8:07) y **008 «Dropping a Crash Test Dummy Into a Volcano»**
+      (8:18) producidos y revisados (Release `video-<guion>`).
+- [x] 007/008: NO fusionados (el usuario no quiere). El cambio del panel (pagina.yml + web/index.html) se subió a main con
+      permiso (2026-12-04, solo esos 2 archivos): los vídeos de las ramas de trabajo salen solos en «Aprobar».
+      Ojo: si se cambian publicar.yml / miniatura.yml / producir.yml en main, cambiarlos igual en la rama (se lanzan desde allí).
+- [ ] Usuario: mandar captura de Studio → Analytics → Alcance de 002/003 (impresiones y CTR): la API no da esos datos.
+- [ ] Shorts-tráiler de 007 y 008 (como 005/006) con `"relacionado"`.
 - [ ] **Usuario: «Vídeo relacionado» en Studio** (la API no lo permite): 001→002, 004→002, 005→002, 006→003. Y pantallas finales en 002/003.
 - [x] 005 y 006 producidos (39 s cada uno, voz clonada + 3D, revisados). Vídeo en gh-pages y Release `video-<guion>`.
 - [x] Rama fusionada en main (2026-12-04). [ ] Publicar 005/006 desde «Aprobar», 1/día. A las 48 h mirar
@@ -206,6 +341,90 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-07: largo 016 «Dropping a Crash Test Dummy Into a Tornado» (motor ep/tornado.js) en producción. Shorts 017
+  (escuela: escena «mesa» con Sam, Priya, la planta Kevin e invitación) y 018 (brainrot: planos nocturnos nuevos) escritos,
+  revisados en fotogramas y en producción. Pantalla A/B: «MOST VOTES = PART N» según `parte` (voz.py la pasa al timeline).
+- 2026-12-07: **015 no se subía**: `HttpError 400 invalidDescription` por el carácter «>» («>8 tons per square inch») en las
+  fuentes. `publicar.py` ahora limpia `<`/`>` (→ ‹ ›, ≤ ≥) en título y descripción y la recorta a 5.000 bytes (también vale
+  para `reempaquetar.py`); guion 015 corregido («over 8 tons»). Rama `claude/affectionate-bohr-j8gdn7` = rama de trabajo + main.
+- 2026-12-06 (4): **Voz de largos sin perder trabajo**: la voz de 015 se canceló (2 de 10 partes pasaron de 120 min por
+  los reintentos de tono). Ahora la voz va en **20 partes** (240 min máx.), cada parte **sube lo hecho aunque se pase de
+  tiempo**, y producir.yml tiene `voz_de_run` (id de un run anterior) para aprovechar las frases ya generadas.
+- 2026-12-06 (3): **Largo 015 océano**: motor nuevo `ep/oceano.js` (laboratorio, barco con grúa, bajada con color y luz
+  según profundidad, medidor a la derecha, buceador, medusas, rape, cachalote, pecio, esqueleto de ballena, pepino de
+  mar, fosa, vasos de corcho, pez caracol, anfípodos, bolsa de plástico). Portada estilo **duelo** «40 M FINE → 10,900 M
+  CRACK» (alterna con paneles-3 de 008). gancho.py OK.
+- 2026-12-05 (6): **Pelo arreglado + 3 referencias nuevas** (historias largas de TikTok con personajes de bloques):
+  pelo en una carcasa que encaja en la cabeza (antes quedaba dentro y asomaba piel) para los 7 peinados; **subtítulos de
+  UNA palabra grande en el centro** (`window.CAP_PALABRA`); **etalonaje de cine** (brillo/bloom suave, viñeta, saturación
+  y tinte por escena); **planos generales de sitios** (`"exterior": true` en la línea): calle de noche con la casa de
+  Dummy (ventana encendida, farolas, niebla, coche, luna) e instituto por la mañana (ladrillo, cartel, bandera, autobús,
+  alumnos llegando). 011 rehecho con todo esto.
+- 2026-12-05 (5): **Estilo nuevo: personajes de BLOQUES + fondos realistas** (vídeo de referencia del usuario).
+  `nucleo.js`: makeDummy ahora es de cajas redondeadas (piernas .95, torso .44×.8, brazos .8, cabeza cilíndrica) con la
+  **cara dibujada en textura** (ojos/cejas/boca/mofletes según mood, mouth, gesto; caché por expresión) y `vestir()` (ropa
+  como textura: liso, rayas, cuadros, chaqueta con corbata, sudadera; falda plisada solo en chicas). Mismo API y poses.
+  Dummy sigue amarillo con gorra negra y diana; en el insti lleva sudadera azul, vaqueros y zapatillas rojas.
+  Realismo: `TXR` (mármol con vetas, madera con veta y nudos, ladrillo, yeso, friso, alfombra), `ambiente()` (reflejos
+  RoomEnvironment) y `registrar({ dof })` = fondo desenfocado (BokehPass, foco donde mira la cámara).
+  Escuela: comedor y pasillo con mármol pulido; habitación con suelo de madera, friso, pared lila, **tira LED**, cuadros.
+  `ep/prueba.js` + `render.js --motor prueba` = galería de personajes para revisar diseños.
+- 2026-12-05 (4): **011 v3**: (1) sin la placa negra de la cintura (nucleo.js) y cadera del color del pantalón (escuela.js);
+  (2) **voces propias**: `herramientas/voces_personajes.py` diseña con VoxCPM2 (descripción) una voz para dummy, lily, chad,
+  alumna y alumno → `assets/voz/<pj>.wav/.txt` (una vez; luego `clonar_voz.py` clona cada frase desde su referencia y deja
+  `<id>.propia` para que `voz.py` no le aplique filtro). Job `voces` nuevo en producir.yml. El narrador sigue siendo la voz
+  del usuario. Ojo: el Dummy de los Shorts de ciencia también usará su voz nueva al regenerar voz. (3) guion con diálogo
+  (17 frases, ~60 s: Chad lee la carta con su voz, alumnos reaccionan, Lily y Dummy hablan) y **escena nueva `habitacion`**
+  (noche: escritorio con flexo, 14 bolas de papel, móvil 2:07, cama, pósters, guirnalda, ventana con luna y ciudad);
+  Chad `asomar` (se asoma por detrás de Dummy); `hablantes` en registrar() para que hablen otros personajes.
+- 2026-12-05 (3): **011 con guion nuevo** (57 s, 13 frases): Chad lee la carta («my battery drops to one percent», «P.S. I sit
+  behind you every day»), flash atrás (la escribió a las 2 de la mañana, le temblaban las manos → taquilla de Chad),
+  Dummy habla 2 veces («I'm going to go live in the trash can now», «Maybe? Yes. Hi.»), Lily pregunta «Did you write that?»
+  y le da una nota «Don't let Chad see it», pero Chad ya se está asomando. A: OPEN IT NOW / B: HIDE IT. Bocadillo de Chad
+  (`dice_quien`). gancho.py: historias hasta 75 s.
+- 2026-12-05 (2): **011 rehecho (escuela v2)** tras «porquería»: comedor con 3 ventanales (cielo, árboles, sol y rayos,
+  persianas, plantas), luces de techo, banderines, «GO TIGERS!», barra de comida con cocinera, máquinas expendedoras,
+  tablón, reloj, carteles, papeleras, pared de entrada con puertas y taquillas de colores; 2 mesas largas + 1 redonda con
+  bandejas y comida; **28 alumnos** con pelo/ropa variados que comen, beben, charlan, se ríen, miran el móvil, hacen cola
+  y reaccionan (boca abierta, señalan, graban con el móvil, cuchichean, se levantan) + corro de pie alrededor de Dummy;
+  cejas y rubor para las expresiones; planos de reacción de alumnos entre frase y frase (`EPI.planos` en nucleo.js:
+  la escena elige sus planos). Pasillo con taquillas, puertas de clase, vitrina, fuente y alumnos.
+- 2026-12-05: **formato historias** (`docs/formato-historias.md`): motor `ep/escuela.js` (comedor con 2 mesas y 10 alumnos que
+  giran la cabeza hacia quien toque —`mirar`—, pasillo de taquillas con flash atrás sepia —`recuerdo`—, pantalla final
+  `eleccion` con tarjetas A/B + «COMMENT A OR B · MOST VOTES = PART 2»). Personajes con el esqueleto de Dummy
+  (`makeDummy({col, dark, target, cap})` exportado; el Dummy de siempre no cambia): **Lily** (rosa, coleta castaña con lazo,
+  falda morada; habla con bocadillo `dice`), **Chad** (azul, pelo rubio en pinchos, chaqueta roja) y 10 alumnos. Cámaras:
+  general / frente (por encima del hombro de Chad) / cerca / lily / chad. `gancho.py`: en `formato: historia` la parte 1
+  exige `eleccion {a,b}`, última escena `eleccion` y «Comment»; giro cada ≤ 8 s. Short **011 «La carta» parte 1** (≈30 s).
+- 2026-12-04 (noche 2): **Analytics activada.** 001: 1.328 vistas, solo 693 «enganchadas» (**52 % se queda**; objetivo ≥ 70 %),
+  28 s de media (64 %), retención 1,20 → 0,76 entre el s 3 y el s 9 (la frase de contexto), 39 % al final. Tráfico: 97 % del
+  feed de Shorts, 33 de búsqueda. Público: EE. UU. 442, Reino Unido 296 (buen RPM). Las cifras de 002–008 tardan 1–2 días.
+  **Los 7 $ de Claude Platform** no son de este repo (no usa la API de Claude): son de **canal-simulaciones**, workflow
+  `alertas.yml` («vigía de noticias», claude-opus-5-5, ~200.000 tokens/llamada, **2 veces cada día laborable** → ~1 $ cada
+  vez: 7,86 $ del 30-nov al 4-dic según su `data/gasto.json`). Youtube-auto también usa la API (`retencion.yml` diario).
+  **Primeros segundos (motor):** zoom de entrada 1,14 → 1 en 0,9 s en la frase 1 de los Shorts; texto del gancho en el
+  fotograma 0; bañera del 006 rehecha (agua a ras, borde, grifo, azulejos, suelo, cámara desde arriba acercándose).
+  006 en re-producción (luego: eliminar el privado programado y volver a subirlo al mismo hueco, 5-dic 18:35 UTC).
+- 2026-12-04 (noche): **plan para monetizar** (`docs/plan-monetizar.md`). Datos: 3 subs, 1.950 vistas; 005 = 147 vistas a las
+  4 h (no va peor, es nuevo); 007 publicado, 006/008 programados para el 5 dic. vidIQ sin créditos ni canal conectado.
+  `diagnostico.py` ampliado con YouTube Analytics (falla con 403 hasta que el usuario active la API). Motor: en los Shorts el
+  texto del gancho sale ya en el fotograma 0 (antes entraba a los 0,25 s). Shorts nuevos 009 «You wouldn't sink in lava»
+  (volcan, formato mito-o-verdad) y 010 «He jumped from space with no parachute» (cielo, como-funciona), probados en vertical.
+- 2026-12-04: **por qué no hay clics** (`docs/portadas.md`, datos de `herramientas/competencia.py` → `data/competencia/`): el
+  nicho «what if / how long would you survive» está lleno de clones IA con el MISMO título (2–167 vistas); las portadas que
+  ganan enseñan **qué le pasa al personaje** o **comparan en paneles**; las nuestras eran Dummy con brazos arriba, amarillo
+  sobre amarillo y texto enorme. Hecho: modo `"paneles"` en `miniatura.js` (primer plano automático `cerca`/`frente`,
+  etiqueta de color arriba, palabra de consecuencia abajo, efectos calor/fuego/hielo, último panel gris con «?», o `cam`
+  propia), portadas nuevas de 002 y 003 en YouTube. Títulos con giro de marca: **«Crash Test Dummy»** (nadie lo usa).
+  **2 largos nuevos**: 007 caída desde la ISS (motor `ep/cielo.js`: órbita, capas de la atmósfera, aurora, reentrada,
+  meteoros, caída con cielo/suelo según la altura, globo estratosférico, avión, tormenta, red de Aikins; 79 frases ≈ 8:50) y
+  008 volcán, 7 mitos (motor `ep/volcan.js`: lago de lava con shader, erupción con rayos, nube piroclástica, colada, ceniza,
+  pómez, lava en el mar; 77 frases ≈ 9:00). Arreglo del motor: el cielo que sigue a la cámara se actualizaba tarde y se
+  recortaba (cúpula negra). `MON` (monitores del lab) exportado en `entornos.js`. Producidos los dos (runs 47299477195 y
+  47299450300, OK): 007 = 8:07, 008 = 8:18; fotogramas revisados, el gancho arranca en plena acción (ISS / cuerda sobre lava).
+- 2026-12-04: **portadas de 007/008 negras en el panel**: se produjeron con el guion aún con `"paneles": []` (las portadas
+  se añadieron después del lanzamiento). Rehechas con miniatura.yml en la rama (OK). `gancho.py` ahora da ERROR si la
+  miniatura está vacía (no se puede producir así).
 - 2026-12-04: **jaula de las 1.000** (`docs/jaula-1000.md`). Datos reales por la API: 001 = 1.346 vistas, 004 = 586, 002 = 1,
   003 = 0, todo público, 1 suscriptor. Causa Shorts: primer fotograma quieto en el plató + frase de presentación + contexto
   en el segundo 3 → el grupo de prueba desliza. Causa largos: sin miniatura (canal sin verificar), títulos iguales a los de

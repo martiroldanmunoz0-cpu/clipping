@@ -2,12 +2,13 @@ name: Producir vídeo
 run-name: "Producir ${{ inputs.guion }}"
 
 # Guion → voz clonada (si falta, en paralelo) → efectos → animación 3D (en trozos paralelos) → vídeo en el panel.
-# Los vídeos largos (8+ min) no caben en un solo runner: la voz se reparte en 10 runners y el render en ~1 por minuto de vídeo.
+# Los vídeos largos (8+ min) no caben en un solo runner: la voz se reparte en 20 runners y el render en ~1 runner cada 8 s de vídeo (máx. 30; un short de 70 s → 9).
 on:
   workflow_dispatch:
     inputs:
       guion: { description: "Guion (ej. 001-kola-superdeep)", required: true }
       solo_voz: { description: "Solo generar la voz (sin animación)", required: false, default: "no" }
+      voz_de_run: { description: "Aprovechar las frases de voz ya hechas en otra ejecución (id del run)", required: false, default: "" }
 
 permissions:
   contents: write
@@ -41,14 +42,12 @@ jobs:
             else echo "::error::$GUION no pasa herramientas/gancho.py: arregla el gancho antes de producir"; exit 1; fi
           fi
 
-  voz:
+  # voces propias de los personajes (herramientas/voces_personajes.py): se diseñan UNA vez y se guardan en assets/voz
+  voces:
     needs: prep
     if: needs.prep.outputs.falta_voz != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    strategy:
-      fail-fast: false
-      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -59,12 +58,43 @@ jobs:
           pip install -r requirements-voz.txt
       - uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
-      - run: python herramientas/clonar_voz.py "${{ needs.prep.outputs.f }}" "salida/${{ needs.prep.outputs.ep }}" --parte ${{ matrix.parte }}/10
+      - run: python herramientas/voces_personajes.py "${{ needs.prep.outputs.f }}"
       - uses: actions/upload-artifact@v4
+        with: { name: voces-personajes, path: assets/voz/, retention-days: 3 }
+
+  voz:
+    needs: [prep, voces]
+    if: needs.prep.outputs.falta_voz != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-voz.txt }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-voz.txt
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
+      - uses: actions/download-artifact@v4
+        with: { name: voces-personajes, path: assets/voz }
+      # frases ya hechas en una ejecución anterior (se saltan; clonar_voz.py no rehace las que existen)
+      - uses: actions/download-artifact@v4
+        if: inputs.voz_de_run != ''
+        continue-on-error: true
+        with: { pattern: "voz-*", path: "salida/${{ needs.prep.outputs.ep }}/voz", merge-multiple: true, run-id: "${{ inputs.voz_de_run }}", github-token: "${{ github.token }}" }
+      - run: python herramientas/clonar_voz.py "${{ needs.prep.outputs.f }}" "salida/${{ needs.prep.outputs.ep }}" --parte ${{ matrix.parte }}/20
+      # se sube siempre (también si se pasa de tiempo): así lo hecho no se pierde y se puede aprovechar con voz_de_run
+      - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: "voz-${{ matrix.parte }}", path: "salida/${{ needs.prep.outputs.ep }}/voz/", if-no-files-found: ignore, retention-days: 3 }
 
   montaje:
-    needs: [prep, voz]
+    needs: [prep, voces, voz]
     if: always() && needs.prep.result == 'success' && needs.voz.result != 'failure' && needs.voz.result != 'cancelled'
     runs-on: ubuntu-latest
     outputs:
@@ -73,9 +103,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
+        if: inputs.voz_de_run != ''
+        continue-on-error: true
+        with: { pattern: "voz-*", path: "salida/${{ needs.prep.outputs.ep }}/voz", merge-multiple: true, run-id: "${{ inputs.voz_de_run }}", github-token: "${{ github.token }}" }
+      - uses: actions/download-artifact@v4
         continue-on-error: true
         with: { pattern: "voz-*", path: "salida/${{ needs.prep.outputs.ep }}/voz", merge-multiple: true }
-      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: voces-personajes, path: assets/voz }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng && pip install -q numpy
       - name: Voz + efectos
         run: |
           ls salida/$EP/voz/informe-*.txt >/dev/null 2>&1 && cat salida/$EP/voz/informe-*.txt | sort > salida/$EP/voz/informe.txt && rm salida/$EP/voz/informe-*.txt || true
@@ -84,13 +123,14 @@ jobs:
       - id: t
         run: |
           python3 -c "
-          import json, math; T = json.load(open('salida/$EP/timeline.json'))['total']; n = max(1, min(30, math.ceil(T / 20)))
+          import json, math; T = json.load(open('salida/$EP/timeline.json'))['total']; n = max(1, min(30, math.ceil(T / 8)))
           print('trozos=' + json.dumps(list(range(n))))" >> "$GITHUB_OUTPUT"
           cat "$GITHUB_OUTPUT"
       - name: Guardar voz y tiempos
         run: |
           git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
           git add -f "salida/$EP/voz" "salida/$EP/timeline.json" assets/voz/narrador.txt assets/voz/narrador.lang 2>/dev/null || true
+          git add -f assets/voz/*.wav assets/voz/*.txt 2>/dev/null || true
           git commit -m "Voz y tiempos: $GUION" && for i in 1 2 3 4; do git pull --rebase -q origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && break; sleep 7; done || true
       - uses: actions/upload-artifact@v4
         with: { name: montaje, path: "salida/${{ needs.prep.outputs.ep }}/audio.wav\nsalida/${{ needs.prep.outputs.ep }}/timeline.json", retention-days: 3 }

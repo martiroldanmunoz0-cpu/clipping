@@ -1,4 +1,4 @@
-name: Publicar en YouTube
+name: Publicar en YouTube y TikTok
 run-name: "Publicar ${{ inputs.guion }} → ${{ inputs.fecha }}"
 
 on:
@@ -40,6 +40,19 @@ jobs:
         run: |
           F=$(ls guiones/*/"$GUION".json | head -1)
           python herramientas/publicar.py "$F" "gp/videos/$GUION.mp4" "$FECHA"
+      - name: Subir también a TikTok (si está conectado)
+        continue-on-error: true
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          TT_PRIVACIDAD: ${{ vars.TT_PRIVACIDAD }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GUION: ${{ github.event.inputs.guion }}
+        run: |
+          [ -n "$TT_REFRESH_TOKEN" ] || { echo "TikTok sin conectar: solo YouTube"; exit 0; }
+          F=$(ls guiones/*/"$GUION".json | head -1)
+          python herramientas/tiktok.py publicar "$F" "gp/videos/$GUION.mp4"
       - name: Guardar registro
         # se fusiona con la última versión de main (antes, dos publicaciones seguidas chocaban y se perdía una)
         env: { G: "${{ github.event.inputs.guion }}" }

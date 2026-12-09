@@ -1,0 +1,228 @@
+{
+ "titulo": "In this town, you have to STEAL a brainrot (Part 2)",
+ "total": 63.1,
+ "etiqueta": "TEST: BRAINROT TOWN · PART 2",
+ "parte": 2,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "persecucion",
+   "dq": [
+    0.45,
+    0.5
+   ],
+   "gap": [
+    30,
+    30
+   ],
+   "cam": "general",
+   "pantalla": "CHAD IS COMING",
+   "texto": "You voted B. So Dummy keeps walking. And the whole town is watching.",
+   "inicio": 0.05,
+   "fin": 4.83,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "humor",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "persecucion",
+   "dq": [
+    0.5,
+    0.54
+   ],
+   "gap": [
+    30,
+    30
+   ],
+   "cam": "pizza",
+   "texto": "But the Golden Pizzarotti will not stop singing. In Italian. At full volume.",
+   "inicio": 5.05,
+   "fin": 9.155,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "persecucion",
+   "dq": [
+    0.54,
+    0.58
+   ],
+   "gap": [
+    13,
+    10
+   ],
+   "cam": "chad",
+   "texto": "Then Chad bursts out of his house. In his pajamas. Running.",
+   "inicio": 9.375,
+   "fin": 13.593,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "humor",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "persecucion",
+   "dq": [
+    0.58,
+    0.62
+   ],
+   "gap": [
+    10,
+    8
+   ],
+   "cam": "multitud",
+   "texto": "But nobody helps. They just pull out their phones. Best night of the year.",
+   "inicio": 13.813,
+   "fin": 18.644,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "persecucion",
+   "dq": [
+    0.62,
+    0.68
+   ],
+   "gap": [
+    8,
+    6
+   ],
+   "cam": "general",
+   "texto": "Dummy's base is twenty steps away. But Chad is fast.",
+   "inicio": 18.864,
+   "fin": 22.366,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "miedo",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "persecucion",
+   "dq": [
+    0.68,
+    0.74
+   ],
+   "gap": [
+    6,
+    3
+   ],
+   "cam": "dummy",
+   "texto": "Ten steps left. Chad is right behind him. Dummy can hear him breathing.",
+   "inicio": 22.586,
+   "fin": 26.708,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "sorpresa",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "resbalon",
+   "dq": [
+    0.74,
+    0.8
+   ],
+   "texto": "Then Chad slips. On a banana. Of course it's a banana.",
+   "inicio": 26.928,
+   "fin": 30.604,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "resbalon",
+   "dq": [
+    0.8,
+    0.84
+   ],
+   "cam": "dummy",
+   "texto": "But it fell off Toastini Bananini this morning. Nobody cleaned it up.",
+   "inicio": 30.824,
+   "fin": 34.462,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "emocion",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "llegar",
+   "texto": "Then Dummy stumbles into his base. And the lasers switch on behind him.",
+   "inicio": 34.682,
+   "fin": 38.904,
+   "voz": "propia"
+  },
+  {
+   "id": "10",
+   "emo": "emocion",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "contador_d",
+   "texto": "Now the Golden Pizzarotti is his. Ten thousand coins a second.",
+   "inicio": 39.124,
+   "fin": 42.931,
+   "voz": "propia"
+  },
+  {
+   "id": "11",
+   "emo": "humor",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "chad_laser",
+   "texto": "Then Chad runs straight into the laser. It zaps him back onto the street.",
+   "inicio": 43.151,
+   "fin": 46.773,
+   "voz": "propia"
+  },
+  {
+   "id": "12",
+   "emo": "misterio",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "chad_sonrie",
+   "texto": "But Chad just gets up. And smiles. Because he knows something Dummy doesn't.",
+   "inicio": 46.993,
+   "fin": 51.373,
+   "voz": "propia"
+  },
+  {
+   "id": "13",
+   "emo": "revelacion",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "reloj",
+   "hora": "5:50 AM",
+   "texto": "Because at sunrise, every laser in this town shuts off. For one whole minute.",
+   "inicio": 51.593,
+   "fin": 56.368,
+   "voz": "propia"
+  },
+  {
+   "id": "14",
+   "emo": "misterio",
+   "escena": "eleccion",
+   "fondo": "reloj",
+   "a": "SET A TRAP",
+   "b": "HIDE THE PIZZA",
+   "texto": "But sunrise is in ten minutes. A: set a trap. B: hide the pizza. Comment A or B.",
+   "inicio": 56.588,
+   "fin": 62.28,
+   "voz": "propia"
+  }
+ ]
+}

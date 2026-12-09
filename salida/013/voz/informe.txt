@@ -1,0 +1,11 @@
+
+
+03  92%  TONO DISTINTO  109 Hz  grave 6%  timbre 9.0 dB  322s  «The common ones are cheap, like Tostini Beninini, a toaster with banana legs.»
+04  93%  TONO DISTINTO  109 Hz  grave 6%  timbre 8.4 dB  332s  «But the rare ones cost a fortune like Charco Cappuccino a coffee cup that bites»
+05  87%  TONO DISTINTO  107 Hz  grave 7%  timbre 8.5 dB  2238s  «But dummy owns exactly one brain rot, a sad potato in sunglasses worth one coin.»
+08  88%  TONO DISTINTO  110 Hz  grave 9%  timbre 8.2 dB  315s  «But there's one rule. If you steal a brain rot, you carry it home on foot.»
+09  100%  TONO DISTINTO  119 Hz  grave 1%  timbre 9.2 dB  421s  «And while you carry it, you walk super slowly, the whole town can see you.»
+10  100%  TONO DISTINTO  115 Hz  grave 3%  timbre 9.6 dB  353s  «So at midnight, dummy sneaks into Chad's base.»
+11  100%  TONO DISTINTO  114 Hz  grave 0%  timbre 8.5 dB  1811s  «Then he finds the laser door switched off. Chad forgot to lock it again.»
+12  92%  TONO DISTINTO  109 Hz  grave 1%  timbre 8.6 dB  1775s  «Dummy grabs the golden pizzerati. It weighs as much as a fridge.»
+13  100%  TONO DISTINTO  96 Hz  grave 6%  timbre 9.9 dB  253s  «He starts walking very slowly.»

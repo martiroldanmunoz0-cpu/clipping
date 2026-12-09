@@ -51,7 +51,16 @@ def descripcion(ep: dict, guion: Path | None = None, reg: dict | None = None) ->
     if ep.get("fuentes"):
         partes += ["Sources:"] + [f"- {f}" for f in ep["fuentes"]] + [""]
     partes += ["#whatif #science #animation" if ep.get("tipo") == "largo" else "#shorts #whatif #science"]
-    return "\n".join(partes)
+    return limpiar("\n".join(partes))
+
+
+def limpiar(texto: str) -> str:
+    """YouTube rechaza (400 invalidDescription) descripciones con < o > o de más de 5.000 bytes."""
+    for a, b in ((">=", "≥"), ("<=", "≤"), (">", "›"), ("<", "‹")):
+        texto = texto.replace(a, b)
+    while len(texto.encode("utf-8")) > 5000:
+        texto = texto[: -100].rsplit("\n", 1)[0]
+    return texto
 
 
 def main() -> int:
@@ -62,7 +71,7 @@ def main() -> int:
                         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"])
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
     body = {
-        "snippet": {"title": ep["titulo"][:100], "description": descripcion(ep, guion), "tags": ep.get("tags", [])[:15],
+        "snippet": {"title": limpiar(ep["titulo"])[:100], "description": descripcion(ep, guion), "tags": ep.get("tags", [])[:15],
                     "categoryId": "28", "defaultLanguage": ep.get("idioma", "en"), "defaultAudioLanguage": ep.get("idioma", "en")},
         "status": {"privacyStatus": "private", "publishAt": publish_at.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                    "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True},
