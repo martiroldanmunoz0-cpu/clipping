@@ -1,0 +1,118 @@
+{
+ "titulo": "He got sucked into a tornado",
+ "tipo": "short",
+ "motor": "tornado",
+ "relacionado": "016-tornado",
+ "descripcion": "What really happens if a tornado hits you? A crash test dummy tied to a fence post in Oklahoma feels the wind climb the Enhanced Fujita scale: flying debris, straw driven into wood, hail, a tumbling truck, then the hollow core of the tornado. The full experiment, from EF0 to the fastest wind ever measured, is on the channel.",
+ "tags": [
+  "what if you got sucked into a tornado",
+  "inside a tornado",
+  "tornado",
+  "EF5 tornado",
+  "tornado alley",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "que-pasaria-si",
+ "gancho": "Dummy is tied to a fence. But the tornado is coming straight at him.",
+ "pantalla_gancho": "300 MPH WINDS",
+ "idioma": "en",
+ "busquedas": [
+  "what if you got sucked into a tornado",
+  "inside a tornado",
+  "what happens inside a tornado"
+ ],
+ "fuentes": [
+  "NOAA Storm Prediction Center, The Enhanced Fujita Scale — https://www.spc.noaa.gov/efscale/",
+  "NOAA NSSL, Hail basics — https://www.nssl.noaa.gov/education/svrwx101/hail/",
+  "Kansas Historical Society, Will Keller 1928 eyewitness account — https://www.kansashistory.gov/kansapedia/tornado-eyewitness-accounts/15170",
+  "Guinness World Records, farthest distance survived in a tornado (398 m) — https://www.guinnessworldrecords.com/world-records/furthest-distance-survived-in-a-tornado"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 120,
+   "pantalla": "300 MPH WINDS",
+   "texto": "Dummy is tied to a fence. But the tornado is coming straight at him."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 90,
+   "pantalla": "EF1",
+   "texto": "At ninety miles an hour, the barn door just leaves."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 110,
+   "texto": "But the wind isn't the real danger. Everything it carries is."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "texto": "Then a piece of straw hits the post. And sticks inside the wood."
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 150,
+   "pantalla": "EF3",
+   "texto": "Next, ice. Hailstones that can fall faster than a hundred miles an hour."
+  },
+  {
+   "id": "06",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 160,
+   "texto": "A pickup truck tumbles past. Upside down. Radio still on."
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "romper",
+   "viento": 200,
+   "texto": "Until the post snaps."
+  },
+  {
+   "id": "08",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "pantalla": "EF5",
+   "texto": "Inside, the middle is hollow. A quiet tube, with lightning jumping wall to wall."
+  },
+  {
+   "id": "09",
+   "emo": "sorpresa",
+   "escena": "vuelo",
+   "accion": "volar",
+   "texto": "Then it spits him out over Oklahoma."
+  },
+  {
+   "id": "10",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "caer",
+   "pantalla": "412 M",
+   "texto": "He lands in a pile of hay, four hundred meters away. So the Professor ties him back to the fence."
+  }
+ ]
+}
