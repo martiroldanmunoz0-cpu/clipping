@@ -1,0 +1,121 @@
+{
+ "titulo": "What's actually at the bottom of the ocean",
+ "total": 41.857,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 10900,
+   "accion": "crujir",
+   "pantalla": "8 TONS PER INCH",
+   "texto": "Ten kilometers underwater, Dummy's helmet just made a cracking sound.",
+   "inicio": 0.05,
+   "fin": 4.619,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "hundir",
+   "prof": 12,
+   "accion": "rojo",
+   "texto": "But it started weird. At ten meters, his red flag turned black.",
+   "inicio": 4.839,
+   "fin": 8.645,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 1000,
+   "accion": "apagar",
+   "pantalla": "NO SUNLIGHT",
+   "texto": "At one thousand meters, the sunlight is gone. Forever.",
+   "inicio": 8.865,
+   "fin": 11.761,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "texto": "Then a light comes closer. Behind it, an anglerfish with a lot of teeth.",
+   "inicio": 11.981,
+   "fin": 16.786,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "emocion",
+   "escena": "hundir",
+   "prof": 2200,
+   "accion": "ballena",
+   "texto": "Next, a sperm whale glides past. Holding its breath. Hunting giant squid.",
+   "inicio": 17.006,
+   "fin": 21.97,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "prof": 3800,
+   "accion": "barco",
+   "pantalla": "-3,800 M",
+   "texto": "At three thousand eight hundred meters, he passes the depth of the Titanic.",
+   "inicio": 22.19,
+   "fin": 25.744,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "hundir",
+   "prof": 7000,
+   "accion": "vaso",
+   "texto": "Then the pressure shrinks the foam cups in his hand.",
+   "inicio": 25.964,
+   "fin": 28.32,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "prof": 8300,
+   "accion": "caracol",
+   "pantalla": "8,336 M",
+   "texto": "At eight thousand meters, the deepest fish ever filmed. A snailfish.",
+   "inicio": 28.54,
+   "fin": 32.89,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 10935,
+   "accion": "llegar",
+   "pantalla": "-10,935 M",
+   "texto": "Until the cable stops. The deepest place on Earth.",
+   "inicio": 33.11,
+   "fin": 36.122,
+   "voz": "propia"
+  },
+  {
+   "id": "10",
+   "emo": "revelacion",
+   "escena": "fondo",
+   "prof": 10935,
+   "accion": "bolsa",
+   "texto": "And something white is waving in the dark. A plastic bag. Then the helmet cracks again.",
+   "inicio": 36.342,
+   "fin": 41.037,
+   "voz": "propia"
+  }
+ ]
+}

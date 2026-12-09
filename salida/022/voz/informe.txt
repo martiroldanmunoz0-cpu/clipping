@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+01  100%  106 Hz  grave 2%  timbre 1.3 dB  311s  «Ten kilometers underwater, Dummy's helmet just made a cracking sound.»
+02  100%  119 Hz  grave 5%  timbre 1.4 dB  52s  «But it started weird at 10 meters. His red flag turned black.»
+03  100%  112 Hz  grave 0%  timbre 1.4 dB  1492s  «At 1,000 meters, the sunlight is gone forever.»
+04  100%  109 Hz  grave 11%  timbre 2.1 dB  563s  «Then a light comes closer, behind it an anglerfish with a lot of teeth.»
+05  100%  121 Hz  grave 9%  timbre 1.5 dB  2094s  «Next, a sperm whale glides past, holding its breath, hunting giant squid.»
+06  85%  114 Hz  grave 2%  timbre 1.9 dB  307s  «At 3,800 meters, he passes the depth of the Titanic.»
+07  100%  99 Hz  grave 0%  timbre 1.6 dB  1316s  «Then the pressure shrinks the foam cups in his hand.»
+08  100%  TONO DISTINTO  114 Hz  grave 0%  timbre 2.7 dB  245s  «At 8,000 meters, the deepest fish ever filmed, a snailfish.»
+09  100%  TONO DISTINTO  117 Hz  grave 0%  timbre 1.0 dB  360s  «Until the cable stops, the deepest place on Earth»
+10  100%  124 Hz  grave 9%  timbre 1.4 dB  139s  «And something white is waving in the dark, a plastic bag, then the helmet cracks again.»
