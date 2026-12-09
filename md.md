@@ -186,6 +186,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   WALKING)**. Las partes 2 siguen esas opciones. «¿No puedes leer tú los comentarios?» → no: el token de YouTube no tiene
   el permiso `youtube.force-ssl` (403); hay que regenerar `YT_REFRESH_TOKEN` con ese scope (docs/CONFIGURACION.md §3) y
   el diagnóstico diario contará los votos solo.
+- 2026-12-09 — Confirma: **el canal YA está verificado** (quitar ese pendiente). «Hazme lo que toque **hoy, mañana y
+  pasado mañana**» → mirar calendario y producir: hoy 9-dic (largo 016 ya programado + 1 Short), 10-dic (2 Shorts: 010 +
+  uno nuevo), 11-dic (largo nuevo + 1 Short).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -314,8 +317,6 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [x] 001–004 rehechos con el motor nuevo (1440p, profesor Otto con barba, sin LIVES USED, 17/169/172/24 planos).
       Voz nueva de las 4 frases «he» OK (Whisper 100 %).
 - [ ] Usuario: revisar 003 y 004 en el panel → «Aprobar» y pulsar ✓ Publicar (001 y 002 ya subidos).
-- [ ] **Usuario: verificar el canal en https://www.youtube.com/verify** (teléfono) para poder poner miniaturas propias;
-      luego pulsar «🖼 Miniatura» en 002 (en el panel, pestaña Vídeos).
 - [ ] Usar `habla` (v2 aprobada) en los próximos guiones (frases cortas de Bolt/Otto/Dummy en 1.ª persona, ver PLANTILLA).
 - [ ] Publicar 001–004 (desde el panel). Largos: 1/semana; Short: máx. 1/día.
       Los largos a calidad completa (1080p, ~350 MB) están en Releases `video-<guion>` (GitHub no admite >100 MB
