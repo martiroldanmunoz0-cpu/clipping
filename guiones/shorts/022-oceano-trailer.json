@@ -1,0 +1,120 @@
+{
+ "titulo": "What's actually at the bottom of the ocean",
+ "tipo": "short",
+ "motor": "oceano",
+ "relacionado": "015-fondo-del-oceano",
+ "descripcion": "What would you find if you sank all the way to the bottom of the ocean? Colors disappear, sunlight ends at 1,000 meters, an anglerfish, a sperm whale, the depth of the Titanic, foam cups crushed by pressure, the deepest fish ever filmed (8,336 m) and, at the very bottom of the Mariana Trench, a plastic bag. The full dive, zone by zone, is on the channel.",
+ "tags": [
+  "bottom of the ocean",
+  "what is at the bottom of the ocean",
+  "deep sea",
+  "mariana trench",
+  "ocean depth",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "formato": "que-pasaria-si",
+ "gancho": "Ten kilometers underwater, Dummy's helmet just made a cracking sound.",
+ "pantalla_gancho": "8 TONS PER INCH",
+ "idioma": "en",
+ "busquedas": [
+  "what is at the bottom of the ocean",
+  "deep sea creatures",
+  "how deep is the ocean"
+ ],
+ "fuentes": [
+  "NOAA Ocean Explorer, ocean zones and light — https://oceanexplorer.noaa.gov",
+  "Minderoo-UWA Deep Sea Research Centre, deepest fish filmed (8,336 m, 2022) — https://www.uwa.edu.au",
+  "Chiba et al. 2018, plastic bag at 10,898 m in the Mariana Trench, Marine Policy",
+  "NOAA, Titanic wreck depth (~3,800 m) — https://oceanexplorer.noaa.gov"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 10900,
+   "accion": "crujir",
+   "pantalla": "8 TONS PER INCH",
+   "texto": "Ten kilometers underwater, Dummy's helmet just made a cracking sound."
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "hundir",
+   "prof": 12,
+   "accion": "rojo",
+   "texto": "But it started weird. At ten meters, his red flag turned black."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 1000,
+   "accion": "apagar",
+   "pantalla": "NO SUNLIGHT",
+   "texto": "At one thousand meters, the sunlight is gone. Forever."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "texto": "Then a light comes closer. Behind it, an anglerfish with a lot of teeth."
+  },
+  {
+   "id": "05",
+   "emo": "emocion",
+   "escena": "hundir",
+   "prof": 2200,
+   "accion": "ballena",
+   "texto": "Next, a sperm whale glides past. Holding its breath. Hunting giant squid."
+  },
+  {
+   "id": "06",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "prof": 3800,
+   "accion": "barco",
+   "pantalla": "-3,800 M",
+   "texto": "At three thousand eight hundred meters, he passes the depth of the Titanic."
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "hundir",
+   "prof": 7000,
+   "accion": "vaso",
+   "texto": "Then the pressure shrinks the foam cups in his hand."
+  },
+  {
+   "id": "08",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "prof": 8300,
+   "accion": "caracol",
+   "pantalla": "8,336 M",
+   "texto": "At eight thousand meters, the deepest fish ever filmed. A snailfish."
+  },
+  {
+   "id": "09",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 10935,
+   "accion": "llegar",
+   "pantalla": "-10,935 M",
+   "texto": "Until the cable stops. The deepest place on Earth."
+  },
+  {
+   "id": "10",
+   "emo": "revelacion",
+   "escena": "fondo",
+   "prof": 10935,
+   "accion": "bolsa",
+   "texto": "And something white is waving in the dark. A plastic bag. Then the helmet cracks again."
+  }
+ ]
+}

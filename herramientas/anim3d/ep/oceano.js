@@ -173,7 +173,7 @@ const ALL = () => [sea.fish, sea.lantern, sea.chispas, sea.angler, sea.whale, se
 const _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _e = new THREE.Euler(), _s = new THREE.Vector3(1, 1, 1);
 
 function profDe(line, k) { // profundidad que enseña el medidor: de la frase anterior con «prof» a la de esta
-  const L = (window.__TL || {}).lineas || []; const idx = L.findIndex(x => x.id === line.id); let prev = 0;
+  const L = (window.__TL || {}).lineas || []; const idx = L.findIndex(x => x.id === line.id); let prev = idx <= 0 ? (line.prof ?? 0) : 0; // la 1.ª frase ya empieza a su profundidad (gancho)
   for (let j = idx - 1; j >= 0; j--) if (L[j].prof != null) { prev = L[j].prof; break; }
   const p = line.prof ?? prev; return lerp(prev > p ? p : prev, p, line.accion === 'subir' ? 1 - k * .1 : easeOut(clamp(k * 1.4)));
 }
