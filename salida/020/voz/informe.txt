@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+01  100%  109 Hz  grave 6%  timbre 2.3 dB  407s  «Dummy is tied to a fence, but the tornado is coming straight at him.»
+02  100%  119 Hz  grave 0%  timbre 1.6 dB  217s  «At 90 miles an hour, the barn door just leaves.»
+03  100%  TONO DISTINTO  109 Hz  grave 0%  timbre 3.6 dB  292s  «But the wind isn't the real danger. Everything it carries is.»
+04  100%  106 Hz  grave 2%  timbre 2.3 dB  1663s  «Then a piece of straw hits the post and sticks inside the wood.»
+05  92%  110 Hz  grave 6%  timbre 1.4 dB  107s  «Next, ice. Hailstones that can fall faster than 100 miles an hour.»
+06  100%  119 Hz  grave 0%  timbre 1.2 dB  172s  «A pickup truck tumbles past, upside down, radio still on.»
+07  100%  TONO DISTINTO  0 Hz  grave 0%  timbre 3.4 dB  262s  «until the post snaps.»
+08  100%  107 Hz  grave 3%  timbre 1.5 dB  477s  «Inside, the middle is hollow, a quiet tube with lightning jumping wall to wall.»
+09  100%  TONO DISTINTO  108 Hz  grave 24%  timbre 0.6 dB  1414s  «Then it spits him out over Oklahoma»
+10  95%  115 Hz  grave 0%  timbre 1.5 dB  307s  «He lands in a pile of hay, 400 meters away, so the professor ties him back to the fence.»
