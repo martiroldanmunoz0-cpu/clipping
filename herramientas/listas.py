@@ -65,8 +65,13 @@ def meter(yt, ep: dict, video_id: str, cache: dict | None = None) -> str:
     if "listas" not in cache:
         cache["listas"] = _listas(yt)
     t = titulo_lista(ep)
-    lid = cache["listas"].get(t) or cache["listas"].setdefault(t, _crear(yt, t))
-    dentro = cache.setdefault(lid, _dentro(yt, lid))
+    lid = cache["listas"].get(t)
+    if not lid:  # recién creada: YouTube tarda en dejar leerla (404), así que empieza vacía
+        lid = cache["listas"][t] = _crear(yt, t)
+        cache[lid] = set()
+    if lid not in cache:
+        cache[lid] = _dentro(yt, lid)
+    dentro = cache[lid]
     if video_id in dentro:
         return t
     item = {"snippet": {"playlistId": lid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}
