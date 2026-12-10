@@ -191,6 +191,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   uno nuevo), 11-dic (largo nuevo + 1 Short).
 - 2026-12-10 — Pide **analizar en qué momento se va la gente** de los vídeos y Shorts y **hacer algo para mejorarlo**
   (ofrece acceso a YouTube Analytics: ya lo tenemos, `diagnostico.py` lee la curva de retención de cada vídeo).
+- 2026-12-10 — **«Hazlo más corto»** y más ideas para subir mucho las visitas. Hecho: Shorts de ciencia máx. 40 s (ideal
+  25-35), historias máx. 50 s (gancho.py); 019 (42 s), 020 (34 s) y 022 (37 s) recortados y relanzados.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e

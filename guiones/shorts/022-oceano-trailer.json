@@ -46,7 +46,7 @@
    "escena": "hundir",
    "prof": 12,
    "accion": "rojo",
-   "texto": "But at ten meters, his red flag turns black. The ocean eats red first."
+   "texto": "But at ten meters, his red flag turns black."
   },
   {
    "id": "03",
@@ -67,14 +67,6 @@
   },
   {
    "id": "05",
-   "emo": "emocion",
-   "escena": "hundir",
-   "prof": 2200,
-   "accion": "ballena",
-   "texto": "Next, a sperm whale glides past. Holding its breath. Hunting giant squid."
-  },
-  {
-   "id": "06",
    "emo": "revelacion",
    "escena": "hundir",
    "prof": 3800,
@@ -83,7 +75,7 @@
    "texto": "At three thousand eight hundred meters, he passes the depth of the Titanic."
   },
   {
-   "id": "07",
+   "id": "06",
    "emo": "humor",
    "escena": "hundir",
    "prof": 7000,
@@ -91,7 +83,7 @@
    "texto": "Then the pressure shrinks the foam cups in his hand."
   },
   {
-   "id": "08",
+   "id": "07",
    "emo": "sorpresa",
    "escena": "hundir",
    "prof": 8300,
@@ -100,7 +92,7 @@
    "texto": "At eight thousand meters, the deepest fish ever filmed. A snailfish."
   },
   {
-   "id": "09",
+   "id": "08",
    "emo": "tension",
    "escena": "hundir",
    "prof": 10935,
@@ -109,7 +101,7 @@
    "texto": "Until his helmet cracks. And the cable stops. The deepest point on Earth."
   },
   {
-   "id": "10",
+   "id": "09",
    "emo": "revelacion",
    "escena": "fondo",
    "prof": 10935,

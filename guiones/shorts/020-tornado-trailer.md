@@ -10,22 +10,21 @@ busquedas: what if you got sucked into a tornado | inside a tornado | what happe
 |---|---|---|---|---|---|---|---|
 | 01 |  | [tension] Dummy is tied to a fence. But the tornado is coming straight at him. |  |  |  |  | campo; accion=viento, viento=120, pantalla=300 MPH WINDS |
 | 02 |  | [sorpresa] At ninety miles an hour, the barn door just leaves. |  |  |  |  | campo; accion=viento, viento=90, pantalla=EF1 |
-| 03 |  | [revelacion] But the wind isn't the real danger. Everything it carries is. |  |  |  |  | campo; accion=viento, viento=110 |
-| 04 |  | [sorpresa] Then a piece of straw hits the post. And sticks inside the wood. |  |  |  |  | campo; accion=paja, viento=130 |
-| 05 |  | [tension] Next, ice. Hailstones that can fall faster than a hundred miles an hour. |  |  |  |  | campo; accion=granizo, viento=150, pantalla=EF3 |
-| 06 |  | [humor] A pickup truck tumbles past. Upside down. Radio still on. |  |  |  |  | campo; accion=coche, viento=160 |
-| 07 |  | [tension] Until the post snaps. |  |  |  |  | campo; accion=romper, viento=200 |
-| 08 |  | [misterio] Inside, the middle is hollow. A quiet tube, with lightning jumping wall to wall. |  |  |  |  | dentro; accion=rayos, viento=260, pantalla=EF5 |
-| 09 |  | [sorpresa] Then it spits him out over Oklahoma. |  |  |  |  | vuelo; accion=volar |
-| 10 |  | [humor] He lands in a pile of hay, four hundred meters away. So the Professor ties him back to the fence. |  |  |  |  | campo; accion=caer, pantalla=412 M |
+| 03 |  | [sorpresa] Then a piece of straw hits the post. And sticks inside the wood. |  |  |  |  | campo; accion=paja, viento=130 |
+| 04 |  | [tension] Next, ice. Hailstones that can fall faster than a hundred miles an hour. |  |  |  |  | campo; accion=granizo, viento=150, pantalla=EF3 |
+| 05 |  | [humor] A pickup truck tumbles past. Upside down. Radio still on. |  |  |  |  | campo; accion=coche, viento=160 |
+| 06 |  | [tension] Until the post snaps. |  |  |  |  | campo; accion=romper, viento=200 |
+| 07 |  | [misterio] Inside, the middle is hollow. A quiet tube, with lightning jumping wall to wall. |  |  |  |  | dentro; accion=rayos, viento=260, pantalla=EF5 |
+| 08 |  | [sorpresa] Then it spits him out over Oklahoma. |  |  |  |  | vuelo; accion=volar |
+| 09 |  | [humor] He lands four hundred meters away. So the Professor ties him back to the fence. |  |  |  |  | campo; accion=caer, pantalla=412 M |
 
 ## Texto en pantalla
 
 - 01: 300 MPH WINDS
 - 02: EF1
-- 05: EF3
-- 08: EF5
-- 10: 412 M
+- 04: EF3
+- 07: EF5
+- 09: 412 M
 
 ## Fuentes
 

@@ -142,12 +142,13 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
             t += dl
         if ep.get("formato") == "historia":
             # historias: el usuario pidió que duren más (5 dic.): 45-65 s
-            if seg > 75:
-                err.append(f"dura ≈{seg:.0f} s: en historias máx. 75 s")
-        elif seg > 50:
-            err.append(f"dura ≈{seg:.0f} s: máx. 50 s (ideal 25-40); recorta datos, no la acción")
+            # 10-dic (datos: 40 s = 74 % visto, 64 s = 43 %; el usuario: «hazlo más corto»): máx. 50 s
+            if seg > 50:
+                err.append(f"dura ≈{seg:.0f} s: en historias máx. 50 s (ideal 35-45)")
         elif seg > 40:
-            avi.append(f"dura ≈{seg:.0f} s: ideal 25-40 s")
+            err.append(f"dura ≈{seg:.0f} s: máx. 40 s (ideal 25-35); recorta datos, no la acción")
+        elif seg > 35:
+            avi.append(f"dura ≈{seg:.0f} s: ideal 25-35 s")
         # re-gancho: un giro cada ~10 s
         t, ultimo, huecos = 0.0, 0.0, []
         for l in L[1:]:
