@@ -286,6 +286,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Retención (10-dic)**: la gente se va entre el segundo 3 y el 15 (contexto/flash atrás). Regla «zona de fuga» en
+      gancho.py (docs/jaula-1000.md §6). A los 2-3 días, comparar con Analytics los Shorts nuevos (019, 020, 022) con los viejos.
+- [ ] Largo 021 agujero negro: motor `ep/agujero.js` hecho (sin probar); falta guion (con la regla de 30 s) y producirlo.
+- [ ] Usuario: aprobar en «Aprobar» 019 (new kid 3), 020 (tráiler tornado) y 022 (tráiler océano, rehecho 10-dic).
 - [ ] **Calendario 8–9 dic** (rama claude/affectionate-bohr-j8gdn7, todo en producción, revisar al acabar y aprobar):
       8-dic: Shorts **017 new kid parte 2** (A: Lily → invitación a la fiesta; A/B: GO TO THE PARTY / STAY WITH LILY) y
       **018 brainrot parte 2** (B: sigue andando → persecución, plátano, láser; A/B: SET A TRAP / HIDE THE PIZZA), 13:00 y 19:00 España.
@@ -344,6 +348,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-10: **retención con YouTube Analytics** (ya funcionaba: `diagnostico.py`). Todos los Shorts caen a su peor nivel
+  vs. similares entre el s 3 y el 15 por contexto/preparación/flash atrás; el 005 (acción continua) no. Largos: -60 % en
+  30 s al pasar al plató. Regla nueva en gancho.py (zona de fuga 3–15 s; largos > 016 sin plató en 30 s). 022 reescrito en
+  orden cronológico y relanzado. 019/020/022 producidos el 9-dic (Releases).
 - 2026-12-07: largo 016 «Dropping a Crash Test Dummy Into a Tornado» (motor ep/tornado.js) en producción. Shorts 017
   (escuela: escena «mesa» con Sam, Priya, la planta Kevin e invitación) y 018 (brainrot: planos nocturnos nuevos) escritos,
   revisados en fotogramas y en producción. Pantalla A/B: «MOST VOTES = PART N» según `parte` (voz.py la pasa al timeline).
