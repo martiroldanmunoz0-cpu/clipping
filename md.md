@@ -199,6 +199,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   que empiezan en acción** (sin laboratorio en los primeros 30 s); **(6) listas de reproducción por serie** + voto A/B en la
   descripción y comentario de voto (`herramientas/listas.py`, al publicar y en cada diagnóstico); **(7) cerrar series flojas**
   (trabajo/primer-dia: no hay parte 2) y repetir lo que funciona (chico nuevo, brainrot, desastres/miedo).
+- 2026-12-10 — Duda de las **23:00** para el 3.er Short (le parece tarde). **Series: seguimos solo con la del chico
+  nuevo** (chico-nuevo); el resto de Shorts, ciencia/tráileres. El usuario sube él mismo desde el panel cuando le diga
+  que las versiones nuevas (cortas) están listas.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
