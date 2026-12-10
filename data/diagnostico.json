@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10T18:54:16.374264+00:00",
+ "fecha": "2026-12-10T20:36:40.879969+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
@@ -203,8 +203,8 @@
    "duracion": "PT37S",
    "publicado": "2026-12-10T17:00:01Z",
    "estadisticas": {
-    "viewCount": "305",
-    "likeCount": "14",
+    "viewCount": "502",
+    "likeCount": "23",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -323,7 +323,7 @@
    "duracion": "PT1M1S",
    "publicado": "2026-12-08T12:00:23Z",
    "estadisticas": {
-    "viewCount": "1220",
+    "viewCount": "1221",
     "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -372,7 +372,7 @@
    "duracion": "PT1M4S",
    "publicado": "2026-12-08T18:00:26Z",
    "estadisticas": {
-    "viewCount": "258",
+    "viewCount": "263",
     "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -381,55 +381,73 @@
    "problemas": []
   }
  ],
+ "listas": [
+  "001-kola-superdeep → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "002-centro-de-la-tierra → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "003-todos-los-planetas → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "004-fosa-de-las-marianas → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "005-agujero-que-atraviesa-la-tierra → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "007-caida-desde-el-espacio → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "008-volcan → What If… Science (Dummy Tries It)",
+  "006-saturno-flota → What If… Science (Dummy Tries It)",
+  "010-salto-desde-el-espacio → What If… Science (Dummy Tries It)",
+  "015-fondo-del-oceano → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "016-tornado → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "013-in-this-town-brainrot → In This Town… (Brainrot Series)",
+  "012-primer-dia-parte-1 → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLHGFr-yXzYrA&maxResults=50&alt=",
+  "014-chico-nuevo-parte-1 → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLQTnlwEYkAFQ&maxResults=50&alt=",
+  "017-chico-nuevo-parte-2 → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLQTnlwEYkAFQ&maxResults=50&alt=",
+  "018-in-this-town-brainrot-parte-2 → In This Town… (Brainrot Series)"
+ ],
  "analitica": {
   "por_video": [
    {
     "video": "nBbQJ8WQ-gc",
-    "views": 1418,
-    "engagedViews": 846,
-    "estimatedMinutesWatched": 680,
+    "views": 1428,
+    "engagedViews": 853,
+    "estimatedMinutesWatched": 684,
     "averageViewDuration": 42,
-    "averageViewPercentage": 57.31,
+    "averageViewPercentage": 57.3,
     "likes": 21,
     "shares": 0,
     "subscribersGained": 4
    },
    {
     "video": "UiFEKCW9ebc",
-    "views": 1386,
-    "engagedViews": 908,
-    "estimatedMinutesWatched": 457,
+    "views": 1396,
+    "engagedViews": 915,
+    "estimatedMinutesWatched": 459,
     "averageViewDuration": 27,
-    "averageViewPercentage": 42.72,
+    "averageViewPercentage": 42.59,
     "likes": 15,
     "shares": 0,
     "subscribersGained": 3
    },
    {
     "video": "qu0-EyDrp8U",
-    "views": 1361,
-    "engagedViews": 708,
+    "views": 1363,
+    "engagedViews": 710,
     "estimatedMinutesWatched": 373,
     "averageViewDuration": 28,
-    "averageViewPercentage": 63.83,
+    "averageViewPercentage": 63.78,
     "likes": 23,
     "shares": 0,
     "subscribersGained": 3
    },
    {
     "video": "VrzwaoByaVA",
-    "views": 1289,
-    "engagedViews": 564,
+    "views": 1294,
+    "engagedViews": 567,
     "estimatedMinutesWatched": 316,
     "averageViewDuration": 29,
-    "averageViewPercentage": 74.25,
+    "averageViewPercentage": 73.95,
     "likes": 18,
     "shares": 0,
     "subscribersGained": 3
    },
    {
     "video": "QvQxut0oab0",
-    "views": 1245,
+    "views": 1247,
     "engagedViews": 710,
     "estimatedMinutesWatched": 311,
     "averageViewDuration": 23,
@@ -439,13 +457,46 @@
     "subscribersGained": 1
    },
    {
+    "video": "Et3_heYEdCo",
+    "views": 1214,
+    "engagedViews": 651,
+    "estimatedMinutesWatched": 366,
+    "averageViewDuration": 30,
+    "averageViewPercentage": 50.75999999999999,
+    "likes": 12,
+    "shares": 0,
+    "subscribersGained": 2
+   },
+   {
     "video": "uooDmz9laNA",
-    "views": 649,
+    "views": 650,
     "engagedViews": 272,
     "estimatedMinutesWatched": 155,
     "averageViewDuration": 30,
     "averageViewPercentage": 57.56,
     "likes": 11,
+    "shares": 0,
+    "subscribersGained": 0
+   },
+   {
+    "video": "zZkvWH8bJh4",
+    "views": 181,
+    "engagedViews": 59,
+    "estimatedMinutesWatched": 26,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 35.19,
+    "likes": 2,
+    "shares": 0,
+    "subscribersGained": 1
+   },
+   {
+    "video": "hLAzBoaiXCc",
+    "views": 78,
+    "engagedViews": 48,
+    "estimatedMinutesWatched": 35,
+    "averageViewDuration": 40,
+    "averageViewPercentage": 56.91,
+    "likes": 2,
     "shares": 0,
     "subscribersGained": 0
    },
@@ -457,17 +508,6 @@
     "averageViewDuration": 62,
     "averageViewPercentage": 12.86,
     "likes": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   },
-   {
-    "video": "hLAzBoaiXCc",
-    "views": 40,
-    "engagedViews": 23,
-    "estimatedMinutesWatched": 17,
-    "averageViewDuration": 40,
-    "averageViewPercentage": 55.669999999999995,
-    "likes": 1,
     "shares": 0,
     "subscribersGained": 0
    },
@@ -531,15 +571,15 @@
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
-    "views": 12,
-    "engagedViews": 4,
+    "views": 26,
+    "engagedViews": 15,
     "averageViewDuration": 19
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
-    "views": 335,
-    "engagedViews": 178,
-    "averageViewDuration": 26
+    "views": 406,
+    "engagedViews": 211,
+    "averageViewDuration": 32
    },
    {
     "insightTrafficSourceType": "RELATED_VIDEO",
@@ -549,9 +589,9 @@
    },
    {
     "insightTrafficSourceType": "YT_OTHER_PAGE",
-    "views": 19,
-    "engagedViews": 12,
-    "averageViewDuration": 26
+    "views": 25,
+    "engagedViews": 16,
+    "averageViewDuration": 25
    },
    {
     "insightTrafficSourceType": "EXT_URL",
@@ -561,8 +601,8 @@
    },
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 7007,
-    "engagedViews": 3826,
+    "views": 8379,
+    "engagedViews": 4532,
     "averageViewDuration": 30
    },
    {
@@ -575,7 +615,7 @@
   "pais": [
    {
     "country": "US",
-    "views": 4436,
+    "views": 5369,
     "averageViewDuration": 29
    },
    {
@@ -585,8 +625,8 @@
    },
    {
     "country": "PH",
-    "views": 423,
-    "averageViewDuration": 47
+    "views": 557,
+    "averageViewDuration": 40
    },
    {
     "country": "CA",
@@ -605,8 +645,8 @@
    },
    {
     "country": "ZA",
-    "views": 70,
-    "averageViewDuration": 28
+    "views": 97,
+    "averageViewDuration": 30
    },
    {
     "country": "ID",
@@ -622,62 +662,62 @@
   "dispositivo": [
    {
     "deviceType": "DESKTOP",
-    "views": 212
+    "views": 243
    },
    {
     "deviceType": "TV",
-    "views": 1273
+    "views": 1477
    },
    {
     "deviceType": "MOBILE",
-    "views": 4249
+    "views": 5154
    },
    {
     "deviceType": "TABLET",
-    "views": 1693
+    "views": 2013
    }
   ],
   "retencion": {
    "001-kola-superdeep": [
     {
      "t": 0.01,
-     "quedan": 1.372,
+     "quedan": 1.37,
      "vs_similares": 0.624
     },
     {
      "t": 0.06,
      "quedan": 1.189,
-     "vs_similares": 0.485
+     "vs_similares": 0.484
     },
     {
      "t": 0.11,
      "quedan": 1.055,
-     "vs_similares": 0.414
+     "vs_similares": 0.413
     },
     {
      "t": 0.16,
-     "quedan": 0.888,
+     "quedan": 0.887,
      "vs_similares": 0.372
     },
     {
      "t": 0.21,
      "quedan": 0.758,
-     "vs_similares": 0.357
+     "vs_similares": 0.356
     },
     {
      "t": 0.26,
      "quedan": 0.73,
-     "vs_similares": 0.356
+     "vs_similares": 0.355
     },
     {
      "t": 0.31,
-     "quedan": 0.708,
-     "vs_similares": 0.362
+     "quedan": 0.707,
+     "vs_similares": 0.361
     },
     {
      "t": 0.36,
-     "quedan": 0.684,
-     "vs_similares": 0.374
+     "quedan": 0.683,
+     "vs_similares": 0.373
     },
     {
      "t": 0.41,
@@ -686,7 +726,7 @@
     },
     {
      "t": 0.46,
-     "quedan": 0.588,
+     "quedan": 0.587,
      "vs_similares": 0.418
     },
     {
@@ -702,42 +742,42 @@
     {
      "t": 0.61,
      "quedan": 0.541,
-     "vs_similares": 0.533
+     "vs_similares": 0.531
     },
     {
      "t": 0.66,
      "quedan": 0.525,
-     "vs_similares": 0.58
+     "vs_similares": 0.578
     },
     {
      "t": 0.71,
      "quedan": 0.514,
-     "vs_similares": 0.616
+     "vs_similares": 0.614
     },
     {
      "t": 0.76,
      "quedan": 0.506,
-     "vs_similares": 0.632
+     "vs_similares": 0.63
     },
     {
      "t": 0.81,
-     "quedan": 0.493,
-     "vs_similares": 0.628
+     "quedan": 0.491,
+     "vs_similares": 0.627
     },
     {
      "t": 0.86,
-     "quedan": 0.477,
-     "vs_similares": 0.618
+     "quedan": 0.476,
+     "vs_similares": 0.617
     },
     {
      "t": 0.91,
-     "quedan": 0.418,
-     "vs_similares": 0.612
+     "quedan": 0.417,
+     "vs_similares": 0.611
     },
     {
      "t": 0.96,
-     "quedan": 0.388,
-     "vs_similares": 0.631
+     "quedan": 0.387,
+     "vs_similares": 0.63
     }
    ],
    "002-centro-de-la-tierra": [],
@@ -948,102 +988,102 @@
    "005-agujero-que-atraviesa-la-tierra": [
     {
      "t": 0.01,
-     "quedan": 1.482,
+     "quedan": 1.48,
      "vs_similares": 0.63
     },
     {
      "t": 0.06,
-     "quedan": 1.39,
+     "quedan": 1.388,
      "vs_similares": 0.505
     },
     {
      "t": 0.11,
-     "quedan": 1.349,
+     "quedan": 1.347,
      "vs_similares": 0.494
     },
     {
      "t": 0.16,
-     "quedan": 1.087,
+     "quedan": 1.085,
      "vs_similares": 0.497
     },
     {
      "t": 0.21,
-     "quedan": 0.984,
+     "quedan": 0.981,
      "vs_similares": 0.499
     },
     {
      "t": 0.26,
-     "quedan": 0.883,
+     "quedan": 0.878,
      "vs_similares": 0.499
     },
     {
      "t": 0.31,
-     "quedan": 0.791,
+     "quedan": 0.787,
      "vs_similares": 0.499
     },
     {
      "t": 0.36,
-     "quedan": 0.727,
+     "quedan": 0.723,
      "vs_similares": 0.5
     },
     {
      "t": 0.41,
-     "quedan": 0.7,
+     "quedan": 0.697,
      "vs_similares": 0.5
     },
     {
      "t": 0.46,
-     "quedan": 0.686,
+     "quedan": 0.682,
      "vs_similares": 0.5
     },
     {
      "t": 0.51,
-     "quedan": 0.656,
-     "vs_similares": 0.505
+     "quedan": 0.653,
+     "vs_similares": 0.504
     },
     {
      "t": 0.56,
-     "quedan": 0.619,
-     "vs_similares": 0.516
+     "quedan": 0.615,
+     "vs_similares": 0.515
     },
     {
      "t": 0.61,
-     "quedan": 0.608,
+     "quedan": 0.605,
      "vs_similares": 0.533
     },
     {
      "t": 0.66,
-     "quedan": 0.59,
+     "quedan": 0.587,
      "vs_similares": 0.566
     },
     {
      "t": 0.71,
-     "quedan": 0.567,
+     "quedan": 0.564,
      "vs_similares": 0.624
     },
     {
      "t": 0.76,
-     "quedan": 0.553,
+     "quedan": 0.55,
      "vs_similares": 0.698
     },
     {
      "t": 0.81,
-     "quedan": 0.537,
+     "quedan": 0.534,
      "vs_similares": 0.753
     },
     {
      "t": 0.86,
-     "quedan": 0.523,
+     "quedan": 0.52,
      "vs_similares": 0.783
     },
     {
      "t": 0.91,
-     "quedan": 0.507,
+     "quedan": 0.504,
      "vs_similares": 0.799
     },
     {
      "t": 0.96,
-     "quedan": 0.493,
+     "quedan": 0.49,
      "vs_similares": 0.805
     }
    ],
@@ -1256,313 +1296,515 @@
    "013-in-this-town-brainrot": [
     {
      "t": 0.01,
-     "quedan": 1.349,
+     "quedan": 1.348,
      "vs_similares": 0.645
     },
     {
      "t": 0.06,
-     "quedan": 1.129,
-     "vs_similares": 0.467
+     "quedan": 1.127,
+     "vs_similares": 0.466
     },
     {
      "t": 0.11,
      "quedan": 0.889,
-     "vs_similares": 0.42
-    },
-    {
-     "t": 0.16,
-     "quedan": 0.802,
-     "vs_similares": 0.417
-    },
-    {
-     "t": 0.21,
-     "quedan": 0.742,
-     "vs_similares": 0.416
-    },
-    {
-     "t": 0.26,
-     "quedan": 0.67,
      "vs_similares": 0.419
     },
     {
+     "t": 0.16,
+     "quedan": 0.803,
+     "vs_similares": 0.416
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.741,
+     "vs_similares": 0.414
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.671,
+     "vs_similares": 0.417
+    },
+    {
      "t": 0.31,
-     "quedan": 0.611,
-     "vs_similares": 0.43
+     "quedan": 0.612,
+     "vs_similares": 0.429
     },
     {
      "t": 0.36,
-     "quedan": 0.566,
-     "vs_similares": 0.444
+     "quedan": 0.567,
+     "vs_similares": 0.443
     },
     {
      "t": 0.41,
-     "quedan": 0.534,
-     "vs_similares": 0.473
+     "quedan": 0.536,
+     "vs_similares": 0.471
     },
     {
      "t": 0.46,
      "quedan": 0.499,
-     "vs_similares": 0.507
+     "vs_similares": 0.504
     },
     {
      "t": 0.51,
-     "quedan": 0.47,
-     "vs_similares": 0.574
+     "quedan": 0.471,
+     "vs_similares": 0.568
     },
     {
      "t": 0.56,
-     "quedan": 0.458,
-     "vs_similares": 0.683
+     "quedan": 0.459,
+     "vs_similares": 0.675
     },
     {
      "t": 0.61,
-     "quedan": 0.451,
-     "vs_similares": 0.779
+     "quedan": 0.45,
+     "vs_similares": 0.771
     },
     {
      "t": 0.66,
-     "quedan": 0.443,
-     "vs_similares": 0.83
+     "quedan": 0.442,
+     "vs_similares": 0.824
     },
     {
      "t": 0.71,
-     "quedan": 0.438,
-     "vs_similares": 0.852
+     "quedan": 0.437,
+     "vs_similares": 0.848
     },
     {
      "t": 0.76,
-     "quedan": 0.433,
-     "vs_similares": 0.855
+     "quedan": 0.432,
+     "vs_similares": 0.853
     },
     {
      "t": 0.81,
-     "quedan": 0.432,
+     "quedan": 0.431,
      "vs_similares": 0.831
     },
     {
      "t": 0.86,
-     "quedan": 0.425,
-     "vs_similares": 0.771
+     "quedan": 0.424,
+     "vs_similares": 0.772
     },
     {
      "t": 0.91,
-     "quedan": 0.424,
-     "vs_similares": 0.71
+     "quedan": 0.423,
+     "vs_similares": 0.711
     },
     {
      "t": 0.96,
-     "quedan": 0.398,
-     "vs_similares": 0.68
+     "quedan": 0.397,
+     "vs_similares": 0.681
     }
    ],
    "012-primer-dia-parte-1": [
     {
      "t": 0.01,
-     "quedan": 1.043,
-     "vs_similares": 0.345
+     "quedan": 1.085,
+     "vs_similares": 0.445
     },
     {
      "t": 0.06,
-     "quedan": 1,
-     "vs_similares": 0.198
+     "quedan": 1.043,
+     "vs_similares": 0.286
     },
     {
      "t": 0.11,
-     "quedan": 0.826,
-     "vs_similares": 0.171
+     "quedan": 0.894,
+     "vs_similares": 0.262
     },
     {
      "t": 0.16,
-     "quedan": 0.652,
-     "vs_similares": 0.165
+     "quedan": 0.766,
+     "vs_similares": 0.283
     },
     {
      "t": 0.21,
-     "quedan": 0.609,
-     "vs_similares": 0.185
+     "quedan": 0.66,
+     "vs_similares": 0.314
     },
     {
      "t": 0.26,
-     "quedan": 0.609,
-     "vs_similares": 0.246
+     "quedan": 0.66,
+     "vs_similares": 0.365
     },
     {
      "t": 0.31,
-     "quedan": 0.609,
-     "vs_similares": 0.344
+     "quedan": 0.66,
+     "vs_similares": 0.418
     },
     {
      "t": 0.36,
-     "quedan": 0.609,
-     "vs_similares": 0.38
+     "quedan": 0.617,
+     "vs_similares": 0.443
     },
     {
      "t": 0.41,
-     "quedan": 0.609,
-     "vs_similares": 0.322
+     "quedan": 0.596,
+     "vs_similares": 0.444
     },
     {
      "t": 0.46,
-     "quedan": 0.609,
-     "vs_similares": 0.221
+     "quedan": 0.596,
+     "vs_similares": 0.425
     },
     {
      "t": 0.51,
-     "quedan": 0.565,
-     "vs_similares": 0.162
+     "quedan": 0.575,
+     "vs_similares": 0.423
     },
     {
      "t": 0.56,
-     "quedan": 0.478,
-     "vs_similares": 0.172
+     "quedan": 0.511,
+     "vs_similares": 0.47
     },
     {
      "t": 0.61,
-     "quedan": 0.478,
-     "vs_similares": 0.244
+     "quedan": 0.489,
+     "vs_similares": 0.549
     },
     {
      "t": 0.66,
-     "quedan": 0.435,
-     "vs_similares": 0.323
+     "quedan": 0.468,
+     "vs_similares": 0.623
     },
     {
      "t": 0.71,
-     "quedan": 0.435,
-     "vs_similares": 0.387
+     "quedan": 0.447,
+     "vs_similares": 0.658
     },
     {
      "t": 0.76,
-     "quedan": 0.435,
-     "vs_similares": 0.395
+     "quedan": 0.447,
+     "vs_similares": 0.628
     },
     {
      "t": 0.81,
-     "quedan": 0.435,
-     "vs_similares": 0.34
+     "quedan": 0.447,
+     "vs_similares": 0.534
     },
     {
      "t": 0.86,
-     "quedan": 0.435,
-     "vs_similares": 0.27
+     "quedan": 0.447,
+     "vs_similares": 0.464
     },
     {
      "t": 0.91,
-     "quedan": 0.348,
-     "vs_similares": 0.236
+     "quedan": 0.362,
+     "vs_similares": 0.475
     },
     {
      "t": 0.96,
-     "quedan": 0.304,
-     "vs_similares": 0.226
+     "quedan": 0.298,
+     "vs_similares": 0.524
     }
    ],
    "014-chico-nuevo-parte-1": [
     {
      "t": 0.01,
-     "quedan": 1.127,
-     "vs_similares": 0.483
+     "quedan": 1.126,
+     "vs_similares": 0.481
     },
     {
      "t": 0.06,
-     "quedan": 1.09,
-     "vs_similares": 0.306
+     "quedan": 1.088,
+     "vs_similares": 0.304
     },
     {
      "t": 0.11,
-     "quedan": 0.926,
-     "vs_similares": 0.275
+     "quedan": 0.924,
+     "vs_similares": 0.274
     },
     {
      "t": 0.16,
-     "quedan": 0.775,
-     "vs_similares": 0.282
+     "quedan": 0.773,
+     "vs_similares": 0.281
     },
     {
      "t": 0.21,
      "quedan": 0.624,
-     "vs_similares": 0.303
+     "vs_similares": 0.302
     },
     {
      "t": 0.26,
-     "quedan": 0.537,
-     "vs_similares": 0.322
+     "quedan": 0.536,
+     "vs_similares": 0.321
     },
     {
      "t": 0.31,
-     "quedan": 0.469,
-     "vs_similares": 0.339
+     "quedan": 0.467,
+     "vs_similares": 0.338
     },
     {
      "t": 0.36,
-     "quedan": 0.432,
-     "vs_similares": 0.358
+     "quedan": 0.43,
+     "vs_similares": 0.357
     },
     {
      "t": 0.41,
-     "quedan": 0.375,
-     "vs_similares": 0.381
+     "quedan": 0.373,
+     "vs_similares": 0.38
     },
     {
      "t": 0.46,
-     "quedan": 0.349,
-     "vs_similares": 0.405
+     "quedan": 0.348,
+     "vs_similares": 0.404
     },
     {
      "t": 0.51,
-     "quedan": 0.319,
-     "vs_similares": 0.422
+     "quedan": 0.318,
+     "vs_similares": 0.421
     },
     {
      "t": 0.56,
-     "quedan": 0.303,
-     "vs_similares": 0.442
+     "quedan": 0.301,
+     "vs_similares": 0.44
     },
     {
      "t": 0.61,
-     "quedan": 0.274,
-     "vs_similares": 0.477
+     "quedan": 0.273,
+     "vs_similares": 0.475
     },
     {
      "t": 0.66,
-     "quedan": 0.249,
-     "vs_similares": 0.542
+     "quedan": 0.247,
+     "vs_similares": 0.54
     },
     {
      "t": 0.71,
-     "quedan": 0.238,
-     "vs_similares": 0.614
+     "quedan": 0.236,
+     "vs_similares": 0.612
     },
     {
      "t": 0.76,
-     "quedan": 0.229,
-     "vs_similares": 0.672
+     "quedan": 0.227,
+     "vs_similares": 0.669
     },
     {
      "t": 0.81,
-     "quedan": 0.219,
-     "vs_similares": 0.722
+     "quedan": 0.217,
+     "vs_similares": 0.721
     },
     {
      "t": 0.86,
-     "quedan": 0.211,
-     "vs_similares": 0.738
+     "quedan": 0.209,
+     "vs_similares": 0.737
     },
     {
      "t": 0.91,
-     "quedan": 0.203,
+     "quedan": 0.202,
      "vs_similares": 0.724
     },
     {
      "t": 0.96,
-     "quedan": 0.182,
+     "quedan": 0.181,
      "vs_similares": 0.718
     }
    ],
    "015-fondo-del-oceano": [],
-   "017-chico-nuevo-parte-2": [],
+   "017-chico-nuevo-parte-2": [
+    {
+     "t": 0.01,
+     "quedan": 1.243,
+     "vs_similares": 0.594
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.164,
+     "vs_similares": 0.431
+    },
+    {
+     "t": 0.11,
+     "quedan": 0.895,
+     "vs_similares": 0.427
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.751,
+     "vs_similares": 0.441
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.639,
+     "vs_similares": 0.454
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.565,
+     "vs_similares": 0.469
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.513,
+     "vs_similares": 0.487
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.469,
+     "vs_similares": 0.503
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.45,
+     "vs_similares": 0.528
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.438,
+     "vs_similares": 0.558
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.419,
+     "vs_similares": 0.591
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.405,
+     "vs_similares": 0.638
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.386,
+     "vs_similares": 0.699
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.372,
+     "vs_similares": 0.758
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.362,
+     "vs_similares": 0.797
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.353,
+     "vs_similares": 0.821
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.34,
+     "vs_similares": 0.832
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.333,
+     "vs_similares": 0.812
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.321,
+     "vs_similares": 0.781
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.283,
+     "vs_similares": 0.756
+    }
+   ],
    "016-tornado": [],
-   "018-in-this-town-brainrot-parte-2": []
+   "018-in-this-town-brainrot-parte-2": [
+    {
+     "t": 0.01,
+     "quedan": 1.102,
+     "vs_similares": 0.464
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.068,
+     "vs_similares": 0.301
+    },
+    {
+     "t": 0.11,
+     "quedan": 0.966,
+     "vs_similares": 0.333
+    },
+    {
+     "t": 0.16,
+     "quedan": 0.61,
+     "vs_similares": 0.363
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.491,
+     "vs_similares": 0.408
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.407,
+     "vs_similares": 0.444
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.322,
+     "vs_similares": 0.464
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.305,
+     "vs_similares": 0.439
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.254,
+     "vs_similares": 0.396
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.237,
+     "vs_similares": 0.426
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.237,
+     "vs_similares": 0.466
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.203,
+     "vs_similares": 0.475
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.186,
+     "vs_similares": 0.515
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.186,
+     "vs_similares": 0.594
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.186,
+     "vs_similares": 0.642
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.169,
+     "vs_similares": 0.661
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.169,
+     "vs_similares": 0.662
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.169,
+     "vs_similares": 0.641
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.152,
+     "vs_similares": 0.614
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.136,
+     "vs_similares": 0.62
+    }
+   ]
   },
   "trafico_por_video": {
    "001-kola-superdeep": [
@@ -1573,8 +1815,8 @@
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 1,
-     "engagedViews": 0
+     "views": 2,
+     "engagedViews": 1
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
@@ -1588,8 +1830,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1308,
-     "engagedViews": 680
+     "views": 1309,
+     "engagedViews": 681
     }
    ],
    "002-centro-de-la-tierra": [
@@ -1624,7 +1866,7 @@
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 5,
+     "views": 6,
      "engagedViews": 2
     },
     {
@@ -1650,6 +1892,11 @@
      "engagedViews": 0
     },
     {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 1,
+     "engagedViews": 1
+    },
+    {
      "insightTrafficSourceType": "YT_SEARCH",
      "views": 34,
      "engagedViews": 16
@@ -1661,8 +1908,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1249,
-     "engagedViews": 544
+     "views": 1253,
+     "engagedViews": 546
     },
     {
      "insightTrafficSourceType": "SOUND_PAGE",
@@ -1695,6 +1942,11 @@
      "engagedViews": 0
     },
     {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
      "insightTrafficSourceType": "YT_SEARCH",
      "views": 46,
      "engagedViews": 24
@@ -1706,7 +1958,7 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1197,
+     "views": 1198,
      "engagedViews": 684
     }
    ],
@@ -1725,18 +1977,18 @@
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 2,
-     "engagedViews": 2
+     "views": 4,
+     "engagedViews": 4
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 115,
-     "engagedViews": 67
+     "views": 120,
+     "engagedViews": 71
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1293,
-     "engagedViews": 771
+     "views": 1296,
+     "engagedViews": 772
     }
    ],
    "012-primer-dia-parte-1": [
@@ -1746,14 +1998,24 @@
      "engagedViews": 0
     },
     {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 2,
+     "engagedViews": 1
+    },
+    {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 6,
-     "engagedViews": 3
+     "views": 14,
+     "engagedViews": 7
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 1,
+     "engagedViews": 1
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 34,
-     "engagedViews": 20
+     "views": 61,
+     "engagedViews": 39
     }
    ],
    "014-chico-nuevo-parte-1": [
@@ -1764,18 +2026,18 @@
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 0,
-     "engagedViews": 0
+     "views": 2,
+     "engagedViews": 2
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 61,
-     "engagedViews": 32
+     "views": 68,
+     "engagedViews": 36
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 6,
-     "engagedViews": 4
+     "views": 7,
+     "engagedViews": 5
     },
     {
      "insightTrafficSourceType": "EXT_URL",
@@ -1800,9 +2062,61 @@
      "engagedViews": 1
     }
    ],
-   "017-chico-nuevo-parte-2": [],
+   "017-chico-nuevo-parte-2": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 2,
+     "engagedViews": 2
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 42,
+     "engagedViews": 19
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 3,
+     "engagedViews": 1
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 1167,
+     "engagedViews": 629
+    }
+   ],
    "016-tornado": [],
-   "018-in-this-town-brainrot-parte-2": []
+   "018-in-this-town-brainrot-parte-2": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 2,
+     "engagedViews": 2
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 9,
+     "engagedViews": 2
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 1,
+     "engagedViews": 1
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 169,
+     "engagedViews": 54
+    }
+   ]
   }
  }
 }
