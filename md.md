@@ -202,6 +202,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-10 — Duda de las **23:00** para el 3.er Short (le parece tarde). **Series: seguimos solo con la del chico
   nuevo** (chico-nuevo); el resto de Shorts, ciencia/tráileres. El usuario sube él mismo desde el panel cuando le diga
   que las versiones nuevas (cortas) están listas.
+- 2026-12-10 — **Si lo que pide el usuario no va a funcionar, o lo que propongo yo es más correcto, DECÍRSELO** (con
+  razones y datos, y solo si de verdad tengo razón). Si después de eso insiste, se hace como él dice.
+- 2026-12-10 — **Series activas: solo 2 — chico nuevo (chico-nuevo) y brainrot (in-this-town-brainrot)**. El resto, cerradas.
+  Horarios aceptados: 3 Shorts/día a las 13:00, 19:00 y 23:00 España. Subidos: 022 hoy 23:00, 020 el 11-dic 13:00.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
