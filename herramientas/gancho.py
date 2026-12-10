@@ -36,6 +36,20 @@ GIRO = re.compile(r"\b(but|until|except|problem|then|so he|so dummy|so the profe
                   r"turns out|here's the|the strangest|the crazy part|wrong|forgot|yet|instead|next|ruins)\b", re.I)
 PROMESA = re.compile(r"\b(strangest|worst|last part|can't|won't|never|until|but|how|why|what|which|only one|"
                      r"forgot|problem)\b", re.I)
+# ZONA DE FUGA (datos reales de YouTube Analytics, 10 dic. 2026, docs/jaula-1000.md §Retención): en TODOS los Shorts la
+# retención cae a su peor nivel frente a Shorts parecidos entre el segundo 3 y el 15 (percentil 28-42), justo cuando el
+# guion para la acción para contar contexto: historia («The Soviets drilled it…»), preparación («The Professor tied it…»),
+# flash atrás («This morning…», «Last night…») o el catálogo de reglas/criaturas. El único que no cae (005) sigue
+# escalando la misma acción del gancho. Los finales y el A/B funcionan (percentil 63-86): el problema es el arranque.
+ATRAS = re.compile(r"\b(this morning|last night|yesterday|earlier( today)?|years? ago|minutes ago|hours ago|back then|"
+                   r"it (all )?started|before (that|this)|for (almost |nearly |over |about )?(\w+ )?(years|decades)|"
+                   r"here'?s the plan|the professor (wants|sends|tied|ties|decides|built|asks)|so naturally|"
+                   r"every (morning|day|night)|the (common|rare|cheap) ones|was (built|dug|drilled|made)|"
+                   r"(was|were) (born|founded|discovered))\b", re.I)
+EXPLICA = re.compile(r"\b(because|which means|is called|are called|is made of|weighs|that's why|in other words)\b", re.I)
+FUGA_S = 15        # Shorts: de 3 a 15 s, solo la acción del gancho escalando
+FUGA_L = 30        # largos: los primeros 30 s, sin plató ni plan
+
 VACIAS = {"the", "a", "an", "of", "in", "on", "to", "you", "your", "if", "what", "would", "and", "it", "is", "into",
           "through", "every", "at", "for", "with", "from", "that", "this", "he", "she", "they", "be", "was", "do"}
 
@@ -106,6 +120,26 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
         l2 = L[1]["texto"] if len(L) > 1 else ""
         if FECHA.search(l2) or CONTEXTO.search(l2):
             err.append(f"línea {L[1]['id']}: contexto/historia en el segundo 3-6; muévelo al final (el «es real» va al final)")
+        # zona de fuga 3-15 s: nada de contexto, preparación, flash atrás ni catálogo; solo escalar el gancho
+        t = len(palabras(g)) / PAL_S
+        for l in L[1:]:
+            if t >= FUGA_S:
+                break
+            tx, dl = l["texto"], len(palabras(l["texto"])) / PAL_S
+            if ATRAS.search(tx) or l.get("recuerdo") or l.get("rotulo") or l.get("exterior"):
+                err.append(f"línea {l['id']} (≈{t:.0f} s): vuelve atrás o prepara («{ATRAS.search(tx).group(0) if ATRAS.search(tx) else 'flash atrás'}») "
+                           f"dentro de la zona de fuga (3-{FUGA_S} s): ahí se pierde a la mitad. Sigue la acción del gancho; "
+                           "el contexto, después del segundo 15 y en media frase")
+            elif l.get("escena") in ESCENAS_QUIETAS and l.get("accion") not in ACCIONES_MOVIMIENTO:
+                err.append(f"línea {l['id']} (≈{t:.0f} s): plano de plató («{l.get('escena')}») en la zona de fuga (3-{FUGA_S} s)")
+            elif dl > 5.5 and EXPLICA.search(tx):
+                err.append(f"línea {l['id']} (≈{t:.0f} s): explicación larga ({dl:.1f} s, «{EXPLICA.search(tx).group(0)}») en la zona de fuga: "
+                           "aquí tiene que PASAR algo; la explicación, en media frase y después del segundo 15")
+            elif dl > 5.5:
+                avi.append(f"línea {l['id']} (≈{t:.0f} s): frase de {dl:.1f} s en la zona de fuga: parte en dos (≤ 4 s cada una)")
+            elif EXPLICA.search(tx):
+                avi.append(f"línea {l['id']} (≈{t:.0f} s): explica («{EXPLICA.search(tx).group(0)}») en la zona de fuga: mejor que pase algo")
+            t += dl
         if ep.get("formato") == "historia":
             # historias: el usuario pidió que duren más (5 dic.): 45-65 s
             if seg > 75:
@@ -174,6 +208,16 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
             t += len(palabras(l["texto"])) / PAL_S
         if not abre:
             err.append("los primeros 30 s no abren ninguna pregunta que se cierre al final")
+        num0 = int(ruta.name[:3]) if ruta.name[:3].isdigit() else 0
+        if num0 > 16:  # datos 10-dic: los largos pierden el 60 % en el primer medio minuto, cuando pasan al plató a explicar el plan
+            t = 0.0
+            for l in L[1:]:
+                t += len(palabras(L[L.index(l) - 1]["texto"])) / PAL_S
+                if t >= FUGA_L:
+                    break
+                if l.get("escena") in ("lab", "estudio") or ATRAS.search(l["texto"]):
+                    err.append(f"línea {l['id']} (≈{t:.0f} s): plató/plan/historia en los primeros {FUGA_L} s; ahí se va el 60 %. "
+                               "Enseña 2-3 momentos de la acción escalando y pasa al plan después")
         m = ep.get("miniatura") or {}
         txt = (m.get("texto") or "").replace("|", " ")
         if not m:

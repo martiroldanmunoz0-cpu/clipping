@@ -16,8 +16,8 @@
   "dummy tries it"
  ],
  "formato": "que-pasaria-si",
- "gancho": "Ten kilometers underwater, Dummy's helmet just made a cracking sound.",
- "pantalla_gancho": "8 TONS PER INCH",
+ "gancho": "Dummy is sinking to the deepest point on Earth. With no submarine.",
+ "pantalla_gancho": "GOAL: -10,935 M",
  "idioma": "en",
  "busquedas": [
   "what is at the bottom of the ocean",
@@ -35,18 +35,18 @@
    "id": "01",
    "emo": "tension",
    "escena": "hundir",
-   "prof": 10900,
-   "accion": "crujir",
-   "pantalla": "8 TONS PER INCH",
-   "texto": "Ten kilometers underwater, Dummy's helmet just made a cracking sound."
+   "prof": 40,
+   "accion": "buzo",
+   "pantalla": "GOAL: -10,935 M",
+   "texto": "Dummy is sinking to the deepest point on Earth. With no submarine."
   },
   {
    "id": "02",
-   "emo": "misterio",
+   "emo": "sorpresa",
    "escena": "hundir",
    "prof": 12,
    "accion": "rojo",
-   "texto": "But it started weird. At ten meters, his red flag turned black."
+   "texto": "But at ten meters, his red flag turns black. The ocean eats red first."
   },
   {
    "id": "03",
@@ -106,7 +106,7 @@
    "prof": 10935,
    "accion": "llegar",
    "pantalla": "-10,935 M",
-   "texto": "Until the cable stops. The deepest place on Earth."
+   "texto": "Until his helmet cracks. And the cable stops. The deepest point on Earth."
   },
   {
    "id": "10",
@@ -114,7 +114,7 @@
    "escena": "fondo",
    "prof": 10935,
    "accion": "bolsa",
-   "texto": "And something white is waving in the dark. A plastic bag. Then the helmet cracks again."
+   "texto": "And waving in the dark, a plastic bag. Someone beat Dummy to the deepest point on Earth."
   }
  ]
 }
