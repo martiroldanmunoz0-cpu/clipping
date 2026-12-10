@@ -206,6 +206,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   razones y datos, y solo si de verdad tengo razón). Si después de eso insiste, se hace como él dice.
 - 2026-12-10 — **Series activas: solo 2 — chico nuevo (chico-nuevo) y brainrot (in-this-town-brainrot)**. El resto, cerradas.
   Horarios aceptados: 3 Shorts/día a las 13:00, 19:00 y 23:00 España. Subidos: 022 hoy 23:00, 020 el 11-dic 13:00.
+- 2026-12-10 — **Cambio: brainrot también cerrada** (no encaja con el canal, que es de curiosidades «what if…»). **Única serie
+  activa: chico nuevo.** Datos que lo apoyan: brainrot 1 = 1.421 vistas pero parte 2 = 263; chico nuevo 1.393 → 1.221 (aguanta).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
