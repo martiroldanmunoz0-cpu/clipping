@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10T20:36:40.879969+00:00",
+ "fecha": "2026-12-10T20:38:00.254619+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
@@ -203,7 +203,7 @@
    "duracion": "PT37S",
    "publicado": "2026-12-10T17:00:01Z",
    "estadisticas": {
-    "viewCount": "502",
+    "viewCount": "512",
     "likeCount": "23",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -382,21 +382,21 @@
   }
  ],
  "listas": [
-  "001-kola-superdeep → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
-  "002-centro-de-la-tierra → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
-  "003-todos-los-planetas → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
-  "004-fosa-de-las-marianas → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
-  "005-agujero-que-atraviesa-la-tierra → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
-  "007-caida-desde-el-espacio → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "001-kola-superdeep → What If… Science (Dummy Tries It)",
+  "002-centro-de-la-tierra → What If… Science (Dummy Tries It)",
+  "003-todos-los-planetas → What If… Science (Dummy Tries It)",
+  "004-fosa-de-las-marianas → What If… Science (Dummy Tries It)",
+  "005-agujero-que-atraviesa-la-tierra → What If… Science (Dummy Tries It)",
+  "007-caida-desde-el-espacio → What If… Science (Dummy Tries It)",
   "008-volcan → What If… Science (Dummy Tries It)",
   "006-saturno-flota → What If… Science (Dummy Tries It)",
   "010-salto-desde-el-espacio → What If… Science (Dummy Tries It)",
-  "015-fondo-del-oceano → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
-  "016-tornado → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLZ0YfX-CBf24&maxResults=50&alt=",
+  "015-fondo-del-oceano → What If… Science (Dummy Tries It)",
+  "016-tornado → What If… Science (Dummy Tries It)",
   "013-in-this-town-brainrot → In This Town… (Brainrot Series)",
-  "012-primer-dia-parte-1 → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLHGFr-yXzYrA&maxResults=50&alt=",
-  "014-chico-nuevo-parte-1 → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLQTnlwEYkAFQ&maxResults=50&alt=",
-  "017-chico-nuevo-parte-2 → ERROR <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLQTnlwEYkAFQ&maxResults=50&alt=",
+  "012-primer-dia-parte-1 → Dummy's First Day At Work",
+  "014-chico-nuevo-parte-1 → Dummy Is The New Kid (Vote What Happens Next)",
+  "017-chico-nuevo-parte-2 → Dummy Is The New Kid (Vote What Happens Next)",
   "018-in-this-town-brainrot-parte-2 → In This Town… (Brainrot Series)"
  ],
  "analitica": {
