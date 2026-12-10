@@ -189,6 +189,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-09 — Confirma: **el canal YA está verificado** (quitar ese pendiente). «Hazme lo que toque **hoy, mañana y
   pasado mañana**» → mirar calendario y producir: hoy 9-dic (largo 016 ya programado + 1 Short), 10-dic (2 Shorts: 010 +
   uno nuevo), 11-dic (largo nuevo + 1 Short).
+- 2026-12-10 — Pide **analizar en qué momento se va la gente** de los vídeos y Shorts y **hacer algo para mejorarlo**
+  (ofrece acceso a YouTube Analytics: ya lo tenemos, `diagnostico.py` lee la curva de retención de cada vídeo).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
