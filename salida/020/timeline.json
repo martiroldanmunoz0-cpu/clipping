@@ -1,6 +1,6 @@
 {
  "titulo": "He got sucked into a tornado",
- "total": 40.537,
+ "total": 34.496,
  "lineas": [
   {
    "id": "01",
@@ -28,91 +28,80 @@
   },
   {
    "id": "03",
-   "emo": "revelacion",
+   "emo": "sorpresa",
    "escena": "campo",
-   "accion": "viento",
-   "viento": 110,
-   "texto": "But the wind isn't the real danger. Everything it carries is.",
+   "accion": "paja",
+   "viento": 130,
+   "texto": "Then a piece of straw hits the post. And sticks inside the wood.",
    "inicio": 7.485,
    "fin": 10.55,
    "voz": "propia"
   },
   {
    "id": "04",
-   "emo": "sorpresa",
-   "escena": "campo",
-   "accion": "paja",
-   "viento": 130,
-   "texto": "Then a piece of straw hits the post. And sticks inside the wood.",
-   "inicio": 10.77,
-   "fin": 14.345,
-   "voz": "propia"
-  },
-  {
-   "id": "05",
    "emo": "tension",
    "escena": "campo",
    "accion": "granizo",
    "viento": 150,
    "pantalla": "EF3",
    "texto": "Next, ice. Hailstones that can fall faster than a hundred miles an hour.",
+   "inicio": 10.77,
+   "fin": 14.345,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 160,
+   "texto": "A pickup truck tumbles past. Upside down. Radio still on.",
    "inicio": 14.565,
    "fin": 19.691,
    "voz": "propia"
   },
   {
    "id": "06",
-   "emo": "humor",
+   "emo": "tension",
    "escena": "campo",
-   "accion": "coche",
-   "viento": 160,
-   "texto": "A pickup truck tumbles past. Upside down. Radio still on.",
+   "accion": "romper",
+   "viento": 200,
+   "texto": "Until the post snaps.",
    "inicio": 19.911,
    "fin": 24.788,
    "voz": "propia"
   },
   {
    "id": "07",
-   "emo": "tension",
-   "escena": "campo",
-   "accion": "romper",
-   "viento": 200,
-   "texto": "Until the post snaps.",
-   "inicio": 25.008,
-   "fin": 26.087,
-   "voz": "propia"
-  },
-  {
-   "id": "08",
    "emo": "misterio",
    "escena": "dentro",
    "accion": "rayos",
    "viento": 260,
    "pantalla": "EF5",
    "texto": "Inside, the middle is hollow. A quiet tube, with lightning jumping wall to wall.",
+   "inicio": 25.008,
+   "fin": 26.087,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "sorpresa",
+   "escena": "vuelo",
+   "accion": "volar",
+   "texto": "Then it spits him out over Oklahoma.",
    "inicio": 26.307,
    "fin": 31.274,
    "voz": "propia"
   },
   {
    "id": "09",
-   "emo": "sorpresa",
-   "escena": "vuelo",
-   "accion": "volar",
-   "texto": "Then it spits him out over Oklahoma.",
-   "inicio": 31.494,
-   "fin": 33.676,
-   "voz": "propia"
-  },
-  {
-   "id": "10",
    "emo": "humor",
    "escena": "campo",
    "accion": "caer",
    "pantalla": "412 M",
-   "texto": "He lands in a pile of hay, four hundred meters away. So the Professor ties him back to the fence.",
-   "inicio": 33.896,
-   "fin": 39.717,
+   "texto": "He lands four hundred meters away. So the Professor ties him back to the fence.",
+   "inicio": 31.494,
+   "fin": 33.676,
    "voz": "propia"
   }
  ]
