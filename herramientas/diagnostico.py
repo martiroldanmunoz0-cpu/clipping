@@ -52,6 +52,14 @@ for r in reg:
                           "publicado": v["snippet"].get("publishedAt"), "estadisticas": v.get("statistics"),
                           "problemas": problemas})
 
+# ── Listas de reproducción por serie (idea 6): pone al día los ya subidos.
+try:
+    import sys; sys.path.insert(0, str(ROOT / "herramientas"))
+    from listas import poner_al_dia
+    out["listas"] = poner_al_dia(yt, reg)
+except Exception as e:  # noqa: BLE001
+    out["listas"] = [f"ERROR {str(e)[:200]}"]
+
 # ── Comentarios y votos A/B de las series (la parte siguiente sigue la opción ganadora).
 import re
 for v in out["videos"]:

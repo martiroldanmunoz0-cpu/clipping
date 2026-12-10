@@ -149,6 +149,9 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
             err.append(f"dura ≈{seg:.0f} s: máx. 40 s (ideal 25-35); recorta datos, no la acción")
         elif seg > 35:
             avi.append(f"dura ≈{seg:.0f} s: ideal 25-35 s")
+        # bucle (idea 3, 10-dic): en ciencia la última frase enlaza con la 1.ª → se ve 2 veces (>100 % visto)
+        if ep.get("formato") != "historia" and not ep.get("eleccion") and not (clave(L[-1]["texto"]) & clave(L[0]["texto"])):
+            avi.append("bucle: la última frase no repite ninguna palabra clave del gancho; que enlace con la 1.ª para que se vea 2 veces")
         # re-gancho: un giro cada ~10 s
         t, ultimo, huecos = 0.0, 0.0, []
         for l in L[1:]:

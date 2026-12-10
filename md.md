@@ -193,6 +193,12 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   (ofrece acceso a YouTube Analytics: ya lo tenemos, `diagnostico.py` lee la curva de retención de cada vídeo).
 - 2026-12-10 — **«Hazlo más corto»** y más ideas para subir mucho las visitas. Hecho: Shorts de ciencia máx. 40 s (ideal
   25-35), historias máx. 50 s (gancho.py); 019 (42 s), 020 (34 s) y 022 (37 s) recortados y relanzados.
+- 2026-12-10 — Aprueba las ideas para subir visitas: **(1) 3 Shorts al día** (13:00, 19:00 y 23:00 España = 7:00, 13:00 y
+  17:00 Nueva York); **(2) acción desde el segundo 1**, nada de contexto/recuerdos (gancho.py zona de fuga); **(3) Shorts en bucle**
+  (la última frase enlaza con la 1.ª; gancho.py avisa); **(4) tráiler en Short de cada largo** con `relacionado`; **(5) largos
+  que empiezan en acción** (sin laboratorio en los primeros 30 s); **(6) listas de reproducción por serie** + voto A/B en la
+  descripción y comentario de voto (`herramientas/listas.py`, al publicar y en cada diagnóstico); **(7) cerrar series flojas**
+  (trabajo/primer-dia: no hay parte 2) y repetir lo que funciona (chico nuevo, brainrot, desastres/miedo).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -288,6 +294,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **3 Shorts al día** (aprobado 10-dic): producir 3 guiones/día (ciencia en bucle + series A/B + tráiler de largo).
+      Panel: `nextSlot` (web/index.html en main) solo propone 13:00/19:00 → pedir permiso para tocar main y añadir 23:00;
+      mientras, elegir 23:00 a mano en «Publicar».
+- [ ] Serie trabajo (primer-dia, 012) cerrada: no hacer parte 2.
 - [ ] **Retención (10-dic)**: la gente se va entre el segundo 3 y el 15 (contexto/flash atrás). Regla «zona de fuga» en
       gancho.py (docs/jaula-1000.md §6). A los 2-3 días, comparar con Analytics los Shorts nuevos (019, 020, 022) con los viejos.
 - [ ] Largo 021 agujero negro: motor `ep/agujero.js` hecho (sin probar); falta guion (con la regla de 30 s) y producirlo.

@@ -39,6 +39,9 @@ def capitulos(guion: Path) -> list[str]:
 
 def descripcion(ep: dict, guion: Path | None = None, reg: dict | None = None) -> str:
     partes = [ep.get("descripcion") or ep["titulo"], ""]
+    if ep.get("eleccion"):  # serie A/B: el voto también en la descripción (los votos se cuentan en los comentarios)
+        el = ep["eleccion"]
+        partes = [f"👇 YOU decide part {int(ep.get('parte', 1)) + 1}. Comment A or B:", f"A = {el['a']}", f"B = {el['b']}", ""] + partes
     rel = ep.get("relacionado")  # Short → su vídeo largo (también hay que ponerlo como «Vídeo relacionado» en Studio)
     if rel and reg is None and REG.exists():
         reg = {r["guion"]: r for r in json.loads(REG.read_text(encoding="utf-8"))}
@@ -89,6 +92,20 @@ def main() -> int:
             print("miniatura subida")
         except Exception as e:  # noqa: BLE001
             print(f"no se pudo subir la miniatura: {e}")
+    try:  # su lista de reproducción (serie en orden / ciencia)
+        from listas import meter
+        print(f"lista: {meter(yt, ep, vid)}")
+    except Exception as e:  # noqa: BLE001
+        print(f"no se pudo meter en la lista: {e}")
+    if ep.get("eleccion"):
+        el = ep["eleccion"]
+        txt = f"What should Dummy do next? 👇\nA = {el['a']}\nB = {el['b']}\nThe most voted wins part {int(ep.get('parte', 1)) + 1}."
+        try:  # en vídeos programados a veces YouTube no deja comentar aún: entonces fíjalo a mano en Studio
+            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
+                "snippet": {"textOriginal": txt}}}}).execute()
+            print("comentario de voto publicado (fíjalo en Studio: ⋮ → Fijar)")
+        except Exception as e:  # noqa: BLE001
+            print(f"no se pudo comentar (aún privado): {e}")
     url = f"https://youtube.com/watch?v={vid}" if largo else f"https://youtube.com/shorts/{vid}"
     reg = json.loads(REG.read_text(encoding="utf-8")) if REG.exists() else []
     reg.append({"guion": guion.stem, "video_id": vid, "url": url,
