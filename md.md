@@ -387,6 +387,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - 2026-12-11: largo 021 agujero negro (guion de 50 líneas, ≈5 min, acción en los primeros 30 s, miniatura «escena»
   SPAGHETTI; motor `ep/agujero.js` probado y arreglado: cámaras, horizonte, datos 2 cm / 25 M km / Voyager 1).
   Shorts 023-027 con motores existentes (agujero, tierra, planetas, volcan) y `"insertos": false` (sin planos de relleno).
+  024 y 027 fallaron en producir: les quité la 'pantalla' de la frase 1 y gancho.py la exige. Ojo: NO quitar nunca el
+  texto de pantalla de la frase 1; si se tapa con un marcador, ocultar el marcador (hecho en volcan.js). Relanzados.
+  Programados: 025 (12-dic 13:00), 026 (13-dic 19:00).
 - 2026-12-10: **retención con YouTube Analytics** (ya funcionaba: `diagnostico.py`). Todos los Shorts caen a su peor nivel
   vs. similares entre el s 3 y el 15 por contexto/preparación/flash atrás; el 005 (acción continua) no. Largos: -60 % en
   30 s al pasar al plató. Regla nueva en gancho.py (zona de fuga 3–15 s; largos > 016 sin plató en 30 s). 022 reescrito en
