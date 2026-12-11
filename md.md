@@ -213,6 +213,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   planetas), 027 (volcán: peor que la lava). Chico nuevo parte 4 cuando haya votos del 019.
 - 2026-12-11 — **Largos: 2 por semana** (no 1 cada 2 días). Cree que el problema de los largos es la portada → mejorarla.
   **Cuando estén los vídeos, súbelos yo (Claude) en los días y horas que toquen** (permiso para lanzar publicar.yml).
+- 2026-12-11 — Datos de Studio del largo 007 (caída desde el espacio, ~50 vistas): **1.000 impresiones, CTR 3,5 %,
+  duración media 1:02 (12 %)**. Diagnóstico: falla la portada (CTR bajo; lo normal 4-10 %) y sobre todo la retención (12 %
+  → YouTube deja de enseñarlo). Portada de 007 cambiada el 11-dic: comparar CTR en una semana.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
