@@ -1,0 +1,123 @@
+{
+ "titulo": "Every planet would kill you (except one)",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "descripcion": "How would each planet kill you? A crash test dummy tries Venus, Mercury, Mars, Jupiter, Uranus and Neptune: heat that melts lead, crushing air, boiling spit, no ground at all, the coldest air in the solar system and the fastest winds. Only one planet lets him live. The full tour is on the channel.",
+ "tags": [
+  "how every planet would kill you",
+  "planets",
+  "solar system",
+  "venus",
+  "jupiter",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "how every planet would kill you",
+  "what if you stood on every planet",
+  "planets explained"
+ ],
+ "fuentes": [
+  "NASA Solar System Exploration — https://science.nasa.gov/solar-system/",
+  "NASA, Venus facts (465 °C, 92 bar)",
+  "Voyager 2, Uranus minimum temperature about -224 °C",
+  "Neptune winds up to about 2,000 km/h"
+ ],
+ "tipo": "short",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "gancho": "Dummy just landed on Venus. It's hot enough to melt lead.",
+ "pantalla_gancho": "465°C",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "caminar",
+   "pantalla": "465°C",
+   "insertos": false,
+   "texto": "Dummy just landed on Venus. It's hot enough to melt lead."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "aplastado",
+   "bocadillo": "OUCH",
+   "insertos": false,
+   "texto": "But the air pushes down ninety-two times harder than on Earth. Crunch."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "congelar",
+   "momento": "noche",
+   "pantalla": "-180°C",
+   "insertos": false,
+   "texto": "So he tries Mercury. On the night side, it's minus one hundred eighty."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "marte",
+   "accion": "hervir",
+   "insertos": false,
+   "texto": "Mars? The air is so thin, his spit would boil."
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "nubes",
+   "planeta": "jupiter",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "Jupiter has no ground at all. He just falls, and falls."
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "nubes",
+   "planeta": "jupiter",
+   "accion": "aplastar",
+   "insertos": false,
+   "texto": "Until the pressure crushes him like a soda can."
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "nubes",
+   "planeta": "urano",
+   "accion": "congelar",
+   "pantalla": "-224°C",
+   "insertos": false,
+   "texto": "Then Uranus. The coldest air of any planet. Minus two hundred twenty-four."
+  },
+  {
+   "id": "08",
+   "emo": "sorpresa",
+   "escena": "nubes",
+   "planeta": "neptuno",
+   "accion": "viento",
+   "pantalla": "2,000 KM/H",
+   "insertos": false,
+   "texto": "And on Neptune, the wind hits two thousand kilometers an hour. Next?"
+  },
+  {
+   "id": "09",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "planeta": "tierra",
+   "accion": "mirar",
+   "momento": "lejos",
+   "insertos": false,
+   "texto": "Out of every planet, only one doesn't kill Dummy. And it's not Venus."
+  }
+ ]
+}

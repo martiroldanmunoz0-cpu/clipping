@@ -1,0 +1,100 @@
+{
+ "titulo": "Volcanoes have something worse than lava",
+ "motor": "volcan",
+ "relacionado": "008-volcan",
+ "descripcion": "What is the most dangerous thing about a volcano? Not the lava. A crash test dummy runs from a pyroclastic flow, a cloud of hot gas and rock faster than a race car, then gets hit by volcanic lightning and an ash fall made of tiny shards of glass. The full experiment is on the channel.",
+ "tags": [
+  "pyroclastic flow",
+  "volcano",
+  "volcanic lightning",
+  "volcanic ash",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "pyroclastic flow",
+  "what is more dangerous than lava",
+  "volcanic lightning"
+ ],
+ "fuentes": [
+  "USGS Volcano Hazards Program, Pyroclastic flows — https://www.usgs.gov/programs/VHP/pyroclastic-flows-move-fast-and-destroy-everything-their-path",
+  "USGS, Volcanic ash — https://www.usgs.gov/programs/VHP/volcanic-ash-impacts-mitigation",
+  "NASA, Volcanic lightning"
+ ],
+ "tipo": "short",
+ "formato": "mito-o-verdad",
+ "idioma": "en",
+ "gancho": "Dummy is running from a volcano. But it's not the lava chasing him.",
+ "pantalla_gancho": "",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "insertos": false,
+   "texto": "Dummy is running from a volcano. But it's not the lava chasing him."
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "insertos": false,
+   "texto": "It's a cloud of hot gas and rock, rolling downhill faster than a race car."
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "insertos": false,
+   "texto": "And inside it, the air can hit seven hundred degrees."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Then the ash cloud above him starts making its own lightning."
+  },
+  {
+   "id": "05",
+   "emo": "misterio",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Billions of grains of ash rub together, until the sky cracks open."
+  },
+  {
+   "id": "06",
+   "emo": "sorpresa",
+   "escena": "ceniza",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "Then it starts snowing. But this snow is made of tiny shards of glass."
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "ceniza",
+   "accion": "mirar",
+   "pantalla": "10 CM",
+   "insertos": false,
+   "texto": "Ten centimeters of wet ash can be heavy enough to crush a roof."
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "flujo",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "So Dummy goes back to the lava. At least the lava wasn't chasing him."
+  }
+ ]
+}

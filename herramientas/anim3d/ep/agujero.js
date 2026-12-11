@@ -112,7 +112,7 @@ function sceneEspacio(lt, d, t, line, i) {
     s.eco.visible = true; s.eco.position.set(0, 0, dp[2] - 3.4); s.eco.rotation.set(0, 0, 0); s.eco.scale.setScalar(1);
     camP = kk % 2 ? [.9, 1.75, dp[2] + 1.6] : [2.6, 1.4, dp[2] + 3]; look = [0, 1.5, dp[2] - 3.4]; fov = kk % 2 ? 40 : 46; km = 6e6; cerca = .97;
   } else if (ac === 'cruzar') { // cruza el horizonte: para él no pasa nada
-    s.stars.position.z = 0; const e = easeOut(k); dp = [0, 0, R * lerp(1.25, .96, e)]; dop = traje(t, { mood: e > .6 ? 'normal' : 'scared', mouth: e > .6 ? 'flat' : 'o', look: [0, 0], armL: .5, armR: .5 });
+    s.stars.position.z = 0; const e = easeOut(k); dp = [0, 0, R * lerp(1.3, 1.025, e)]; dop = traje(t, { mood: e > .6 ? 'normal' : 'scared', mouth: e > .6 ? 'flat' : 'o', look: [0, 0], armL: .5, armR: .5 });
     camP = [1.2, 1.4, dp[2] + 3.6 - u * .1]; look = [0, 1, dp[2] - 4]; fov = 52; km = lerp(3e6, 0, e); cerca = 1;
   } else { // final: de vuelta, lejos
     s.stars.position.z = 0; dp = [R * 2, R * .5, R * 14]; dop = traje(t, { mood: 'squint', mouth: 'wobbly', armL: 2, armR: .4 });

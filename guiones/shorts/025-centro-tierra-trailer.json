@@ -1,0 +1,120 @@
+{
+ "titulo": "He dug to the center of the Earth",
+ "motor": "tierra",
+ "relacionado": "002-centro-de-la-tierra",
+ "descripcion": "What would you find if you dug to the center of the Earth? A crash test dummy digs 6,371 km down: rock getting hotter every kilometer, the deepest hole ever drilled, diamonds, an ocean of liquid iron and a solid iron ball almost as hot as the surface of the Sun. The full trip is on the channel.",
+ "tags": [
+  "center of the earth",
+  "what if you dug to the center of the earth",
+  "earth's core",
+  "inner core",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what if you dug to the center of the earth",
+  "what is at the center of the earth",
+  "earth's core"
+ ],
+ "fuentes": [
+  "USGS, Earth's interior — https://www.usgs.gov/",
+  "Kola Superdeep Borehole, 12,262 m (1989)",
+  "Anzellini et al. 2013, Science: inner core boundary about 6,000 K"
+ ],
+ "tipo": "short",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "gancho": "Dummy is digging to the center of the Earth. Six thousand kilometers straight down.",
+ "pantalla_gancho": "GOAL: -6,371 KM",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "caer",
+   "pantalla": "GOAL: -6,371 KM",
+   "insertos": false,
+   "texto": "Dummy is digging to the center of the Earth. Six thousand kilometers straight down."
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "sudar",
+   "pantalla": "+25°C / KM",
+   "insertos": false,
+   "texto": "But every kilometer, the rock gets about twenty-five degrees hotter."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "mina",
+   "accion": "caer",
+   "pantalla": "-12 KM",
+   "insertos": false,
+   "texto": "At twelve kilometers, he passes the deepest hole humans have ever drilled."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "diamantes",
+   "accion": "agarrar",
+   "pantalla": "-150 KM",
+   "insertos": false,
+   "texto": "Then at a hundred and fifty, the walls start sparkling. Diamonds."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "tunel",
+   "capa": "diamantes",
+   "accion": "bolsillo",
+   "bocadillo": "MINE!",
+   "insertos": false,
+   "texto": "Dummy fills his pockets. Nobody will ever check."
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "nucleoext",
+   "accion": "flotar",
+   "pantalla": "-2,900 KM",
+   "insertos": false,
+   "texto": "Then the rock ends, and he falls into an ocean of liquid iron."
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "nucleoext",
+   "accion": "derretir",
+   "insertos": false,
+   "texto": "But it's thousands of degrees. Dummy starts to melt."
+  },
+  {
+   "id": "08",
+   "emo": "revelacion",
+   "escena": "tunel",
+   "capa": "nucleoint",
+   "accion": "sudar",
+   "pantalla": "5,200°C",
+   "insertos": false,
+   "texto": "Then the bottom. A solid iron ball, almost as hot as the surface of the Sun."
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "centro",
+   "pantalla": "ZERO G",
+   "insertos": false,
+   "texto": "And right at the center, he floats. Six thousand kilometers straight down."
+  }
+ ]
+}
