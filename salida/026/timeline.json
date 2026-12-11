@@ -1,0 +1,121 @@
+{
+ "titulo": "Every planet would kill you (except one)",
+ "total": 37.832,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "caminar",
+   "pantalla": "465°C",
+   "insertos": false,
+   "texto": "Dummy just landed on Venus. It's hot enough to melt lead.",
+   "inicio": 0.05,
+   "fin": 3.859,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "aplastado",
+   "bocadillo": "OUCH",
+   "insertos": false,
+   "texto": "But the air pushes down ninety-two times harder than on Earth. Crunch.",
+   "inicio": 4.079,
+   "fin": 8.306,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "congelar",
+   "momento": "noche",
+   "pantalla": "-180°C",
+   "insertos": false,
+   "texto": "So he tries Mercury. On the night side, it's minus one hundred eighty.",
+   "inicio": 8.526,
+   "fin": 11.843,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "marte",
+   "accion": "hervir",
+   "insertos": false,
+   "texto": "Mars? The air is so thin, his spit would boil.",
+   "inicio": 12.063,
+   "fin": 16.011,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "nubes",
+   "planeta": "jupiter",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "Jupiter has no ground at all. He just falls, and falls.",
+   "inicio": 16.231,
+   "fin": 20.315,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "nubes",
+   "planeta": "jupiter",
+   "accion": "aplastar",
+   "insertos": false,
+   "texto": "Until the pressure crushes him like a soda can.",
+   "inicio": 20.535,
+   "fin": 22.993,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "nubes",
+   "planeta": "urano",
+   "accion": "congelar",
+   "pantalla": "-224°C",
+   "insertos": false,
+   "texto": "Then Uranus. The coldest air of any planet. Minus two hundred twenty-four.",
+   "inicio": 23.213,
+   "fin": 28.031,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "sorpresa",
+   "escena": "nubes",
+   "planeta": "neptuno",
+   "accion": "viento",
+   "pantalla": "2,000 KM/H",
+   "insertos": false,
+   "texto": "And on Neptune, the wind hits two thousand kilometers an hour. Next?",
+   "inicio": 28.251,
+   "fin": 32.464,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "planeta": "tierra",
+   "accion": "mirar",
+   "momento": "lejos",
+   "insertos": false,
+   "texto": "Out of every planet, only one doesn't kill Dummy. And it's not Venus.",
+   "inicio": 32.684,
+   "fin": 37.012,
+   "voz": "propia"
+  }
+ ]
+}
