@@ -211,6 +211,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-11 — «Genera los vídeos de mañana, sábado y domingo con todo lo nuevo» (ya tenemos el 019). Hecho: largo 021
   agujero negro + Shorts 023 (tráiler agujero negro), 024 (espagueti), 025 (tráiler centro de la Tierra), 026 (tráiler
   planetas), 027 (volcán: peor que la lava). Chico nuevo parte 4 cuando haya votos del 019.
+- 2026-12-11 — **Largos: 2 por semana** (no 1 cada 2 días). Cree que el problema de los largos es la portada → mejorarla.
+  **Cuando estén los vídeos, súbelos yo (Claude) en los días y horas que toquen** (permiso para lanzar publicar.yml).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -310,7 +312,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
       Sáb 12: 025 13:00 · **largo 021 19:00** · 023 (tráiler, después del largo) 23:00. Dom 13: 027 13:00 · 026 19:00 ·
       chico nuevo parte 4 23:00 (si hay votos del 019; si no, 024). Lun 14: 024 + lo que falte. Ojo: 021 se lanzó dos
       veces (la 2.ª con el arreglo del horizonte): esperar a la 2.ª antes de aprobar.
-- [ ] Preguntar/decidir: largos casi sin vistas (002: 1, 015: 1, 016: 2) → propuesta: menos largos y más Shorts-tráiler.
+- [ ] Largos: 2/semana (miércoles y sábado 19:00). Portadas nuevas estilo «héroe» (Dummy enorme asustado + 2 palabras +
+      la amenaza detrás) en 002, 003, 007, 008 y 021 (`miniatura_antes` guarda la vieja). 015 y 016 se quedan como estaban.
+      Mirar en Studio impresiones y CTR de los largos en unos días (la API no da el CTR).
 - [ ] **3 Shorts al día** (aprobado 10-dic): producir 3 guiones/día (ciencia en bucle + series A/B + tráiler de largo).
       Panel: `nextSlot` (web/index.html en main) solo propone 13:00/19:00 → pedir permiso para tocar main y añadir 23:00;
       mientras, elegir 23:00 a mano en «Publicar».

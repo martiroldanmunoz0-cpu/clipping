@@ -38,11 +38,19 @@
   "NASA JPL, Voyager 1 speed about 17 km/s — https://voyager.jpl.nasa.gov/"
  ],
  "miniatura": {
-  "escena": true,
-  "linea": "20",
-  "momento": 0.75,
-  "texto": "SPAGHETTI|?",
-  "amarilla": "SPAGHETTI"
+  "texto": "NO WAY|OUT",
+  "amarillo": "OUT",
+  "linea": "02",
+  "momento": 0.5,
+  "lado": "izq",
+  "cara": "miedo",
+  "flecha": [
+   1180,
+   700
+  ],
+  "zoom": 1.35,
+  "dx": 120,
+  "dy": 260
  },
  "lineas": [
   {
