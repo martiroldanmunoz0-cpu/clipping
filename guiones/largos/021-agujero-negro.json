@@ -1,0 +1,436 @@
+{
+ "titulo": "Dropping a Crash Test Dummy Into a Black Hole",
+ "tipo": "largo",
+ "motor": "agujero",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "What really happens if you fall into a black hole? A crash test dummy floats up to a black hole ten times heavier than the Sun, gets stretched into spaghetti by its tides, is pulled back by a cable, then falls into Sagittarius A*, the giant at the center of the Milky Way: time slowing down, seeing the back of his own head, crossing the event horizon, the last minute before the singularity. Plus how black holes are born, how small Earth would be as a black hole, Hawking radiation and the real evidence: Cygnus X-1, LIGO, M87* and Sagittarius A*.",
+ "tags": [
+  "what if you fell into a black hole",
+  "black hole",
+  "falling into a black hole",
+  "spaghettification",
+  "event horizon",
+  "Sagittarius A*",
+  "singularity",
+  "time dilation",
+  "Hawking radiation",
+  "crash test dummy",
+  "science animation",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what if you fell into a black hole",
+  "falling into a black hole",
+  "what is inside a black hole"
+ ],
+ "gancho": "Dummy is floating next to a black hole. Nothing that falls in has ever come out.",
+ "fuentes": [
+  "NASA Science, Black Holes — https://science.nasa.gov/universe/black-holes/",
+  "NASA, Anatomy of a black hole / spaghettification — https://science.nasa.gov/universe/black-holes/anatomy/",
+  "Event Horizon Telescope, M87* (2019) and Sagittarius A* (2022) images — https://eventhorizontelescope.org/",
+  "ESA Gaia, Gaia BH1, the nearest known black hole (about 1,560 light-years) — https://www.esa.int/Science_Exploration/Space_Science/Gaia",
+  "LIGO Caltech, GW150914, first detection of gravitational waves (14 Sep 2015) — https://www.ligo.caltech.edu/page/press-release-gw150914",
+  "NASA, Cygnus X-1 — https://science.nasa.gov/",
+  "Schwarzschild radius: Earth about 9 mm (about 2 cm across); 10 solar masses about 30 km; Sagittarius A* (about 4 million solar masses) about 12.7 million km",
+  "Hawking, S. (1974), Black hole explosions?, Nature 248",
+  "NASA JPL, Voyager 1 speed about 17 km/s — https://voyager.jpl.nasa.gov/"
+ ],
+ "miniatura": {
+  "escena": true,
+  "linea": "20",
+  "momento": 0.75,
+  "texto": "SPAGHETTI|?",
+  "amarilla": "SPAGHETTI"
+ },
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "llegar",
+   "bh": "estelar",
+   "pantalla": "NO WAY BACK",
+   "capitulo": "The black hole",
+   "texto": "Dummy is floating next to a black hole. Nothing that falls in has ever come out."
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "disco",
+   "texto": "Around it, gas spins so fast it glows at millions of degrees. And Dummy is drifting closer."
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "lejos",
+   "texto": "Bolt is watching from the ship, a hundred thousand kilometers away. He calls that a safe distance."
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "disco",
+   "texto": "In a few minutes, Dummy will cross a line that not even light can cross back."
+  },
+  {
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "nuca",
+   "id": "05",
+   "texto": "By the end, he'll see the back of his own head. And for Bolt, time will stop."
+  },
+  {
+   "id": "06",
+   "emo": "normal",
+   "escena": "espacio",
+   "accion": "lejos",
+   "texto": "But what is this thing, and how do you even make one? It starts with a star."
+  },
+  {
+   "id": "07",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "colapso",
+   "capitulo": "How one is born",
+   "texto": "Take a star at least twenty times heavier than the Sun. When it runs out of fuel, its core collapses in less than a second."
+  },
+  {
+   "id": "08",
+   "emo": "sorpresa",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "colapso",
+   "texto": "The outer layers blast away in a supernova. The core keeps shrinking, and nothing in the universe can stop it."
+  },
+  {
+   "id": "09",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "escape",
+   "texto": "To leave Earth, a rocket needs eleven kilometers per second. To leave the Sun, more than six hundred."
+  },
+  {
+   "id": "10",
+   "emo": "revelacion",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "escape",
+   "clave": "> LIGHT",
+   "texto": "Near a black hole, you'd need to go faster than light. Nothing can. So nothing gets out. Not even light."
+  },
+  {
+   "id": "11",
+   "emo": "sorpresa",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "canica",
+   "clave": "2 CM",
+   "texto": "How small does it have to be? Squeeze the whole Earth into a black hole, and it would be about two centimeters across."
+  },
+  {
+   "id": "12",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "canica",
+   "texto": "A whole planet, the size of a marble. Dummy asked if he could keep it in his pocket. The answer was no."
+  },
+  {
+   "id": "13",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "tamanos",
+   "texto": "Dummy's black hole is ten times heavier than the Sun. Its edge, the event horizon, is about sixty kilometers across."
+  },
+  {
+   "id": "14",
+   "emo": "misterio",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "distancia",
+   "clave": "1,560 LY",
+   "texto": "Is there one near us? The closest one we know of, Gaia BH1, is fifteen hundred and sixty light-years away."
+  },
+  {
+   "id": "15",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "distancia",
+   "texto": "Voyager 1, the farthest probe we've ever launched, would need about twenty-seven million years to get there. Dummy took a shortcut."
+  },
+  {
+   "id": "16",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "disco",
+   "capitulo": "The disk",
+   "texto": "Back in space, Dummy reaches the disk. This gas is being ripped off a nearby star and swallowed, a little at a time."
+  },
+  {
+   "id": "17",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "disco",
+   "texto": "It's so hot it shines in X-rays. Dummy's suit is rated for rain."
+  },
+  {
+   "id": "18",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "disco",
+   "texto": "But the heat isn't the worst part. The worst part has a funny name."
+  },
+  {
+   "id": "19",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "estirar",
+   "capitulo": "Spaghetti",
+   "texto": "Dummy's feet are closer to the black hole than his head, so they get pulled harder. A lot harder."
+  },
+  {
+   "id": "20",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "estirar",
+   "pantalla": "SPAGHETTI",
+   "texto": "He's stretched head to toe and squeezed from the sides. Scientists really call this spaghettification."
+  },
+  {
+   "id": "21",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "marea",
+   "texto": "It's the same kind of pull that makes the tides on Earth. The Moon tugs one side of the planet harder than the other."
+  },
+  {
+   "id": "22",
+   "emo": "tension",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "marea",
+   "texto": "Near a small black hole, that difference gets so strong it tears things apart hundreds of kilometers before the edge."
+  },
+  {
+   "id": "23",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "tirar",
+   "texto": "Bolt pulls the cable as hard as he can. Dummy snaps back into shape. Mostly."
+  },
+  {
+   "id": "24",
+   "emo": "normal",
+   "escena": "espacio",
+   "accion": "tirar",
+   "texto": "So small black holes are out. Dummy is going to try the biggest one in our galaxy instead."
+  },
+  {
+   "id": "25",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "grande",
+   "capitulo": "The giant",
+   "texto": "This is Sagittarius A star, at the center of the Milky Way. Four million times heavier than the Sun."
+  },
+  {
+   "id": "26",
+   "emo": "revelacion",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "tamanos",
+   "clave": "25 MILLION KM",
+   "texto": "Its event horizon is about twenty-five million kilometers across. You could line up eighteen Suns inside it."
+  },
+  {
+   "id": "27",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "grande",
+   "texto": "And here's the strange part. Because it's so huge, his feet and head are pulled almost the same. No spaghetti. He can fall straight in."
+  },
+  {
+   "id": "28",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "lento",
+   "capitulo": "Frozen in time",
+   "texto": "But from far away, Bolt sees something weird. Dummy starts slowing down."
+  },
+  {
+   "id": "29",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "lento",
+   "texto": "Every second, he moves a little less. He turns red, then dark red, then fades. To Bolt, Dummy never reaches the edge."
+  },
+  {
+   "id": "30",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "pizarra",
+   "monitor": "tiempo",
+   "texto": "Gravity slows down time. Near a black hole, a clock ticks slower than one far away. Even GPS satellites have to correct for it."
+  },
+  {
+   "id": "31",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "tiempo",
+   "texto": "So for Bolt, Dummy is stuck there forever. For Dummy, he's falling just fine."
+  },
+  {
+   "id": "32",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "nuca",
+   "texto": "Closer in, light gets bent into circles. Dummy looks straight ahead and sees the back of his own head."
+  },
+  {
+   "id": "33",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "nuca",
+   "texto": "He's never seen it before. It's a nice head."
+  },
+  {
+   "id": "34",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "capitulo": "The edge",
+   "texto": "Then he crosses the event horizon. And here's the twist. He doesn't feel anything."
+  },
+  {
+   "id": "35",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "texto": "No wall, no bump, no alarm. But from this moment, every possible path leads the same way."
+  },
+  {
+   "id": "36",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "caer",
+   "capitulo": "Inside",
+   "texto": "Inward. Even firing a rocket the other way would only get him to the center sooner."
+  },
+  {
+   "id": "37",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "arriba",
+   "texto": "He looks up. The whole universe behind him squeezes into a bright circle."
+  },
+  {
+   "id": "38",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "caer",
+   "pantalla": "~1 MINUTE",
+   "texto": "How long does he have? In a black hole this big, from the edge to the center, about one minute."
+  },
+  {
+   "id": "39",
+   "emo": "humor",
+   "escena": "dentro",
+   "accion": "caer",
+   "texto": "Dummy uses it to wave at Bolt. Bolt will never see it."
+  },
+  {
+   "id": "40",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "centro",
+   "texto": "At the center is the singularity, where all that mass is crushed into a point. Here, the pull on his feet wins again."
+  },
+  {
+   "id": "41",
+   "emo": "revelacion",
+   "escena": "dentro",
+   "accion": "centro",
+   "texto": "And this is where our physics stops working. Nobody knows what really happens here. Not the Professor. Not anyone."
+  },
+  {
+   "id": "42",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "hawking",
+   "capitulo": "Do they last forever?",
+   "texto": "But black holes don't last forever. Stephen Hawking showed they slowly leak energy and shrink."
+  },
+  {
+   "id": "43",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "escribe",
+   "monitor": "hawking",
+   "texto": "Slowly means one like Dummy's would last longer than the universe has existed, by a number with about sixty zeros."
+  },
+  {
+   "id": "44",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "cygnus",
+   "capitulo": "Real proof",
+   "texto": "All of this is real. Cygnus X-1 was the first object most astronomers agreed was a black hole, back in the 1970s."
+  },
+  {
+   "id": "45",
+   "emo": "revelacion",
+   "escena": "estudio",
+   "foto": "ligo",
+   "clave": "1.3 BILLION LY",
+   "texto": "In 2015, LIGO felt space itself shake, from two black holes crashing together 1.3 billion light-years away."
+  },
+  {
+   "id": "46",
+   "emo": "sorpresa",
+   "escena": "estudio",
+   "foto": "m87",
+   "texto": "In 2019, we saw one for the first time. A ring of fire around a shadow, in the galaxy M87."
+  },
+  {
+   "id": "47",
+   "emo": "normal",
+   "escena": "estudio",
+   "foto": "sgra",
+   "texto": "And in 2022, a picture of Sagittarius A star. The giant Dummy just fell into."
+  },
+  {
+   "id": "48",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "final",
+   "capitulo": "The way back",
+   "texto": "Back by the ship, Bolt counts Dummy's arms and legs. Still four. Still attached."
+  },
+  {
+   "id": "49",
+   "emo": "normal",
+   "escena": "lab",
+   "gesto": "presenta",
+   "monitor": "comentarios",
+   "texto": "What sounds worse to you, a tornado, a volcano, or a black hole? Tell us in the comments, and where Dummy should go next."
+  },
+  {
+   "id": "50",
+   "emo": "humor",
+   "escena": "lab",
+   "gesto": "final",
+   "texto": "Dummy has one request for next time. Somewhere with a floor."
+  }
+ ]
+}

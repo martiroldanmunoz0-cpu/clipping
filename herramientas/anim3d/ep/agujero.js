@@ -90,7 +90,7 @@ function sceneEspacio(lt, d, t, line, i) {
   } else if (ac === 'llegar' || ac === 'lejos') { // la nave llega; Dummy sale flotando y mira el agujero
     s.stars.position.z = 0; s.nave.visible = true; s.nave.position.set(R * 3, R * .4, R * 16); s.nave.rotation.set(0, Math.PI / 2 + .3, 0);
     dp = [R * 2.4 - k * R * .6, R * .3, R * 13]; dop = traje(t, { mood: 'scared', mouth: 'o', look: [0, .1], nod: .1 });
-    camP = kk % 2 ? [dp[0] + 1.2, dp[1] + .8, dp[2] + 2.6] : [R * 4.5, R * 1.4, R * 22 - u * .3]; look = kk % 2 ? [dp[0] - 2, dp[1], dp[2] - 8] : [0, 0, 0]; fov = kk % 2 ? 44 : 40; km = 100000;
+    const cerc = (kk % 2 === 0) === (ac === 'llegar'); camP = cerc ? [dp[0] + 2.4, dp[1] + 1.6, dp[2] + 6 - u * .1] : [R * 4.5, R * 1.4, R * 22 - u * .3]; look = cerc ? [dp[0] - 1.5, dp[1] + .9, dp[2] - 8] : [0, 0, 0]; fov = cerc ? 44 : 40; km = 100000;
   } else if (ac === 'disco') { // al borde del disco: gas a millones de grados que pasa a toda velocidad
     s.stars.position.z = 0; const a = .6 + t * .05; dp = [Math.cos(a) * R * 8, R * .9, Math.sin(a) * R * 8];
     dop = traje(t, { mood: 'scared', mouth: 'wobbly', sweat: 1, armL: 2.4, armR: 2.2, look: [-.5, -.3] }); tin = ['#ff8a40', .35];
@@ -99,7 +99,7 @@ function sceneEspacio(lt, d, t, line, i) {
     s.stars.position.z = 0; const e = ac === 'estirar' ? easeOut(clamp((lt - .3) / (d * .8))) : 1 - easeOut(clamp((lt - .2) / 1.4)), z = R * lerp(6, 3.6, ac === 'estirar' ? e : 1 - e);
     dp = [0, 0, z]; dop = traje(t, { mood: 'scared', mouth: e > .3 ? 'open' : 'wobbly', armL: 2.8, armR: 2.8, fwdL: .1, fwdR: .1, legL: 0, legR: 0, kneeL: 0, kneeR: 0, look: [0, -.6] });
     s.cable.visible = true; s.nave.visible = true; s.nave.position.set(R * .6, R * .4, R * 13); s.nave.rotation.set(0, Math.PI / 2, 0);
-    camP = kk % 2 ? [R * 1.6, R * .3, z + R * 1.2] : [R * 2.8, R * 1.0, z + R * 3.4]; look = kk % 2 ? [0, 0, z] : [0, 0, z * .6]; fov = 46; km = lerp(3000, 600, e); cerca = e;
+    camP = kk % 2 ? [R * 1.6, R * .3, z + R * 1.2] : [8.5, 2.6, z + 6.5]; look = kk % 2 ? [0, 0, z] : [0, -.2, z + 1.2]; fov = 46; km = lerp(3000, 600, e); cerca = e;
   } else if (ac === 'grande') { // Sagitario A*: el horizonte es más grande que la órbita de Mercurio
     s.stars.position.z = 0; dp = [R * .2, R * .25, R * 2.2]; dop = traje(t, { mood: 'normal', mouth: 'o', look: [0, 0], armL: .6, armR: 2.5, elR: .3 });
     camP = kk % 2 ? [dp[0] + 1.6, dp[1] + .6, dp[2] + 3.2] : [dp[0] + 3.5, dp[1] + 1.2, dp[2] + 9 + u * .4]; look = kk % 2 ? [dp[0], dp[1] + 1, dp[2]] : [0, R * .1, 0]; fov = kk % 2 ? 42 : 56; km = 2e6;
@@ -156,8 +156,9 @@ function sceneDentro(lt, d, t, line, i) {
   if (ac === 'centro') dummy.root.scale.set(1 - e * .7, 1 + e * 3, 1 - e * .7);
   n.luz.position.set(2, y + 3, 3); n.punto.position.y = y - 60 + e * 40; n.punto.scale.setScalar(1 + e * 3);
   if (ac === 'arriba') camAt([0, y - 3, .01], [0, y + 100, 0], FOV(70));
+  else if (ac === 'centro') camAt([5, y + 4, 10.5], [0, y + 2.5, 0], FOV(54));
   else if (kk % 2) camAt([2.4, y + 1.6, 2.4], [0, y + .8, 0], FOV(46));
-  else camAt([0, y + 6 - u * .3, 6], [0, y - 4, 0], FOV(54));
+  else camAt([0, y + 5 - u * .2, 6], [0, y + .3, 0], FOV(54));
   if (ac === 'centro' && k > .5) bigText('SINGULARITY', W / 2, HORIZ ? 200 : 420, HORIZ ? 100 : 104, '#fff', clamp((k - .5) * 5), -.03, back((k - .5) * 3));
   window.__tinte = [.95, .98, 1.06];
 }
@@ -176,17 +177,17 @@ Object.assign(MON, {
     txt(g, 'LIGHT: 300,000 km/s', w / 2, 545, 34, '#fff'); },
   distancia(g, w, h, t) { txt(g, 'NEAREST KNOWN BLACK HOLE', w / 2, 50, 40, '#ffcc1f'); circ(g, 140, 320, 26, '#58e1ff'); txt(g, 'EARTH', 140, 380, 26);
     g.strokeStyle = '#fff'; g.setLineDash([14, 12]); g.lineWidth = 4; g.beginPath(); g.moveTo(180, 320); g.lineTo(780, 320); g.stroke(); g.setLineDash([]); negro(g, 830, 320, 34);
-    txt(g, 'GAIA BH1', 830, 400, 30); txt(g, '1,560 LIGHT-YEARS', w / 2, 260, 40, '#ffcc1f'); txt(g, 'NEW HORIZONS: 27 MILLION YEARS', w / 2, 520, 30, '#9fd8ff'); },
+    txt(g, 'GAIA BH1', 830, 400, 30); txt(g, '1,560 LIGHT-YEARS', w / 2, 260, 40, '#ffcc1f'); txt(g, 'VOYAGER 1: ~27 MILLION YEARS', w / 2, 520, 30, '#9fd8ff'); },
   marea(g, w, h, t) { txt(g, 'TIDAL STRETCH', w / 2, 50, 48, '#ffcc1f'); negro(g, 130, 320, 50); g.fillStyle = '#ffcc1f'; g.fillRect(420, 300, 300, 40); circ(g, 740, 320, 34, '#ffcc1f');
     const a = (x, L, c) => { g.strokeStyle = c; g.fillStyle = c; g.lineWidth = 10; g.beginPath(); g.moveTo(x, 420); g.lineTo(x - L, 420); g.stroke(); g.beginPath(); g.moveTo(x - L - 20, 420); g.lineTo(x - L + 10, 400); g.lineTo(x - L + 10, 440); g.fill(); };
     a(450, 200 + 20 * Math.sin(t * 3), '#ff3b3b'); a(740, 70, '#58e1ff'); txt(g, 'FEET', 450, 480, 28, '#ff3b3b'); txt(g, 'HEAD', 740, 480, 28, '#58e1ff'); txt(g, 'FEET PULLED HARDER', w / 2, 550, 32); },
   tamanos(g, w, h, t) { txt(g, 'SIZE OF THE EVENT HORIZON', w / 2, 50, 40, '#ffcc1f'); negro(g, 200, 330, 14); txt(g, '10 SUNS', 200, 430, 30); txt(g, '~60 KM WIDE', 200, 470, 26, '#9fd8ff');
-    negro(g, 660, 330, 150); txt(g, 'SAGITTARIUS A*', 660, 520, 30, '#fff'); txt(g, '4 MILLION SUNS · ~24 MILLION KM', 660, 560, 24, '#9fd8ff'); },
+    negro(g, 660, 330, 150); txt(g, 'SAGITTARIUS A*', 660, 520, 30, '#fff'); txt(g, '4 MILLION SUNS · ~25 MILLION KM', 660, 560, 24, '#9fd8ff'); },
   tiempo(g, w, h, t) { txt(g, 'TIME NEAR A BLACK HOLE', w / 2, 50, 42, '#ffcc1f'); const reloj = (x, sp, c, s) => { circ(g, x, 300, 140, '#1d1b26'); circ(g, x, 300, 140, null, c);
       const a = t * sp; g.strokeStyle = c; g.lineWidth = 8; g.beginPath(); g.moveTo(x, 300); g.lineTo(x + Math.sin(a) * 110, 300 - Math.cos(a) * 110); g.stroke(); txt(g, s, x, 500, 30, c); };
     reloj(280, 3, '#58e1ff', 'BOLT (FAR AWAY)'); reloj(740, .25, '#ff5d5d', 'DUMMY (SEEN BY BOLT)'); },
   canica(g, w, h, t) { txt(g, 'SQUEEZE EARTH INTO A BLACK HOLE', w / 2, 50, 38, '#ffcc1f'); circ(g, 260, 320, 170, '#2f7fbf'); g.fillStyle = '#3fa04a'; g.beginPath(); g.ellipse(220, 280, 70, 50, .4, 0, 7); g.fill();
-    txt(g, '→', 520, 320, 70); negro(g, 760, 320, 10); txt(g, '~9 MM', 760, 420, 40, '#ffcc1f'); txt(g, 'ABOUT THE SIZE OF A MARBLE', w / 2, 540, 32); },
+    txt(g, '→', 520, 320, 70); negro(g, 760, 320, 10); txt(g, '~2 CM', 760, 420, 40, '#ffcc1f'); txt(g, 'ABOUT THE SIZE OF A MARBLE', w / 2, 540, 32); },
   hawking(g, w, h, t) { txt(g, 'HAWKING RADIATION', w / 2, 50, 46, '#ffcc1f'); negro(g, w / 2, 300, 90); for (let k = 0; k < 14; k++) { const a = k * .45 + t * .3, r = 130 + ((t * 60 + k * 30) % 160);
       circ(g, w / 2 + Math.cos(a) * r, 300 + Math.sin(a) * r, 6, '#c8e0ff'); } txt(g, 'BLACK HOLES SLOWLY EVAPORATE', w / 2, 520, 32); },
   comentarios(g, w, h, t) { txt(g, 'WHICH ONE IS WORSE?', w / 2, 70, 52, '#ffcc1f'); ['TORNADO', 'VOLCANO', 'BLACK HOLE'].forEach((s2, j) => { const y = 200 + j * 110; g.fillStyle = ['#7a3cff', '#ff5a1f', '#1d1b26'][j]; g.fillRect(250, y - 40, 520, 80); g.strokeStyle = '#fff'; g.lineWidth = 4; g.strokeRect(250, y - 40, 520, 80); txt(g, s2, w / 2, y, 44); }); },
