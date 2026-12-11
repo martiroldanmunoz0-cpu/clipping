@@ -208,6 +208,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   Horarios aceptados: 3 Shorts/día a las 13:00, 19:00 y 23:00 España. Subidos: 022 hoy 23:00, 020 el 11-dic 13:00.
 - 2026-12-10 — **Cambio: brainrot también cerrada** (no encaja con el canal, que es de curiosidades «what if…»). **Única serie
   activa: chico nuevo.** Datos que lo apoyan: brainrot 1 = 1.421 vistas pero parte 2 = 263; chico nuevo 1.393 → 1.221 (aguanta).
+- 2026-12-11 — «Genera los vídeos de mañana, sábado y domingo con todo lo nuevo» (ya tenemos el 019). Hecho: largo 021
+  agujero negro + Shorts 023 (tráiler agujero negro), 024 (espagueti), 025 (tráiler centro de la Tierra), 026 (tráiler
+  planetas), 027 (volcán: peor que la lava). Chico nuevo parte 4 cuando haya votos del 019.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -303,6 +306,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Calendario 11–14 dic (propuesto, el usuario aprueba en el panel)**: vie 11: 020 13:00 (subido), 019 23:00.
+      Sáb 12: 025 13:00 · **largo 021 19:00** · 023 (tráiler, después del largo) 23:00. Dom 13: 027 13:00 · 026 19:00 ·
+      chico nuevo parte 4 23:00 (si hay votos del 019; si no, 024). Lun 14: 024 + lo que falte. Ojo: 021 se lanzó dos
+      veces (la 2.ª con el arreglo del horizonte): esperar a la 2.ª antes de aprobar.
+- [ ] Preguntar/decidir: largos casi sin vistas (002: 1, 015: 1, 016: 2) → propuesta: menos largos y más Shorts-tráiler.
 - [ ] **3 Shorts al día** (aprobado 10-dic): producir 3 guiones/día (ciencia en bucle + series A/B + tráiler de largo).
       Panel: `nextSlot` (web/index.html en main) solo propone 13:00/19:00 → pedir permiso para tocar main y añadir 23:00;
       mientras, elegir 23:00 a mano en «Publicar».
@@ -369,6 +377,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-11: largo 021 agujero negro (guion de 50 líneas, ≈5 min, acción en los primeros 30 s, miniatura «escena»
+  SPAGHETTI; motor `ep/agujero.js` probado y arreglado: cámaras, horizonte, datos 2 cm / 25 M km / Voyager 1).
+  Shorts 023-027 con motores existentes (agujero, tierra, planetas, volcan) y `"insertos": false` (sin planos de relleno).
 - 2026-12-10: **retención con YouTube Analytics** (ya funcionaba: `diagnostico.py`). Todos los Shorts caen a su peor nivel
   vs. similares entre el s 3 y el 15 por contexto/preparación/flash atrás; el 005 (acción continua) no. Largos: -60 % en
   30 s al pasar al plató. Regla nueva en gancho.py (zona de fuga 3–15 s; largos > 016 sin plató en 30 s). 022 reescrito en
