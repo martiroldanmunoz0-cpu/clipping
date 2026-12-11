@@ -1,0 +1,98 @@
+{
+ "titulo": "What a black hole does to your body",
+ "total": 35.878,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "estirar",
+   "pantalla": "FEET FIRST?",
+   "texto": "Dummy's feet are falling into a black hole faster than his head.",
+   "inicio": 0.05,
+   "fin": 3.303,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "estirar",
+   "texto": "But it gets worse. He's stretched head to toe, and squeezed from the sides.",
+   "inicio": 3.523,
+   "fin": 8.488,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "estirar",
+   "texto": "Scientists call this spaghettification. Dummy calls it rude.",
+   "inicio": 8.708,
+   "fin": 12.341,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "estirar",
+   "texto": "And he's still eight hundred kilometers from the edge. Then Bolt pulls.",
+   "inicio": 12.561,
+   "fin": 16.958,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "tirar",
+   "texto": "The safety cable yanks him back. He snaps back into shape. Mostly.",
+   "inicio": 17.178,
+   "fin": 20.962,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "grande",
+   "pantalla": "4 MILLION SUNS",
+   "texto": "But here's the strange part. A much bigger black hole would be safer.",
+   "inicio": 21.182,
+   "fin": 24.77,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "accion": "grande",
+   "texto": "In a giant one, his head and feet get pulled almost the same.",
+   "inicio": 24.99,
+   "fin": 28.313,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "texto": "So he could fall right through the edge in one piece.",
+   "inicio": 28.533,
+   "fin": 31.26,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "centro",
+   "texto": "Until the center. Where the pull wins again, and his feet go first.",
+   "inicio": 31.48,
+   "fin": 35.058,
+   "voz": "propia"
+  }
+ ]
+}
