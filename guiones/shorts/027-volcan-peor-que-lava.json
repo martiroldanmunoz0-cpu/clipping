@@ -35,7 +35,7 @@
    "escena": "piroclastico",
    "accion": "huir",
    "insertos": false,
-   "texto": "Dummy is running from a volcano. But it's not the lava chasing him."
+   "pantalla": "700°C CLOUD", "texto": "Dummy is running from a volcano. But it's not the lava chasing him."
   },
   {
    "id": "02",

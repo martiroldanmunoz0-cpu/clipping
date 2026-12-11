@@ -188,7 +188,7 @@ function scenePiro(lt, d, t, line, i) {
   else poseDummy(dummy, { t, pos: [x0, 0, z], yaw: Math.PI, nod: -.4, mood: 'scared', mouth: 'o', look: [0, .6], armL: .4, armR: .4 });
   const cams = huir ? [[[x0 + 1.2, 1.7, z + 5.5], [x0, 1.6, z - 6], 56], [[x0 - 1.6, 2.1, z + 6.5], [x0, 2.2, z - 10], 58]] : [[[x0 + 2.5, 1.4, z + 6], [x0, 9, z - 50], 56], [[x0 - 3, 1.2, z + 3.2], [x0, 1.5, z], 44]];
   const [cp, cl, cf] = pick(i, cams); camAt([cp[0] + Math.sin(t * 23) * .03, cp[1], cp[2]], cl, FOV(cf));
-  if (huir) altavel(huir);
+  if (huir && !line.pantalla) altavel(huir);  // con texto de gancho no se tapan
 }
 function altavel() { despues(() => { ctx.save(); ctx.fillStyle = 'rgba(14,16,28,.78)'; const x = HORIZ ? 40 : W / 2 - 170, y = HORIZ ? 40 : 200; ctx.beginPath(); ctx.roundRect(x, y, 340, 110, 22); ctx.fill();
   ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#ffb08a'; ctx.font = '800 26px Inter'; ctx.fillText('CLOUD SPEED', x + 24, y + 30); ctx.fillStyle = '#fff'; ctx.font = '900 50px Inter'; ctx.fillText('100+ KM/H', x + 24, y + 76); ctx.restore(); }); }
