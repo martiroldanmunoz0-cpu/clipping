@@ -1,0 +1,50 @@
+01  100%  115 Hz  grave 12%  timbre 1.8 dB  95s  «Dummy is floating next to a black hole, nothing that falls in has ever come out.»
+02  100%  103 Hz  grave 11%  timbre 2.2 dB  440s  «Around it gas spins so fast it glows at millions of degrees and dummy is drifting closer»
+03  100%  111 Hz  grave 0%  timbre 1.5 dB  298s  «Bolt is watching from the ship a hundred thousand kilometers away. He calls that a safe distance»
+04  100%  120 Hz  grave 1%  timbre 1.3 dB  57s  «In a few minutes dummy will cross a line that not even light can cross back»
+05  100%  114 Hz  grave 2%  timbre 1.2 dB  59s  «By the end he'll see the back of his own head and for bolt time will stop»
+06  100%  TONO DISTINTO  106 Hz  grave 13%  timbre 1.5 dB  446s  «But what is this thing and how do you even make one? It starts with a star»
+07  100%  115 Hz  grave 5%  timbre 1.6 dB  312s  «Take a star at least 20 times heavier than the Sun when it runs out of fuel its core collapses in less than a second»
+08  100%  121 Hz  grave 11%  timbre 1.2 dB  611s  «The outer layers blast away in a supernova. The core keeps shrinking and nothing in the universe can stop it.»
+09  94%  124 Hz  grave 3%  timbre 0.9 dB  231s  «To leave Earth, a rocket needs 11 kilometers per second. To leave the sun more than 600.»
+10  100%  122 Hz  grave 2%  timbre 1.7 dB  41s  «Near a black hole you'd need to go faster than light nothing can so nothing gets out not even light»
+11  100%  93 Hz  grave 10%  timbre 1.4 dB  142s  «How small does it have to be? Squeeze the whole earth into a black hole and it would be about two centimeters across.»
+12  95%  110 Hz  grave 9%  timbre 1.0 dB  147s  «Whole planet the size of a marble dummy asked if he could keep it in his pocket the answer was no»
+13  100%  122 Hz  grave 7%  timbre 1.1 dB  345s  «Dummy's black hole is 10 times heavier than the sun. Its edge, the event horizon, is about 60 kilometers across.»
+14  90%  122 Hz  grave 0%  timbre 1.7 dB  544s  «Is there one near us? The closest one we know of, Gaia BH1, is 1,560 light years away.»
+15  96%  117 Hz  grave 0%  timbre 1.2 dB  360s  «Voyager 1, the farthest probe we've ever launched, would need about 27 million years to get there. dummy took a shortcut»
+16  100%  96 Hz  grave 10%  timbre 1.6 dB  80s  «Back in space dummy reaches the disk this gas is being ripped off a nearby star and swallowed a little at a time»
+17  94%  117 Hz  grave 4%  timbre 1.9 dB  122s  «It's so hot, it shines in X-rays, dummy suit is rated for rain.»
+18  100%  116 Hz  grave 0%  timbre 2.2 dB  1863s  «But the heat isn't the worst part. The worst part has a funny name.»
+19  100%  122 Hz  grave 0%  timbre 1.1 dB  1036s  «Dummy's feet are closer to the black hole than his head so they get pulled harder, a lot harder.»
+20  81%  111 Hz  grave 0%  timbre 2.4 dB  2183s  «He stretched head to toe and squeezed from the sides. It's really called this spaghettification.»
+21  100%  118 Hz  grave 3%  timbre 1.7 dB  40s  «It's the same kind of pull that makes the tides on earth. The moon tugs one side of the planet harder than the other.»
+22  100%  108 Hz  grave 0%  timbre 1.2 dB  1423s  «Near a small black hole, that difference gets so strong it tears things apart hundreds of kilometers before the edge.»
+23  100%  111 Hz  grave 7%  timbre 1.4 dB  1462s  «Bolt pulls the cable as hard as he can, dummy snaps back into shape. Mostly.»
+24  100%  121 Hz  grave 5%  timbre 2.0 dB  69s  «So small black holes are out dummy is going to try the biggest one in our galaxy instead»
+25  100%  121 Hz  grave 11%  timbre 2.2 dB  224s  «This is Sagittarius, a star at the center of the Milky Way, four million times heavier than the sun.»
+26  94%  119 Hz  grave 0%  timbre 1.7 dB  74s  «Its event horizon is about 25 million kilometers across. You could line up 18 suns inside it.»
+27  100%  TONO DISTINTO  119 Hz  grave 0%  timbre 3.1 dB  358s  «And here's the strange part, because it's so huge, his feet and head are pulled almost the same. No spaghetti, he can fall straight in.»
+28  100%  115 Hz  grave 5%  timbre 1.6 dB  1620s  «But from far away, Bolt sees something weird. Dummy starts slowing down.»
+29  100%  97 Hz  grave 8%  timbre 2.4 dB  48s  «Every second, he moves a little less. He turns red, then dark red, then fades. To bolt, dummy never reaches the edge.»
+30  100%  122 Hz  grave 4%  timbre 1.0 dB  50s  «Gravity slows down time. Near a black hole, a clock ticks slower than one far away. Even GPS satellites have to correct for it?»
+31  100%  111 Hz  grave 0%  timbre 2.0 dB  470s  «So for Bolt, Dummy is stuck there forever. For Dummy, he's falling just fine.»
+32  100%  101 Hz  grave 9%  timbre 2.3 dB  302s  «Closer in, light gets bent into circles. Dummy looks straight ahead and sees the back of his own head.»
+33  100%  TONO DISTINTO  126 Hz  grave 1%  timbre 2.9 dB  1513s  «He's never seen it before. It's a nice head.»
+34  100%  124 Hz  grave 1%  timbre 1.8 dB  64s  «Then he crosses the event horizon and here's the twist. He doesn't feel anything»
+35  100%  110 Hz  grave 0%  timbre 2.0 dB  330s  «No wall, no bump, no alarm, but from this moment every possible path leads the same way.»
+36  100%  122 Hz  grave 9%  timbre 1.9 dB  375s  «Inward, even firing a rocket the other way would only get him to the center sooner.»
+37  100%  113 Hz  grave 0%  timbre 1.7 dB  774s  «He looks up, the whole universe behind him squeezes into a bright circle.»
+38  100%  106 Hz  grave 9%  timbre 1.0 dB  338s  «How long does he have? In a black hole this big from the edge to the center about one minute»
+39  100%  118 Hz  grave 1%  timbre 2.5 dB  693s  «dummy uses it to wave at bolt bolt will never see it»
+40  100%  TONO DISTINTO  144 Hz  grave 0%  timbre 1.7 dB  2476s  «At the center is the singularity where all that mass is crushed into a point. Here, the pull on his feet wins again.»
+41  100%  118 Hz  grave 4%  timbre 1.4 dB  41s  «And this is where our physics stops working. Nobody knows what really happens here, not the professor, not anyone.»
+42  100%  94 Hz  grave 11%  timbre 1.1 dB  435s  «But black holes don't last forever. Stephen Hawking showed they slowly leak energy and shrink.»
+43  90%  112 Hz  grave 2%  timbre 2.1 dB  2366s  «Slowly means one like dummies would last longer than the universe has existed by a number with about 60 zeros»
+44  100%  97 Hz  grave 0%  timbre 1.5 dB  500s  «All of this is real. Cygnus X-1 was the first object most astronomers agreed was a black hole back in the 1970s.»
+45  100%  111 Hz  grave 0%  timbre 1.2 dB  91s  «In 2015, LIGO felt space itself shake, from two black holes crashing together 1.3 billion light years away.»
+46  100%  116 Hz  grave 4%  timbre 1.1 dB  316s  «In 2019, we saw one for the first time, a ring of fire around a shadow in the Galaxy M87.»
+47  88%  93 Hz  grave 5%  timbre 1.5 dB  320s  «And in 2022, a picture of Sagittarius a star, the giant dummy just fell in tube.»
+48  93%  119 Hz  grave 3%  timbre 1.4 dB  2145s  «Backed by the ship, Bolt counts Dummy's arms and legs. Still four, still attached.»
+49  100%  119 Hz  grave 7%  timbre 1.3 dB  42s  «What sounds worse to you? A tornado, a volcano, or a black hole? Tell us in the comments and where dummy should go next.»
+50  100%  120 Hz  grave 0%  timbre 1.4 dB  136s  «Dummy has one request for next time, somewhere with a floor.»
