@@ -216,6 +216,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-11 — Datos de Studio del largo 007 (caída desde el espacio, ~50 vistas): **1.000 impresiones, CTR 3,5 %,
   duración media 1:02 (12 %)**. Diagnóstico: falla la portada (CTR bajo; lo normal 4-10 %) y sobre todo la retención (12 %
   → YouTube deja de enseñarlo). Portada de 007 cambiada el 11-dic: comparar CTR en una semana.
+- 2026-12-12: «¿por qué no has publicado la parte 3 del chico nuevo?» → la 019 no estaba subida (dimos por hecho que la
+  subía el usuario y no se comprobó). Regla: comprobar SIEMPRE en publicados.json que cada vídeo del calendario está
+  subido, y subirlo yo si no. 019 programada sáb 12 16:00 (https://youtube.com/shorts/0qjMCDF7Xhk).
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
