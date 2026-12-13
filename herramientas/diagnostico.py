@@ -51,6 +51,82 @@ for r in reg:
                           "embeddable": st.get("embeddable"), "duracion": v["contentDetails"].get("duration"),
                           "publicado": v["snippet"].get("publishedAt"), "estadisticas": v.get("statistics"),
                           "problemas": problemas})
+
+# ── Listas de reproducción por serie (idea 6): pone al día los ya subidos.
+try:
+    import sys; sys.path.insert(0, str(ROOT / "herramientas"))
+    from listas import poner_al_dia
+    out["listas"] = poner_al_dia(yt, reg)
+except Exception as e:  # noqa: BLE001
+    out["listas"] = [f"ERROR {str(e)[:200]}"]
+
+# ── Comentarios y votos A/B de las series (la parte siguiente sigue la opción ganadora).
+import re
+for v in out["videos"]:
+    if int((v.get("estadisticas") or {}).get("commentCount", 0) or 0) == 0:
+        continue
+    try:
+        hilos = yt.commentThreads().list(part="snippet", videoId=v["video_id"], maxResults=100,
+                                         textFormat="plainText").execute().get("items", [])
+    except Exception as e:  # noqa: BLE001
+        v["comentarios_error"] = str(e)[:200]
+        continue
+    v["comentarios"] = [h["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:300] for h in hilos]
+    votos = {"A": 0, "B": 0}
+    for t in v["comentarios"]:
+        m = re.findall(r"(?<![A-Za-z])([AaBb])(?![A-Za-z])", t)
+        if len(set(x.upper() for x in m)) == 1:
+            votos[m[0].upper()] += 1
+    v["votos"] = votos
+
+# ── Analítica (retención, vistas "enganchadas", de dónde vienen). Con el scope "youtube" basta, pero hace falta
+#    tener activada la "YouTube Analytics API" en Google Cloud. Si falla, se guarda el error y se sigue.
+def analitica():
+    res = {}
+    try:
+        ya = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
+        cid = out["canal"]["id"] if out["canal"] else "MINE"
+        hoy = ahora.date().isoformat()
+        q = lambda **k: ya.reports().query(ids="channel==MINE", startDate="2026-11-01", endDate=hoy, **k).execute()
+        def filas(r):
+            cab = [h["name"] for h in r.get("columnHeaders", [])]
+            return [dict(zip(cab, f)) for f in r.get("rows", []) or []]
+        res["por_video"] = filas(q(metrics="views,engagedViews,estimatedMinutesWatched,averageViewDuration,"
+                                         "averageViewPercentage,likes,shares,subscribersGained",
+                                   dimensions="video", sort="-views", maxResults=50))
+        # «Visto vs. deslizado» (docs/jaula-1000.md §7): engagedViews / views. YouTube necesita ≥ 70 % para pasar
+        # un Short al siguiente grupo; por debajo se queda en ~1.000 vistas. Aquí se ve sin entrar en Studio.
+        nombre = {r["video_id"]: r["guion"] for r in reg}
+        res["visto_vs_deslizado"] = {
+            nombre.get(f["video"], f["video"]): {"vistas": f["views"], "visto_pct": round(100 * f["engagedViews"] / f["views"]),
+                                                 "objetivo": 70, "ok": 100 * f["engagedViews"] / f["views"] >= 70}
+            for f in res["por_video"] if f.get("views")}
+        res["trafico"] = filas(q(metrics="views,engagedViews,averageViewDuration", dimensions="insightTrafficSourceType"))
+        res["pais"] = filas(q(metrics="views,averageViewDuration", dimensions="country", sort="-views", maxResults=10))
+        res["dispositivo"] = filas(q(metrics="views", dimensions="deviceType"))
+        res["retencion"] = {}
+        for r in reg:
+            try:
+                res["retencion"][r["guion"]] = [
+                    {"t": f["elapsedVideoTimeRatio"], "quedan": round(f["audienceWatchRatio"], 3),
+                     "vs_similares": round(f.get("relativeRetentionPerformance") or 0, 3)}
+                    for f in filas(ya.reports().query(ids="channel==MINE", startDate="2026-11-01", endDate=hoy,
+                                   metrics="audienceWatchRatio,relativeRetentionPerformance",
+                                   dimensions="elapsedVideoTimeRatio", filters=f"video=={r['video_id']}").execute())][::5]
+            except Exception as e:
+                res["retencion"][r["guion"]] = f"error: {str(e)[:200]}"
+        for r in reg:
+            try:
+                res.setdefault("trafico_por_video", {})[r["guion"]] = filas(q(
+                    metrics="views,engagedViews", dimensions="insightTrafficSourceType", filters=f"video=={r['video_id']}"))
+            except Exception as e:
+                res.setdefault("trafico_por_video", {})[r["guion"]] = f"error: {str(e)[:200]}"
+    except Exception as e:
+        res["error"] = str(e)[:600]
+    return res
+
+out["analitica"] = analitica()
+
 p = ROOT / "data/diagnostico.json"
 p.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(p.read_text())

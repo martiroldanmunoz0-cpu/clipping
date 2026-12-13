@@ -1,0 +1,120 @@
+{
+ "titulo": "He dug to the center of the Earth",
+ "total": 37.828,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "caer",
+   "pantalla": "GOAL: -6,371 KM",
+   "insertos": false,
+   "texto": "Dummy is digging to the center of the Earth. Six thousand kilometers straight down.",
+   "inicio": 0.05,
+   "fin": 4.238,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "corteza",
+   "accion": "sudar",
+   "pantalla": "+25°C / KM",
+   "insertos": false,
+   "texto": "But every kilometer, the rock gets about twenty-five degrees hotter.",
+   "inicio": 4.458,
+   "fin": 7.717,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "mina",
+   "accion": "caer",
+   "pantalla": "-12 KM",
+   "insertos": false,
+   "texto": "At twelve kilometers, he passes the deepest hole humans have ever drilled.",
+   "inicio": 7.937,
+   "fin": 12.171,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "capa": "diamantes",
+   "accion": "agarrar",
+   "pantalla": "-150 KM",
+   "insertos": false,
+   "texto": "Then at a hundred and fifty, the walls start sparkling. Diamonds.",
+   "inicio": 12.391,
+   "fin": 16.241,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "tunel",
+   "capa": "diamantes",
+   "accion": "bolsillo",
+   "bocadillo": "MINE!",
+   "insertos": false,
+   "texto": "Dummy fills his pockets. Nobody will ever check.",
+   "inicio": 16.461,
+   "fin": 19.55,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "nucleoext",
+   "accion": "flotar",
+   "pantalla": "-2,900 KM",
+   "insertos": false,
+   "texto": "Then the rock ends, and he falls into an ocean of liquid iron.",
+   "inicio": 19.77,
+   "fin": 24.163,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "tunel",
+   "capa": "nucleoext",
+   "accion": "derretir",
+   "insertos": false,
+   "texto": "But it's thousands of degrees. Dummy starts to melt.",
+   "inicio": 24.383,
+   "fin": 27.548,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "revelacion",
+   "escena": "tunel",
+   "capa": "nucleoint",
+   "accion": "sudar",
+   "pantalla": "5,200°C",
+   "insertos": false,
+   "texto": "Then the bottom. A solid iron ball, almost as hot as the surface of the Sun.",
+   "inicio": 27.768,
+   "fin": 32.17,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "centro",
+   "pantalla": "ZERO G",
+   "insertos": false,
+   "texto": "And right at the center, he floats. Six thousand kilometers straight down.",
+   "inicio": 32.39,
+   "fin": 37.008,
+   "voz": "propia"
+  }
+ ]
+}

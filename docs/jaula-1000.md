@@ -89,6 +89,85 @@ que YouTube casi no lo enseña.
 4. Después de 48 h, mirar en Studio → Short → Alcance → **«Visto» vs. «Deslizado»**. Objetivo: ≥ 70 % visto.
    Si 005/006 no lo pasan, el fallo está en los 2 primeros segundos y se cambia eso, no el tema.
 
+## 6. Retención real (YouTube Analytics, 10 dic. 2026) — DÓNDE se va la gente
+Curvas de `data/diagnostico.json` (`analitica.retencion`; «quedan» > 1 al principio = gente que repite el bucle;
+«vs similares» = percentil frente a Shorts/vídeos parecidos de YouTube: 0,5 = la media).
+
+| Short | dura | a los 3 s | a los 10 s | a los 15 s | peor vs similares | final vs similares | qué se dice entre el 3 y el 15 |
+|---|---|---|---|---|---|---|---|
+| 005 agujero Tierra | 40 s | 1,39 | 0,88 | 0,73 | **0,49** (4 s) | 0,81 | la misma caída, cada vez más rápido (sin contexto) |
+| 013 brainrot | 75 s | 1,13 | 0,89 | 0,74 | 0,42 (16 s) | 0,68 | «Every morning…», catálogo de criaturas |
+| 006 Saturno | 40 s | 1,17 | 0,72 | 0,63 | 0,38 (8 s) | 0,78 | explicación de 7 s («weighs less than water») |
+| 001 Kola | 44 s | 1,19 | 0,76 | 0,68 | 0,36 (11 s) | 0,63 | «The Soviets drilled it for twenty years…» |
+| 004 Marianas | 53 s | 1,14 | 0,68 | 0,64 | 0,30 (11 s) | 0,64 | «The Professor tied it to Dummy…» |
+| 014 new kid 1 | 64 s | 1,09 | 0,78 | 0,62 | 0,28 (7 s) | 0,72 | «This morning…» (flash atrás) |
+| 012 trabajo 1 | 72 s | 1,00 | 0,65 | 0,61 | 0,16 (37 s) | 0,23 | «This morning…»; el batido no llega hasta el 37 s |
+
+**Conclusión.** El gancho funciona (a los 1-3 s todos están por encima de la media). La gente se va **entre el segundo 3 y
+el 15**, y siempre por lo mismo: el guion **para la acción** para dar contexto, contar la preparación, volver atrás
+(«This morning…») o explicar las reglas. El único Short que no cae (005) sigue escalando la acción del gancho. Los finales
+y el A/B funcionan muy bien (percentil 63-86): **el que llega al segundo 15, se queda**.
+Más largos = peor % visto (005, 40 s: 74 %; 014, 64 s: 43 %).
+
+**Largos** (pocas vistas, pero la misma forma): 003 y 007 pierden el **60 % en los primeros 30 s** (percentil 5-22): tras
+el gancho pasan al plató a contar «Here's the plan…».
+
+**Reglas nuevas (gancho.py, ERROR):**
+1. *Zona de fuga 3–15 s (Shorts)*: prohibido volver atrás («this morning», «last night», «years ago»…), preparar («the
+   Professor tied/sends…», «here's the plan»), catálogos («the common ones…»), flash atrás (`recuerdo`, `rotulo`,
+   `exterior`), plató sin acción y explicaciones largas (> 5,5 s con «because / weighs / is called…»). Solo la acción del
+   gancho escalando; el contexto, después del 15 y en media frase.
+2. *Largos nuevos (> 016)*: nada de plató, plan ni historia en los primeros 30 s: 2-3 momentos de la acción escalando y
+   luego el plan.
+3. Estructura recomendada: **cronológica desde el gancho** (como 005: «Dummy just jumped into a hole…» → cae más rápido →
+   el centro…), no «final primero y luego flash atrás» (004, 012, 014).
+
+## 7. El muro de verdad está en el SEGUNDO 0-1 (datos del 13 dic. 2026)
+Con 24 vídeos y 15.668 vistas, **todos** los Shorts se paran entre 1.000 y 1.400 (001, 005, 006, 013, 014, 017, 020, 022,
+023, 025, 027…), traten de lo que traten. La métrica que lo explica es **visto vs. deslizado** (`engagedViews / views`,
+ahora en `data/diagnostico.json → analitica.visto_vs_deslizado`):
+
+| Short | vistas | se queda a verlo | 
+|---|---|---|
+| 014 chico nuevo 1 | 1.394 | **66 %** (el mejor: abre con la cara de Dummy en grande) |
+| 012 trabajo 1 | 89 | 63 % |
+| 013 brainrot 1 | 1.421 | 60 % |
+| 006 Saturno | 1.247 | 57 % |
+| 017 chico nuevo 2 | 1.224 | 53 % |
+| 001 Kola | 1.363 | 52 % |
+| 022 océano | 1.212 | 49 % |
+| 005 agujero Tierra | 1.294 | **44 %** (¡la mejor retención, 74 %, y el peor arranque!) |
+| 004 Marianas | 650 | 42 % |
+| 010 salto espacio | 865 | 41 % |
+| 018 brainrot 2 | 264 | 27 % |
+
+YouTube necesita **≥ 70 %** para pasar un Short al siguiente grupo. Estamos en 40-60 %: **la mitad desliza antes de que
+empiece**. Por eso lo del §6 (segundos 3-15) no movió nada: la curva de retención de Analytics solo cuenta a los que
+**no** deslizaron, así que parecía que «el gancho funciona». No funcionaba: funcionaba lo que venía después.
+Además: **0 compartidos** en 15.000 vistas, y 37 % de las vistas en tablet/TV.
+
+**Qué se ve en el fotograma 0** (sacado de los vídeos publicados): Dummy **pequeño y lejos**, el peligro **no se lee**
+(el volcán es un triangulito negro en el horizonte; el agujero negro, un disco negro con un muñeco diminuto), Dummy
+**sonriendo** mientras huye, y la imagen casi quieta. El que más retiene (014) es el único con la cara en grande.
+
+**Cambio en el motor (`anim3d/nucleo.js`, `planoGancho`)**, para todos los Shorts nuevos:
+- 0-1,2 s: la cámara se acerca a Dummy **en la misma dirección en que la escena lo mira** (el peligro que la escena
+  encuadra queda detrás, arriba del cuadro), entra empujando con una ligera inclinación, y a 1,2 s corta al plano de la
+  escena (segundo cambio visual dentro del primer segundo y medio).
+- Si la frase es de tensión/miedo, Dummy pone **cara de miedo** (ojos muy abiertos, boca de grito, cejas de preocupación)
+  en vez de la sonrisa por defecto.
+- No se aplica si la escena ya lo tenía cerca (014), si lo mira de espaldas o desde muy arriba/abajo (caídas): ahí se
+  queda el plano de la escena. Se apaga con `"gancho_cerca": false` en la línea 01. Largos y miniaturas no cambian.
+
+**Reglas al escribir la línea 01 de un Short** (además de las del §2):
+1. La escena de la línea 01 tiene que **enseñar el peligro grande y a Dummy a la vez**. Si el peligro está lejos
+   (volcán, tornado), elegir la escena donde ya está encima.
+2. `emo` de tensión/miedo en la línea 01 cuando hay peligro (si no, Dummy sonríe).
+3. Medir: a las 24-48 h, `visto_pct` del diagnóstico. **< 70 % = el arranque falla**, da igual lo bueno que sea el resto.
+
+**Qué NO es la causa** (comprobado): no hay bloqueo (todo público y procesado), no está marcado para niños, el 88 % de
+las vistas con país son de EE. UU./Reino Unido/Canadá (la audiencia que mejor paga), y cada Short recibe su grupo de prueba entero.
+
 ## Fuentes
 - vidIQ — Shorts algorithm 2026: https://vidiq.com/es/blog/post/youtube-shorts-algorithm/
 - vidIQ Research (jul. 2026), primeros 10 vídeos: https://vidiq.com/research/youtube-first-10-videos-study/

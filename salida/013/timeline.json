@@ -1,0 +1,177 @@
+{
+ "titulo": "In this town, you have to STEAL a brainrot (Part 1)",
+ "total": 74.056,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "misterio",
+   "escena": "pueblo",
+   "plano": "general",
+   "pantalla": "LOCK YOUR BASE",
+   "texto": "In this town, everyone owns a brainrot. But someone is always stealing yours.",
+   "inicio": 0.05,
+   "fin": 4.476,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "pueblo",
+   "plano": "cinta",
+   "texto": "Every morning, new brainrots roll down the belt. But you have to lock yours in your base.",
+   "inicio": 4.696,
+   "fin": 9.553,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "criatura",
+   "bicho": "toastini",
+   "texto": "The common ones are cheap. Like Toastini Bananini. A toaster with banana legs.",
+   "inicio": 9.773,
+   "fin": 15.156,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "pueblo",
+   "plano": "criatura",
+   "bicho": "sharko",
+   "texto": "But the rare ones cost a fortune. Like Sharko Cappuccino. A coffee cup that bites.",
+   "inicio": 15.376,
+   "fin": 21.038,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "base_dummy",
+   "texto": "But Dummy owns exactly one brainrot. A sad potato in sunglasses. Worth one coin.",
+   "inicio": 21.258,
+   "fin": 27.595,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "pueblo",
+   "plano": "base_chad",
+   "texto": "And his neighbor Chad owns the only Golden Pizzarotti in town.",
+   "inicio": 27.815,
+   "fin": 31.112,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "contador",
+   "texto": "It makes ten thousand coins a second. Chad will not stop talking about it.",
+   "inicio": 31.332,
+   "fin": 35.465,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "misterio",
+   "escena": "pueblo",
+   "plano": "regla",
+   "texto": "But there's one rule. If you steal a brainrot, you carry it home. On foot.",
+   "inicio": 35.685,
+   "fin": 40.561,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "regla",
+   "texto": "And while you carry it, you walk super slowly. The whole town can see you.",
+   "inicio": 40.781,
+   "fin": 44.827,
+   "voz": "propia"
+  },
+  {
+   "id": "10",
+   "emo": "susurro",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "colarse",
+   "rotulo": "MIDNIGHT",
+   "texto": "So at midnight, Dummy sneaks into Chad's base.",
+   "inicio": 45.047,
+   "fin": 47.669,
+   "voz": "propia"
+  },
+  {
+   "id": "11",
+   "emo": "humor",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "laser",
+   "texto": "Then he finds the laser door switched off. Chad forgot to lock it. Again.",
+   "inicio": 47.889,
+   "fin": 51.745,
+   "voz": "propia"
+  },
+  {
+   "id": "12",
+   "emo": "tension",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "coger",
+   "texto": "Dummy grabs the Golden Pizzarotti. It weighs as much as a fridge.",
+   "inicio": 51.965,
+   "fin": 55.773,
+   "voz": "propia"
+  },
+  {
+   "id": "13",
+   "emo": "lento",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "andar",
+   "texto": "He starts walking. Very. Slowly.",
+   "inicio": 55.993,
+   "fin": 58.399,
+   "voz": "propia"
+  },
+  {
+   "id": "14",
+   "emo": "sorpresa",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "cantar",
+   "texto": "Then the Golden Pizzarotti starts singing. Loudly. In Italian.",
+   "inicio": 58.619,
+   "fin": 62.534,
+   "voz": "propia"
+  },
+  {
+   "id": "15",
+   "emo": "miedo",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "luces",
+   "texto": "Then every light on the street turns on. And Chad's front door opens.",
+   "inicio": 62.754,
+   "fin": 66.011,
+   "voz": "propia"
+  },
+  {
+   "id": "16",
+   "emo": "misterio",
+   "escena": "eleccion",
+   "a": "DROP IT AND RUN",
+   "b": "KEEP WALKING",
+   "texto": "But Dummy is ten steps from his base. A: drop it and run. B: keep walking and pray. Comment A or B.",
+   "inicio": 66.231,
+   "fin": 73.236,
+   "voz": "propia"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+01  100%  119 Hz  grave 0%  timbre 1.6 dB  183s  «Dummy is digging to the center of the earth, 6,000 kilometers straight down.»
+02  91%  104 Hz  grave 4%  timbre 1.9 dB  394s  «But every kilometer, the rock gets about 25 degrees hotter.»
+03  100%  114 Hz  grave 5%  timbre 1.7 dB  254s  «At 12 kilometers, he passes the deepest hole humans have ever drilled.»
+04  73%  107 Hz  grave 6%  timbre 1.2 dB  1860s  «Then at 150, the walls start sparkling... diamonds.»
+05  100%  98 Hz  grave 9%  timbre 1.8 dB  56s  «Dummy fills his pockets. Nobody will ever check.»
+06  100%  115 Hz  grave 0%  timbre 1.6 dB  34s  «Then the rock ends and he falls into an ocean of liquid iron»
+07  100%  113 Hz  grave 0%  timbre 2.4 dB  163s  «But it's thousands of degrees. Dummy starts to melt.»
+08  100%  102 Hz  grave 7%  timbre 2.3 dB  864s  «Then the bottom, a solid iron ball, almost as hot as the surface of the sun.»
+09  100%  97 Hz  grave 6%  timbre 1.7 dB  816s  «And right at the center, he floats 6,000 kilometers straight down.»

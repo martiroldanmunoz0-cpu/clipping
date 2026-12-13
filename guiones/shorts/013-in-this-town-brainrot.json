@@ -1,0 +1,157 @@
+{
+ "titulo": "In this town, you have to STEAL a brainrot (Part 1)",
+ "tipo": "short",
+ "motor": "brainrot",
+ "formato": "historia",
+ "serie": "in-this-town-brainrot",
+ "parte": 1,
+ "eleccion": {
+  "a": "DROP IT AND RUN",
+  "b": "KEEP WALKING"
+ },
+ "descripcion": "In this town, everyone owns a brainrot... and everyone is trying to steal yours. Dummy owns a sad potato worth 1 coin. Chad owns the only Golden Pizzarotti. At midnight, Dummy goes for it. Should he drop it and run (A) or keep walking and pray (B)? Comment A or B: the most voted answer is Part 2.",
+ "tags": [
+  "in this town",
+  "brainrot",
+  "steal a brainrot",
+  "italian brainrot",
+  "roblox story",
+  "animated story",
+  "3d animation",
+  "choose the ending",
+  "dummy tries it"
+ ],
+ "gancho": "In this town, everyone owns a brainrot. But someone is always stealing yours.",
+ "pantalla_gancho": "LOCK YOUR BASE",
+ "idioma": "en",
+ "busquedas": [
+  "in this town",
+  "steal a brainrot story",
+  "brainrot animation"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "misterio",
+   "escena": "pueblo",
+   "plano": "general",
+   "pantalla": "LOCK YOUR BASE",
+   "texto": "In this town, everyone owns a brainrot. But someone is always stealing yours."
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "pueblo",
+   "plano": "cinta",
+   "texto": "Every morning, new brainrots roll down the belt. But you have to lock yours in your base."
+  },
+  {
+   "id": "03",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "criatura",
+   "bicho": "toastini",
+   "texto": "The common ones are cheap. Like Toastini Bananini. A toaster with banana legs."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "pueblo",
+   "plano": "criatura",
+   "bicho": "sharko",
+   "texto": "But the rare ones cost a fortune. Like Sharko Cappuccino. A coffee cup that bites."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "base_dummy",
+   "texto": "But Dummy owns exactly one brainrot. A sad potato in sunglasses. Worth one coin."
+  },
+  {
+   "id": "06",
+   "emo": "tension",
+   "escena": "pueblo",
+   "plano": "base_chad",
+   "texto": "And his neighbor Chad owns the only Golden Pizzarotti in town."
+  },
+  {
+   "id": "07",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "contador",
+   "texto": "It makes ten thousand coins a second. Chad will not stop talking about it."
+  },
+  {
+   "id": "08",
+   "emo": "misterio",
+   "escena": "pueblo",
+   "plano": "regla",
+   "texto": "But there's one rule. If you steal a brainrot, you carry it home. On foot."
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "pueblo",
+   "plano": "regla",
+   "texto": "And while you carry it, you walk super slowly. The whole town can see you."
+  },
+  {
+   "id": "10",
+   "emo": "susurro",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "colarse",
+   "rotulo": "MIDNIGHT",
+   "texto": "So at midnight, Dummy sneaks into Chad's base."
+  },
+  {
+   "id": "11",
+   "emo": "humor",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "laser",
+   "texto": "Then he finds the laser door switched off. Chad forgot to lock it. Again."
+  },
+  {
+   "id": "12",
+   "emo": "tension",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "coger",
+   "texto": "Dummy grabs the Golden Pizzarotti. It weighs as much as a fridge."
+  },
+  {
+   "id": "13",
+   "emo": "lento",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "andar",
+   "texto": "He starts walking. Very. Slowly."
+  },
+  {
+   "id": "14",
+   "emo": "sorpresa",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "cantar",
+   "texto": "Then the Golden Pizzarotti starts singing. Loudly. In Italian."
+  },
+  {
+   "id": "15",
+   "emo": "miedo",
+   "escena": "pueblo",
+   "noche": true,
+   "plano": "luces",
+   "texto": "Then every light on the street turns on. And Chad's front door opens."
+  },
+  {
+   "id": "16",
+   "emo": "misterio",
+   "escena": "eleccion",
+   "a": "DROP IT AND RUN",
+   "b": "KEEP WALKING",
+   "texto": "But Dummy is ten steps from his base. A: drop it and run. B: keep walking and pray. Comment A or B."
+  }
+ ]
+}

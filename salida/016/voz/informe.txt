@@ -1,0 +1,60 @@
+01  96%  113 Hz  grave 11%  timbre 1.2 dB  40s  «Dummy is tied to a fence post in Oklahoma and the tornado coming at him has winds of 300 miles an hour»
+02  100%  118 Hz  grave 0%  timbre 1.3 dB  174s  «He weighs as much as a grown man in about 10 seconds, that won't matter at all.»
+03  100%  121 Hz  grave 3%  timbre 1.1 dB  47s  «Here's the plan. The professor wants to know exactly what a tornado does to a body, one wind speed at a time.»
+04  100%  124 Hz  grave 7%  timbre 1.6 dB  55s  «So dummy is going to stand in the path of a tornado and feel every level of the scale from a wind that snaps branches to the fastest wind ever measured on earth.»
+05  100%  95 Hz  grave 12%  timbre 1.7 dB  602s  «Dummy asked if anyone has done this before. The professor said nobody has done it on purpose.»
+06  97%  119 Hz  grave 0%  timbre 1.5 dB  1913s  «They're going to Tornado Alley, in the middle of the United States. The country gets more tornadoes than anywhere else on the planet, about 1200 a year.»
+07  100%  116 Hz  grave 9%  timbre 1.3 dB  481s  «Here's the spot, a wheat field in Oklahoma, one fence, one red barn, and a weather radio that has not stopped beeping.»
+08  100%  107 Hz  grave 2%  timbre 1.1 dB  1090s  «It starts with the sky, warm wet air from the Gulf of Mexico slides in low, and cold dry air rushes over the top of it.»
+09  100%  112 Hz  grave 0%  timbre 1.0 dB  256s  «Up high, the wind blows faster and from a different direction. That difference rolls the air into an invisible spinning tube, lying on its side.»
+10  100%  100 Hz  grave 0%  timbre 2.1 dB  477s  «Then a giant thunderstorm punches upward, tips that tube on its end, and the whole storm starts to turn. That's a supercell.»
+11  100%  99 Hz  grave 0%  timbre 1.9 dB  44s  «Under it a piece of the cloud drops lower and starts to rotate like a slow carousel the size of a town. That's the wall cloud»
+12  100%  111 Hz  grave 0%  timbre 1.6 dB  316s  «Bolt flies up to film it and comes straight back down clouds are not supposed to spin»
+13  100%  109 Hz  grave 0%  timbre 1.8 dB  1171s  «But here's the strange part. Most supercells never make a tornado at all, and scientists still can't say for sure which ones will.»
+14  100%  TONO DISTINTO  127 Hz  grave 1%  timbre 1.1 dB  2494s  «This one does. A thin gray funnel slides down out of the cloud, and the moment it touches the dirt, it becomes a tornado.»
+15  100%  107 Hz  grave 6%  timbre 1.3 dB  276s  «And it's loud. People who have heard one say it sounds like a freight train that never finishes passing.»
+16  96%  119 Hz  grave 1%  timbre 2.0 dB  469s  «The professor uses the enhanced Fujita scale from EF-0 to EF-5. At the very edge, dummy feels EF-0 65 miles an hour.»
+17  100%  119 Hz  grave 0%  timbre 1.4 dB  2509s  «That's enough to snap branches and peel shingles off a roof. Dummy's arms flap around like flags. He's fine, mostly.»
+18  90%  117 Hz  grave 1%  timbre 1.5 dB  304s  «90 miles an hour, EF1, now mobile homes can roll over and the barn door just left without saying goodbye.»
+19  100%  116 Hz  grave 10%  timbre 1.7 dB  205s  «And now the real danger shows up. It's not the wind itself, it's everything the wind is carrying.»
+20  100%  103 Hz  grave 1%  timbre 1.0 dB  2419s  «Boards, fence wire, gravel, pieces of the barn. In a tornado, all of it becomes a flying object, and most of the damage comes from them.»
+21  74%  111 Hz  grave 0%  timbre 1.7 dB  299s  «120 miles an hour, EF2, roofs come off houses, and big trees snap in half.»
+22  95%  109 Hz  grave 6%  timbre 1.7 dB  213s  «Dummy weighs 78 kilograms, about as much as a grown man. His feet start sliding across the dirt.»
+23  100%  96 Hz  grave 12%  timbre 2.4 dB  104s  «Then, something hits the fence post next to his head. It's a piece of straw, and it's stuck inside the wood.»
+24  100%  110 Hz  grave 0%  timbre 1.6 dB  57s  «People have found straw driven into trees and boards after tornadoes. The wind bends the wood for a split second. Tiny gaps open and the straw slips in before they close.»
+25  67%  122 Hz  grave 4%  timbre 0.9 dB  1886s  «150 miles an hour, EF3, and then it starts raining ice.»
+26  100%  115 Hz  grave 0%  timbre 1.0 dB  267s  «Supercells make the biggest hail on Earth. The updraft holds the ice up so long that it keeps growing, layer after layer, like an onion.»
+27  100%  108 Hz  grave 4%  timbre 1.3 dB  237s  «The record hailstone fell in Vivian, South Dakota, eight inches across, almost two pounds, about the size of a volleyball.»
+28  95%  117 Hz  grave 4%  timbre 1.2 dB  820s  «Big hailstones can fall at more than 100 miles an hour. Dummy's helmet now has dents inside its dents.»
+29  90%  TONO DISTINTO  132 Hz  grave 0%  timbre 1.4 dB  1708s  «At EF3, cars get lifted off the ground. A pickup truck tumbles past dummy, upside down, still playing the radio.»
+30  69%  113 Hz  grave 2%  timbre 2.2 dB  458s  «180 miles an hour, EF4? Even well-built houses can be flattened.»
+31  94%  105 Hz  grave 1%  timbre 2.0 dB  38s  «A rope holding dummy is stretched like a guitar string, and the fence post is starting to lean.»
+32  96%  117 Hz  grave 5%  timbre 1.0 dB  2786s  «and the air pressure is falling too. Scientists once put a probe right in a tornado's path and measured a drop of 100 millibars in seconds.»
+33  100%  115 Hz  grave 0%  timbre 1.5 dB  1212s  «That's like being carried almost a kilometer up a mountain in a few seconds. Dummy's ears would pop if he had ears.»
+34  100%  TONO DISTINTO  108 Hz  grave 0%  timbre 3.2 dB  1262s  «Then the post snaps.»
+35  100%  TONO DISTINTO  126 Hz  grave 0%  timbre 1.6 dB  2113s  «Dummy is pulled into the tornado. He's spinning upward with boards, gravel, and half a fence.»
+36  100%  112 Hz  grave 0%  timbre 1.3 dB  52s  «Most tornadoes in this half of the world spin counterclockwise, so does dummy now faster and faster»
+37  100%  119 Hz  grave 10%  timbre 1.6 dB  1989s  «And then he looks up. Nearly a hundred years ago, a Kansas farmer named Will Keller did exactly that as a tornado passed right over him.»
+38  100%  113 Hz  grave 0%  timbre 1.4 dB  46s  «He said the middle was hollow, like a giant tube going up, half a mile, with lightning zigzagging from side to side inside it.»
+39  100%  108 Hz  grave 8%  timbre 1.3 dB  1097s  «Dummy sees the same thing, a quiet tunnel of air in the middle, a wall of spinning dirt all around and lightning flickering inside the walls.»
+40  96%  101 Hz  grave 4%  timbre 0.9 dB  756s  «This is where the fastest winds ever measured on Earth live. A radar truck in Oklahoma once clocked a tornado at about 300 miles an hour.»
+41  80%  124 Hz  grave 0%  timbre 1.3 dB  340s  «At that speed, cars can fly more than 100 meters. That's EF5, the top of the scale. There is no EF6.»
+42  100%  112 Hz  grave 12%  timbre 1.1 dB  117s  «Then the tornado spits dummy out of its side and he's flying over Oklahoma.»
+43  100%  121 Hz  grave 0%  timbre 1.2 dB  49s  «So how far can a tornado throw a person who survives? The record belongs to a teenager in Missouri.»
+44  95%  111 Hz  grave 3%  timbre 2.1 dB  351s  «He was carried 1,300 feet, about 400 meters, over fields and fences, and landed with cuts and bruises. Guinness checked.»
+45  95%  123 Hz  grave 4%  timbre 1.8 dB  342s  «Paper goes even farther after some tornadoes photos and letters have been found more than 200 miles from home»
+46  86%  92 Hz  grave 10%  timbre 1.4 dB  1658s  «Dummy lands in a pile of hay, 412 meters from his fence post, a new record for dummies.»
+47  100%  117 Hz  grave 0%  timbre 1.7 dB  81s  «Behind him the tornado lifts back into the cloud the whole thing lasted eight minutes most tornadoes are over in less than 10»
+48  100%  TONO DISTINTO  126 Hz  grave 0%  timbre 1.1 dB  946s  «Back at the lab, the professor has three tornado myths that could actually get someone hurt.»
+49  100%  115 Hz  grave 4%  timbre 1.1 dB  294s  «Myth 1, open the windows so the pressure inside the house can even out wrong. It wastes time and flying debris breaks the windows anyway.»
+50  100%  109 Hz  grave 6%  timbre 1.4 dB  91s  «Myth 2, hide under a highway bridge. Also wrong. The wind squeezes under it and gets even faster and it fills with flying junk.»
+51  100%  98 Hz  grave 6%  timbre 1.2 dB  44s  «Myth 3. Tornadoes don't hit cities, mountains or rivers. They do. Tornadoes have crossed all three»
+52  93%  109 Hz  grave 8%  timbre 1.8 dB  2441s  «What actually works? Basement, or small room with no windows on the lowest floor as far from the outside walls as possible and cover your head.»
+53  100%  121 Hz  grave 8%  timbre 1.8 dB  625s  «Everything dummy went through is real. In 1971, Ted Fujita made the first tornado scale by studying the damage tornadoes leave behind.»
+54  96%  123 Hz  grave 0%  timbre 1.3 dB  1400s  «The 300-mile-an-hour reading came from a Doppler on wheels, a radar truck that scientists drive right up to tornadoes.»
+55  100%  119 Hz  grave 3%  timbre 2.4 dB  308s  «The Vivian Hailstone is real, too. The man who found it kept it in his freezer until scientists could measure it.»
+56  95%  116 Hz  grave 8%  timbre 1.1 dB  60s  «And the widest tornado ever measured in El Reno, Oklahoma in 2013 was 2.6 miles across wider than most towns.»
+57  100%  100 Hz  grave 11%  timbre 1.5 dB  408s  «Back in the hay, dummy finally stops spinning. His helmet is dented, his rope is gone, and there is straw in places. Straw should never be.»
+58  95%  108 Hz  grave 10%  timbre 1.5 dB  300s  «The professor asks him how it was. Dummy says the first 65 miles an hour were actually kind of nice.»
+59  100%  123 Hz  grave 0%  timbre 1.5 dB  250s  «What would you rather face a tornado a volcano or the bottom of the ocean tell us in the comments and where dummy should go next?»
+60  100%  119 Hz  grave 9%  timbre 1.4 dB  482s  «dummy has one request for next time somewhere with no wind»
