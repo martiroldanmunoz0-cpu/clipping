@@ -125,6 +125,11 @@ function sceneEspacio(lt, d, t, line, i) {
     dummy.root.scale.set(1 - e * .55, 1 + e * 2.6, 1 - e * .55); dummy.root.position.set(dp[0], dp[1] - .3, dp[2] + .2);
     s.cable.geometry.setFromPoints([V(dp[0], dp[1], dp[2] + 1.9 * (1 + e * 2.6)), V(s.nave.position.x - 1.8, s.nave.position.y, s.nave.position.z)]); }
   if (!gig && ac !== 'viaje') { s.luzDisco.color.set('#ffb060'); }
+  // plano gancho del Short (docs/jaula-1000.md §7): 0-1,2 s, la cara de Dummy en grande y su cuerpo estirándose hacia
+  // el agujero, que brilla detrás. Tumbado no vale el gancho genérico del núcleo (que lo encuadra de pie).
+  if (!HORIZ && i === 0 && kk === 0 && lt < 1.2 && (ac === 'estirar' || ac === 'tirar') && line.gancho_cerca !== false) {
+    dummy.root.updateWorldMatrix(true, true); const h = dummy.head.getWorldPosition(V(0, 0, 0)), zz = dp[2];  // la cámara sigue a la cabeza mientras se estira
+    camP = [h.x + 1.0 + lt * .1, h.y + 1.25 - lt * .1, h.z + 1.9 - lt * .3]; look = [0, -.1, zz - 1.4]; fov = 50; }
   if (camP) { camAt(camP, look, FOV(fov)); haloMira(bh, V(...camP)); }
   if (km != null && ac !== 'viaje' && ac !== 'final') medidor(fmtKm(km), ac === 'llegar' || ac === 'lejos' ? .1 : ac === 'disco' ? .45 : ac === 'grande' ? .5 : Math.max(.55, cerca));
   if (ac === 'lento') despues(() => { ctx.save(); ctx.font = `900 ${HORIZ ? 40 : 52}px Inter`; ctx.textAlign = 'left'; ctx.lineWidth = 8; ctx.strokeStyle = C.ink; const s2 = "BOLT'S VIEW"; ctx.strokeText(s2, 60, HORIZ ? 80 : 300); ctx.fillStyle = '#ff5d5d'; ctx.fillText(s2, 60, HORIZ ? 80 : 300);

@@ -489,6 +489,8 @@ function planoGancho(line, lt) {
   const ws = new THREE.Vector3(); dummy.root.getWorldScale(ws); const s = Math.abs(ws.y) || 1;
   const h = dummy.head.localToWorld(V(0, .17, 0)), tg = h.clone().add(V(0, -.42 * s, 0));  // centro: pecho/cara
   const p = h.clone().project(cam); if (p.z > 1 || Math.abs(p.x) > 1.05 || Math.abs(p.y) > 1.05) return false;  // la escena no lo enseña
+  const up = V(0, 1, 0).applyQuaternion(dummy.root.getWorldQuaternion(new THREE.Quaternion()));
+  if (up.y < .7) return false;                   // tumbado o boca abajo (p. ej. espagueti del 024): el encuadre de pie no vale
   const dir = cam.position.clone().sub(tg), dist0 = dir.length(); if (dist0 < 1e-3) return false; dir.normalize();
   const q = new THREE.Quaternion(); dummy.root.getWorldQuaternion(q);
   const fr = V(0, 0, 1).applyQuaternion(q); fr.y = 0; const dh = dir.clone(); dh.y = 0;

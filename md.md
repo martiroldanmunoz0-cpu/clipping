@@ -224,6 +224,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   queda el 40-60 %, hace falta ≥ 70 %), no en el 3-15. Motor: **plano gancho** en los Shorts (Dummy cerca + peligro detrás
   + cara de miedo, 0-1,2 s). Diagnóstico: `visto_vs_deslizado` por vídeo.
 
+- 2026-12-13 — «Sí, pásalo a main y rehaz el 024»: autoriza fusionar esta rama en **main** (memoria al día para las
+  sesiones nuevas) y **rehacer el Short 024** con el arranque nuevo, en su mismo hueco (lun 14-dic 13:00 España).
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
