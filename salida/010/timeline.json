@@ -1,0 +1,91 @@
+{
+ "titulo": "He jumped from space with no parachute",
+ "total": 36.766,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "reentrada",
+   "accion": "arder",
+   "fase": "plasma",
+   "pantalla": "NO PARACHUTE",
+   "texto": "Dummy just jumped out of the space station. And now he's on fire.",
+   "inicio": 0.05,
+   "fin": 3.024,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "reentrada",
+   "accion": "arder",
+   "fase": "plasma",
+   "texto": "But nothing is burning him. The air in front can't get out of the way, so it's squeezed until it glows.",
+   "inicio": 3.244,
+   "fin": 8.724,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "texto": "Then, eighty kilometers up, minus ninety degrees. From on fire to frozen in minutes.",
+   "inicio": 8.944,
+   "fin": 14.418,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "emocion",
+   "escena": "caida",
+   "accion": "boom",
+   "texto": "Next, he breaks the speed of sound. With no plane around him.",
+   "inicio": 14.638,
+   "fin": 17.845,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "tension",
+   "escena": "tormenta",
+   "accion": "rayo",
+   "texto": "Until he falls into a thunderstorm. Lightning is five times hotter than the surface of the Sun.",
+   "inicio": 18.065,
+   "fin": 22.866,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "humor",
+   "escena": "caida",
+   "accion": "buscar",
+   "alt": 3,
+   "texto": "Three kilometers left. Dummy opens his backpack. It's a fire extinguisher.",
+   "inicio": 23.086,
+   "fin": 27.293,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "suelo",
+   "fase": "caer2",
+   "texto": "But the Professor built a net. Five seconds.",
+   "inicio": 27.513,
+   "fin": 30.223,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "suelo",
+   "fase": "aterriza",
+   "texto": "He hits it, bounces once, and lands on the Professor's car. So they sent him back up. And this time,",
+   "inicio": 30.443,
+   "fin": 35.946,
+   "voz": "propia"
+  }
+ ]
+}

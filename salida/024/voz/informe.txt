@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+01  100%  110 Hz  grave 0%  timbre 1.3 dB  727s  «Dummy's feet are falling into a black hole faster than his head.»
+02  100%  TONO DISTINTO  109 Hz  grave 5%  timbre 3.1 dB  326s  «But it gets worse. He's stretched head to toe and squeezed from the sides.»
+03  100%  113 Hz  grave 0%  timbre 1.9 dB  1048s  «Scientists call this spaghettification, dummy calls it rude.»
+04  92%  111 Hz  grave 6%  timbre 2.4 dB  130s  «and he's still 800 kilometers from the edge. Then bolt pulls.»
+05  100%  TONO DISTINTO  109 Hz  grave 3%  timbre 4.6 dB  313s  «The safety cable yanks him back. He snaps back into shape mostly.»
+06  100%  96 Hz  grave 2%  timbre 1.5 dB  198s  «But here's the strange part, a much bigger black hole would be safer.»
+07  92%  TONO DISTINTO  129 Hz  grave 0%  timbre 2.2 dB  271s  «And a giant one, his head and feet get pulled almost the same.»
+08  100%  115 Hz  grave 12%  timbre 2.3 dB  239s  «so he could fall right through the edge in one piece.»
+09  92%  TONO DISTINTO  106 Hz  grave 0%  timbre 2.6 dB  379s  «Until the center, where the pole wins again and his feet go first.»

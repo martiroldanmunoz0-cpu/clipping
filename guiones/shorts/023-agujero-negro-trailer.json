@@ -1,0 +1,99 @@
+{
+ "titulo": "He fell into a black hole",
+ "motor": "agujero",
+ "relacionado": "021-agujero-negro",
+ "descripcion": "What happens if you fall into a black hole? A crash test dummy drops into Sagittarius A*, the giant black hole at the center of the Milky Way: time freezes for anyone watching, light bends so he sees the back of his own head, he crosses the event horizon and has about one minute left. The full experiment is on the channel.",
+ "tags": [
+  "what if you fell into a black hole",
+  "black hole",
+  "falling into a black hole",
+  "event horizon",
+  "Sagittarius A*",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what if you fell into a black hole",
+  "falling into a black hole",
+  "inside a black hole"
+ ],
+ "fuentes": [
+  "NASA Science, Black Holes — https://science.nasa.gov/universe/black-holes/",
+  "Event Horizon Telescope, Sagittarius A* (2022) — https://eventhorizontelescope.org/",
+  "Sagittarius A*: about 4 million solar masses; proper time from horizon to singularity at most about 1 minute"
+ ],
+ "tipo": "short",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "gancho": "Dummy is falling into the biggest black hole in our galaxy. On purpose.",
+ "pantalla_gancho": "4 MILLION SUNS",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "grande",
+   "pantalla": "4 MILLION SUNS",
+   "texto": "Dummy is falling into the biggest black hole in our galaxy. On purpose."
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "lento",
+   "texto": "But from far away, Bolt sees him slow down. And turn red."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "lento",
+   "texto": "To Bolt, Dummy is freezing in time, right at the edge."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "nuca",
+   "texto": "Then light bends into circles, and Dummy sees the back of his own head."
+  },
+  {
+   "id": "05",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "texto": "Then he crosses the event horizon. And feels absolutely nothing."
+  },
+  {
+   "id": "06",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "arriba",
+   "texto": "He looks up. The whole universe shrinks into one bright circle."
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "caer",
+   "pantalla": "~1 MINUTE",
+   "texto": "But now every direction leads to the center. He has one minute."
+  },
+  {
+   "id": "08",
+   "emo": "revelacion",
+   "escena": "dentro",
+   "accion": "centro",
+   "texto": "And at the center, nobody knows what happens. Not even the Professor."
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "grande",
+   "texto": "So Dummy wants to go again. The biggest black hole in our galaxy."
+  }
+ ]
+}

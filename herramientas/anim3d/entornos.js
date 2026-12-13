@@ -75,7 +75,7 @@ const lab = {};
   // lámparas de techo (visibles en planos abiertos)
   for (const x of [-3, 0, 3]) { mesh(new THREE.CylinderGeometry(.5, .6, .12, 24), std('#f4f4fa', { x: { emissive: '#fff4e0', emissiveIntensity: 1.5 } }), V(x, 5.2, -.5), LAB, { cast: false }); }
 }
-const MON = {
+export const MON = {
   kola(g, w, h, t) { g.fillStyle = '#7b5a44'; g.fillRect(380, 80, 260, 440); g.fillStyle = '#05040a'; g.fillRect(500, 80, 20, 440); txt(g, '12 KM', 760, 200, 64, '#ffcc1f'); txt(g, '23 CM WIDE', 760, 300, 44); txt(g, 'TOO SMALL', 760, 400, 52, '#ff5d5d'); },
   ondas(g, w, h, t) { [[180, '#8a6a4a'], [260, '#d9632b'], [340, '#a8331f']].forEach(([y, c]) => { g.fillStyle = c; g.fillRect(0, y, w, 90); });
     g.strokeStyle = '#58e1ff'; g.lineWidth = 6; g.beginPath(); for (let x = 0; x < w; x += 6) { const y = 120 + x * .35 + Math.sin(x * .05 - t * 8) * 14; x ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); txt(g, 'EARTHQUAKE WAVES', w / 2, 70, 56); },

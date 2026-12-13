@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+01  100%  124 Hz  grave 7%  timbre 1.5 dB  244s  «Dummy just landed on Venus. It's hot enough to melt lead»
+02  92%  109 Hz  grave 6%  timbre 1.7 dB  56s  «But the air pushes down 92 times harder than on earth crunch»
+03  86%  117 Hz  grave 0%  timbre 1.8 dB  1268s  «So he tries Mercury on the night side, it's minus 180.»
+04  100%  102 Hz  grave 11%  timbre 2.2 dB  127s  «Mars? The air is so thin, his spit would boil.»
+05  100%  107 Hz  grave 12%  timbre 1.5 dB  225s  «Jupiter has no ground at all. He just falls and falls.»
+06  100%  TONO DISTINTO  108 Hz  grave 0%  timbre 2.2 dB  1466s  «until the pressure crushes him like a soda can.»
+07  77%  110 Hz  grave 9%  timbre 1.7 dB  1968s  «Then Uranus, the coldest air of any planet, minus 224.»
+08  100%  108 Hz  grave 1%  timbre 1.3 dB  1027s  «And on Neptune, the wind hits 2,000 kilometers an hour. Next.»
+09  100%  111 Hz  grave 6%  timbre 1.1 dB  414s  «Out of every planet only one doesn't kill dummy and it's not Venus»

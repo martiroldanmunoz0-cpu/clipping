@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  104 Hz  grave 7%  timbre 1.9 dB  220s  «Dummy is running from a volcano, but it's not the lava chasing him»
+02  100%  123 Hz  grave 6%  timbre 1.7 dB  52s  «It's a cloud of hot gas and rock rolling downhill faster than a race car.»
+03  90%  122 Hz  grave 6%  timbre 2.1 dB  1663s  «And inside it, the air can hit 700 degrees.»
+04  100%  117 Hz  grave 0%  timbre 1.9 dB  230s  «Then the ash cloud above him starts making its own lightning.»
+05  92%  102 Hz  grave 12%  timbre 1.8 dB  1829s  «Billions of grains of ash rubbed together until the sky cracks open.»
+06  100%  114 Hz  grave 0%  timbre 1.8 dB  322s  «Then it starts snowing, but this snow is made of tiny shards of glass.»
+07  100%  120 Hz  grave 0%  timbre 1.9 dB  49s  «10 centimeters of wet ash can be heavy enough to crush a roof.»
+08  100%  112 Hz  grave 0%  timbre 1.8 dB  53s  «So, Dummy goes back to the lava. At least the lava wasn't chasing him.»

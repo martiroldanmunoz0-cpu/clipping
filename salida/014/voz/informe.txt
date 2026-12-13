@@ -1,0 +1,15 @@
+01  100%  TONO DISTINTO  156 Hz  grave 0%  timbre 1.6 dB  1781s  «At this school, your first lunch table is your table forever.»
+02  100%  120 Hz  grave 0%  timbre 1.8 dB  234s  «But the new kid just dropped his entire lunch in front of everyone»
+03  100%  TONO DISTINTO  118 Hz  grave 15%  timbre 1.5 dB  936s  «And the loudest laugh comes from Chad, the guy who decides who sits where?»
+04  100%  99 Hz  grave 10%  timbre 1.9 dB  1671s  «This morning, Dummy walked in with one goal, don't be weird, then it went wrong.»
+05  92%  113 Hz  grave 0%  timbre 1.2 dB  239s  «He got lost twice. Then he walked into the teacher's bathroom once.»
+06  100%  110 Hz  grave 2%  timbre 1.7 dB  1594s  «Last night, he wrote a list. How to be cool. Four simple rules.»
+07  100%  117 Hz  grave 1%  timbre 2.3 dB  770s  «But rule number four was underlined twice. Do not drop the tray.»
+08  100%  119 Hz  grave 0%  timbre 2.4 dB  312s  «Now 40 phones are pointed at him rule 4 is gone»
+09  100%  111 Hz  grave 0%  timbre 1.2 dB  30s  «Then a girl from the quiet table stands up»
+10  100%  113 Hz  grave 1%  timbre 1.7 dB  1441s  «Then she walks all the way across the room, straight to him.»
+11  100%  TONO DISTINTO  110 Hz  grave 16%  timbre 2.1 dB  2082s  «She says he can sit with her. The problem? Her table is three people and a plant.»
+12  100%  TONO DISTINTO  124 Hz  grave 5%  timbre 2.8 dB  1990s  «But then Chad leans in. He says, dummy can sit with the cool table instead.»
+13  100%  TONO DISTINTO  125 Hz  grave 0%  timbre 2.7 dB  952s  «But everyone knows the deal. At Chad's Table, you do whatever Chad says.»
+14  100%  TONO DISTINTO  128 Hz  grave 0%  timbre 1.9 dB  1544s  «And at her table, nobody ever talks to you again.»
+15  100%  115 Hz  grave 10%  timbre 2.0 dB  42s  «So where does dummy sit? A with Lily B with Chad comment below A or B»

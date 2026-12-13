@@ -8,6 +8,10 @@ busquedas: (3 búsquedas que debe ganar)
 
 Emociones válidas (voz y animación): normal, tension, misterio, sorpresa, emocion, humor,
 revelacion, susurro, miedo, rapido, lento.
+Efectos de situación (solo cuando la historia lo pide): frio (tiembla), nervioso (tartamudea), llorando,
+jadeando, gritando, borracho (arrastra), radio (walkie/teléfono), lejos (otra habitación), eco (cueva/baño).
+La voz NUNCA cambia de tono ni de timbre entre frases: la emoción solo toca velocidad y volumen. Para
+tartamudeo natural, escríbelo en el texto («I-I-I didn't…»); `"tartamudeo": true` lo fuerza en cualquier línea.
 
 | # | tiempo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | sonido |
 |---|--------|---------------|-------------------|----------------|----------------------|--------|--------|

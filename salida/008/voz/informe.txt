@@ -1,0 +1,77 @@
+01  100%  59s  «Dummy is hanging on a rope over a lake of lava and the rope is starting to smoke.»
+02  96%  335s  «Yeah, he's about to find out what really happens if you fall into a volcano, because almost everything the movie showed you is wrong.»
+03  100%  85s  «The professor has a list of seven volcano myths. Dummy is going to test every single one of them, personally.»
+04  100%  177s  «Each myth gets a verdict, myth, or true. And to keep it fair, dummy gets three lives. He is going to need most of them.»
+05  100%  327s  «dummy asked if he could test them from a safe distance the professor wrote that down and then ignored it»
+06  100%  218s  «Why is the rope smoking, Professor? Why is it smoking?»
+07  100%  83s  «The rope snaps myth number one if you fall into lava you sink straight down and disappear like in the movies»
+08  100%  648s  «But that's not what happens. Dummy hits the surface and stops. He doesn't sink. He just sits there on top.»
+09  100%  51s  «Lava is molten rock, and it's almost three times denser than water. A human body is about as dense as water, so you would float on lava easily.»
+10  100%  400s  «It's also incredibly thick much thicker than honey falling into it is less like diving into a pool and more like landing on a very hot mattress»
+11  100%  71s  «which sounds better until you remember the temperature over a thousand degrees celsius right under him.»
+12  96%  379s  «You can actually tell how hot lava is from its color. Yellow and orange are the hottest. Dark red is cooler, but still around 600 degrees.»
+13  100%  84s  «The top of a lava lake is often covered in a thin black crust where the surface has cooled a little it cracks and it glows underneath»
+14  100%  161s  «Dummy pokes the crust with one finger. It feels like the lid of a frying pan that someone left on full power all night.»
+15  100%  352s  «And the whole lake slowly moves like a giant conveyor belt. Dummy is now drifting toward the middle where it's hottest.»
+16  92%  277s  «A life number one, the professor writes down, does not sink, does melt.»
+17  100%  59s  «Myth number two, you would burst into flames before you even touched the lava.»
+18  100%  367s  «This one is closer to true lava gives off so much heat that you can feel it from far away like standing in front of an open oven»
+19  100%  50s  «Scientists who work near lava wear shiny silver suits that bounce the heat away, and even then, they can't stay close for very long.»
+20  96%  174s  «Dummy isn't wearing a silver suit, he's made of plastic and most plastics start going soft long before 200 degrees.»
+21  100%  108s  «Professor, his face is dripping. Is that normal?»
+22  100%  323s  «So the heat gets you first and the lava just finishes the job dummy's head is now slightly the wrong shape»
+23  100%  66s  «Life number two. The professor adds a note. Buy a silver suit.»
+24  100%  125s  «Myth number three, lava is the most dangerous thing about a volcano.»
+25  100%  308s  «Big eruptions throw ash more than 30 kilometers into the sky. That is higher than passenger planes fly.»
+26  100%  368s  «It isn't the thing. Volcano scientists fear most looks like this. A cloud of hot gas, ash and rock, rolling down the mountain.»
+27  93%  87s  «It's called a pyroclastic flow. It can move at over a hundred kilometers per hour, and inside it's between 200 and 700 degrees.»
+28  100%  374s  «You can't outrun it, and in most cars, you can't outdrive it either. It hugs the ground and pours around hills, almost like a liquid.»
+29  100%  30s  «Can we go back to the lava? The lava was slow.»
+30  100%  204s  «Volcanoes also breathe out gases you can't see. Carbon dioxide is heavier than air, so it can pool in low places where you can't see it or smell it.»
+31  100%  82s  «That's why volcano scientists carry gas detectors and stay away from low, quiet hollows near an active volcano.»
+32  100%  468s  «Which brings us to myth number four. You can't outrun lava»
+33  95%  73s  «Most of the time, you absolutely can't. Many lava flows in Hawaii move slower than a person walking.»
+34  96%  205s  «Hawaiian lava even has two types. With Hawaiian names, Pahoho is smooth and ropey, A'ah is rough, spiky, and horrible to walk on.»
+35  100%  294s  «Dummy walks away from one slowly then he stops to tie his shoe. He doesn't even have shoes»
+36  96%  413s  «Lava flows still destroy everything they reach. The roads, trees, whole houses, they just do it slowly. So there's usually time to get out of the way.»
+37  96%  85s  «But not every flow is slow. Very runny lava on a steep slope can reach 60 km per hour, so dummy decides to run anyway.»
+38  100%  244s  «Life number three is saved. The professor seems slightly disappointed.»
+39  100%  38s  «Myth number five sounds completely made up. Volcanoes can make their own lightning.»
+40  100%  185s  «And it's true, inside the giant ash cloud, above an eruption, billions of tiny pieces of rock and ice smash into each other.»
+41  100%  87s  «Every collision moves a little bit of electric charge. When enough charge builds up, the cloud starts firing lightning right inside the plume.»
+42  100%  353s  «Some eruptions make thousands of lightning flashes in a single day. Dummy is watching from a very safe distance, for once.»
+43  100%  81s  «Scientists use that lightning to watch eruptions because special sensors can detect it from thousands of kilometers away.»
+44  100%  199s  «Then the ash starts falling. Myth number six, volcanic ash is just soft, harmless dust like the ash from a campfire.»
+45  100%  417s  «It's not. Volcanic ash is made of tiny shards of rock and glass. It's sharp, it doesn't dissolve in water, and it gets very heavy when it piles up.»
+46  100%  260s  «A layer of wet ash, just 10 centimeters thick, can be heavy enough to collapse a roof.»
+47  90%  230s  «In 1982, a passenger jet flew into an ash cloud at night, and all four of its engines stopped.»
+48  100%  379s  «The ash had melted inside the hot engines and clogged them. The plane glided down for minutes until the engines restarted and everyone landed safely.»
+49  100%  29s  «Professor, I have glass in my propellers.»
+50  100%  141s  «Bolt is now grounded until further notice dummy as usual is still mostly fine»
+51  100%  68s  «Myth number seven. Rocks can't float. Dummy is standing on a rock in the middle of the ocean.»
+52  100%  370s  «and it's floating. This rock is called pumice. It forms when lava full of gas cools super fast and the bubbles get frozen inside.»
+53  100%  91s  «So, a piece of pumice is mostly holes. Some of it is lighter than water, and it floats like a sponge until the holes slowly fill up.»
+54  100%  190s  «It is so light and rough that people keep it in the bathroom to scrub hard skin off their feet. Dummy is standing on a giant foot scrubber.»
+55  86%  1237s  «In 2019, an underwater volcano near Tonga made so much pumice that it formed a floating raft of stone of around 150 square kilometers.»
+56  100%  304s  «A couple sailing nearby drove their boat right into it. They said the rocks went on for as far as they could see.»
+57  100%  145s  «Rafs like that can drift across the ocean for months, carrying tiny sea creatures with them to new places.»
+58  94%  278s  «Let then dummy float somewhere much worse, the place where lava pours straight into the sea.»
+59  100%  41s  «When lava hits the ocean the water instantly explodes into steam and that steam isn't just water»
+60  100%  171s  «That is also how black sand beaches are made. The lava shatters into tiny black grains when it hits the cold water.»
+61  96%  173s  «It's mixed with acid and tiny bits of glass scientists call it lays short for lava haze You really don't want to breathe it»
+62  96%  390s  «But this is also how brand new land is made. In 2018, lava in Hawaii added more than three square kilometers of new land to the island.»
+63  100%  73s  «Dummy steps onto ground that didn't exist last week. It's still warm. He'd like to point that out.»
+64  100%  313s  «And one last surprise. The tallest mountain on earth isn't Everest. If you measure it from the bottom»
+65  100%  414s  «Mauna Kea, a volcano in Hawaii, starts deep under the ocean, from its base to its top. It's over 10,000 meters tall.»
+66  100%  381s  «And the biggest volcano we know of isn't even on Earth. Olympus Mons, on Mars, is about two and a half times taller than Everest.»
+67  100%  67s  «It is so wide that if you stood on the top, its edges would be hidden beyond the horizon.»
+68  100%  189s  «Please don't drop me into that one.»
+69  100%  49s  «Back on Earth, around 50 volcanoes erupt every year out of roughly 1,300 that could still erupt one day.»
+70  100%  394s  «So, here's the final scorecard. You wouldn't sink into lava, you'd float and burn, and the heat gets to you before the lava does.»
+71  93%  95s  «The real killer is the cloud, not the lava. You can usually walk away from a lava flow, volcanoes make lightning, ashes glass, and some rocks float.»
+72  100%  379s  «And every bit of it is real. This is lava from Kilauea in Hawaii, where scientists measure its temperature with probes and heat cameras.»
+73  100%  70s  «Volcanic lightning has been photographed in eruptions all over the world, from Iceland to Indonesia.»
+74  96%  365s  «This is the 2019 pumice raft seen from space by a satellite a gray smudge on the ocean made of floating stone»
+75  100%  322s  «And these are the silver heat suits that volcano scientists really wear to get close to the lava for a few seconds at a time.»
+76  100%  323s  «Which myth surprised you the most? Write it in the comments along with where dummy should be dropped next.»
+77  100%  57s  «Dummy has just one request for the next one. Somewhere cold.»

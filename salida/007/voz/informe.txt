@@ -1,0 +1,79 @@
+01  95%  310s  «Dummy is about to jump out of the International Space Station and fall 400 kilometers all the way to the ground.»
+02  100%  49s  «On the way down, he'll be frozen, set on fire, and pushed past the speed of sound. But the first problem shows up before he even starts falling.»
+03  100%  49s  «The professor gives him a backpack, a thumbs up, and absolutely no parachute training.»
+04  100%  72s  «Dummy pushes off and nothing happens. He doesn't fall, he just floats next to the station.»
+05  100%  366s  «That's because the station isn't really floating either. It's falling all the time. It's just moving sideways so fast that it keeps missing the Earth.»
+06  90%  939s  «28,000 km per hour, fast enough to go all the way around the planet in about 90 minutes.»
+07  100%  375s  «That's about 10 times faster than a rifle bullet. If dummy pushed off at walking speed, he'd still be going almost exactly as fast as the station.»
+08  100%  261s  «which means the astronauts up here see around 16 sunrises every single day.»
+09  100%  199s  «So, I'm just going to orbit forever.»
+10  95%  84s  «Actually fall dummy has to get rid of that sideways speed so the professor sends up a fire extinguisher»
+11  100%  284s  «He points it forward and starts breaking. Slowly, his orbit begins to sink.»
+12  100%  98s  «It's a terrible plan a real spacecraft needs a rocket burn just to start coming down dummy has a fire extinguisher and a lot of patience»
+13  96%  120s  «300 kilometers, he drops into the glow of the northern lights, particles from the sun crashing into the top of the atmosphere.»
+14  100%  79s  «Up here, the air can reach over a thousand degrees Celsius, but it's so thin dummy would actually feel freezing cold.»
+15  95%  361s  «The colors depend on the gas. Green comes from oxygen, about 100 kilometers up. Purple and blue come from nitrogen.»
+16  100%  390s  «This layer is called the thermosphere. It's so big that the space station itself flies inside it, along with thousands of satellites.»
+17  100%  380s  «There's still a tiny bit of air up here. It's enough to slowly drag satellites down, so the station has to fire its engines every few months to stay up.»
+18  87%  879s  «At 100 km, he crosses the Karman line. Officially, this is where space ends.»
+19  100%  363s  «Cross it, and most of the world counts you as an astronaut. The United States uses a slightly lower line, around 80 kilometers.»
+20  93%  51s  «And this is where things go wrong. He's still moving at over 25,000 km per hour, and now there's air in the way.»
+21  97%  351s  «The air in front of him can't get out of the way fast enough. It gets squeezed so hard that it heats up to over 1500 degrees.»
+22  100%  35s  «It turns into glowing plasma, a ball of fire with dummy right in the middle.»
+23  100%  77s  «That's why spacecraft come back at a shallow angle on purpose, too steep and they heat up too fast, too shallow and they skip off the atmosphere like a stone on a lake.»
+24  100%  89s  «It's the same thing that happens to every spacecraft coming home. That's why the space shuttle was covered in more than 20,000 heat-resistant tiles.»
+25  100%  364s  «Inside that plasma radio signals can't get through for a few minutes. Nobody on the ground can talk to the crew dummy is on his own»
+26  100%  249s  «Life number one. The professor writes down needs a heat shield»
+27  100%  379s  «Up here this happens all the time tiny bits of space rock hit the atmosphere and burn up every single day We call them shooting stars»
+28  100%  338s  «Most of them are smaller than a grain of sand, but together dozens of tons of space dust land on the earth every day»
+29  100%  582s  «They glow because they hit the air so fast, up to 70 times faster than a bullet.»
+30  100%  123s  «So dummy tries again this time with a heat shield at 80 kilometers. He's in the mesosphere»
+31  100%  382s  «It's the coldest part of the whole atmosphere, around minus 90 degrees, dummy goes from on fire to frozen solid in a few minutes.»
+32  100%  49s  «The only clouds up here are strange glowing ones made of ice that forms on leftover meteor dust. They shine blue long after sunset.»
+33  100%  70s  «The mesosphere is also the least explored layer of the atmosphere, too high for planes and balloons, too low for satellites. Scientists sometimes call it the ignorosphere.»
+34  100%  77s  «The professor decides that space was a bit ambitious. Next try, start lower, like the people who actually did this.»
+35  88%  959s  «In 2012, Felix Baumgartner rode a giant helium balloon up to 39 kilometers and jumped.»
+36  100%  817s  «The balloon was enormous, but its plastic was thinner than a sandwich bag.»
+37  100%  303s  «From up there, the sky is black in the middle of the day and you can see the curve of the earth.»
+38  100%  324s  «And the air is so thin that without a pressure suit, the water in your body would start to boil, even though it's freezing.»
+39  100%  283s  «Dummy jumps, with almost no air to slow him down, he speeds up incredibly fast.»
+40  96%  47s  «In under a minute, he's falling faster than the speed of sound, around 1,300 km per hour, with no plane around him.»
+41  100%  346s  «Baumgartner was the first person ever to break the sound barrier with just his body dummy is the second he'd like that noted»
+42  100%  43s  «He's falling through the stratosphere, this is where the ozone layer is, the thin shield that blocks most of the sun's ultraviolet light.»
+43  100%  57s  «Ozone is actually a kind of oxygen, and without this layer, the sunlight on the ground would give you a sunburn in minutes.»
+44  94%  69s  «And then the worst thing that can happen to a skydiver, he starts to spin faster and faster.»
+45  100%  324s  «A spin like this can make you pass out. Baumgartner nearly lost control at almost exactly this point.»
+46  100%  273s  «Life number two, Dummy doesn't have any blood, but he does get very dizzy.»
+47  100%  270s  «But the lower he falls the thicker the air gets and thick air pushes back»
+48  93%  406s  «Eventually, the push of the air matches his weight and he stops speeding up. It's called terminal velocity, around 200 km per hour lying flat.»
+49  100%  346s  «A skydiver falling belly down gets there in about 12 seconds. After that, the speed stays the same all the way down.»
+50  89%  159s  «Well, should head first like a diving bird, you can go much faster. Speed skydivers point themselves straight down and reach over 450 kilometers per hour.»
+51  94%  332s  «At 12 km, he enters the troposphere, the bottom layer where almost all of our weather happens.»
+52  100%  48s  «And where the planes fly, dummy drops past an airliner cruising at 11 kilometers. The passengers were not ready for this.»
+53  97%  75s  «Plains fly this high because the air is thinner. There's less drag, so they burn less fuel, but it's too thin to breathe, which is why the cabin is pumped full of air.»
+54  100%  46s  «Professor, he just waved at a plane.»
+55  100%  303s  «Outside the plane, it's about minus 50 degrees. Ice starts forming on dummy's face.»
+56  94%  1164s  «He passes 8,800 meters that's the height of Mount Everest climbers up here only get about a third of the oxygen They'd get at sea level»
+57  100%  284s  «Then he falls straight into a thunderstorm. These clouds can tower higher than Mount Everest.»
+58  100%  337s  «At any moment, there are around 2,000 thunderstorms happening somewhere on the planet. Dummy found one.»
+59  96%  384s  «Inside the wind blasts upward at over 100 kilometers per hour, and hailstones get thrown up and down until they're as big as golf balls.»
+60  95%  47s  «The biggest hailstone ever recorded fell in South Dakota in 2010. It was about 20 centimeters across bigger than a grapefruit»
+61  100%  307s  «And then, lightning. A bolt of lightning is about 5 times hotter than the surface of the sun.»
+62  100%  32s  «Dummy is made of plastic. It does not help as much as he hoped»
+63  100%  43s  «Life number three, dummy now has a slightly crispy left arm.»
+64  100%  60s  «Out of the clouds, three kilometers left, at this speed, that's about one minute.»
+65  100%  422s  «This is usually where skydivers open their parachute.»
+66  100%  246s  «Dummy checks his backpack. It's the fire extinguisher again.»
+67  100%  434s  «The last kilometer takes less than 20 seconds.»
+68  100%  326s  «But the professor has one more idea, because someone has actually landed from this high without a parachute.»
+69  79%  1134s  «In 2016, skydiver Luke Akins jumped from 7.5km with no parachute at all and landed in a giant net.»
+70  95%  41s  «The net was about 30 meters wide. He hit it at close to 200 kilometers per hour and walked away.»
+71  100%  255s  «So the professor builds a net dummy, aims for it. 10 seconds.»
+72  100%  22s  «Five seconds.»
+73  100%  43s  «He hits it perfectly, bounces once, and lands on the professor's car.»
+74  93%  102s  «So, how much of this is real? All of it. Except the fire extinguisher. Being in orbit really is falling. And a reentry really does reach thousands of degrees.»
+75  90%  1081s  «That's Felix Baumgartner fell for four minutes and nineteen seconds and reached thirteen hundred and fifty seven kilometers per hour.»
+76  85%  984s  «Two years later, Allen Eustis jumped from even higher, 41 kilometers using a balloon and no capsule at all.»
+77  100%  306s  «And the space station really is falling. It's just going sideways fast enough to keep missing.»
+78  100%  630s  «Where should dummy fall from next? Tell us in the comments. The professor already has a list.»
+79  100%  274s  «And dummy has asked, very politely, if the next one could start a little closer to the ground.»

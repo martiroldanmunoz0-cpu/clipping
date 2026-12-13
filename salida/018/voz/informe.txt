@@ -1,0 +1,20 @@
+
+
+
+
+
+
+01  100%  115 Hz  grave 0%  timbre 2.0 dB  190s  «You voted B so dummy keeps walking and the whole town is watching»
+02  100%  115 Hz  grave 2%  timbre 1.6 dB  120s  «But the Golden Pizarotti will not stop singing in Italian at full volume.»
+03  91%  TONO DISTINTO  110 Hz  grave 8%  timbre 3.0 dB  389s  «And Chad bursts out of his house in his pajamas running»
+04  100%  110 Hz  grave 5%  timbre 1.5 dB  412s  «But nobody helps. They just pull out their phones. Best night of the year.»
+05  100%  TONO DISTINTO  134 Hz  grave 0%  timbre 2.9 dB  381s  «Dummy's base is 20 steps away, but Chad is fast.»
+06  100%  124 Hz  grave 0%  timbre 2.0 dB  99s  «Ten steps left. Chad is right behind him. Dummy can hear him breathing.»
+07  100%  TONO DISTINTO  111 Hz  grave 0%  timbre 2.0 dB  1197s  «then Chad slips. On a banana, of course it's a banana.»
+08  92%  116 Hz  grave 0%  timbre 1.6 dB  1783s  «But it fell off Tostini Bannonini this morning. Nobody cleaned it up.»
+09  100%  116 Hz  grave 10%  timbre 2.3 dB  762s  «Then Dummy stumbles into his base and the lasers switch on behind him.»
+10  100%  119 Hz  grave 0%  timbre 1.6 dB  242s  «Now the golden Pizarotti is his 10,000 coins a second»
+11  100%  110 Hz  grave 7%  timbre 2.5 dB  350s  «Then Chad runs straight into the laser. It zaps him back onto the street.»
+12  100%  98 Hz  grave 12%  timbre 2.3 dB  1579s  «But Chad just gets up and smiles, because he knows something dummy doesn't.»
+13  100%  120 Hz  grave 8%  timbre 1.0 dB  58s  «Because at sunrise every laser in this town shuts off for one whole minute»
+14  94%  TONO DISTINTO  102 Hz  grave 13%  timbre 1.5 dB  2362s  «But sunrise is in 10 minutes. A. Set a trap. B. Hide the pizza, commenta, or b.»

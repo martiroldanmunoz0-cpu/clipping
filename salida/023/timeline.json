@@ -1,0 +1,98 @@
+{
+ "titulo": "He fell into a black hole",
+ "total": 37.651,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "grande",
+   "pantalla": "4 MILLION SUNS",
+   "texto": "Dummy is falling into the biggest black hole in our galaxy. On purpose.",
+   "inicio": 0.05,
+   "fin": 4.187,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "lento",
+   "texto": "But from far away, Bolt sees him slow down. And turn red.",
+   "inicio": 4.407,
+   "fin": 8.799,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "lento",
+   "texto": "To Bolt, Dummy is freezing in time, right at the edge.",
+   "inicio": 9.019,
+   "fin": 12.477,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "nuca",
+   "texto": "Then light bends into circles, and Dummy sees the back of his own head.",
+   "inicio": 12.697,
+   "fin": 16.691,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "texto": "Then he crosses the event horizon. And feels absolutely nothing.",
+   "inicio": 16.911,
+   "fin": 20.404,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "arriba",
+   "texto": "He looks up. The whole universe shrinks into one bright circle.",
+   "inicio": 20.624,
+   "fin": 23.696,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "caer",
+   "pantalla": "~1 MINUTE",
+   "texto": "But now every direction leads to the center. He has one minute.",
+   "inicio": 23.916,
+   "fin": 28.339,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "revelacion",
+   "escena": "dentro",
+   "accion": "centro",
+   "texto": "And at the center, nobody knows what happens. Not even the Professor.",
+   "inicio": 28.559,
+   "fin": 32.778,
+   "voz": "propia"
+  },
+  {
+   "id": "09",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "grande",
+   "texto": "So Dummy wants to go again. The biggest black hole in our galaxy.",
+   "inicio": 32.998,
+   "fin": 36.831,
+   "voz": "propia"
+  }
+ ]
+}

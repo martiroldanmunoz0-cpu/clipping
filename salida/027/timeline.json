@@ -1,0 +1,98 @@
+{
+ "titulo": "Volcanoes have something worse than lava",
+ "total": 33.456,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "insertos": false,
+   "pantalla": "700°C CLOUD",
+   "texto": "Dummy is running from a volcano. But it's not the lava chasing him.",
+   "inicio": 0.05,
+   "fin": 3.628,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "tension",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "insertos": false,
+   "texto": "It's a cloud of hot gas and rock, rolling downhill faster than a race car.",
+   "inicio": 3.848,
+   "fin": 7.636,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "piroclastico",
+   "accion": "huir",
+   "insertos": false,
+   "texto": "And inside it, the air can hit seven hundred degrees.",
+   "inicio": 7.856,
+   "fin": 11.174,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Then the ash cloud above him starts making its own lightning.",
+   "inicio": 11.394,
+   "fin": 14.806,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "misterio",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Billions of grains of ash rub together, until the sky cracks open.",
+   "inicio": 15.026,
+   "fin": 20.212,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "sorpresa",
+   "escena": "ceniza",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "Then it starts snowing. But this snow is made of tiny shards of glass.",
+   "inicio": 20.432,
+   "fin": 24.65,
+   "voz": "propia"
+  },
+  {
+   "id": "07",
+   "emo": "tension",
+   "escena": "ceniza",
+   "accion": "mirar",
+   "pantalla": "10 CM",
+   "insertos": false,
+   "texto": "Ten centimeters of wet ash can be heavy enough to crush a roof.",
+   "inicio": 24.87,
+   "fin": 28.354,
+   "voz": "propia"
+  },
+  {
+   "id": "08",
+   "emo": "humor",
+   "escena": "flujo",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "So Dummy goes back to the lava. At least the lava wasn't chasing him.",
+   "inicio": 28.574,
+   "fin": 32.636,
+   "voz": "propia"
+  }
+ ]
+}

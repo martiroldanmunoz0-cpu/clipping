@@ -1,0 +1,69 @@
+
+
+
+
+
+
+
+
+01  100%  106 Hz  grave 4%  timbre 1.3 dB  191s  «Dummy is 10 kilometers under the ocean and his helmet just made a cracking sound.»
+02  100%  121 Hz  grave 0%  timbre 1.4 dB  163s  «Above him there is more water than the height of Mount Everest and all of it is pushing down on him at once»
+03  100%  111 Hz  grave 9%  timbre 1.4 dB  87s  «Here's the plan. The professor is going to lower dummy all the way to the deepest point on Earth, the Challenger Deep in the Mariana Trench.»
+04  100%  98 Hz  grave 2%  timbre 1.6 dB  356s  «On the way down, he'll pass through five different worlds, each one darker, colder, and heavier than the last.»
+05  100%  107 Hz  grave 8%  timbre 1.1 dB  186s  «Dummy asked how they're getting him back up. The professor said that's a problem for future Dummy.»
+06  100%  116 Hz  grave 6%  timbre 2.0 dB  83s  «So here he is, hanging from a crane in the middle of the Pacific Ocean, in a diving helmet, and a lot of hope.»
+07  100%  121 Hz  grave 6%  timbre 1.9 dB  29s  «Then the cable starts to unroll and dummy goes under»
+08  100%  115 Hz  grave 0%  timbre 1.3 dB  73s  «The first thing that happens is the water gets heavier. Every 10 meters you sink, you add the weight of the whole atmosphere again.»
+09  100%  115 Hz  grave 0%  timbre 1.4 dB  76s  «And at just 10 meters, something strange. The red flag on dummy's helmet isn't red anymore, it looks almost black.»
+10  100%  119 Hz  grave 0%  timbre 1.3 dB  85s  «That's because water eats light one color at a time red goes first in the first few meters then orange Then yellow blue survives the longest»
+11  100%  120 Hz  grave 4%  timbre 1.4 dB  102s  «Which is why everything down here looks blue, including Dummy, who now looks like a sad blueberry.»
+12  100%  120 Hz  grave 0%  timbre 2.5 dB  2350s  «At 40 meters, dummy passes the limit for most recreational scuba divers. Past this, regular air starts doing strange things to your brain.»
+13  89%  124 Hz  grave 4%  timbre 1.4 dB  739s  «But some people go much deeper. The deepest scuba dive ever recorded is 332 meters. It took about 12 minutes to go down and about 15 hours to come back up.»
+14  96%  103 Hz  grave 9%  timbre 2.0 dB  353s  «At 200 meters, dummy leaves the sunlight zone. This is the last place where there's enough light for plants to grow.»
+15  100%  111 Hz  grave 0%  timbre 1.7 dB  86s  «Below this, it's the Twilight Zone, a deep, dark blue that slowly fades to nothing, like someone turning down a dimmer switch.»
+16  100%  118 Hz  grave 10%  timbre 1.6 dB  53s  «But it's not empty. It's the busiest place on the planet. Every night, billions of animals swim up from down here to eat and swim back down before sunrise.»
+17  96%  TONO DISTINTO  126 Hz  grave 0%  timbre 1.3 dB  340s  «It's called the DL Vertical Migration, and it's the biggest migration on Earth. It happens every single night, and almost nobody sees it.»
+18  100%  103 Hz  grave 6%  timbre 2.0 dB  446s  «Dummy tries to say hi to a lanternfish. The lanternfish has somewhere to be.»
+19  100%  110 Hz  grave 2%  timbre 1.2 dB  508s  «At 1,000 meters, the last trace of sunlight is gone. From here to the bottom, it is completely dark, forever.»
+20  100%  122 Hz  grave 0%  timbre 1.8 dB  76s  «The professor turns off dummy's lamp for a second and dummy sees nothing at all then something blinks»
+21  100%  111 Hz  grave 2%  timbre 1.4 dB  92s  «And then lights start appearing everywhere, blue sparks, green flashes, glowing jellyfish. The animals down here make their own light.»
+22  100%  109 Hz  grave 3%  timbre 1.0 dB  221s  «Scientists who filmed the deep sea for years found that about three out of four animals down there can glow. Light is how they hunt, hide, and find each other.»
+23  93%  118 Hz  grave 0%  timbre 1.7 dB  88s  «Then one light comes closer than the others. It's hanging from the head of an anglerfish and behind the light There's a mouthful of glass teeth»
+24  100%  123 Hz  grave 3%  timbre 1.5 dB  56s  «Dummy decides he is not a fish and does not want to find out what happens if he follows the light»
+25  100%  124 Hz  grave 4%  timbre 1.2 dB  546s  «It's also getting cold. The water down here is only a few degrees above freezing, and it stays that way all the way to the bottom.»
+26  100%  119 Hz  grave 5%  timbre 1.2 dB  46s  «Then something huge goes past in the dark 2,000 meters down a sperm whale holding its breath hunting giant squid»
+27  100%  107 Hz  grave 3%  timbre 1.1 dB  305s  «Sperm whales dive past two kilometers and the champion is the Cuvier's beaked whale recorded at almost 3,000 meters on a single breath.»
+28  88%  113 Hz  grave 6%  timbre 1.4 dB  587s  «At 3,800 meters, dummy is at the depth of the Titanic. It's been lying in the dark down here since 1912.»
+29  93%  108 Hz  grave 5%  timbre 1.2 dB  88s  «And this is still not deep. This is about the average depth of the ocean. Most of the seafloor on Earth is around here, flat, dark, and quiet.»
+30  92%  115 Hz  grave 0%  timbre 1.1 dB  401s  «Pressure is now nearly 400 times what dummy feels on the surface. Enough to flatten almost anything that has air inside it.»
+31  100%  TONO DISTINTO  130 Hz  grave 6%  timbre 2.4 dB  364s  «At 4,000 meters, dummy enters the abyss. It's snowing, but it isn't snow. It's tiny pieces of dead things falling from above for weeks.»
+32  90%  114 Hz  grave 0%  timbre 1.1 dB  2278s  «and then he finds something on the seafloor, a whale skeleton covered in creatures having the meal of their lives.»
+33  100%  109 Hz  grave 6%  timbre 1.6 dB  80s  «It's called a whale fall. When a whale dies and sinks, its body can feed an entire neighborhood of deep sea animals for decades.»
+34  100%  111 Hz  grave 5%  timbre 1.6 dB  371s  «A sea cucumber walks past dummy. Slowly. Dummy waves. The sea cucumber does not wave back.»
+35  100%  118 Hz  grave 12%  timbre 0.8 dB  90s  «But the bottom here isn't the bottom of the world. Right in front of him the floor just ends and drops into a trench that goes down another six kilometers.»
+36  100%  124 Hz  grave 4%  timbre 1.0 dB  42s  «How deep is that? If you dropped Mount Everest into the Mariana Trench, its peak would still be two kilometers underwater.»
+37  100%  TONO DISTINTO  126 Hz  grave 0%  timbre 1.4 dB  369s  «At 6,000 meters, Dummy enters the Hadal Zone, named after Hades, the Greek god of the underworld. Here, the walls of the trench close in.»
+38  100%  100 Hz  grave 0%  timbre 0.9 dB  73s  «The pressure is so high now that the cups dummy brought regular foam cups start to shrink in his hand.»
+39  100%  109 Hz  grave 8%  timbre 1.5 dB  86s  «That's a real experiment. Scientists send foam cups down on their submarines and the pressure squeezes out all the air. They come back tiny.»
+40  100%  109 Hz  grave 5%  timbre 1.5 dB  84s  «Here's a big cup, and here's the same cup after a trip to the bottom. Dummy is starting to understand why his helmet is making noises.»
+41  100%  TONO DISTINTO  132 Hz  grave 22%  timbre 2.1 dB  600s  «At 8,000 meters, something swims into the light, pale, soft, almost see-through, a snailfish.»
+42  70%  111 Hz  grave 10%  timbre 2.1 dB  1325s  «In 2022, a snailfish was filmed at 8,336 meters, the deepest fish ever seen alive.»
+43  100%  109 Hz  grave 0%  timbre 1.0 dB  95s  «And it doesn't have to fight the pressure. Its body is mostly soft and full of water, and water barely squeezes, so the pressure has nothing to crush.»
+44  100%  122 Hz  grave 7%  timbre 1.5 dB  141s  «Dummy, who is full of air and plastic, does not have this advantage.»
+45  100%  106 Hz  grave 10%  timbre 2.1 dB  282s  «Below 8,000 meters, even fish give up. Scientists think the pressure messes with the proteins in their bodies, so fish simply can't live any deeper.»
+46  89%  109 Hz  grave 0%  timbre 1.1 dB  301s  «9 km, 10 km, the helmet is groaning and there's a sound like a crack running through glass.»
+47  78%  112 Hz  grave 3%  timbre 1.2 dB  341s  «Then the cable stops. Dummy is standing on the deepest place on planet Earth, 10,935 meters down.»
+48  100%  120 Hz  grave 0%  timbre 1.1 dB  80s  «The pressure here is more than 1,000 times the surface, over 8 tons pushing on every square inch of dummy.»
+49  100%  118 Hz  grave 6%  timbre 1.3 dB  250s  «And he's not alone. Shrimp-like animals, called amphipods, crawl all over the floor eating anything that falls down here.»
+50  100%  118 Hz  grave 0%  timbre 1.6 dB  283s  «Then, dummy's lamp catches something white, waving in the current. He gets closer, it's a plastic bag.»
+51  100%  115 Hz  grave 0%  timbre 1.9 dB  43s  «Nearly 11 kilometers down in the most remote place on earth. There's a plastic shopping bag. We got here before dummy did»
+52  100%  101 Hz  grave 7%  timbre 1.4 dB  767s  «That's real. A plastic bag was recorded at almost 11 kilometers deep in the Mariana Trench, the deepest piece of trash ever found.»
+53  100%  116 Hz  grave 10%  timbre 1.8 dB  283s  «And here's the craziest part, fewer than 30 people have ever been to the bottom of the Challenger Deep. That's only about twice the number of people who have walked on the moon.»
+54  96%  121 Hz  grave 0%  timbre 1.1 dB  339s  «The first two went down in 1960 in a submarine called the Trieste. During the dive, a window cracked. They kept going anyway.»
+55  89%  115 Hz  grave 1%  timbre 1.5 dB  529s  «In 2012, the filmmaker James Cameron went down alone in a bright green submarine called the Deep Sea Challenger.»
+56  100%  TONO DISTINTO  130 Hz  grave 0%  timbre 2.7 dB  290s  «These are the foam cups after the trip same cups same drawings just squeezed by the deep sea»
+57  100%  122 Hz  grave 0%  timbre 1.1 dB  53s  «And this is a real snailfish, filmed by a camera robot more than 8 kilometers down. It looks like a ghost, and it's completely calm.»
+58  100%  116 Hz  grave 7%  timbre 1.7 dB  74s  «Back at the bottom the cable gives a tug the professor is finally bringing dummy back up. It's going to take about four hours»
+59  97%  106 Hz  grave 0%  timbre 0.9 dB  87s  «Four hours later, Dummy is back on the ship. His helmet is fine, his cup is the size of a thimble, and he wants to know who left that back.»
+60  100%  112 Hz  grave 1%  timbre 1.4 dB  510s  «Which part of the ocean would you never want to visit tell us in the comments and where dummy should go next?»
+61  100%  121 Hz  grave 0%  timbre 1.8 dB  272s  «Dummy has one request, somewhere with air.»

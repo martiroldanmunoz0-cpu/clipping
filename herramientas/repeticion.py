@@ -10,7 +10,7 @@ Uso:
     python3 herramientas/repeticion.py --todo          # revisa el canal entero
 
 Formato de guion recomendado (cabecera opcional):
-    formato: que-pasaria-si | como-funciona | historia-real | mito-o-verdad | respuesta-comentario
+    formato: que-pasaria-si | como-funciona | historia-real | mito-o-verdad | respuesta-comentario | historia
     gancho: La primera frase hablada
 """
 import json, os, re, sys, unicodedata
