@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13T18:38:29.326338+00:00",
+ "fecha": "2026-12-13T18:54:00.627141+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
@@ -452,13 +452,20 @@
    "duracion": "PT38S",
    "publicado": "2026-12-13T18:00:03Z",
    "estadisticas": {
-    "viewCount": "354",
-    "likeCount": "4",
+    "viewCount": "431",
+    "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "1"
    },
-   "problemas": []
+   "problemas": [],
+   "comentarios": [
+    "The moon"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "guion": "027-volcan-peor-que-lava",
