@@ -320,6 +320,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Mié 16-dic: diagnóstico → `analitica.visto_vs_deslizado` del 024 nuevo** (y de cada Short nuevo con el plano gancho).
+      ≥ 70 % = la jaula se rompe; si no, cambiar la escena de la línea 01, no el tema.
 - [ ] **Calendario 11–14 dic (propuesto, el usuario aprueba en el panel)**: vie 11: 020 13:00 (subido), 019 23:00.
       Sáb 12: 025 13:00 · **largo 021 19:00** · 023 (tráiler, después del largo) 23:00. Dom 13: 027 13:00 · 026 19:00 ·
       chico nuevo parte 4 23:00 (si hay votos del 019; si no, 024). Lun 14: 024 + lo que falte. Ojo: 021 se lanzó dos
@@ -393,6 +395,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-13: rama fusionada en **main** (md.md de main ya al día). **024 rehecho** con el gancho nuevo (agujero negro
+  enorme detrás y el cuerpo estirándose hacia él desde el segundo 0; antes, un muñeco diminuto tumbado), el viejo
+  borrado de YouTube (estaba privado) y el nuevo programado en su hueco: **lun 14-dic 13:00 España**,
+  https://youtube.com/shorts/6QNi2dBTT-Y. Pendiente: mirar su `visto_pct` el mié 16-dic (diagnóstico) → objetivo ≥ 70 %.
 - 2026-12-13: **jaula de las 1.000, causa real**: visto vs. deslizado 27-66 % en todos los Shorts (objetivo ≥ 70 %), 0
   compartidos en 15.668 vistas. Los fotogramas 0 tenían a Dummy pequeño/lejos, el peligro ilegible y Dummy sonriendo.
   `nucleo.js planoGancho` (Shorts, línea 01, 0-1,2 s; se apaga con `"gancho_cerca": false`), `diagnostico.py`
