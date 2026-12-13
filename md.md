@@ -219,6 +219,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-12: «¿por qué no has publicado la parte 3 del chico nuevo?» → la 019 no estaba subida (dimos por hecho que la
   subía el usuario y no se comprobó). Regla: comprobar SIEMPRE en publicados.json que cada vídeo del calendario está
   subido, y subirlo yo si no. 019 programada sáb 12 16:00 (https://youtube.com/shorts/0qjMCDF7Xhk).
+- 2026-12-13 — **«La jaula de las 1.000 tiene que desaparecer ya. Haz lo que haga falta, sin errores.»** Está harto de
+  repetirlo. Hecho: diagnóstico con datos de hoy (docs/jaula-1000.md §7): el muro está en el **segundo 0-1** (solo se
+  queda el 40-60 %, hace falta ≥ 70 %), no en el 3-15. Motor: **plano gancho** en los Shorts (Dummy cerca + peligro detrás
+  + cara de miedo, 0-1,2 s). Diagnóstico: `visto_vs_deslizado` por vídeo.
 
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -387,6 +391,12 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-13: **jaula de las 1.000, causa real**: visto vs. deslizado 27-66 % en todos los Shorts (objetivo ≥ 70 %), 0
+  compartidos en 15.668 vistas. Los fotogramas 0 tenían a Dummy pequeño/lejos, el peligro ilegible y Dummy sonriendo.
+  `nucleo.js planoGancho` (Shorts, línea 01, 0-1,2 s; se apaga con `"gancho_cerca": false`), `diagnostico.py`
+  calcula `analitica.visto_vs_deslizado`. Probado en local con 027, 023, 005, 025, 020 y 014 (014 no cambia).
+  OJO: md.md de **main** estaba parado en el 4-dic (lo nuevo estaba solo en la rama gifted-thompson): las sesiones
+  nuevas empezaban sin memoria → por eso «se lo dice veces y veces». Esta rama ya lo trae todo.
 - 2026-12-11: largo 021 agujero negro (guion de 50 líneas, ≈5 min, acción en los primeros 30 s, miniatura «escena»
   SPAGHETTI; motor `ep/agujero.js` probado y arreglado: cámaras, horizonte, datos 2 cm / 25 M km / Voyager 1).
   Shorts 023-027 con motores existentes (agujero, tierra, planetas, volcan) y `"insertos": false` (sin planos de relleno).

@@ -122,6 +122,52 @@ el gancho pasan al plató a contar «Here's the plan…».
 3. Estructura recomendada: **cronológica desde el gancho** (como 005: «Dummy just jumped into a hole…» → cae más rápido →
    el centro…), no «final primero y luego flash atrás» (004, 012, 014).
 
+## 7. El muro de verdad está en el SEGUNDO 0-1 (datos del 13 dic. 2026)
+Con 24 vídeos y 15.668 vistas, **todos** los Shorts se paran entre 1.000 y 1.400 (001, 005, 006, 013, 014, 017, 020, 022,
+023, 025, 027…), traten de lo que traten. La métrica que lo explica es **visto vs. deslizado** (`engagedViews / views`,
+ahora en `data/diagnostico.json → analitica.visto_vs_deslizado`):
+
+| Short | vistas | se queda a verlo | 
+|---|---|---|
+| 014 chico nuevo 1 | 1.394 | **66 %** (el mejor: abre con la cara de Dummy en grande) |
+| 012 trabajo 1 | 89 | 63 % |
+| 013 brainrot 1 | 1.421 | 60 % |
+| 006 Saturno | 1.247 | 57 % |
+| 017 chico nuevo 2 | 1.224 | 53 % |
+| 001 Kola | 1.363 | 52 % |
+| 022 océano | 1.212 | 49 % |
+| 005 agujero Tierra | 1.294 | **44 %** (¡la mejor retención, 74 %, y el peor arranque!) |
+| 004 Marianas | 650 | 42 % |
+| 010 salto espacio | 865 | 41 % |
+| 018 brainrot 2 | 264 | 27 % |
+
+YouTube necesita **≥ 70 %** para pasar un Short al siguiente grupo. Estamos en 40-60 %: **la mitad desliza antes de que
+empiece**. Por eso lo del §6 (segundos 3-15) no movió nada: la curva de retención de Analytics solo cuenta a los que
+**no** deslizaron, así que parecía que «el gancho funciona». No funcionaba: funcionaba lo que venía después.
+Además: **0 compartidos** en 15.000 vistas, y 37 % de las vistas en tablet/TV.
+
+**Qué se ve en el fotograma 0** (sacado de los vídeos publicados): Dummy **pequeño y lejos**, el peligro **no se lee**
+(el volcán es un triangulito negro en el horizonte; el agujero negro, un disco negro con un muñeco diminuto), Dummy
+**sonriendo** mientras huye, y la imagen casi quieta. El que más retiene (014) es el único con la cara en grande.
+
+**Cambio en el motor (`anim3d/nucleo.js`, `planoGancho`)**, para todos los Shorts nuevos:
+- 0-1,2 s: la cámara se acerca a Dummy **en la misma dirección en que la escena lo mira** (el peligro que la escena
+  encuadra queda detrás, arriba del cuadro), entra empujando con una ligera inclinación, y a 1,2 s corta al plano de la
+  escena (segundo cambio visual dentro del primer segundo y medio).
+- Si la frase es de tensión/miedo, Dummy pone **cara de miedo** (ojos muy abiertos, boca de grito, cejas de preocupación)
+  en vez de la sonrisa por defecto.
+- No se aplica si la escena ya lo tenía cerca (014), si lo mira de espaldas o desde muy arriba/abajo (caídas): ahí se
+  queda el plano de la escena. Se apaga con `"gancho_cerca": false` en la línea 01. Largos y miniaturas no cambian.
+
+**Reglas al escribir la línea 01 de un Short** (además de las del §2):
+1. La escena de la línea 01 tiene que **enseñar el peligro grande y a Dummy a la vez**. Si el peligro está lejos
+   (volcán, tornado), elegir la escena donde ya está encima.
+2. `emo` de tensión/miedo en la línea 01 cuando hay peligro (si no, Dummy sonríe).
+3. Medir: a las 24-48 h, `visto_pct` del diagnóstico. **< 70 % = el arranque falla**, da igual lo bueno que sea el resto.
+
+**Qué NO es la causa** (comprobado): no hay bloqueo (todo público y procesado), no está marcado para niños, el 88 % de
+las vistas con país son de EE. UU./Reino Unido/Canadá (la audiencia que mejor paga), y cada Short recibe su grupo de prueba entero.
+
 ## Fuentes
 - vidIQ — Shorts algorithm 2026: https://vidiq.com/es/blog/post/youtube-shorts-algorithm/
 - vidIQ Research (jul. 2026), primeros 10 vídeos: https://vidiq.com/research/youtube-first-10-videos-study/

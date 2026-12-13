@@ -475,6 +475,36 @@ function primerPlano(line, lt, d, t, i, sh) { // devuelve false si ha tenido que
   return true;
 }
 
+// ---------- PLANO GANCHO (13 dic. 2026, docs/jaula-1000.md §7) ----------
+// Datos reales: solo el 40-60 % de los que ven el primer fotograma de un Short se queda (YouTube pide ≥ 70 % para
+// enseñarlo a más gente). En el fotograma 0 Dummy salía pequeño y lejos y el peligro no se leía. El único Short
+// que abría con Dummy en grande (014) es el que más gente retuvo. Así que en los Shorts, los primeros GANCHO_T s:
+// la cámara se pone CERCA de Dummy en la MISMA dirección en que la escena lo mira (el peligro que la escena encuadra
+// sigue detrás de él), entra empujando y a 1,2 s corta al plano de la escena (segundo cambio visual).
+// Se apaga con "gancho_cerca": false en la línea 01 del guion.
+const GANCHO_T = 1.2; let GANCHO_CEJA = null;  // ceja que había antes del gancho (se devuelve en el fotograma siguiente)
+function planoGancho(line, lt) {
+  if (!visto(dummy)) return false;
+  dummy.root.updateWorldMatrix(true, true);
+  const ws = new THREE.Vector3(); dummy.root.getWorldScale(ws); const s = Math.abs(ws.y) || 1;
+  const h = dummy.head.localToWorld(V(0, .17, 0)), tg = h.clone().add(V(0, -.42 * s, 0));  // centro: pecho/cara
+  const p = h.clone().project(cam); if (p.z > 1 || Math.abs(p.x) > 1.05 || Math.abs(p.y) > 1.05) return false;  // la escena no lo enseña
+  const dir = cam.position.clone().sub(tg), dist0 = dir.length(); if (dist0 < 1e-3) return false; dir.normalize();
+  const q = new THREE.Quaternion(); dummy.root.getWorldQuaternion(q);
+  const fr = V(0, 0, 1).applyQuaternion(q); fr.y = 0; const dh = dir.clone(); dh.y = 0;
+  if (fr.lengthSq() > 1e-6 && dh.lengthSq() > 1e-6 && fr.normalize().dot(dh.normalize()) < -.15) return false;  // la escena lo mira de espaldas
+  if (Math.abs(dir.y) > .5) return false;        // cámara muy desde arriba/abajo (caídas): se deja el plano de la escena
+  const tan = Math.tan(THREE.MathUtils.degToRad(cam.fov / 2)), k = easeOut(clamp(lt / GANCHO_T));
+  const alto = (3.4 - .6 * k) * s;               // alto de cuadro: Dummy ocupa ~40-50 % y entra empujando
+  const D = alto / (2 * tan); if (D >= dist0 * .8) return false;   // ya estaba cerca: se deja el plano de la escena
+  cam.position.copy(tg).addScaledVector(dir, D);
+  cam.lookAt(tg.x, tg.y + alto * .2, tg.z);      // Dummy en la mitad de abajo; arriba, el peligro que encuadra la escena
+  cam.rotateZ((lt * .05) - .03);                 // ligera inclinación que se mueve: el fotograma 0 nunca está quieto
+  // cara que cuadra con el peligro (antes sonreía huyendo de un volcán): miedo si la frase es de tensión
+  if (['tension', 'miedo', 'panico', 'alarma', 'urgente', 'suspense'].includes(line.emo)) { setEyes(dummy.eyes, 'scared'); dummy.mouth.set('o'); if (dummy.face) { GANCHO_CEJA = dummy.face.ceja; dummy.face.ceja = 'triste'; } }
+  return true;
+}
+
 // ---------- REALISMO (5 dic. 2026, vídeo de referencia del usuario): texturas tipo foto, reflejos y fondo desenfocado ----------
 // TXR.marmol / madera / ladrillo / yeso / panel / alfombra: texturas procedurales detalladas (1024 px, repetibles).
 // ambiente(scene, k): luz y reflejos de una habitación (RoomEnvironment) → suelos que brillan, metal y cristal creíbles.
@@ -583,8 +613,10 @@ window.render = function (t) {
   const fns = []; const real = { bigText, bubble }; window.bigText = (...a) => fns.push(() => real.bigText(...a)); window.bubble = (...a) => fns.push(() => real.bubble(...a));
   window.despues = f => fns.push(f); // dibujo 2D que va encima del 3D
   const fillRect = ctx.fillRect.bind(ctx); const flashes = []; ctx.fillRect = (...a) => flashes.push([ctx.fillStyle, a]);
+  if (GANCHO_CEJA !== null && dummy.face) { dummy.face.ceja = GANCHO_CEJA; GANCHO_CEJA = null; }
   if (main) { draw(lt, d, t, line, i);
-    if (window.__thumb) {} else if (sh.kind === 'voz') main = primerPlano(line, lt, d, t, i, sh); else if (sh.k > 0 && !EPI.planos) otroAngulo(sh.gid); } // EPI.planos: la escena elige sus propios planos con CUR (k, gid)
+    if (window.__thumb) {} else if (!HORIZ && i === 0 && sh.k === 0 && lt < Math.min(GANCHO_T, sh.b) && line.gancho_cerca !== false && planoGancho(line, lt)) {}
+    else if (sh.kind === 'voz') main = primerPlano(line, lt, d, t, i, sh); else if (sh.k > 0 && !EPI.planos) otroAngulo(sh.gid); } // EPI.planos: la escena elige sus propios planos con CUR (k, gid)
   else { if (EPI.reset) EPI.reset(); INSERTOS[sh.kind].fn(lt - sh.a, sh.b - sh.a, t, line, i, sh.gid, sh.clave); }
   if (window.__thumb && window.__thumbCam) { const c = window.__thumbCam; camAt(c.pos, c.look, c.fov || 40); }
   hablar(window.__thumb ? null : line, t);

@@ -94,6 +94,13 @@ def analitica():
         res["por_video"] = filas(q(metrics="views,engagedViews,estimatedMinutesWatched,averageViewDuration,"
                                          "averageViewPercentage,likes,shares,subscribersGained",
                                    dimensions="video", sort="-views", maxResults=50))
+        # «Visto vs. deslizado» (docs/jaula-1000.md §7): engagedViews / views. YouTube necesita ≥ 70 % para pasar
+        # un Short al siguiente grupo; por debajo se queda en ~1.000 vistas. Aquí se ve sin entrar en Studio.
+        nombre = {r["video_id"]: r["guion"] for r in reg}
+        res["visto_vs_deslizado"] = {
+            nombre.get(f["video"], f["video"]): {"vistas": f["views"], "visto_pct": round(100 * f["engagedViews"] / f["views"]),
+                                                 "objetivo": 70, "ok": 100 * f["engagedViews"] / f["views"] >= 70}
+            for f in res["por_video"] if f.get("views")}
         res["trafico"] = filas(q(metrics="views,engagedViews,averageViewDuration", dimensions="insightTrafficSourceType"))
         res["pais"] = filas(q(metrics="views,averageViewDuration", dimensions="country", sort="-views", maxResults=10))
         res["dispositivo"] = filas(q(metrics="views", dimensions="deviceType"))
