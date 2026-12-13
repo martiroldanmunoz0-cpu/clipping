@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-04T07:03:48.559857+00:00",
+ "fecha": "2026-12-13T18:28:30.839015+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
   "estadisticas": {
-   "viewCount": "1891",
-   "subscriberCount": "1",
+   "viewCount": "15668",
+   "subscriberCount": "22",
    "hiddenSubscriberCount": false,
-   "videoCount": "4"
+   "videoCount": "24"
   },
   "status": {
    "privacyStatus": "public",
@@ -29,8 +29,8 @@
    "duracion": "PT44S",
    "publicado": "2026-12-02T19:15:25Z",
    "estadisticas": {
-    "viewCount": "1346",
-    "likeCount": "22",
+    "viewCount": "1363",
+    "likeCount": "23",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
@@ -69,7 +69,7 @@
    "duracion": "PT8M32S",
    "publicado": "2026-12-03T18:35:06Z",
    "estadisticas": {
-    "viewCount": "4",
+    "viewCount": "25",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -89,8 +89,428 @@
    "duracion": "PT53S",
    "publicado": "2026-12-03T13:00:30Z",
    "estadisticas": {
-    "viewCount": "586",
+    "viewCount": "650",
     "likeCount": "11",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "005-agujero-que-atraviesa-la-tierra",
+   "video_id": "VrzwaoByaVA",
+   "titulo": "What if you jumped into a hole through the Earth?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT40S",
+   "publicado": "2026-12-04T18:00:23Z",
+   "estadisticas": {
+    "viewCount": "1294",
+    "likeCount": "18",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "007-caida-desde-el-espacio",
+   "video_id": "XW1KZ9DAIiM",
+   "titulo": "Dropping a Crash Test Dummy From Space",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M8S",
+   "publicado": "2026-12-04T20:00:18Z",
+   "estadisticas": {
+    "viewCount": "53",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "008-volcan",
+   "video_id": "c-AAEumZnnU",
+   "titulo": "Dropping a Crash Test Dummy Into a Volcano",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT8M18S",
+   "publicado": "2026-12-05T20:00:13Z",
+   "estadisticas": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "006-saturno-flota",
+   "video_id": "QvQxut0oab0",
+   "titulo": "Saturn would float in your bathtub",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT40S",
+   "publicado": "2026-12-05T18:35:35Z",
+   "estadisticas": {
+    "viewCount": "1248",
+    "likeCount": "13",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "010-salto-desde-el-espacio",
+   "video_id": "hC4BfqyGWD8",
+   "titulo": "He jumped from space with no parachute",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": false,
+   "duracion": "PT37S",
+   "publicado": "2026-12-10T17:00:01Z",
+   "estadisticas": {
+    "viewCount": "1126",
+    "likeCount": "33",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "013-in-this-town-brainrot",
+   "video_id": "nBbQJ8WQ-gc",
+   "titulo": "In this town, you have to STEAL a brainrot (Part 1)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M15S",
+   "publicado": "2026-12-06T18:00:05Z",
+   "estadisticas": {
+    "viewCount": "1422",
+    "likeCount": "21",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "5"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "012-primer-dia-parte-1",
+   "video_id": "hLAzBoaiXCc",
+   "titulo": "His first day at work went VERY wrong (Part 1)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M12S",
+   "publicado": "2026-12-07T18:00:03Z",
+   "estadisticas": {
+    "viewCount": "89",
+    "likeCount": "2",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "014-chico-nuevo-parte-1",
+   "video_id": "UiFEKCW9ebc",
+   "titulo": "What if Dummy was the new kid? (Part 1)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M4S",
+   "publicado": "2026-12-06T20:00:11Z",
+   "estadisticas": {
+    "viewCount": "1402",
+    "likeCount": "15",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "3"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "015-fondo-del-oceano",
+   "video_id": "wgrHJNHDpEM",
+   "titulo": "What If Dummy Sank to the Bottom of the Ocean?",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT7M21S",
+   "publicado": "2026-12-07T20:00:17Z",
+   "estadisticas": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "017-chico-nuevo-parte-2",
+   "video_id": "Et3_heYEdCo",
+   "titulo": "What if Dummy was the new kid? (Part 2)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M1S",
+   "publicado": "2026-12-08T12:00:23Z",
+   "estadisticas": {
+    "viewCount": "1230",
+    "likeCount": "12",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "3"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "016-tornado",
+   "video_id": "QT3FXm3ljis",
+   "titulo": "Dropping a Crash Test Dummy Into a Tornado",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT6M54S",
+   "publicado": "2026-12-09T19:00:20Z",
+   "estadisticas": {
+    "viewCount": "3",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "018-in-this-town-brainrot-parte-2",
+   "video_id": "zZkvWH8bJh4",
+   "titulo": "In this town, you have to STEAL a brainrot (Part 2)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT1M4S",
+   "publicado": "2026-12-08T18:00:26Z",
+   "estadisticas": {
+    "viewCount": "264",
+    "likeCount": "2",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "022-oceano-trailer",
+   "video_id": "238NBQDgoOE",
+   "titulo": "What's actually at the bottom of the ocean",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT37S",
+   "publicado": "2026-12-10T22:00:18Z",
+   "estadisticas": {
+    "viewCount": "1223",
+    "likeCount": "16",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "020-tornado-trailer",
+   "video_id": "kpJk8Zq0fqY",
+   "titulo": "He got sucked into a tornado",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT35S",
+   "publicado": "2026-12-11T12:00:37Z",
+   "estadisticas": {
+    "viewCount": "1258",
+    "likeCount": "11",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "025-centro-tierra-trailer",
+   "video_id": "sZBBflHp9KA",
+   "titulo": "He dug to the center of the Earth",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT38S",
+   "publicado": "2026-12-12T12:00:21Z",
+   "estadisticas": {
+    "viewCount": "1204",
+    "likeCount": "11",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "026-planetas-trailer",
+   "video_id": "i_ahDXBvzGY",
+   "titulo": "Every planet would kill you (except one)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT38S",
+   "publicado": "2026-12-13T18:00:03Z",
+   "estadisticas": {
+    "viewCount": "255",
+    "likeCount": "2",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "027-volcan-peor-que-lava",
+   "video_id": "SziAMIJfjEs",
+   "titulo": "Volcanoes have something worse than lava",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT34S",
+   "publicado": "2026-12-13T12:00:24Z",
+   "estadisticas": {
+    "viewCount": "1218",
+    "likeCount": "29",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "024-espagueti-agujero-negro",
+   "video_id": "bB3tCgRD8cY",
+   "titulo": "What a black hole does to your body",
+   "privacidad": "private",
+   "publishAt": "2026-12-14T12:00:00Z",
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT36S",
+   "publicado": "2026-12-11T22:17:15Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "021-agujero-negro",
+   "video_id": "lt7SGa0zbS8",
+   "titulo": "Dropping a Crash Test Dummy Into a Black Hole",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT4M56S",
+   "publicado": "2026-12-12T18:00:35Z",
+   "estadisticas": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "023-agujero-negro-trailer",
+   "video_id": "52TP16h1WHM",
+   "titulo": "He fell into a black hole",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT38S",
+   "publicado": "2026-12-12T22:00:38Z",
+   "estadisticas": {
+    "viewCount": "1008",
+    "likeCount": "12",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "019-chico-nuevo-parte-3",
+   "video_id": "0qjMCDF7Xhk",
+   "titulo": "What if Dummy was the new kid? (Part 3)",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT45S",
+   "publicado": "2026-12-12T15:00:26Z",
+   "estadisticas": {
+    "viewCount": "813",
+    "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
