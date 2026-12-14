@@ -1,0 +1,63 @@
+{
+ "titulo": "You can outwalk most lava",
+ "total": 18.09,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "flujo",
+   "accion": "caminar",
+   "pantalla": "WALKING SPEED",
+   "insertos": false,
+   "texto": "Dummy is being chased by lava. And he's walking.",
+   "inicio": 0.05,
+   "fin": 2.999,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "flujo",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "But most lava here moves slower than a person walks.",
+   "inicio": 3.219,
+   "fin": 6.607,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "flujo",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "It's so thick, it crawls downhill like hot toothpaste.",
+   "inicio": 6.827,
+   "fin": 9.722,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "flujo",
+   "accion": "arbol",
+   "pantalla": "1,100°C",
+   "insertos": false,
+   "texto": "It's still over a thousand degrees. Trees catch fire before it touches them.",
+   "inicio": 9.942,
+   "fin": 14.173,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "flujo",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "So Dummy doesn't run. He just keeps walking, while",
+   "inicio": 14.393,
+   "fin": 17.27,
+   "voz": "propia"
+  }
+ ]
+}

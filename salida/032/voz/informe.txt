@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  113 Hz  grave 0%  timbre 2.3 dB  797s  «Dummy is being chased by lava, and he's walking.»
+02  100%  TONO DISTINTO  118 Hz  grave 0%  timbre 2.6 dB  1636s  «But most lava here moves slower than a person walks.»
+03  100%  108 Hz  grave 4%  timbre 1.9 dB  1450s  «It's so thick, it crawls downhill like hot toothpaste.»
+04  100%  117 Hz  grave 1%  timbre 1.5 dB  35s  «It's still over a thousand degrees. Trees catch fire before it touches them.»
+05  100%  122 Hz  grave 0%  timbre 2.1 dB  1623s  «So dummy doesn't run. He just keeps walking while.»
