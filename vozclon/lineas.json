@@ -1,0 +1,121 @@
+{
+ "idioma": "es",
+ "lineas": [
+  {
+   "id": "v1-cuantos-dias-00",
+   "texto": "Si mañana te pasara algo en casa..."
+  },
+  {
+   "id": "v1-cuantos-dias-01",
+   "texto": "¿Cuántos días tardaría alguien en darse cuenta?"
+  },
+  {
+   "id": "v1-cuantos-dias-02",
+   "texto": "Un día. Dos. Tres. Cuatro. Cinco. Seis. Siete días."
+  },
+  {
+   "id": "v1-cuantos-dias-03",
+   "texto": "Con ¿Sigues vivo?, cada mañana, tu gente sabe que estás bien."
+  },
+  {
+   "id": "v1-cuantos-dias-04",
+   "texto": "¿Sigues vivo? La app española para cuidarnos entre todos. Apúntate gratis en el enlace del perfil."
+  },
+  {
+   "id": "v2-dia-1-00",
+   "texto": "Día uno. Estoy creando una app española, desde cero."
+  },
+  {
+   "id": "v2-dia-1-01",
+   "texto": "Cada día, a la hora que tú elijas, pulsas un botón."
+  },
+  {
+   "id": "v2-dia-1-02",
+   "texto": "Y tu gente ve que estás bien."
+  },
+  {
+   "id": "v2-dia-1-03",
+   "texto": "Pero si alguien no responde... su círculo lo sabe."
+  },
+  {
+   "id": "v2-dia-1-04",
+   "texto": "¿La usarías? Te leo en comentarios."
+  },
+  {
+   "id": "v3-china-00",
+   "texto": "En enero de dos mil veintiséis, la app de pago número uno en China se llamaba..."
+  },
+  {
+   "id": "v3-china-01",
+   "texto": "¿Estás muerto?"
+  },
+  {
+   "id": "v3-china-02",
+   "texto": "Solo hacía una cosa: si no dabas señales en dos días, avisaba a alguien."
+  },
+  {
+   "id": "v3-china-03",
+   "texto": "En España, más de uno de cada cuatro hogares, es de una sola persona."
+  },
+  {
+   "id": "v3-china-04",
+   "texto": "Estamos creando la versión española. Pero mejor."
+  },
+  {
+   "id": "v3-china-05",
+   "texto": "¿Sigues vivo? Apúntate gratis en el enlace del perfil."
+  },
+  {
+   "id": "v4-primera-cita-00",
+   "texto": "Lo que hago antes de una primera cita."
+  },
+  {
+   "id": "v4-primera-cita-01",
+   "texto": "Uno. Le digo a una amiga dónde, y con quién."
+  },
+  {
+   "id": "v4-primera-cita-02",
+   "texto": "Dos. Compartimos ubicación mientras dura."
+  },
+  {
+   "id": "v4-primera-cita-03",
+   "texto": "Tres. Pactamos una hora para escribir: todo bien."
+  },
+  {
+   "id": "v4-primera-cita-04",
+   "texto": "Cuatro. Si no escribo, ella ya sabe qué hacer."
+  },
+  {
+   "id": "v4-primera-cita-05",
+   "texto": "Estamos creando una app que hace esto sola: modo cita."
+  },
+  {
+   "id": "v4-primera-cita-06",
+   "texto": "Etiqueta a tu amiga."
+  },
+  {
+   "id": "v5-llama-a-tu-madre-00",
+   "texto": "¿Cuándo fue la última vez que llamaste a tu madre?"
+  },
+  {
+   "id": "v5-llama-a-tu-madre-01",
+   "texto": "Llámala. Te espero."
+  },
+  {
+   "id": "v5-llama-a-tu-madre-02",
+   "texto": "Cinco. Cuatro. Tres. Dos. Uno."
+  },
+  {
+   "id": "v5-llama-a-tu-madre-03",
+   "texto": "¿Ya?"
+  },
+  {
+   "id": "v5-llama-a-tu-madre-04",
+   "texto": "Y para los días en que no puedes llamar... que al menos sepas que está bien."
+  },
+  {
+   "id": "v5-llama-a-tu-madre-05",
+   "texto": "¿Sigues vivo? La app española para cuidarnos entre todos."
+  }
+ ]
+}

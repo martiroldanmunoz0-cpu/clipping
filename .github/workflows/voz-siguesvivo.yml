@@ -1,0 +1,26 @@
+name: Voz ¿Sigues vivo?
+# Genera en español las frases de vozclon/lineas.json con el timbre de assets/voz/narrador.wav (VoxCPM2).
+# Solo corre en la rama claude/voz-siguesvivo; no toca main.
+on:
+  push:
+    branches: [claude/voz-siguesvivo]
+    paths: ["vozclon/lineas.json", ".github/workflows/voz-siguesvivo.yml"]
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-voz.txt }
+      - run: |
+          (sudo apt-get update -q || true) && sudo apt-get install -y -q ffmpeg
+          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-voz.txt
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
+      - run: |
+          mkdir -p salida/siguesvivo/voz
+          python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo
+      - uses: actions/upload-artifact@v4
+        with: { name: voz-siguesvivo, path: salida/siguesvivo/voz }
