@@ -1,6 +1,6 @@
 titulo: Shooting stars are smaller than sand
 formato: como-funciona
-gancho: Dummy is standing in a meteor shower. Without a helmet.
+gancho: Dummy is floating in a meteor shower. Any of these could hit him.
 idioma: en
 busquedas: how big is a shooting star | what are shooting stars | meteor shower
 
@@ -8,7 +8,7 @@ busquedas: how big is a shooting star | what are shooting stars | meteor shower
 
 | # | capítulo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | parámetros |
 |---|---|---|---|---|---|---|---|
-| 01 |  | [tension] Dummy is standing in a meteor shower. Without a helmet. |  |  |  |  | meteoros; insertos=False, accion=mirar, pantalla=SAND-SIZED |
+| 01 |  | [tension] Dummy is floating in a meteor shower. Any of these could hit him. |  |  |  |  | meteoros; insertos=False, accion=mirar, pantalla=SAND-SIZED |
 | 02 |  | [sorpresa] But not one of these is bigger than a grain of sand. |  |  |  |  | meteoros; insertos=False, accion=mirar |
 | 03 |  | [tension] They hit the air seventy times faster than a bullet. |  |  |  |  | meteoros; insertos=False, pantalla=70× A BULLET |
 | 04 |  | [tension] Until the air around them starts to glow. |  |  |  |  | meteoros; insertos=False |

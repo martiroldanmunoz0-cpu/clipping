@@ -193,7 +193,10 @@ function sceneMeteoros(lt, d, t, line, i) {
   orbBase(t, { tierraY: -32.5, giro: .03, noche: 1 }); orb.aurora.visible = true; orb.auMat.uniforms.t.value = t; orb.auMat.uniforms.k.value = .35; orb.light.color.set('#9fd8ff'); orb.light.intensity = 18; orb.light.position.set(1.5, 2.5, 2);
   const mirar = line.accion === 'mirar';
   poseDummy(dummy, paracaidista(t, { mood: mirar ? 'happy' : 'normal', mouth: 'o', look: [-.5, .7], nod: -.8, yaw: .4 })); centrar([0, 1, 0], mirar ? 1.1 : Math.PI / 2);
-  const cams = [[[2.6, .2, 3.8], [-.5, 2.8, -6], 54], [[-3.2, 1.6, 3.2], [0, 1.6, -4], 52]];
+  // Short (vertical): la cámara mira a un punto justo encima de Dummy → él abajo y en el centro, la lluvia de meteoros
+  // arriba; y los otros ángulos (otroAngulo giran alrededor de ese punto) ya no lo sacan del cuadro (029, 14-dic).
+  const cams = HORIZ ? [[[2.6, .2, 3.8], [-.5, 2.8, -6], 54], [[-3.2, 1.6, 3.2], [0, 1.6, -4], 52]]
+    : [[[1.3, .55, 3.9], [0, 1.75, 0], 50], [[-1.5, .8, 3.6], [0, 1.75, 0], 50]];
   const [cp, cl, cf] = pick(i, cams); camAt(cp, cl, FOV(cf));
   despues(() => { ctx.save(); ctx.globalCompositeOperation = 'lighter';
     for (let j = 0; j < 22; j++) { const per = 1.2 + rnd(j) * 1.8, kk = ((t + rnd(j + 1) * per) % per) / per; if (kk > .5) continue; const f = kk / .5;

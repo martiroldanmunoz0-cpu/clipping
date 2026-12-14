@@ -5,7 +5,7 @@
  "relacionado": "007-caida-desde-el-espacio",
  "formato": "como-funciona",
  "idioma": "en",
- "gancho": "Dummy is standing in a meteor shower. Without a helmet.",
+ "gancho": "Dummy is floating in a meteor shower. Any of these could hit him.",
  "pantalla_gancho": "SAND-SIZED",
  "descripcion": "How big is a shooting star? Most are smaller than a grain of sand. A crash test dummy floats in a meteor shower 100 km up: space dust hitting the air up to 70 times faster than a bullet, and dozens of tons of it landing on Earth every day. The full fall from space is on the channel.",
  "tags": [
@@ -36,7 +36,7 @@
    "insertos": false,
    "accion": "mirar",
    "pantalla": "SAND-SIZED",
-   "texto": "Dummy is standing in a meteor shower. Without a helmet."
+   "texto": "Dummy is floating in a meteor shower. Any of these could hit him."
   },
   {
    "id": "02",
