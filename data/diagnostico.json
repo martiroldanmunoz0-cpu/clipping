@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-13T18:54:00.627141+00:00",
+ "fecha": "2026-12-14T14:57:36.733133+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
   "estadisticas": {
-   "viewCount": "15668",
-   "subscriberCount": "22",
+   "viewCount": "17970",
+   "subscriberCount": "26",
    "hiddenSubscriberCount": false,
-   "videoCount": "24"
+   "videoCount": "25"
   },
   "status": {
    "privacyStatus": "public",
@@ -203,7 +203,7 @@
    "duracion": "PT37S",
    "publicado": "2026-12-10T17:00:01Z",
    "estadisticas": {
-    "viewCount": "1126",
+    "viewCount": "1133",
     "likeCount": "33",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -274,7 +274,7 @@
    "duracion": "PT1M4S",
    "publicado": "2026-12-06T20:00:11Z",
    "estadisticas": {
-    "viewCount": "1402",
+    "viewCount": "1410",
     "likeCount": "15",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -323,7 +323,7 @@
    "duracion": "PT1M1S",
    "publicado": "2026-12-08T12:00:23Z",
    "estadisticas": {
-    "viewCount": "1230",
+    "viewCount": "1231",
     "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -392,7 +392,7 @@
    "duracion": "PT37S",
    "publicado": "2026-12-10T22:00:18Z",
    "estadisticas": {
-    "viewCount": "1223",
+    "viewCount": "1225",
     "likeCount": "16",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -412,7 +412,7 @@
    "duracion": "PT35S",
    "publicado": "2026-12-11T12:00:37Z",
    "estadisticas": {
-    "viewCount": "1258",
+    "viewCount": "1261",
     "likeCount": "11",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -432,7 +432,7 @@
    "duracion": "PT38S",
    "publicado": "2026-12-12T12:00:21Z",
    "estadisticas": {
-    "viewCount": "1204",
+    "viewCount": "1209",
     "likeCount": "11",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -452,8 +452,8 @@
    "duracion": "PT38S",
    "publicado": "2026-12-13T18:00:03Z",
    "estadisticas": {
-    "viewCount": "431",
-    "likeCount": "7",
+    "viewCount": "1079",
+    "likeCount": "15",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
@@ -479,28 +479,8 @@
    "duracion": "PT34S",
    "publicado": "2026-12-13T12:00:24Z",
    "estadisticas": {
-    "viewCount": "1218",
-    "likeCount": "29",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   },
-   "problemas": []
-  },
-  {
-   "guion": "024-espagueti-agujero-negro",
-   "video_id": "bB3tCgRD8cY",
-   "titulo": "What a black hole does to your body",
-   "privacidad": "private",
-   "publishAt": "2026-12-14T12:00:00Z",
-   "uploadStatus": "processed",
-   "madeForKids": false,
-   "embeddable": true,
-   "duracion": "PT36S",
-   "publicado": "2026-12-11T22:17:15Z",
-   "estadisticas": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "1282",
+    "likeCount": "27",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -539,7 +519,7 @@
    "duracion": "PT38S",
    "publicado": "2026-12-12T22:00:38Z",
    "estadisticas": {
-    "viewCount": "1008",
+    "viewCount": "1007",
     "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -559,8 +539,28 @@
    "duracion": "PT45S",
    "publicado": "2026-12-12T15:00:26Z",
    "estadisticas": {
-    "viewCount": "806",
-    "likeCount": "12",
+    "viewCount": "1008",
+    "likeCount": "14",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "problemas": []
+  },
+  {
+   "guion": "024-espagueti-agujero-negro",
+   "video_id": "6QNi2dBTT-Y",
+   "titulo": "What a black hole does to your body",
+   "privacidad": "public",
+   "publishAt": null,
+   "uploadStatus": "processed",
+   "madeForKids": false,
+   "embeddable": true,
+   "duracion": "PT36S",
+   "publicado": "2026-12-14T12:00:04Z",
+   "estadisticas": {
+    "viewCount": "930",
+    "likeCount": "23",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -585,9 +585,9 @@
   "025-centro-tierra-trailer → What If… Science (Dummy Tries It)",
   "026-planetas-trailer → What If… Science (Dummy Tries It)",
   "027-volcan-peor-que-lava → What If… Science (Dummy Tries It)",
-  "024-espagueti-agujero-negro → What If… Science (Dummy Tries It)",
   "021-agujero-negro → What If… Science (Dummy Tries It)",
   "023-agujero-negro-trailer → What If… Science (Dummy Tries It)",
+  "024-espagueti-agujero-negro → What If… Science (Dummy Tries It)",
   "013-in-this-town-brainrot → In This Town… (Brainrot Series)",
   "012-primer-dia-parte-1 → Dummy's First Day At Work",
   "014-chico-nuevo-parte-1 → Dummy Is The New Kid (Vote What Happens Next)",
@@ -610,11 +610,11 @@
    },
    {
     "video": "UiFEKCW9ebc",
-    "views": 1394,
-    "engagedViews": 916,
-    "estimatedMinutesWatched": 458,
+    "views": 1399,
+    "engagedViews": 918,
+    "estimatedMinutesWatched": 461,
     "averageViewDuration": 27,
-    "averageViewPercentage": 42.5,
+    "averageViewPercentage": 42.54,
     "likes": 15,
     "shares": 0,
     "subscribersGained": 3
@@ -654,36 +654,47 @@
    },
    {
     "video": "Et3_heYEdCo",
-    "views": 1224,
-    "engagedViews": 654,
+    "views": 1230,
+    "engagedViews": 655,
     "estimatedMinutesWatched": 366,
     "averageViewDuration": 30,
-    "averageViewPercentage": 50.5,
+    "averageViewPercentage": 50.43,
     "likes": 12,
     "shares": 0,
     "subscribersGained": 2
    },
    {
     "video": "238NBQDgoOE",
-    "views": 1212,
-    "engagedViews": 589,
-    "estimatedMinutesWatched": 229,
+    "views": 1227,
+    "engagedViews": 598,
+    "estimatedMinutesWatched": 234,
     "averageViewDuration": 21,
-    "averageViewPercentage": 57.19,
+    "averageViewPercentage": 57.47,
     "likes": 16,
     "shares": 0,
     "subscribersGained": 1
    },
    {
     "video": "hC4BfqyGWD8",
-    "views": 865,
-    "engagedViews": 352,
-    "estimatedMinutesWatched": 143,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 56.86,
-    "likes": 25,
+    "views": 1127,
+    "engagedViews": 464,
+    "estimatedMinutesWatched": 197,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 59.51,
+    "likes": 33,
     "shares": 0,
-    "subscribersGained": 4
+    "subscribersGained": 6
+   },
+   {
+    "video": "kpJk8Zq0fqY",
+    "views": 1053,
+    "engagedViews": 507,
+    "estimatedMinutesWatched": 196,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 58.69,
+    "likes": 11,
+    "shares": 0,
+    "subscribersGained": 2
    },
    {
     "video": "uooDmz9laNA",
@@ -720,11 +731,11 @@
    },
    {
     "video": "XW1KZ9DAIiM",
-    "views": 52,
-    "engagedViews": 42,
-    "estimatedMinutesWatched": 47,
-    "averageViewDuration": 62,
-    "averageViewPercentage": 12.86,
+    "views": 53,
+    "engagedViews": 43,
+    "estimatedMinutesWatched": 55,
+    "averageViewDuration": 71,
+    "averageViewPercentage": 14.74,
     "likes": 0,
     "shares": 0,
     "subscribersGained": 0
@@ -772,6 +783,17 @@
     "likes": 0,
     "shares": 0,
     "subscribersGained": 0
+   },
+   {
+    "video": "c-AAEumZnnU",
+    "views": 1,
+    "engagedViews": 0,
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "likes": 0,
+    "shares": 0,
+    "subscribersGained": 0
    }
   ],
   "visto_vs_deslizado": {
@@ -782,7 +804,7 @@
     "ok": false
    },
    "014-chico-nuevo-parte-1": {
-    "vistas": 1394,
+    "vistas": 1399,
     "visto_pct": 66,
     "objetivo": 70,
     "ok": false
@@ -806,20 +828,26 @@
     "ok": false
    },
    "017-chico-nuevo-parte-2": {
-    "vistas": 1224,
+    "vistas": 1230,
     "visto_pct": 53,
     "objetivo": 70,
     "ok": false
    },
    "022-oceano-trailer": {
-    "vistas": 1212,
+    "vistas": 1227,
     "visto_pct": 49,
     "objetivo": 70,
     "ok": false
    },
    "010-salto-desde-el-espacio": {
-    "vistas": 865,
+    "vistas": 1127,
     "visto_pct": 41,
+    "objetivo": 70,
+    "ok": false
+   },
+   "020-tornado-trailer": {
+    "vistas": 1053,
+    "visto_pct": 48,
     "objetivo": 70,
     "ok": false
    },
@@ -842,7 +870,7 @@
     "ok": false
    },
    "007-caida-desde-el-espacio": {
-    "vistas": 52,
+    "vistas": 53,
     "visto_pct": 81,
     "objetivo": 70,
     "ok": true
@@ -870,6 +898,12 @@
     "visto_pct": 100,
     "objetivo": 70,
     "ok": true
+   },
+   "008-volcan": {
+    "vistas": 1,
+    "visto_pct": 0,
+    "objetivo": 70,
+    "ok": false
    }
   },
   "trafico": [
@@ -887,27 +921,27 @@
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
-    "views": 30,
+    "views": 31,
     "engagedViews": 18,
     "averageViewDuration": 16
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
-    "views": 486,
-    "engagedViews": 244,
+    "views": 526,
+    "engagedViews": 259,
     "averageViewDuration": 30
    },
    {
     "insightTrafficSourceType": "RELATED_VIDEO",
-    "views": 68,
-    "engagedViews": 60,
-    "averageViewDuration": 64
+    "views": 69,
+    "engagedViews": 61,
+    "averageViewDuration": 71
    },
    {
     "insightTrafficSourceType": "YT_OTHER_PAGE",
-    "views": 28,
-    "engagedViews": 18,
-    "averageViewDuration": 25
+    "views": 26,
+    "engagedViews": 16,
+    "averageViewDuration": 22
    },
    {
     "insightTrafficSourceType": "EXT_URL",
@@ -917,9 +951,9 @@
    },
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 10483,
-    "engagedViews": 5465,
-    "averageViewDuration": 29
+    "views": 11774,
+    "engagedViews": 6079,
+    "averageViewDuration": 28
    },
    {
     "insightTrafficSourceType": "SOUND_PAGE",
@@ -931,66 +965,208 @@
   "pais": [
    {
     "country": "US",
-    "views": 6936,
+    "views": 7276,
     "averageViewDuration": 28
    },
    {
-    "country": "GB",
-    "views": 640,
-    "averageViewDuration": 26
-   },
-   {
     "country": "PH",
-    "views": 619,
-    "averageViewDuration": 39
+    "views": 771,
+    "averageViewDuration": 35
    },
    {
-    "country": "CA",
-    "views": 192,
-    "averageViewDuration": 44
-   },
-   {
-    "country": "ZA",
-    "views": 135,
-    "averageViewDuration": 27
-   },
-   {
-    "country": "AU",
-    "views": 131,
+    "country": "GB",
+    "views": 693,
     "averageViewDuration": 25
    },
    {
+    "country": "CA",
+    "views": 223,
+    "averageViewDuration": 56
+   },
+   {
     "country": "IN",
-    "views": 106,
-    "averageViewDuration": 42
+    "views": 170,
+    "averageViewDuration": 31
+   },
+   {
+    "country": "ZA",
+    "views": 160,
+    "averageViewDuration": 25
+   },
+   {
+    "country": "AU",
+    "views": 150,
+    "averageViewDuration": 24
    },
    {
     "country": "ID",
-    "views": 63,
-    "averageViewDuration": 19
+    "views": 135,
+    "averageViewDuration": 16
    },
    {
     "country": "DE",
     "views": 38,
     "averageViewDuration": 24
+   },
+   {
+    "country": "BR",
+    "views": 37,
+    "averageViewDuration": 14
    }
   ],
   "dispositivo": [
    {
     "deviceType": "DESKTOP",
-    "views": 312
+    "views": 341
    },
    {
     "deviceType": "TV",
-    "views": 1678
+    "views": 1810
    },
    {
     "deviceType": "MOBILE",
-    "views": 6694
+    "views": 7655
    },
    {
     "deviceType": "TABLET",
-    "views": 2390
+    "views": 2594
+   }
+  ],
+  "edad": [
+   {
+    "ageGroup": "age13-17",
+    "viewerPercentage": 25.4
+   },
+   {
+    "ageGroup": "age18-24",
+    "viewerPercentage": 7.1
+   },
+   {
+    "ageGroup": "age25-34",
+    "viewerPercentage": 27.2
+   },
+   {
+    "ageGroup": "age35-44",
+    "viewerPercentage": 30.5
+   },
+   {
+    "ageGroup": "age45-54",
+    "viewerPercentage": 8.8
+   },
+   {
+    "ageGroup": "age55-64",
+    "viewerPercentage": 0.5
+   },
+   {
+    "ageGroup": "age65-",
+    "viewerPercentage": 0.5
+   }
+  ],
+  "sexo": [
+   {
+    "gender": "female",
+    "viewerPercentage": 40.3
+   },
+   {
+    "gender": "male",
+    "viewerPercentage": 59.7
+   }
+  ],
+  "suscrito": [
+   {
+    "subscribedStatus": "UNSUBSCRIBED",
+    "views": 12427,
+    "engagedViews": 6437,
+    "averageViewDuration": 28
+   },
+   {
+    "subscribedStatus": "SUBSCRIBED",
+    "views": 10,
+    "engagedViews": 3,
+    "averageViewDuration": 39
+   }
+  ],
+  "dispositivo_por_video": "error: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-14&metrics=views&dimensions=video%2CdeviceType&sort=-views&",
+  "por_dia": [
+   {
+    "day": "2026-12-02",
+    "views": 1326,
+    "engagedViews": 692,
+    "shares": 0,
+    "likes": 22,
+    "subscribersGained": 2
+   },
+   {
+    "day": "2026-12-03",
+    "views": 617,
+    "engagedViews": 262,
+    "shares": 0,
+    "likes": 11,
+    "subscribersGained": 0
+   },
+   {
+    "day": "2026-12-04",
+    "views": 1017,
+    "engagedViews": 464,
+    "shares": 0,
+    "likes": 14,
+    "subscribersGained": 2
+   },
+   {
+    "day": "2026-12-05",
+    "views": 1619,
+    "engagedViews": 877,
+    "shares": 0,
+    "likes": 18,
+    "subscribersGained": 4
+   },
+   {
+    "day": "2026-12-06",
+    "views": 2745,
+    "engagedViews": 1720,
+    "shares": 0,
+    "likes": 36,
+    "subscribersGained": 7
+   },
+   {
+    "day": "2026-12-07",
+    "views": 127,
+    "engagedViews": 71,
+    "shares": 0,
+    "likes": 1,
+    "subscribersGained": 0
+   },
+   {
+    "day": "2026-12-08",
+    "views": 1453,
+    "engagedViews": 749,
+    "shares": 0,
+    "likes": 15,
+    "subscribersGained": 3
+   },
+   {
+    "day": "2026-12-09",
+    "views": 83,
+    "engagedViews": 22,
+    "shares": 0,
+    "likes": 1,
+    "subscribersGained": 0
+   },
+   {
+    "day": "2026-12-10",
+    "views": 2119,
+    "engagedViews": 955,
+    "shares": 0,
+    "likes": 41,
+    "subscribersGained": 6
+   },
+   {
+    "day": "2026-12-11",
+    "views": 1342,
+    "engagedViews": 632,
+    "shares": 0,
+    "likes": 19,
+    "subscribersGained": 4
    }
   ],
   "retencion": {
@@ -1407,102 +1583,102 @@
     {
      "t": 0.01,
      "quedan": 1,
-     "vs_similares": 0.226
+     "vs_similares": 0.229
     },
     {
      "t": 0.06,
-     "quedan": 0.429,
-     "vs_similares": 0.096
+     "quedan": 0.442,
+     "vs_similares": 0.107
     },
     {
      "t": 0.11,
-     "quedan": 0.309,
-     "vs_similares": 0.102
+     "quedan": 0.326,
+     "vs_similares": 0.115
     },
     {
      "t": 0.16,
-     "quedan": 0.286,
-     "vs_similares": 0.106
+     "quedan": 0.302,
+     "vs_similares": 0.122
     },
     {
      "t": 0.21,
-     "quedan": 0.286,
-     "vs_similares": 0.088
+     "quedan": 0.302,
+     "vs_similares": 0.104
     },
     {
      "t": 0.26,
-     "quedan": 0.167,
-     "vs_similares": 0.054
+     "quedan": 0.186,
+     "vs_similares": 0.065
     },
     {
      "t": 0.31,
-     "quedan": 0.143,
-     "vs_similares": 0.049
+     "quedan": 0.163,
+     "vs_similares": 0.05
     },
     {
      "t": 0.36,
-     "quedan": 0.143,
-     "vs_similares": 0.047
+     "quedan": 0.163,
+     "vs_similares": 0.048
     },
     {
      "t": 0.41,
-     "quedan": 0.048,
-     "vs_similares": 0.047
+     "quedan": 0.07,
+     "vs_similares": 0.048
     },
     {
      "t": 0.46,
-     "quedan": 0.048,
-     "vs_similares": 0.049
+     "quedan": 0.07,
+     "vs_similares": 0.053
     },
     {
      "t": 0.51,
-     "quedan": 0.048,
-     "vs_similares": 0.075
+     "quedan": 0.07,
+     "vs_similares": 0.125
     },
     {
      "t": 0.56,
-     "quedan": 0.048,
-     "vs_similares": 0.068
+     "quedan": 0.07,
+     "vs_similares": 0.124
     },
     {
      "t": 0.61,
-     "quedan": 0.048,
-     "vs_similares": 0.049
+     "quedan": 0.07,
+     "vs_similares": 0.066
     },
     {
      "t": 0.66,
-     "quedan": 0.024,
-     "vs_similares": 0.049
+     "quedan": 0.047,
+     "vs_similares": 0.066
     },
     {
      "t": 0.71,
-     "quedan": 0.024,
-     "vs_similares": 0.123
+     "quedan": 0.047,
+     "vs_similares": 0.206
     },
     {
      "t": 0.76,
-     "quedan": 0.024,
-     "vs_similares": 0.5
+     "quedan": 0.047,
+     "vs_similares": 0.499
     },
     {
      "t": 0.81,
-     "quedan": 0.024,
-     "vs_similares": 0.552
+     "quedan": 0.047,
+     "vs_similares": 0.55
     },
     {
      "t": 0.86,
-     "quedan": 0.048,
-     "vs_similares": 0.59
+     "quedan": 0.07,
+     "vs_similares": 0.576
     },
     {
      "t": 0.91,
-     "quedan": 0.071,
-     "vs_similares": 0.712
+     "quedan": 0.093,
+     "vs_similares": 0.57
     },
     {
      "t": 0.96,
-     "quedan": 0.024,
-     "vs_similares": 0.312
+     "quedan": 0.047,
+     "vs_similares": 0.239
     }
    ],
    "008-volcan": [],
@@ -1611,103 +1787,103 @@
    "010-salto-desde-el-espacio": [
     {
      "t": 0.01,
-     "quedan": 1.355,
-     "vs_similares": 0.583
+     "quedan": 1.372,
+     "vs_similares": 0.59
     },
     {
      "t": 0.06,
-     "quedan": 1.173,
-     "vs_similares": 0.44
+     "quedan": 1.188,
+     "vs_similares": 0.45
     },
     {
      "t": 0.11,
-     "quedan": 1.108,
-     "vs_similares": 0.366
+     "quedan": 1.123,
+     "vs_similares": 0.382
     },
     {
      "t": 0.16,
-     "quedan": 0.903,
-     "vs_similares": 0.331
+     "quedan": 0.942,
+     "vs_similares": 0.351
     },
     {
      "t": 0.21,
-     "quedan": 0.742,
-     "vs_similares": 0.326
+     "quedan": 0.777,
+     "vs_similares": 0.347
     },
     {
      "t": 0.26,
-     "quedan": 0.651,
-     "vs_similares": 0.338
+     "quedan": 0.675,
+     "vs_similares": 0.357
     },
     {
      "t": 0.31,
-     "quedan": 0.585,
-     "vs_similares": 0.354
-    },
-    {
-     "t": 0.36,
-     "quedan": 0.562,
+     "quedan": 0.615,
      "vs_similares": 0.372
     },
     {
+     "t": 0.36,
+     "quedan": 0.589,
+     "vs_similares": 0.387
+    },
+    {
      "t": 0.41,
-     "quedan": 0.523,
-     "vs_similares": 0.388
+     "quedan": 0.539,
+     "vs_similares": 0.405
     },
     {
      "t": 0.46,
-     "quedan": 0.48,
-     "vs_similares": 0.406
+     "quedan": 0.502,
+     "vs_similares": 0.424
     },
     {
      "t": 0.51,
-     "quedan": 0.446,
-     "vs_similares": 0.431
+     "quedan": 0.472,
+     "vs_similares": 0.451
     },
     {
      "t": 0.56,
-     "quedan": 0.44,
-     "vs_similares": 0.477
+     "quedan": 0.468,
+     "vs_similares": 0.502
     },
     {
      "t": 0.61,
-     "quedan": 0.435,
-     "vs_similares": 0.564
+     "quedan": 0.457,
+     "vs_similares": 0.592
     },
     {
      "t": 0.66,
-     "quedan": 0.409,
-     "vs_similares": 0.682
+     "quedan": 0.439,
+     "vs_similares": 0.708
     },
     {
      "t": 0.71,
-     "quedan": 0.392,
-     "vs_similares": 0.776
+     "quedan": 0.422,
+     "vs_similares": 0.797
     },
     {
      "t": 0.76,
-     "quedan": 0.386,
-     "vs_similares": 0.83
+     "quedan": 0.416,
+     "vs_similares": 0.846
     },
     {
      "t": 0.81,
-     "quedan": 0.378,
-     "vs_similares": 0.857
+     "quedan": 0.407,
+     "vs_similares": 0.871
     },
     {
      "t": 0.86,
-     "quedan": 0.372,
-     "vs_similares": 0.87
-    },
-    {
-     "t": 0.91,
-     "quedan": 0.366,
+     "quedan": 0.403,
      "vs_similares": 0.885
     },
     {
+     "t": 0.91,
+     "quedan": 0.396,
+     "vs_similares": 0.9
+    },
+    {
      "t": 0.96,
-     "quedan": 0.355,
-     "vs_similares": 0.91
+     "quedan": 0.383,
+     "vs_similares": 0.923
     }
    ],
    "013-in-this-town-brainrot": [
@@ -1917,22 +2093,22 @@
    "014-chico-nuevo-parte-1": [
     {
      "t": 0.01,
-     "quedan": 1.125,
-     "vs_similares": 0.48
+     "quedan": 1.126,
+     "vs_similares": 0.482
     },
     {
      "t": 0.06,
-     "quedan": 1.087,
-     "vs_similares": 0.303
+     "quedan": 1.088,
+     "vs_similares": 0.305
     },
     {
      "t": 0.11,
-     "quedan": 0.922,
-     "vs_similares": 0.273
+     "quedan": 0.924,
+     "vs_similares": 0.274
     },
     {
      "t": 0.16,
-     "quedan": 0.771,
+     "quedan": 0.77,
      "vs_similares": 0.28
     },
     {
@@ -1953,12 +2129,12 @@
     {
      "t": 0.36,
      "quedan": 0.428,
-     "vs_similares": 0.357
+     "vs_similares": 0.356
     },
     {
      "t": 0.41,
      "quedan": 0.371,
-     "vs_similares": 0.38
+     "vs_similares": 0.379
     },
     {
      "t": 0.46,
@@ -1972,7 +2148,7 @@
     },
     {
      "t": 0.56,
-     "quedan": 0.3,
+     "quedan": 0.301,
      "vs_similares": 0.44
     },
     {
@@ -1988,84 +2164,84 @@
     {
      "t": 0.71,
      "quedan": 0.235,
-     "vs_similares": 0.612
+     "vs_similares": 0.613
     },
     {
      "t": 0.76,
-     "quedan": 0.226,
-     "vs_similares": 0.669
+     "quedan": 0.227,
+     "vs_similares": 0.671
     },
     {
      "t": 0.81,
-     "quedan": 0.216,
-     "vs_similares": 0.721
+     "quedan": 0.217,
+     "vs_similares": 0.722
     },
     {
      "t": 0.86,
      "quedan": 0.209,
-     "vs_similares": 0.737
+     "vs_similares": 0.738
     },
     {
      "t": 0.91,
      "quedan": 0.201,
-     "vs_similares": 0.724
+     "vs_similares": 0.725
     },
     {
      "t": 0.96,
-     "quedan": 0.18,
-     "vs_similares": 0.718
+     "quedan": 0.181,
+     "vs_similares": 0.719
     }
    ],
    "015-fondo-del-oceano": [],
    "017-chico-nuevo-parte-2": [
     {
      "t": 0.01,
-     "quedan": 1.242,
+     "quedan": 1.241,
      "vs_similares": 0.593
     },
     {
      "t": 0.06,
-     "quedan": 1.164,
-     "vs_similares": 0.43
+     "quedan": 1.163,
+     "vs_similares": 0.429
     },
     {
      "t": 0.11,
-     "quedan": 0.891,
+     "quedan": 0.89,
      "vs_similares": 0.425
     },
     {
      "t": 0.16,
-     "quedan": 0.746,
-     "vs_similares": 0.441
+     "quedan": 0.745,
+     "vs_similares": 0.44
     },
     {
      "t": 0.21,
-     "quedan": 0.633,
+     "quedan": 0.632,
      "vs_similares": 0.454
     },
     {
      "t": 0.26,
-     "quedan": 0.561,
-     "vs_similares": 0.469
+     "quedan": 0.56,
+     "vs_similares": 0.468
     },
     {
      "t": 0.31,
-     "quedan": 0.509,
+     "quedan": 0.508,
      "vs_similares": 0.487
     },
     {
      "t": 0.36,
-     "quedan": 0.465,
-     "vs_similares": 0.504
+     "quedan": 0.464,
+     "vs_similares": 0.503
     },
     {
      "t": 0.41,
-     "quedan": 0.447,
+     "quedan": 0.446,
      "vs_similares": 0.529
     },
     {
      "t": 0.46,
-     "quedan": 0.433,
+     "quedan": 0.432,
      "vs_similares": 0.56
     },
     {
@@ -2075,17 +2251,17 @@
     },
     {
      "t": 0.56,
-     "quedan": 0.404,
+     "quedan": 0.403,
      "vs_similares": 0.644
     },
     {
      "t": 0.61,
-     "quedan": 0.384,
+     "quedan": 0.383,
      "vs_similares": 0.704
     },
     {
      "t": 0.66,
-     "quedan": 0.372,
+     "quedan": 0.371,
      "vs_similares": 0.761
     },
     {
@@ -2100,17 +2276,17 @@
     },
     {
      "t": 0.81,
-     "quedan": 0.338,
+     "quedan": 0.337,
      "vs_similares": 0.83
     },
     {
      "t": 0.86,
-     "quedan": 0.332,
+     "quedan": 0.331,
      "vs_similares": 0.811
     },
     {
      "t": 0.91,
-     "quedan": 0.32,
+     "quedan": 0.319,
      "vs_similares": 0.78
     },
     {
@@ -2225,113 +2401,214 @@
    "022-oceano-trailer": [
     {
      "t": 0.01,
-     "quedan": 1.352,
+     "quedan": 1.353,
      "vs_similares": 0.576
     },
     {
      "t": 0.06,
-     "quedan": 1.134,
-     "vs_similares": 0.423
+     "quedan": 1.136,
+     "vs_similares": 0.424
     },
     {
      "t": 0.11,
-     "quedan": 1.09,
-     "vs_similares": 0.322
+     "quedan": 1.091,
+     "vs_similares": 0.325
     },
     {
      "t": 0.16,
-     "quedan": 0.92,
-     "vs_similares": 0.259
+     "quedan": 0.919,
+     "vs_similares": 0.262
     },
     {
      "t": 0.21,
      "quedan": 0.782,
-     "vs_similares": 0.223
+     "vs_similares": 0.226
     },
     {
      "t": 0.26,
      "quedan": 0.706,
-     "vs_similares": 0.201
+     "vs_similares": 0.204
     },
     {
      "t": 0.31,
-     "quedan": 0.631,
-     "vs_similares": 0.19
+     "quedan": 0.632,
+     "vs_similares": 0.194
     },
     {
      "t": 0.36,
-     "quedan": 0.573,
-     "vs_similares": 0.187
+     "quedan": 0.575,
+     "vs_similares": 0.191
     },
     {
      "t": 0.41,
-     "quedan": 0.548,
-     "vs_similares": 0.185
+     "quedan": 0.55,
+     "vs_similares": 0.19
     },
     {
      "t": 0.46,
-     "quedan": 0.502,
-     "vs_similares": 0.186
+     "quedan": 0.504,
+     "vs_similares": 0.192
     },
     {
      "t": 0.51,
-     "quedan": 0.471,
-     "vs_similares": 0.199
+     "quedan": 0.474,
+     "vs_similares": 0.205
     },
     {
      "t": 0.56,
-     "quedan": 0.444,
-     "vs_similares": 0.236
+     "quedan": 0.447,
+     "vs_similares": 0.245
     },
     {
      "t": 0.61,
-     "quedan": 0.408,
-     "vs_similares": 0.318
+     "quedan": 0.412,
+     "vs_similares": 0.328
     },
     {
      "t": 0.66,
-     "quedan": 0.398,
-     "vs_similares": 0.432
+     "quedan": 0.402,
+     "vs_similares": 0.443
     },
     {
      "t": 0.71,
-     "quedan": 0.386,
-     "vs_similares": 0.527
+     "quedan": 0.39,
+     "vs_similares": 0.536
     },
     {
      "t": 0.76,
-     "quedan": 0.379,
-     "vs_similares": 0.582
+     "quedan": 0.383,
+     "vs_similares": 0.591
     },
     {
      "t": 0.81,
-     "quedan": 0.372,
-     "vs_similares": 0.614
+     "quedan": 0.377,
+     "vs_similares": 0.622
     },
     {
      "t": 0.86,
-     "quedan": 0.367,
-     "vs_similares": 0.635
+     "quedan": 0.371,
+     "vs_similares": 0.643
     },
     {
      "t": 0.91,
-     "quedan": 0.36,
-     "vs_similares": 0.656
+     "quedan": 0.365,
+     "vs_similares": 0.663
     },
     {
      "t": 0.96,
-     "quedan": 0.355,
-     "vs_similares": 0.692
+     "quedan": 0.36,
+     "vs_similares": 0.697
     }
    ],
-   "020-tornado-trailer": [],
+   "020-tornado-trailer": [
+    {
+     "t": 0.01,
+     "quedan": 1.331,
+     "vs_similares": 0.598
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.274,
+     "vs_similares": 0.48
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.229,
+     "vs_similares": 0.451
+    },
+    {
+     "t": 0.16,
+     "quedan": 1.083,
+     "vs_similares": 0.45
+    },
+    {
+     "t": 0.21,
+     "quedan": 0.905,
+     "vs_similares": 0.457
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.809,
+     "vs_similares": 0.468
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.74,
+     "vs_similares": 0.477
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.678,
+     "vs_similares": 0.485
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.635,
+     "vs_similares": 0.493
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.594,
+     "vs_similares": 0.498
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.564,
+     "vs_similares": 0.499
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.532,
+     "vs_similares": 0.5
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.501,
+     "vs_similares": 0.502
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.471,
+     "vs_similares": 0.517
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.436,
+     "vs_similares": 0.562
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.418,
+     "vs_similares": 0.641
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.398,
+     "vs_similares": 0.713
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.375,
+     "vs_similares": 0.762
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.349,
+     "vs_similares": 0.796
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.345,
+     "vs_similares": 0.819
+    }
+   ],
    "025-centro-tierra-trailer": [],
    "026-planetas-trailer": [],
    "027-volcan-peor-que-lava": [],
-   "024-espagueti-agujero-negro": [],
    "021-agujero-negro": [],
    "023-agujero-negro-trailer": [],
-   "019-chico-nuevo-parte-3": []
+   "019-chico-nuevo-parte-3": [],
+   "024-espagueti-agujero-negro": []
   },
   "trafico_por_video": {
    "001-kola-superdeep": [
@@ -2457,11 +2734,17 @@
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 44,
-     "engagedViews": 39
+     "views": 45,
+     "engagedViews": 40
     }
    ],
-   "008-volcan": [],
+   "008-volcan": [
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 1,
+     "engagedViews": 0
+    }
+   ],
    "006-saturno-flota": [
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -2507,18 +2790,18 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 15,
-     "engagedViews": 8
+     "views": 22,
+     "engagedViews": 9
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 3,
+     "views": 4,
      "engagedViews": 2
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 845,
-     "engagedViews": 341
+     "views": 1092,
+     "engagedViews": 450
     }
    ],
    "013-in-this-town-brainrot": [
@@ -2578,8 +2861,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 74,
-     "engagedViews": 39
+     "views": 79,
+     "engagedViews": 41
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -2632,8 +2915,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 58,
-     "engagedViews": 24
+     "views": 63,
+     "engagedViews": 25
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -2676,13 +2959,13 @@
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 3,
-     "engagedViews": 2
+     "views": 1,
+     "engagedViews": 1
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 234,
-     "engagedViews": 62
+     "views": 236,
+     "engagedViews": 63
     }
    ],
    "022-oceano-trailer": [
@@ -2692,29 +2975,45 @@
      "engagedViews": 0
     },
     {
-     "insightTrafficSourceType": "YT_SEARCH",
-     "views": 24,
-     "engagedViews": 11
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 1,
+     "engagedViews": 0
     },
     {
-     "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 1,
-     "engagedViews": 1
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 27,
+     "engagedViews": 13
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1187,
-     "engagedViews": 577
+     "views": 1195,
+     "engagedViews": 583
     }
    ],
-   "020-tornado-trailer": [],
+   "020-tornado-trailer": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 19,
+     "engagedViews": 9
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 1034,
+     "engagedViews": 498
+    }
+   ],
    "025-centro-tierra-trailer": [],
    "026-planetas-trailer": [],
    "027-volcan-peor-que-lava": [],
-   "024-espagueti-agujero-negro": [],
    "021-agujero-negro": [],
    "023-agujero-negro-trailer": [],
-   "019-chico-nuevo-parte-3": []
+   "019-chico-nuevo-parte-3": [],
+   "024-espagueti-agujero-negro": []
   }
  }
 }
