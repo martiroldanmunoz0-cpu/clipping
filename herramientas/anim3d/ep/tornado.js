@@ -252,7 +252,10 @@ function sceneCampo(lt, d, t, line, i) {
   else if (i === 0) camAt([lerp(-2.2, -1.9, u / 4) + sh, .8 + sh, 3.4], [1.6, 3.6, -8], FOV(60));
   else { const o = [[[lerp(-2.6, -2.2, u / 6), 1.4, 4.6], [1.5, 2.6, -6], 54], [[.9, 2.2, 2.4], [0, 2, 0], 40], [[3, 1.4, 3.4], [-.3, 1.8, -1], 46],
       [[-1.8, 2.3, 1.6], [4, 3, -14], 56], [[1.6, .5, 2.2], [0, 2.3, 0], 50], [[-4.5, 2.4, 5.5], [2, 2.2, -4], 50]][(CUR.gid * 7 + kk) % 6];
-    camAt([o[0][0] + sh, o[0][1] + sh, o[0][2]], o[1], FOV(o[2])); }
+    // Short (vertical): el cuadro es estrecho; si se mira lejos, Dummy se sale por el borde (030, 14-dic). Se mira a un
+    // punto cerca de él, en la misma dirección: él dentro y el tornado/granizo detrás.
+    const lk = HORIZ ? o[1] : [o[1][0] * .08, 1.9, o[1][2] * .08];
+    camAt([o[0][0] + sh, o[0][1] + sh, o[0][2]], lk, FOV(o[2])); }
   if (v > 0) { medidor(v); lineasViento(v, t); }
   else if (ac === 'embudo' || ac === 'muro') lineasViento(18 + storm * 10, t);
   if (ac === 'llegar') bigText('OKLAHOMA', W / 2, HORIZ ? 120 : 330, HORIZ ? 70 : 96, '#fff', clamp(lt * 3) * clamp((d - lt) * 3));
