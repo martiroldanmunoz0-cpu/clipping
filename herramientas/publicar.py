@@ -97,9 +97,15 @@ def main() -> int:
         print(f"lista: {meter(yt, ep, vid)}")
     except Exception as e:  # noqa: BLE001
         print(f"no se pudo meter en la lista: {e}")
+    # 14-dic: 0 comentarios en casi todos los Shorts. Una pregunta fácil de contestar (sí/no, A/B) en un comentario del
+    # canal da a la gente algo que escribir; los comentarios son una de las señales que YouTube compara.
+    txt = None
     if ep.get("eleccion"):
         el = ep["eleccion"]
         txt = f"What should Dummy do next? 👇\nA = {el['a']}\nB = {el['b']}\nThe most voted wins part {int(ep.get('parte', 1)) + 1}."
+    elif ep.get("pregunta"):
+        txt = ep["pregunta"]
+    if txt:
         try:  # en vídeos programados a veces YouTube no deja comentar aún: entonces fíjalo a mano en Studio
             yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
                 "snippet": {"textOriginal": txt}}}}).execute()

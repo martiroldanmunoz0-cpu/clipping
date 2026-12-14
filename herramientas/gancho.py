@@ -140,15 +140,16 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
             elif EXPLICA.search(tx):
                 avi.append(f"línea {l['id']} (≈{t:.0f} s): explica («{EXPLICA.search(tx).group(0)}») en la zona de fuga: mejor que pase algo")
             t += dl
+        # 14-dic (datos de 18 Shorts): la gente ve 20-30 s HAGA LO QUE HAGA el vídeo (duración media 20-29 s en Shorts de
+        # 35-75 s). Un Short de 40 s se queda en ~57 % visto; uno de ≤ 25 s pasa del 90-100 % (con bucle, > 100 %), que es
+        # una de las señales que YouTube compara para enseñarlo a más gente (docs/jaula-1000.md §8).
         if ep.get("formato") == "historia":
-            # historias: el usuario pidió que duren más (5 dic.): 45-65 s
-            # 10-dic (datos: 40 s = 74 % visto, 64 s = 43 %; el usuario: «hazlo más corto»): máx. 50 s
-            if seg > 50:
-                err.append(f"dura ≈{seg:.0f} s: en historias máx. 50 s (ideal 35-45)")
-        elif seg > 40:
-            err.append(f"dura ≈{seg:.0f} s: máx. 40 s (ideal 25-35); recorta datos, no la acción")
-        elif seg > 35:
-            avi.append(f"dura ≈{seg:.0f} s: ideal 25-35 s")
+            if seg > 40:
+                err.append(f"dura ≈{seg:.0f} s: en historias máx. 40 s (ideal 28-35); la media que se ve es ~30 s")
+        elif seg > 28:
+            err.append(f"dura ≈{seg:.0f} s: máx. 28 s (ideal 15-25); la media que se ve es 20-29 s: recorta datos, no la acción")
+        elif seg > 25:
+            avi.append(f"dura ≈{seg:.0f} s: ideal 15-25 s")
         # bucle (idea 3, 10-dic): en ciencia la última frase enlaza con la 1.ª → se ve 2 veces (>100 % visto)
         if ep.get("formato") != "historia" and not ep.get("eleccion") and not (clave(L[-1]["texto"]) & clave(L[0]["texto"])):
             avi.append("bucle: la última frase no repite ninguna palabra clave del gancho; que enlace con la 1.ª para que se vea 2 veces")

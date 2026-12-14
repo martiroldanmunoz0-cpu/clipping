@@ -60,6 +60,31 @@ try:
 except Exception as e:  # noqa: BLE001
     out["listas"] = [f"ERROR {str(e)[:200]}"]
 
+# ── Pregunta del canal (14-dic, docs/jaula-1000.md §8): al subirlo el vídeo está privado y YouTube no deja comentar.
+#    Cuando ya es público, se deja aquí la pregunta del guion ("pregunta", o el voto A/B), una sola vez.
+try:
+    from listas import guion_de
+    cid = (out.get("canal") or {}).get("id")
+    for v in out["videos"]:
+        ep = guion_de(v["guion"]) or {}
+        el = ep.get("eleccion")
+        txt = (f"What should Dummy do next? 👇\nA = {el['a']}\nB = {el['b']}\nThe most voted wins part "
+               f"{int(ep.get('parte', 1)) + 1}.") if el else ep.get("pregunta")
+        if not txt or v.get("privacidad") != "public" or not cid:
+            continue
+        pub = v.get("publicado")  # solo vídeos recientes: no reabrir votos de series ya cerradas
+        if not pub or (ahora - dt.datetime.fromisoformat(pub.replace("Z", "+00:00"))).days > 3:
+            continue
+        hilos = yt.commentThreads().list(part="snippet", videoId=v["video_id"], maxResults=100).execute().get("items", [])
+        if any(h["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == cid for h in hilos):
+            continue
+        yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v["video_id"], "topLevelComment": {
+            "snippet": {"textOriginal": txt}}}}).execute()
+        v["pregunta_publicada"] = txt
+        v.setdefault("estadisticas", {})["commentCount"] = str(int(v.get("estadisticas", {}).get("commentCount", 0) or 0) + 1)
+except Exception as e:  # noqa: BLE001
+    out["pregunta_error"] = str(e)[:300]
+
 # ── Comentarios y votos A/B de las series (la parte siguiente sigue la opción ganadora).
 import re
 for v in out["videos"]:
