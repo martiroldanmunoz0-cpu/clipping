@@ -230,6 +230,9 @@ function sceneSuperficie(lt, d, t, line, i) {
   poseBolt(bolt, { t, pos: [1.4, 2.2, .4], yaw: -.5, pitch: .1, fog: p === 'venus' ? .5 : 0, crack: ac === 'aplastado' });
   let cams = [[[0, 1.6, 6.5], [0, 1.2, 0], 40], [[3.5, 1.3, 5], [0, 1.1, 0], 40], [[-3, 2.2, 5.8], [0, 1.0, 0], 42]];
   if (['mirar', 'acantilado'].includes(ac) || ['olimpo', 'atardecer', 'nubes', 'lunas', 'acantilado'].includes(mo)) cams = [[[1.5, 1.0, 5], [-1, 3.2, -20], 48]];
+  // Short (vertical): la cámara mira justo encima de Dummy (él abajo y centrado, el cielo arriba); así los otros ángulos,
+  // que giran alrededor de ese punto, no lo sacan del cuadro (031, 14-dic).
+  if (!HORIZ && cams.length === 1 && cams[0][1][2] < -5) cams = [[[1.6, 1.0, 4.6], [-.1, 1.9, 0], 46], [[-1.8, 1.25, 4.3], [0, 1.9, 0], 46]];
   if (ac === 'saltar') cams = [[[0, 2.2, 8], [0, 2, 0], 44]];
   const [cp, cl, cf] = pick(i, cams); camAt([cp[0] + Math.sin(t * .3) * .15, cp[1], cp[2]], cl, HORIZ ? cf : cf + 12);
   if (mo === 'olimpo') bigText('OLYMPUS MONS', W * .6, H * .2, 66, '#fff', clamp(lt * 2));
