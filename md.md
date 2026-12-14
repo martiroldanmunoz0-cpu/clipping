@@ -324,8 +324,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Calendario** (3 Shorts/día 13:00·19:00·23:00 + 2 largos/semana mié y sáb 19:00): lun 14 → 024 ✓, 030, 029.
-      Mar 15 → 031 y 032 (ya renderizados, falta programarlos: 13:00 y 19:00) + **falta 1 Short (23:00)**.
+- [ ] **Calendario** (3 Shorts/día 13:00·19:00·23:00 + 2 largos/semana mié y sáb 19:00): lun 14 → 024 13:00 ✓, 030 19:00 ✓, 029 23:00 ✓.
+      Mar 15 → 031 13:00 ✓, 032 19:00 ✓ (programados) + **falta 1 Short (23:00)**.
       Mié 16 → **falta el largo (19:00)** + 3 Shorts. Ningún largo nuevo en marcha.
 - [ ] Rape abisal (028): modelo nuevo y luego producirlo.
 - [ ] **Mié 16-dic: diagnóstico → `analitica.visto_vs_deslizado` del 024 nuevo** (y de cada Short nuevo con el plano gancho).
