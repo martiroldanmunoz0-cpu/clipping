@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: { parte: [0, 1, 2] }
+      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,9 +27,9 @@ jobs:
       - run: |
           mkdir -p salida/siguesvivo/voz
           cp vozclon/ref.wav assets/voz/narrador.wav; cp vozclon/ref.txt assets/voz/narrador.txt; echo es > assets/voz/narrador.lang
-          python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo --parte ${{ matrix.parte }}/3
+          python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo --parte ${{ matrix.parte }}/8
       - run: |
-          git config user.name "voz-bot"; git config user.email "voz-bot@users.noreply.github.com"
+          git checkout -- assets; git config user.name "voz-bot"; git config user.email "voz-bot@users.noreply.github.com"
           git add -f salida/siguesvivo/voz
           git commit -m "Voz ¿Sigues vivo?: parte ${{ matrix.parte }}" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -q origin claude/voz-siguesvivo && git push origin HEAD:claude/voz-siguesvivo && break; sleep $((RANDOM % 10 + 5)); done
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin claude/voz-siguesvivo && git push origin HEAD:claude/voz-siguesvivo && break; sleep $((RANDOM % 10 + 5)); done
