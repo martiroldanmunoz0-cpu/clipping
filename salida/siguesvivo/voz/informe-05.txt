@@ -1,0 +1,3 @@
+v2-dia-1-00  100%  130 Hz  grave 11%  timbre 1.8 dB  24s  «Día 1. Estoy creando una app española desde cero.»
+v3-china-03  100%  128 Hz  grave 0%  timbre 1.5 dB  30s  «En España, más de uno de cada cuatro hogares es de una sola persona.»
+v4-primera-cita-05  100%  126 Hz  grave 0%  timbre 2.2 dB  54s  «estamos creando una app que hace esto sola, modo cita.»
