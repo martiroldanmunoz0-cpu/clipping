@@ -324,6 +324,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Calendario** (3 Shorts/día 13:00·19:00·23:00 + 2 largos/semana mié y sáb 19:00): lun 14 → 024 ✓, 030, 029.
+      Mar 15 → 031 y 032 (ya renderizados, falta programarlos: 13:00 y 19:00) + **falta 1 Short (23:00)**.
+      Mié 16 → **falta el largo (19:00)** + 3 Shorts. Ningún largo nuevo en marcha.
+- [ ] Rape abisal (028): modelo nuevo y luego producirlo.
 - [ ] **Mié 16-dic: diagnóstico → `analitica.visto_vs_deslizado` del 024 nuevo** (y de cada Short nuevo con el plano gancho).
       ≥ 70 % = la jaula se rompe; si no, cambiar la escena de la línea 01, no el tema.
 - [ ] **Calendario 11–14 dic (propuesto, el usuario aprueba en el panel)**: vie 11: 020 13:00 (subido), 019 23:00.
@@ -399,6 +403,14 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-14: **jaula, 2.ª ronda** (docs/jaula-1000.md §8): la gente ve 20-29 s de cualquier Short → Shorts de 15-25 s
+  (gancho.py: error > 28 s; historias > 40 s); pregunta del canal en comentario (`"pregunta"`; publicar.py al subir y
+  diagnostico.py cuando ya es público, vídeos de ≤ 3 días); diagnóstico con edad/sexo/suscritos/por día; apt-get
+  tolerante en los workflows (un 403 de Microsoft tumbó un montaje). Encuadres verticales arreglados (Dummy se salía
+  del cuadro): meteoros (cielo.js), superficie (planetas.js), campo (tornado.js), colada (volcan.js).
+  Nuevos: 029 estrellas fugaces (hoy 23:00), 030 granizo (hoy 19:00), 031 día en Venus y 032 lava lenta (martes).
+  **028 rape abisal APARCADO**: el modelo del rape es una bola gris, no se entiende (tampoco en el largo 015) → hacer un
+  rape de verdad (boca, dientes, señuelo) antes de usarlo.
 - 2026-12-13: rama fusionada en **main** (md.md de main ya al día). **024 rehecho** con el gancho nuevo (agujero negro
   enorme detrás y el cuerpo estirándose hacia él desde el segundo 0; antes, un muñeco diminuto tumbado), el viejo
   borrado de YouTube (estaba privado) y el nuevo programado en su hueco: **lun 14-dic 13:00 España**,
