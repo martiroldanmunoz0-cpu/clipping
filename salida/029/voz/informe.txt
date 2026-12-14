@@ -12,9 +12,9 @@
 
 
 
-01  100%  116 Hz  grave 7%  timbre 1.3 dB  658s  «Dummy is standing in a meteor shower without a helmet.»
-02  100%  118 Hz  grave 0%  timbre 1.5 dB  33s  «But not one of these is bigger than a grain of sand»
-03  100%  113 Hz  grave 2%  timbre 2.5 dB  1091s  «They hit the air 70 times faster than a bullet.»
-04  100%  119 Hz  grave 0%  timbre 1.7 dB  210s  «until the air around them starts to glow.»
-05  100%  120 Hz  grave 0%  timbre 1.5 dB  55s  «Then they're gone, and 50 tons of this dust land on Earth daily.»
-06  100%  109 Hz  grave 12%  timbre 1.8 dB  222s  «Some of it is on your roof right now and dummy»
+
+
+
+
+
+01  100%  113 Hz  grave 6%  timbre 2.5 dB  100s  «Dummy is floating in a meteor shower. Any of these could hit him.»
