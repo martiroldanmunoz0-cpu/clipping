@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  92%  108 Hz  grave 0%  timbre 2.4 dB  394s  «dummy is swimming toward a light 1500 meters under the sea»
+02  100%  113 Hz  grave 7%  timbre 1.0 dB  231s  «But that light is hanging from a mouth full of glass teeth»
+03  100%  114 Hz  grave 2%  timbre 2.3 dB  197s  «The teeth fold inward so whatever swims in can't swim back out.»
+04  100%  TONO DISTINTO  107 Hz  grave 0%  timbre 2.3 dB  241s  «and its stomach stretches to swallow prey twice its size.»
+05  100%  109 Hz  grave 0%  timbre 1.5 dB  62s  «So dummy turns around, very slowly, and right now.»

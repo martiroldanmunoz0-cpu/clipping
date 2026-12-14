@@ -1,0 +1,68 @@
+{
+ "titulo": "Never follow a light in the deep sea",
+ "total": 19.44,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "pantalla": "DON'T FOLLOW IT",
+   "texto": "Dummy is swimming toward a light, fifteen hundred meters under the sea.",
+   "inicio": 0.05,
+   "fin": 3.629,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "texto": "But that light is hanging from a mouth full of glass teeth.",
+   "inicio": 3.849,
+   "fin": 7.246,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "pantalla": "NO WAY OUT",
+   "texto": "The teeth fold inward, so whatever swims in can't swim back out.",
+   "inicio": 7.466,
+   "fin": 11.191,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "texto": "And its stomach stretches to swallow prey twice its size.",
+   "inicio": 11.411,
+   "fin": 14.749,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "brillo",
+   "insertos": false,
+   "texto": "So Dummy turns around, very slowly. And right now,",
+   "inicio": 14.969,
+   "fin": 18.62,
+   "voz": "propia"
+  }
+ ]
+}
