@@ -104,6 +104,16 @@ def analitica():
         res["trafico"] = filas(q(metrics="views,engagedViews,averageViewDuration", dimensions="insightTrafficSourceType"))
         res["pais"] = filas(q(metrics="views,averageViewDuration", dimensions="country", sort="-views", maxResults=10))
         res["dispositivo"] = filas(q(metrics="views", dimensions="deviceType"))
+        # quién lo ve (13-14 dic.): edad y sexo del canal, y dispositivo por vídeo (tablet/TV = público infantil o familiar)
+        for k, kw in {"edad": dict(metrics="viewerPercentage", dimensions="ageGroup"),
+                      "sexo": dict(metrics="viewerPercentage", dimensions="gender"),
+                      "suscrito": dict(metrics="views,engagedViews,averageViewDuration", dimensions="subscribedStatus"),
+                      "dispositivo_por_video": dict(metrics="views", dimensions="video,deviceType", sort="-views", maxResults=200),
+                      "por_dia": dict(metrics="views,engagedViews,shares,likes,subscribersGained", dimensions="day")}.items():
+            try:
+                res[k] = filas(q(**kw))
+            except Exception as e:  # noqa: BLE001
+                res[k] = f"error: {str(e)[:200]}"
         res["retencion"] = {}
         for r in reg:
             try:
