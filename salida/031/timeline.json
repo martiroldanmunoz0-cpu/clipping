@@ -1,0 +1,69 @@
+{
+ "titulo": "A day on Venus is longer than its year",
+ "total": 18.979,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "pantalla": "465°C GROUND",
+   "insertos": false,
+   "texto": "Dummy just landed on Venus. He only has to survive one day.",
+   "inicio": 0.05,
+   "fin": 3.869,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "But one day here lasts longer than a whole year.",
+   "inicio": 4.089,
+   "fin": 7.208,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "pantalla": "243 DAYS",
+   "insertos": false,
+   "texto": "Venus spins so slowly, it goes around the Sun before it turns once.",
+   "inicio": 7.428,
+   "fin": 11.075,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "pantalla": "MELTS LEAD",
+   "insertos": false,
+   "texto": "Then the heat hits. The ground is hot enough to melt lead.",
+   "inicio": 11.295,
+   "fin": 14.959,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "So, day one is not going great. Because",
+   "inicio": 15.179,
+   "fin": 18.159,
+   "voz": "propia"
+  }
+ ]
+}

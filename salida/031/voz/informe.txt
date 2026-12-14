@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  119 Hz  grave 8%  timbre 1.7 dB  761s  «Dummy just landed on Venus, he only has to survive one day.»
+02  100%  115 Hz  grave 3%  timbre 2.4 dB  104s  «But one day here lasts longer than a whole year.»
+03  100%  TONO DISTINTO  124 Hz  grave 0%  timbre 2.6 dB  233s  «Venus spins so slowly, it goes around the sun before it turns once.»
+04  100%  118 Hz  grave 0%  timbre 1.0 dB  704s  «Then the heat hits, the ground is hot enough to melt lead.»
+05  100%  122 Hz  grave 12%  timbre 1.2 dB  1335s  «So, day one is not going great because»
