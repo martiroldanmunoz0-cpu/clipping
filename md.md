@@ -226,6 +226,10 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 
 - 2026-12-13 — «Sí, pásalo a main y rehaz el 024»: autoriza fusionar esta rama en **main** (memoria al día para las
   sesiones nuevas) y **rehacer el Short 024** con el arranque nuevo, en su mismo hueco (lun 14-dic 13:00 España).
+- 2026-12-14 — «El de Black Hole tiene 64-65 % y sigue en la jaula de las 1.000; sigue mirando y añade lo que haga falta
+  para llegar a más gente; ve imposible monetizar antes de febrero. Mira el calendario: hoy solo hay 1 Short; qué falta
+  (Shorts diarios y largos de la semana). Primero la jaula.» Hecho: docs/jaula-1000.md §8 (Shorts 15-25 s, pregunta en
+  comentario), 028 y 029 para hoy 19:00 y 23:00.
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.

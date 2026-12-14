@@ -168,6 +168,36 @@ Además: **0 compartidos** en 15.000 vistas, y 37 % de las vistas en tablet/TV.
 **Qué NO es la causa** (comprobado): no hay bloqueo (todo público y procesado), no está marcado para niños, el 88 % de
 las vistas con país son de EE. UU./Reino Unido/Canadá (la audiencia que mejor paga), y cada Short recibe su grupo de prueba entero.
 
+## 8. Por qué un 64 % visto sigue en ~1.000 (datos del 14 dic. 2026)
+YouTube no mira una sola cifra: compara cada Short con otros parecidos en **varias señales a la vez**, y solo lo pasa
+al siguiente grupo si **destaca**. Ser «normal» = quedarse en el grupo de prueba. Nuestros Shorts están en la media o
+por debajo en todas:
+
+| Señal | Nosotros (18 Shorts) | Lo que suele hacer falta para salir |
+|---|---|---|
+| Visto vs. deslizado | 41-66 % (024: ~64 %) | 70-80 % o más |
+| % del vídeo que se ve | 50-60 % (Shorts de 35-75 s) | 90-100 % o más (bucle) |
+| Duración media vista | **20-29 s, dure lo que dure el Short** | — |
+| Retención frente a Shorts parecidos | percentil ~50 (la media) | por encima de la media |
+| Me gusta | 1-2,5 % | 3-5 % |
+| Comentarios | 0-1 por vídeo | decenas |
+| Compartidos | **0 en 18.000 vistas** | algunos por cada 1.000 |
+
+Además, **cada Short vive un solo día**: las vistas de cada día son las del Short nuevo (7-dic: 127; 9-dic: 83) y los
+viejos no vuelven a crecer. Público: 25 % de 13-17 años y 37 % de las vistas en tablet o TV.
+
+**Cambios del 14-dic:**
+1. **Shorts de 15-25 s** (`gancho.py`: error a partir de 28 s; historias, 40 s). Si la gente ve 20-29 s de todas formas,
+   un Short de 20 s se ve entero (100 %) y con el bucle, más de una vez. Primeros: 028 (19 s) y 029 (22 s).
+2. **Pregunta del canal en comentario** (`"pregunta"` en el guion; también el voto A/B): `publicar.py` la deja al subir
+   y, como al subirlo está privado y YouTube no deja comentar, `diagnostico.py` la deja en cuanto el vídeo es público
+   (solo vídeos de los últimos 3 días, una vez). Hay que **lanzar el diagnóstico** después de cada publicación.
+3. Plano gancho del §7 en todos los Shorts nuevos.
+
+**Ojo con las cuentas:** el requisito de Shorts es 1.000 suscriptores + 10 M de vistas en 90 días (o 4.000 h de largos).
+Con ~1.000 vistas por Short y 3 al día salen ~270.000 en 90 días. Sin un Short que se escape del grupo de prueba no se
+llega antes de febrero, por mucho que se suba: el número de Shorts no rompe la jaula, la rompe uno que destaque.
+
 ## Fuentes
 - vidIQ — Shorts algorithm 2026: https://vidiq.com/es/blog/post/youtube-shorts-algorithm/
 - vidIQ Research (jul. 2026), primeros 10 vídeos: https://vidiq.com/research/youtube-first-10-videos-study/
