@@ -1,0 +1,4 @@
+v1-cuantos-dias-00  100%  135 Hz  grave 0%  timbre 2.1 dB  15s  «Si mañana te pasara algo en casa»
+v2-dia-1-03  100%  122 Hz  grave 7%  timbre 2.4 dB  60s  «Pero si alguien no responde, su círculo lo sabe.»
+v4-primera-cita-00  100%  121 Hz  grave 0%  timbre 1.3 dB  29s  «lo que hago antes de una primera cita.»
+v5-llama-a-tu-madre-01  100%  127 Hz  grave 0%  timbre 1.7 dB  65s  «Llámala, te espero.»
