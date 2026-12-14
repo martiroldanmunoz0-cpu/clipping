@@ -1,0 +1,80 @@
+{
+ "titulo": "Hail can fall at 100 mph",
+ "tipo": "short",
+ "motor": "tornado",
+ "relacionado": "016-tornado",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "How fast does hail fall? Big hailstones can hit the ground at more than 100 mph, and the biggest one ever found in the US was 8 inches wide (Vivian, South Dakota, 2010). A crash test dummy stands in a hailstorm to find out. The full tornado experiment is on the channel.",
+ "tags": [
+  "hail",
+  "hailstorm",
+  "giant hail",
+  "weather",
+  "tornado",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "how fast does hail fall",
+  "biggest hailstone ever",
+  "giant hail"
+ ],
+ "fuentes": [
+  "NOAA National Severe Storms Laboratory, Hail basics — https://www.nssl.noaa.gov/education/svrwx101/hail/",
+  "NOAA NCEI, Vivian SD hailstone record (2010)"
+ ],
+ "pregunta": "Would you go outside in this? YES or NO 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "pantalla": "100 MPH ICE",
+   "insertos": false,
+   "texto": "Dummy is standing in a field. And the sky is throwing ice."
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "insertos": false,
+   "texto": "But these aren't raindrops. Some are as big as a softball."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "insertos": false,
+   "texto": "They hit the ground at over a hundred miles an hour."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "pantalla": "8 INCHES",
+   "insertos": false,
+   "texto": "Then one hits Dummy's helmet. The biggest ever found was eight inches wide."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "insertos": false,
+   "texto": "Dummy puts a bucket on his head. It doesn't help. And right now,"
+  }
+ ],
+ "gancho": "Dummy is standing in a field. And the sky is throwing ice.",
+ "pantalla_gancho": "100 MPH ICE"
+}

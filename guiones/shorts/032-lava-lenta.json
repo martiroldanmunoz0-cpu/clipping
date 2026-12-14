@@ -1,0 +1,73 @@
+{
+ "titulo": "You can outwalk most lava",
+ "tipo": "short",
+ "motor": "volcan",
+ "relacionado": "008-volcan",
+ "formato": "mito-o-verdad",
+ "idioma": "en",
+ "descripcion": "Can you outrun lava? Most of the time you can outwalk it: many lava flows in Hawaii move slower than a person walks. But at over 1,000 °C it still destroys everything it reaches. A crash test dummy tests it. The full volcano experiment is on the channel.",
+ "tags": [
+  "lava",
+  "can you outrun lava",
+  "volcano",
+  "hawaii lava",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "can you outrun lava",
+  "how fast is lava",
+  "lava flow"
+ ],
+ "fuentes": [
+  "USGS Hawaiian Volcano Observatory, lava flow speeds — https://www.usgs.gov/observatories/hvo"
+ ],
+ "pregunta": "Would you walk or run? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "flujo",
+   "accion": "caminar",
+   "pantalla": "WALKING SPEED",
+   "insertos": false,
+   "texto": "Dummy is being chased by lava. And he's walking."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "flujo",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "But most lava here moves slower than a person walks."
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "flujo",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "It's so thick, it crawls downhill like hot toothpaste."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "flujo",
+   "accion": "arbol",
+   "pantalla": "1,100°C",
+   "insertos": false,
+   "texto": "It's still over a thousand degrees. Trees catch fire before it touches them."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "flujo",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "So Dummy doesn't run. He just keeps walking, while"
+  }
+ ],
+ "gancho": "Dummy is being chased by lava. And he's walking.",
+ "pantalla_gancho": "WALKING SPEED"
+}

@@ -1,0 +1,80 @@
+{
+ "titulo": "A day on Venus is longer than its year",
+ "tipo": "short",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "A day on Venus is longer than a year on Venus: it takes 243 Earth days to spin once, but only 225 to go around the Sun. And the ground is about 465 °C, hot enough to melt lead. A crash test dummy tries to survive one day there. The full trip to every planet is on the channel.",
+ "tags": [
+  "venus",
+  "a day on venus",
+  "solar system",
+  "planets",
+  "space",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "a day on venus",
+  "how long is a day on venus",
+  "venus facts"
+ ],
+ "fuentes": [
+  "NASA Science, Venus facts — https://science.nasa.gov/venus/venus-facts/"
+ ],
+ "pregunta": "Did you know a day on Venus was longer than its year? YES or NO 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "pantalla": "465°C GROUND",
+   "insertos": false,
+   "texto": "Dummy just landed on Venus. He only has to survive one day."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "But one day here lasts longer than a whole year."
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "pantalla": "243 DAYS",
+   "insertos": false,
+   "texto": "Venus spins so slowly, it goes around the Sun before it turns once."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "pantalla": "MELTS LEAD",
+   "insertos": false,
+   "texto": "Then the heat hits. The ground is hot enough to melt lead."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "superficie",
+   "planeta": "venus",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "So, day one is not going great. Because"
+  }
+ ],
+ "gancho": "Dummy just landed on Venus. He only has to survive one day.",
+ "pantalla_gancho": "465°C GROUND"
+}
