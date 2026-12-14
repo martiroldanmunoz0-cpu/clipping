@@ -1,0 +1,71 @@
+{
+ "titulo": "Shooting stars are smaller than sand",
+ "total": 20.022,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "meteoros",
+   "insertos": false,
+   "accion": "mirar",
+   "pantalla": "SAND-SIZED",
+   "texto": "Dummy is standing in a meteor shower. Without a helmet.",
+   "inicio": 0.05,
+   "fin": 3.297,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "meteoros",
+   "insertos": false,
+   "accion": "mirar",
+   "texto": "But not one of these is bigger than a grain of sand.",
+   "inicio": 3.517,
+   "fin": 6.637,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "meteoros",
+   "insertos": false,
+   "pantalla": "70× A BULLET",
+   "texto": "They hit the air seventy times faster than a bullet.",
+   "inicio": 6.857,
+   "fin": 9.278,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "tension",
+   "escena": "meteoros",
+   "insertos": false,
+   "texto": "Until the air around them starts to glow.",
+   "inicio": 9.498,
+   "fin": 11.211,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "sorpresa",
+   "escena": "meteoros",
+   "insertos": false,
+   "accion": "mirar",
+   "texto": "Then they're gone. And fifty tons of this dust land on Earth daily.",
+   "inicio": 11.431,
+   "fin": 15.747,
+   "voz": "propia"
+  },
+  {
+   "id": "06",
+   "emo": "humor",
+   "escena": "meteoros",
+   "insertos": false,
+   "texto": "Some of it is on your roof right now. And Dummy?",
+   "inicio": 15.967,
+   "fin": 19.202,
+   "voz": "propia"
+  }
+ ]
+}
