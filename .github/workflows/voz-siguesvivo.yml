@@ -1,14 +1,19 @@
 name: Voz ¿Sigues vivo?
-# Genera en español las frases de vozclon/lineas.json con el timbre de assets/voz/narrador.wav (VoxCPM2).
-# Solo corre en la rama claude/voz-siguesvivo; no toca main.
+# Genera en español las frases de vozclon/lineas.json con la voz de vozclon/ref.wav (VoxCPM2)
+# y las guarda en esta misma rama (salida/siguesvivo/voz). Solo corre en claude/voz-siguesvivo; no toca main.
 on:
   push:
     branches: [claude/voz-siguesvivo]
     paths: ["vozclon/**", ".github/workflows/voz-siguesvivo.yml"]
+permissions:
+  contents: write
 jobs:
   voz:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,9 +26,10 @@ jobs:
         with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
       - run: |
           mkdir -p salida/siguesvivo/voz
-          if [ -f vozclon/ref.wav ]; then
-            cp vozclon/ref.wav assets/voz/narrador.wav; cp vozclon/ref.txt assets/voz/narrador.txt; echo es > assets/voz/narrador.lang
-          fi
-          python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo
-      - uses: actions/upload-artifact@v4
-        with: { name: voz-siguesvivo, path: salida/siguesvivo/voz }
+          cp vozclon/ref.wav assets/voz/narrador.wav; cp vozclon/ref.txt assets/voz/narrador.txt; echo es > assets/voz/narrador.lang
+          python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo --parte ${{ matrix.parte }}/3
+      - run: |
+          git config user.name "voz-bot"; git config user.email "voz-bot@users.noreply.github.com"
+          git add -f salida/siguesvivo/voz
+          git commit -m "Voz ¿Sigues vivo?: parte ${{ matrix.parte }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q origin claude/voz-siguesvivo && git push origin HEAD:claude/voz-siguesvivo && break; sleep $((RANDOM % 10 + 5)); done
