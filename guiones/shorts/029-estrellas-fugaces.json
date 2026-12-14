@@ -1,0 +1,80 @@
+{
+ "titulo": "Shooting stars are smaller than sand",
+ "tipo": "short",
+ "motor": "cielo",
+ "relacionado": "007-caida-desde-el-espacio",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "gancho": "Dummy is standing in a meteor shower. Without a helmet.",
+ "pantalla_gancho": "SAND-SIZED",
+ "descripcion": "How big is a shooting star? Most are smaller than a grain of sand. A crash test dummy floats in a meteor shower 100 km up: space dust hitting the air up to 70 times faster than a bullet, and dozens of tons of it landing on Earth every day. The full fall from space is on the channel.",
+ "tags": [
+  "shooting stars",
+  "meteor shower",
+  "meteors",
+  "space dust",
+  "space",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "how big is a shooting star",
+  "what are shooting stars",
+  "meteor shower"
+ ],
+ "fuentes": [
+  "NASA Science, Meteors & Meteorites — https://science.nasa.gov/solar-system/meteors-meteorites/",
+  "NASA, about 48 tonnes of meteoritic material fall on Earth each day",
+  "American Meteor Society, Meteor FAQs — https://www.amsmeteors.org/meteor-showers/meteor-faq/"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "meteoros",
+   "insertos": false,
+   "accion": "mirar",
+   "pantalla": "SAND-SIZED",
+   "texto": "Dummy is standing in a meteor shower. Without a helmet."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "meteoros",
+   "insertos": false,
+   "accion": "mirar",
+   "texto": "But not one of these is bigger than a grain of sand."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "meteoros",
+   "insertos": false,
+   "pantalla": "70× A BULLET",
+   "texto": "They hit the air seventy times faster than a bullet."
+  },
+  {
+   "id": "04",
+   "emo": "tension",
+   "escena": "meteoros",
+   "insertos": false,
+   "texto": "Until the air around them starts to glow."
+  },
+  {
+   "id": "05",
+   "emo": "sorpresa",
+   "escena": "meteoros",
+   "insertos": false,
+   "accion": "mirar",
+   "texto": "Then they're gone. And fifty tons of this dust land on Earth daily."
+  },
+  {
+   "id": "06",
+   "emo": "humor",
+   "escena": "meteoros",
+   "insertos": false,
+   "texto": "Some of it is on your roof right now. And Dummy?"
+  }
+ ]
+}

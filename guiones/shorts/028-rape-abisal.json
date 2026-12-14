@@ -1,0 +1,80 @@
+{
+ "titulo": "Never follow a light in the deep sea",
+ "tipo": "short",
+ "motor": "oceano",
+ "relacionado": "015-fondo-del-oceano",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "gancho": "Dummy is swimming toward a light, fifteen hundred meters under the sea.",
+ "pantalla_gancho": "DON'T FOLLOW IT",
+ "descripcion": "Why you should never follow a light in the deep sea. A crash test dummy meets an anglerfish 1,500 meters down: a glowing lure, teeth that fold inward so prey can't escape, and a stomach that stretches to swallow prey bigger than itself. The full dive is on the channel.",
+ "tags": [
+  "anglerfish",
+  "deep sea",
+  "deep sea creatures",
+  "ocean",
+  "what if",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "anglerfish",
+  "deep sea creatures",
+  "anglerfish light"
+ ],
+ "fuentes": [
+  "Monterey Bay Aquarium Research Institute (MBARI), Deep-sea anglerfish",
+  "Smithsonian Ocean, Deep sea anglerfish — https://ocean.si.edu/ocean-life/fish/deep-sea-anglerfish",
+  "NOAA Ocean Exploration, Bioluminescence"
+ ],
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "pantalla": "DON'T FOLLOW IT",
+   "texto": "Dummy is swimming toward a light, fifteen hundred meters under the sea."
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "texto": "But that light is hanging from a mouth full of glass teeth."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "pantalla": "NO WAY OUT",
+   "texto": "The teeth fold inward, so whatever swims in can't swim back out."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "rape",
+   "insertos": false,
+   "texto": "And its stomach stretches to swallow prey twice its size."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "prof": 1500,
+   "accion": "brillo",
+   "insertos": false,
+   "texto": "So Dummy turns around, very slowly. And right now,"
+  }
+ ]
+}
