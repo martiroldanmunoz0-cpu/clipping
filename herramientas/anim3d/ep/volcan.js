@@ -207,7 +207,10 @@ function sceneFlujo(lt, d, t, line, i) {
   else poseDummy(dummy, { t, pos: [202, Math.abs(Math.sin(t * 9 * sp)) * .05 * sp, dz], yaw: ac === 'caminar' && Math.sin(t * .5) > .6 ? Math.PI * .9 : 0, lean: ac === 'correr' ? .3 : 0,
     armL: .25 + walk(t * sp, sp * .8), armR: .25 - walk(t * sp, sp * .8), legL: walk(t * sp, sp), legR: -walk(t * sp, sp), kneeL: .3 * sp, kneeR: .3 * sp, mood: ac === 'correr' ? 'scared' : 'squint', mouth: ac === 'correr' ? 'open' : 'flat', look: [0, 0] });
   const cams = ac === 'arbol' ? [[[206, 3, fz + 10], [200, 2, fz], 48]] : [[[206, 2.4, dz + 6], [201, .8, dz - 3], 50], [[195, 6, fz - 6], [202, 0, dz], 52], [[203.5, 1.2, dz + 3.2], [202, 1.1, dz], 44]];
-  const [cp, cl, cf] = pick(i, cams); camAt(cp, cl, FOV(cf));
+  let [cp, cl, cf] = pick(i, cams);
+  // Short: la 1.ª frase abre de cerca, Dummy delante y la lava detrás (antes: Dummy diminuto al fondo; docs/jaula-1000.md §7)
+  if (!HORIZ && i === 0 && ac !== 'arbol') { cp = [203.7, 2.5, dz + 3.8 - Math.min(lt, 1.5) * .25]; cl = [201.7, .5, dz - 3.2]; cf = 48; }
+  camAt(cp, cl, FOV(cf));
   if (ac === 'caminar' && line.texto.match(/slower/i)) bigText('~1 KM/H', W / 2, HORIZ ? 170 : 330, 70, '#ffb08a', clamp(lt * 2));
   if (ac === 'correr') bigText('UP TO 60 KM/H', W / 2, HORIZ ? 160 : 330, 70, '#ff5d5d', clamp((lt - .5) * 2));
 }
