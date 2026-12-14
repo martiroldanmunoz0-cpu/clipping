@@ -4,7 +4,7 @@ name: Voz ¿Sigues vivo?
 on:
   push:
     branches: [claude/voz-siguesvivo]
-    paths: ["vozclon/lineas.json", ".github/workflows/voz-siguesvivo.yml"]
+    paths: ["vozclon/**", ".github/workflows/voz-siguesvivo.yml"]
 jobs:
   voz:
     runs-on: ubuntu-latest
@@ -21,6 +21,9 @@ jobs:
         with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
       - run: |
           mkdir -p salida/siguesvivo/voz
+          if [ -f vozclon/ref.wav ]; then
+            cp vozclon/ref.wav assets/voz/narrador.wav; cp vozclon/ref.txt assets/voz/narrador.txt; echo es > assets/voz/narrador.lang
+          fi
           python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo
       - uses: actions/upload-artifact@v4
         with: { name: voz-siguesvivo, path: salida/siguesvivo/voz }
