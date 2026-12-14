@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  117 Hz  grave 0%  timbre 1.9 dB  275s  «Dummy is standing in a field and the sky is throwing ice»
+02  100%  TONO DISTINTO  117 Hz  grave 17%  timbre 1.5 dB  266s  «But these aren't raindrops, some are as big as a softball.»
+03  91%  114 Hz  grave 0%  timbre 2.4 dB  1467s  «They hit the ground at over 100 miles an hour.»
+04  100%  109 Hz  grave 4%  timbre 1.2 dB  1640s  «Then one hits dummy's helmet. The biggest ever found was 8 inches wide.»
+05  100%  104 Hz  grave 5%  timbre 0.9 dB  572s  «Dummy puts a bucket on his head. It doesn't help and right now»

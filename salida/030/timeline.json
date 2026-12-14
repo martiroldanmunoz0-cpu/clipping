@@ -1,0 +1,68 @@
+{
+ "titulo": "Hail can fall at 100 mph",
+ "total": 19.992,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "pantalla": "100 MPH ICE",
+   "insertos": false,
+   "texto": "Dummy is standing in a field. And the sky is throwing ice.",
+   "inicio": 0.05,
+   "fin": 3.626,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "insertos": false,
+   "texto": "But these aren't raindrops. Some are as big as a softball.",
+   "inicio": 3.846,
+   "fin": 7.657,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "insertos": false,
+   "texto": "They hit the ground at over a hundred miles an hour.",
+   "inicio": 7.877,
+   "fin": 10.439,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "pantalla": "8 INCHES",
+   "insertos": false,
+   "texto": "Then one hits Dummy's helmet. The biggest ever found was eight inches wide.",
+   "inicio": 10.659,
+   "fin": 15.096,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "granizo",
+   "viento": 60,
+   "insertos": false,
+   "texto": "Dummy puts a bucket on his head. It doesn't help. And right now,",
+   "inicio": 15.316,
+   "fin": 19.172,
+   "voz": "propia"
+  }
+ ]
+}
