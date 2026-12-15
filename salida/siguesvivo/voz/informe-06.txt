@@ -1,3 +1,1 @@
-v2-dia-1-01  100%  131 Hz  grave 0%  timbre 1.3 dB  62s  «Cada día a la hora que tu elijas pulsas un botón.»
-v3-china-04  100%  114 Hz  grave 8%  timbre 2.2 dB  30s  «Estamos creando la versión española, pero mejor.»
-v4-primera-cita-06  100%  TONO DISTINTO  117 Hz  grave 2%  timbre 4.2 dB  151s  «Etiqueta a tu amiga.»
+v6-tu-madre-01  100%  TONO DISTINTO  120 Hz  grave 0%  timbre 2.7 dB  488s  «Segunda vez y ya estás pensando lo peor.»
