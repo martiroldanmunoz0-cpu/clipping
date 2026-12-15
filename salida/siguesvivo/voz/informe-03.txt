@@ -1,9 +1,1 @@
-v7-asi-funciona-00  100%  TONO DISTINTO  124 Hz  grave 1%  timbre 5.2 dB  1046s  «Así funciona, sigues vivo en 15 segundos.»
-v8-sin-nadie-02  100%  TONO DISTINTO  141 Hz  grave 1%  timbre 4.9 dB  859s  «Tu círculo no tiene que ser tu familia.»
-v9-si-no-tocas-04  100%  118 Hz  grave 5%  timbre 2.5 dB  530s  «Nada más. Ni sirenas, ni dramas.»
-v11-navidad-00  100%  TONO DISTINTO  133 Hz  grave 0%  timbre 2.7 dB  889s  «¿Quién de tu familia pasa estas fiestas solo?»
-v12-nombre-02  100%  109 Hz  grave 3%  timbre 1.9 dB  148s  «y la que más tranquilidad da cuando la respuesta es sí.»
-v13-viaje-05  100%  132 Hz  grave 2%  timbre 1.5 dB  122s  «Apúntate gratis en el enlace del perfil.»
-v15-abuela-02  100%  TONO DISTINTO  124 Hz  grave 0%  timbre 4.2 dB  904s  «Un botón grande a la hora que ella elija.»
-v16-vivir-solo-05  100%  132 Hz  grave 2%  timbre 1.5 dB  122s  «Apúntate gratis en el enlace del perfil.»
-v18-nochebuena-02  100%  TONO DISTINTO  141 Hz  grave 0%  timbre 1.8 dB  933s  «Escribe a alguien, aunque sea un hola.»
+
