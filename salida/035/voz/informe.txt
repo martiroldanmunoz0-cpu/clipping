@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  109 Hz  grave 11%  timbre 1.8 dB  203s  «Dummy jumped onto Jupiter. There's nothing to land on.»
+02  100%  95 Hz  grave 4%  timbre 1.7 dB  1637s  «But it's a giant ball of gas, so he just keeps falling through the clouds.»
+03  100%  108 Hz  grave 9%  timbre 2.0 dB  39s  «Gravity here is more than twice Earth's. He falls faster and faster.»
+04  100%  103 Hz  grave 7%  timbre 1.3 dB  263s  «Then, deeper down, the gas is squeezed so hard it starts acting like a liquid.»
+05  100%  124 Hz  grave 0%  timbre 1.5 dB  604s  «He still hasn't found the ground on Jupiter because»

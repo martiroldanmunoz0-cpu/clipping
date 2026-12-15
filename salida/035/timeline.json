@@ -1,0 +1,68 @@
+{
+ "titulo": "There's no ground on Jupiter",
+ "total": 20.593,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "pantalla": "NO GROUND",
+   "insertos": false,
+   "texto": "Dummy jumped onto Jupiter. There's nothing to land on.",
+   "inicio": 0.05,
+   "fin": 2.728,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "insertos": false,
+   "texto": "But it's a giant ball of gas. So he just keeps falling through the clouds.",
+   "inicio": 2.948,
+   "fin": 6.784,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "pantalla": "2.4x GRAVITY",
+   "insertos": false,
+   "texto": "Gravity here is more than twice Earth's. He falls faster and faster.",
+   "inicio": 7.004,
+   "fin": 11.585,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "nubes",
+   "accion": "aplastar",
+   "planeta": "jupiter",
+   "insertos": false,
+   "texto": "Then, deeper down, the gas is squeezed so hard it starts acting like a liquid.",
+   "inicio": 11.805,
+   "fin": 17.122,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "insertos": false,
+   "texto": "He still hasn't found the ground on Jupiter, because",
+   "inicio": 17.342,
+   "fin": 19.773,
+   "voz": "propia"
+  }
+ ]
+}
