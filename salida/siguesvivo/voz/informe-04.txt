@@ -1,1 +1,9 @@
-
+v7-asi-funciona-01  100%  121 Hz  grave 9%  timbre 1.1 dB  19s  «Creas tu círculo, tu madre, tu hermano, tu mejor amiga.»
+v8-sin-nadie-03  100%  118 Hz  grave 2%  timbre 2.0 dB  36s  «Puede ser una amiga, un vecino o un compañero de trabajo.»
+v9-si-no-tocas-05  100%  132 Hz  grave 3%  timbre 2.4 dB  107s  «Estamos creando, sigues vivo. Apúntate en el perfil.»
+v11-navidad-01  100%  TONO DISTINTO  122 Hz  grave 2%  timbre 4.6 dB  71s  «Piénsalo un segundo.»
+v12-nombre-03  100%  TONO DISTINTO  124 Hz  grave 2%  timbre 3.0 dB  107s  «Un toque al día para decir ¡Sigo aquí!»
+v14-dia-7-00  100%  126 Hz  grave 0%  timbre 1.6 dB  32s  «Día 7. Creando una app española.»
+v15-abuela-03  100%  122 Hz  grave 6%  timbre 1.7 dB  33s  «Lo toca y toda la familia sabe que está bien.»
+v17-circulo-navidad-00  82%  132 Hz  grave 4%  timbre 2.4 dB  125s  «Este año en la cena de noche buena, haz una cosa.»
+v18-nochebuena-03  100%  TONO DISTINTO  120 Hz  grave 0%  timbre 5.2 dB  103s  «Y si alguien te escribe a ti, contesta.»
