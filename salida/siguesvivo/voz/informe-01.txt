@@ -1,4 +1,1 @@
-v1-cuantos-dias-01  100%  128 Hz  grave 0%  timbre 1.5 dB  13s  «¿Cuántos días tardaría alguien en darse cuenta?»
-v2-dia-1-04  100%  122 Hz  grave 4%  timbre 2.0 dB  26s  «La usarías, te leo en comentarios.»
-v4-primera-cita-01  100%  TONO DISTINTO  126 Hz  grave 0%  timbre 3.8 dB  134s  «Uno, le digo a una amiga dónde y con quién.»
-v5-llama-a-tu-madre-02  100%  TONO DISTINTO  146 Hz  grave 8%  timbre 2.6 dB  164s  «5, 4, 3, 2, 1.»
+v6-tu-madre-04  100%  132 Hz  grave 0%  timbre 2.2 dB  58s  «Y si un día no lo toca, toda la familia lo sabe.»
