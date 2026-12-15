@@ -1,9 +1,1 @@
-v7-asi-funciona-02  100%  125 Hz  grave 8%  timbre 2.2 dB  126s  «Eliges tu hora. Por ejemplo, antes de las 10...»
-v8-sin-nadie-04  92%  TONO DISTINTO  119 Hz  grave 0%  timbre 2.7 dB  238s  «alguien que si un día no da señales se preocupe por ti»
-v10-pov-00  100%  TONO DISTINTO  129 Hz  grave 0%  timbre 8.2 dB  127s  «Te independizas.»
-v11-navidad-02  100%  TONO DISTINTO  139 Hz  grave 2%  timbre 2.2 dB  196s  «Escríbele hoy. Llámales si puedes.»
-v12-nombre-04  100%  126 Hz  grave 1%  timbre 2.0 dB  198s  «¿Sigues vivo? Apúntate en el enlace del perfil.»
-v14-dia-7-01  100%  131 Hz  grave 0%  timbre 2.5 dB  103s  «Ya tenemos la web y la lista de espera.»
-v15-abuela-04  100%  111 Hz  grave 11%  timbre 2.4 dB  33s  «Así la estamos diseñando. Apúntate en el perfil.»
-v17-circulo-navidad-01  100%  TONO DISTINTO  115 Hz  grave 0%  timbre 3.2 dB  139s  «Cread vuestro círculo.»
-v18-nochebuena-04  60%  TONO DISTINTO  117 Hz  grave 5%  timbre 3.1 dB  192s  «Feliz noche buena. Estamos contigo.»
+
