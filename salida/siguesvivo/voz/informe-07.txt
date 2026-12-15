@@ -1,8 +1,1 @@
-v7-asi-funciona-04  100%  TONO DISTINTO  141 Hz  grave 0%  timbre 2.5 dB  216s  «Si un día no lo tocas, tu círculo lo sabe.»
-v9-si-no-tocas-00  100%  128 Hz  grave 9%  timbre 2.0 dB  122s  «Esto es lo que pasa si un día no tocas el botón.»
-v10-pov-02  100%  TONO DISTINTO  146 Hz  grave 0%  timbre 2.2 dB  236s  «¿Has comido? ¿Estás bien? ¿Por qué no contestas?»
-v11-navidad-04  100%  TONO DISTINTO  124 Hz  grave 0%  timbre 2.6 dB  185s  «para que cada día sepas que está bien.»
-v13-viaje-01  100%  129 Hz  grave 0%  timbre 1.9 dB  30s  «Antes de salir, dile a alguien tu ruta.»
-v14-dia-7-03  100%  126 Hz  grave 2%  timbre 2.1 dB  56s  «Lo próximo, el primer prototipo de la app.»
-v16-vivir-solo-01  100%  TONO DISTINTO  116 Hz  grave 6%  timbre 4.6 dB  137s  «¿Hablar con la tele?»
-v17-circulo-navidad-03  100%  119 Hz  grave 9%  timbre 2.3 dB  247s  «Un toque al día y todos tranquilos el resto del año.»
+
