@@ -1,3 +1,1 @@
-v2-dia-1-02  100%  TONO DISTINTO  124 Hz  grave 0%  timbre 4.4 dB  758s  «y tu gente ve que estás bien.»
-v3-china-05  100%  127 Hz  grave 0%  timbre 2.2 dB  984s  «¿Sigues vivo? Apúntate gratis en el enlace del perfil.»
-v5-llama-a-tu-madre-00  100%  124 Hz  grave 3%  timbre 0.8 dB  242s  «¿Cuándo fue la última vez que llamaste a tu madre?»
+v6-tu-madre-02  100%  132 Hz  grave 10%  timbre 1.9 dB  102s  «Ahora imagina ver esto cada mañana.»
