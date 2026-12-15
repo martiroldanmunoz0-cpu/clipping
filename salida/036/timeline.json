@@ -1,0 +1,63 @@
+{
+ "titulo": "Falling past a plane at 11 km",
+ "total": 24.35,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "avion",
+   "accion": "congelar",
+   "pantalla": "-50°C",
+   "insertos": false,
+   "texto": "Dummy is falling past a plane, eleven kilometers up. It's minus fifty.",
+   "inicio": 0.05,
+   "fin": 4.491,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "avion",
+   "accion": "pasar",
+   "insertos": false,
+   "texto": "But why fly this high? The thin air means less drag, and less fuel.",
+   "inicio": 4.711,
+   "fin": 9.74,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "avion",
+   "accion": "congelar",
+   "pantalla": "30 SECONDS",
+   "insertos": false,
+   "texto": "But it's too thin to breathe. You'd have about thirty seconds before passing out.",
+   "inicio": 9.96,
+   "fin": 14.614,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "avion",
+   "accion": "pasar",
+   "insertos": false,
+   "texto": "So the cabin gets pumped full of air. And if it leaks, the masks drop.",
+   "inicio": 14.834,
+   "fin": 18.919,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "avion",
+   "accion": "congelar",
+   "insertos": false,
+   "texto": "Dummy doesn't breathe. So he's fine, eleven kilometers up, while",
+   "inicio": 19.139,
+   "fin": 23.53,
+   "voz": "propia"
+  }
+ ]
+}

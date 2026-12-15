@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  124 Hz  grave 7%  timbre 1.1 dB  69s  «Dummy is falling past a plane 11 kilometers up. It's minus 50»
+02  100%  119 Hz  grave 0%  timbre 1.3 dB  60s  «But why fly this high? The thin air means less drag and less fuel»
+03  100%  TONO DISTINTO  111 Hz  grave 16%  timbre 1.4 dB  239s  «But it's too thin to breathe. You'd have about 30 seconds before passing out.»
+04  100%  TONO DISTINTO  139 Hz  grave 0%  timbre 1.7 dB  432s  «So the cabin gets pumped full of air, and if it leaks, the masks drop.»
+05  100%  109 Hz  grave 8%  timbre 1.7 dB  518s  «Dummy doesn't breathe. So he's fine. 11 kilometers up while...»
