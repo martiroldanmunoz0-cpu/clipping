@@ -1,8 +1,1 @@
-v8-sin-nadie-00  100%  125 Hz  grave 0%  timbre 2.4 dB  71s  «Y si no tengo a nadie a quien avisar.»
-v9-si-no-tocas-02  100%  115 Hz  grave 0%  timbre 2.4 dB  18s  «Por si se te ha olvidado.»
-v10-pov-04  100%  TONO DISTINTO  130 Hz  grave 7%  timbre 3.8 dB  207s  «Y tú, por fin, desayunas tranquilo.»
-v12-nombre-00  100%  121 Hz  grave 9%  timbre 1.6 dB  102s  «¿Por qué le hemos puesto este nombre a la app?»
-v13-viaje-03  100%  TONO DISTINTO  144 Hz  grave 0%  timbre 5.1 dB  181s  «Y si no escribes, ¿qué sepa qué hacer?»
-v15-abuela-00  100%  TONO DISTINTO  111 Hz  grave 2%  timbre 3.8 dB  166s  «Mi abuela contra la tecnología.»
-v16-vivir-solo-03  100%  112 Hz  grave 5%  timbre 2.4 dB  158s  «y saber que, si un día te pasa algo, nadie se enteraría en días.»
-v18-nochebuena-00  89%  TONO DISTINTO  119 Hz  grave 0%  timbre 3.9 dB  224s  «Si esta noche escena solo, esto es para ti.»
+
