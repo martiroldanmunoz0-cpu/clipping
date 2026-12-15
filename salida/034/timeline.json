@@ -1,0 +1,69 @@
+{
+ "titulo": "Dig straight down and it gets hot fast",
+ "total": 21.721,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "tunel",
+   "accion": "sudar",
+   "capa": "mina",
+   "pantalla": "-4 KM",
+   "insertos": false,
+   "texto": "Dummy is digging straight down. And the rock is getting hot.",
+   "inicio": 0.05,
+   "fin": 3.313,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "accion": "caer",
+   "capa": "corteza",
+   "pantalla": "+25°C / KM",
+   "insertos": false,
+   "texto": "But here's the problem. Every kilometer down, it gets twenty five degrees hotter.",
+   "inicio": 3.533,
+   "fin": 7.796,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "tunel",
+   "accion": "sudar",
+   "capa": "mina",
+   "insertos": false,
+   "texto": "Then at four kilometers, gold miners pump in ice just to keep working.",
+   "inicio": 8.016,
+   "fin": 12.232,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "tunel",
+   "accion": "brillo",
+   "capa": "manto",
+   "pantalla": "1,000°C+",
+   "insertos": false,
+   "texto": "At a hundred kilometers, the rock is over a thousand degrees. His paint bubbles.",
+   "inicio": 12.452,
+   "fin": 16.763,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "tunel",
+   "accion": "caer",
+   "capa": "corteza",
+   "insertos": false,
+   "texto": "That's not even two percent of the way. So he keeps digging straight down, and",
+   "inicio": 16.983,
+   "fin": 20.901,
+   "voz": "propia"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  100 Hz  grave 12%  timbre 1.0 dB  70s  «Dummy is digging straight down and the rock is getting hot»
+02  93%  101 Hz  grave 0%  timbre 2.0 dB  825s  «But here's the problem, every kilometer down it gets 25 degrees hotter.»
+03  100%  111 Hz  grave 1%  timbre 1.4 dB  286s  «Then at four kilometers, gold miners pump in ice just to keep working.»
+04  100%  111 Hz  grave 1%  timbre 1.2 dB  1414s  «At a hundred kilometers, the rock is over a thousand degrees, his paint bubbles.»
+05  88%  111 Hz  grave 0%  timbre 2.4 dB  257s  «That's not even 2% of the way, so he keeps digging straight down.»
