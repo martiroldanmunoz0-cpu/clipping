@@ -10,6 +10,7 @@
    "pantalla": "TIME SLOWS",
    "insertos": false,
    "texto": "Dummy is falling into a black hole. To us, he never gets there.",
+   "pantalla_y": 440,
    "inicio": 0.05,
    "fin": 3.627,
    "voz": "propia"
