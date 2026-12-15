@@ -1,0 +1,78 @@
+{
+ "titulo": "Dummy's cup shrank at the bottom of the ocean",
+ "tipo": "short",
+ "motor": "oceano",
+ "relacionado": "015-fondo-del-oceano",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "What happens to a foam cup at the bottom of the ocean? The water pressure squeezes the air out of the foam and the cup shrinks. Scientists really send cups down with deep sea robots. A crash test dummy tests it. The full deep ocean experiment is on the channel.",
+ "tags": [
+  "deep sea pressure",
+  "foam cup deep sea",
+  "ocean pressure",
+  "mariana trench",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "deep sea pressure cup",
+  "what happens at the bottom of the ocean",
+  "ocean pressure"
+ ],
+ "fuentes": [
+  "NOAA Ocean Exploration, shrunken styrofoam cups — https://oceanexplorer.noaa.gov"
+ ],
+ "pregunta": "What would you send down there? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "vaso",
+   "prof": 7000,
+   "pantalla": "-7,000 M",
+   "insertos": false,
+   "texto": "Dummy's coffee cup is shrinking in his hand. Seven kilometers down."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "vaso",
+   "prof": 7000,
+   "insertos": false,
+   "texto": "But how? All that water pushes on every tiny air bubble in the foam."
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "hundir",
+   "accion": "aplastar",
+   "prof": 7000,
+   "pantalla": "700x PRESSURE",
+   "insertos": false,
+   "texto": "Then it gets worse. Seven hundred times the surface pressure squeezes the air out."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "vaso",
+   "prof": 7000,
+   "insertos": false,
+   "texto": "Scientists really do this. The cups come back the size of a shot glass."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "crujir",
+   "prof": 7000,
+   "insertos": false,
+   "texto": "Dummy is full of air too. And shrinking is the last thing he needs, but"
+  }
+ ],
+ "gancho": "Dummy's coffee cup is shrinking in his hand. Seven kilometers down.",
+ "pantalla_gancho": "-7,000 M"
+}

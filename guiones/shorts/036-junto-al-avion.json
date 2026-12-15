@@ -1,0 +1,73 @@
+{
+ "titulo": "Falling past a plane at 11 km",
+ "tipo": "short",
+ "motor": "cielo",
+ "relacionado": "007-caida-desde-el-espacio",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "Why do planes fly so high? At 11 km the air is thin, so there is less drag and they burn less fuel. But it's about minus 50 °C and far too thin to breathe, which is why the cabin is pumped full of air. A crash test dummy falls past a plane to find out. The full fall from space is on the channel.",
+ "tags": [
+  "why do planes fly so high",
+  "cruising altitude",
+  "plane altitude",
+  "oxygen masks",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "why do planes fly so high",
+  "how cold is it at cruising altitude",
+  "cruising altitude"
+ ],
+ "fuentes": [
+  "FAA, Time of Useful Consciousness (Aerospace Medicine) — https://www.faa.gov"
+ ],
+ "pregunta": "Window or aisle? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "avion",
+   "accion": "congelar",
+   "pantalla": "-50°C",
+   "insertos": false,
+   "texto": "Dummy is falling past a plane, eleven kilometers up. It's minus fifty."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "avion",
+   "accion": "pasar",
+   "insertos": false,
+   "texto": "But why fly this high? The thin air means less drag, and less fuel."
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "avion",
+   "accion": "congelar",
+   "pantalla": "30 SECONDS",
+   "insertos": false,
+   "texto": "But it's too thin to breathe. You'd have about thirty seconds before passing out."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "avion",
+   "accion": "pasar",
+   "insertos": false,
+   "texto": "So the cabin gets pumped full of air. And if it leaks, the masks drop."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "avion",
+   "accion": "congelar",
+   "insertos": false,
+   "texto": "Dummy doesn't breathe. So he's fine, eleven kilometers up, while"
+  }
+ ],
+ "gancho": "Dummy is falling past a plane, eleven kilometers up. It's minus fifty.",
+ "pantalla_gancho": "-50°C"
+}

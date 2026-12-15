@@ -1,0 +1,87 @@
+{
+ "titulo": "A tornado shot straw into wood",
+ "tipo": "short",
+ "motor": "tornado",
+ "relacionado": "016-tornado",
+ "formato": "mito-o-verdad",
+ "idioma": "en",
+ "descripcion": "Can a tornado really drive straw into wood? Yes: people have found straw stuck in trees and boards after tornadoes. The wind bends the wood for a split second, tiny gaps open and the straw slips in before they close. A crash test dummy tests it. The full tornado video is on the channel.",
+ "tags": [
+  "tornado",
+  "straw in wood tornado",
+  "tornado facts",
+  "storm",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "can a tornado drive straw into wood",
+  "tornado straw",
+  "tornado facts"
+ ],
+ "fuentes": [
+  "NOAA National Severe Storms Laboratory, tornado basics — https://www.nssl.noaa.gov/education/svrwx101/tornadoes/"
+ ],
+ "pregunta": "Myth or true? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "pantalla": "MYTH OR TRUE?",
+   "insertos": false,
+   "texto": "Something just hit the post next to Dummy's head. It's straw."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "insertos": false,
+   "texto": "But how is it stuck inside the wood?"
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "insertos": false,
+   "texto": "For a split second, the wind bends the post like a spring."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "insertos": false,
+   "texto": "Little cracks open up. The straw shoots in, and they snap shut."
+  },
+  {
+   "id": "05",
+   "emo": "miedo",
+   "escena": "campo",
+   "accion": "romper",
+   "viento": 200,
+   "pantalla": "300 KM/H",
+   "insertos": false,
+   "texto": "Then the gusts get even worse. And Dummy hears a crack."
+  },
+  {
+   "id": "06",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "paja",
+   "viento": 130,
+   "insertos": false,
+   "texto": "Dummy should've let go of that post when"
+  }
+ ],
+ "gancho": "Something just hit the post next to Dummy's head. It's straw.",
+ "pantalla_gancho": "MYTH OR TRUE?"
+}

@@ -1,0 +1,80 @@
+{
+ "titulo": "Dig straight down and it gets hot fast",
+ "tipo": "short",
+ "motor": "tierra",
+ "relacionado": "002-centro-de-la-tierra",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "How hot is it underground? For every kilometer you dig, the rock gets around 25 °C hotter. Gold mines in South Africa pump ice down just to keep working. A crash test dummy digs to find out. The full trip to the center of the Earth is on the channel.",
+ "tags": [
+  "how hot is underground",
+  "geothermal gradient",
+  "digging to the center of the earth",
+  "deepest mine",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "how hot is it underground",
+  "digging to the center of the earth",
+  "deepest mine in the world"
+ ],
+ "fuentes": [
+  "British Geological Survey, geothermal gradient — https://www.bgs.ac.uk",
+  "Mponeng gold mine, South Africa (deepest mine, ~4 km)"
+ ],
+ "pregunta": "How deep would you dig? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "tunel",
+   "accion": "sudar",
+   "capa": "mina",
+   "pantalla": "-4 KM",
+   "insertos": false,
+   "texto": "Dummy is digging straight down. And the rock is getting hot."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "accion": "caer",
+   "capa": "corteza",
+   "pantalla": "+25°C / KM",
+   "insertos": false,
+   "texto": "But here's the problem. Every kilometer down, it gets twenty five degrees hotter."
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "tunel",
+   "accion": "sudar",
+   "capa": "mina",
+   "insertos": false,
+   "texto": "Then at four kilometers, gold miners pump in ice just to keep working."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "tunel",
+   "accion": "brillo",
+   "capa": "manto",
+   "pantalla": "1,000°C+",
+   "insertos": false,
+   "texto": "At a hundred kilometers, the rock is over a thousand degrees. His paint bubbles."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "tunel",
+   "accion": "caer",
+   "capa": "corteza",
+   "insertos": false,
+   "texto": "That's not even two percent of the way. So he keeps digging straight down, and"
+  }
+ ],
+ "gancho": "Dummy is digging straight down. And the rock is getting hot.",
+ "pantalla_gancho": "-4 KM"
+}

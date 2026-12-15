@@ -232,6 +232,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   comentario), 028 y 029 para hoy 19:00 y 23:00.
 - 2026-12-15 — «Las visualizaciones han bajado en picado: arregla lo que convenga, genera los vídeos de mañana y pasado
   mañana y súbelos.» Bloqueado: esta sesión perdió el permiso de escritura en GitHub (403 al subir y al lanzar workflows).
+  El usuario reconectó GitHub (la misma cuenta) y se retomó la tarea.
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
@@ -327,8 +328,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 
 ## Pendiente
 - [ ] **Calendario** (3 Shorts/día 13:00·19:00·23:00 + 2 largos/semana mié y sáb 19:00): lun 14 → 024 13:00 ✓, 030 19:00 ✓, 029 23:00 ✓.
-      Mar 15 → 031 13:00 ✓, 032 19:00 ✓ (programados) + **falta 1 Short (23:00)**.
-      Mié 16 → **falta el largo (19:00)** + 3 Shorts. Ningún largo nuevo en marcha.
+      Mar 15 → 031 13:00 ✓, 032 19:00 ✓; el de las 23:00 no se hizo (se recuperó el acceso a GitHub a las 22:00).
+      Mié 16 → 033 vaso 13:00, 038 paja 19:00, 035 Júpiter 23:00. Jue 17 → 037 agujero lento 13:00, 034 túnel 19:00,
+      036 avión 23:00 (guiones hechos 15-dic, en producción). **Falta el largo del mié 16 (19:00)**: ninguno en marcha.
 - [ ] Rape abisal (028): modelo nuevo y luego producirlo.
 - [ ] **Mié 16-dic: diagnóstico → `analitica.visto_vs_deslizado` del 024 nuevo** (y de cada Short nuevo con el plano gancho).
       ≥ 70 % = la jaula se rompe; si no, cambiar la escena de la línea 01, no el tema.
@@ -405,6 +407,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-15 (noche) — Diagnóstico de la «caída en picado»: NO es general. Solo 029 estrellas fugaces se hundió
+  (242 vistas en 23 h, 1 like); 030 granizo 1.003 en 27 h, 031 Venus 680 en 9 h, 032 lava 697 en 3 h (más rápido que
+  nunca). 029 abría con Dummy flotando y los meteoros lejos: sin amenaza visible en el segundo 0 → no repetir ese tipo de
+  apertura. Guiones nuevos 033–038 (15–23 s, sin avisos en gancho.py, texto propio ≤ 24 % parecido salvo derivados).
 - 2026-12-14: **jaula, 2.ª ronda** (docs/jaula-1000.md §8): la gente ve 20-29 s de cualquier Short → Shorts de 15-25 s
   (gancho.py: error > 28 s; historias > 40 s); pregunta del canal en comentario (`"pregunta"`; publicar.py al subir y
   diagnostico.py cuando ya es público, vídeos de ≤ 3 días); diagnóstico con edad/sexo/suscritos/por día; apt-get

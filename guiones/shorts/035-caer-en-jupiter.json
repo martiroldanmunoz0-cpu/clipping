@@ -1,0 +1,78 @@
+{
+ "titulo": "There's no ground on Jupiter",
+ "tipo": "short",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "What if you tried to land on Jupiter? There is no ground: it's a giant ball of gas, so you just keep falling, faster and faster, until the gas is squeezed so hard it acts like a liquid. A crash test dummy tests it. Every planet is on the channel.",
+ "tags": [
+  "jupiter",
+  "land on jupiter",
+  "what if you fell into jupiter",
+  "gas giant",
+  "space",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "can you land on jupiter",
+  "what if you fell into jupiter",
+  "jupiter surface"
+ ],
+ "fuentes": [
+  "NASA Science, Jupiter facts — https://science.nasa.gov/jupiter/"
+ ],
+ "pregunta": "Which planet should Dummy try next? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "pantalla": "NO GROUND",
+   "insertos": false,
+   "texto": "Dummy jumped onto Jupiter. There's nothing to land on."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "insertos": false,
+   "texto": "But it's a giant ball of gas. So he just keeps falling through the clouds."
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "pantalla": "2.4x GRAVITY",
+   "insertos": false,
+   "texto": "Gravity here is more than twice Earth's. He falls faster and faster."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "nubes",
+   "accion": "aplastar",
+   "planeta": "jupiter",
+   "insertos": false,
+   "texto": "Then, deeper down, the gas is squeezed so hard it starts acting like a liquid."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "jupiter",
+   "insertos": false,
+   "texto": "He still hasn't found the ground on Jupiter, because"
+  }
+ ],
+ "gancho": "Dummy jumped onto Jupiter. There's nothing to land on.",
+ "pantalla_gancho": "NO GROUND"
+}
