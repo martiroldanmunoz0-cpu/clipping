@@ -1,2 +1,1 @@
-v8-sin-nadie-01  100%  105 Hz  grave 12%  timbre 2.3 dB  622s  «Es una pregunta muy común.»
-v9-si-no-tocas-03  100%  TONO DISTINTO  131 Hz  grave 1%  timbre 3.7 dB  988s  «Si sigue sin responder, avisamos a tu círculo.»
+v19-tres-personas-04  100%  126 Hz  grave 4%  timbre 2.3 dB  684s  «Escríbelo en comentarios y apúntate gratis en el enlace del perfil.»
