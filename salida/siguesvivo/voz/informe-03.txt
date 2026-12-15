@@ -1,4 +1,1 @@
-v1-cuantos-dias-03  82%  129 Hz  grave 3%  timbre 2.4 dB  141s  «Consigues vivo. Cada mañana tu gente sabe que estás bien.»
-v3-china-01  100%  124 Hz  grave 0%  timbre 1.9 dB  72s  «¿Estás muerto?»
-v4-primera-cita-03  100%  128 Hz  grave 6%  timbre 1.4 dB  38s  «Tres, pactamos una hora para escribir todo bien.»
-v5-llama-a-tu-madre-04  100%  127 Hz  grave 0%  timbre 2.0 dB  20s  «Y para los días en que no puedes llamar, que al menos sepas que está bien.»
+
