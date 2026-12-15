@@ -1,4 +1,1 @@
-v1-cuantos-dias-04  100%  134 Hz  grave 4%  timbre 1.9 dB  111s  «¿Sigues vivo? La app española para cuidarnos entre todos. Apúntate gratis en el enlace del perfil.»
-v3-china-02  100%  121 Hz  grave 8%  timbre 2.4 dB  42s  «Solo hacía una cosa, si no daba señales en dos días avisaba a alguien.»
-v4-primera-cita-04  100%  TONO DISTINTO  124 Hz  grave 0%  timbre 3.2 dB  234s  «4. Si no escribo, ella ya sabe que hacer.»
-v5-llama-a-tu-madre-05  100%  133 Hz  grave 7%  timbre 2.0 dB  37s  «¿Sigues vivo? La app española para cuidarnos entre todos.»
+
