@@ -1,0 +1,68 @@
+{
+ "titulo": "Dummy's cup shrank at the bottom of the ocean",
+ "total": 21.172,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "vaso",
+   "prof": 7000,
+   "pantalla": "-7,000 M",
+   "insertos": false,
+   "texto": "Dummy's coffee cup is shrinking in his hand. Seven kilometers down.",
+   "inicio": 0.05,
+   "fin": 3.793,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "vaso",
+   "prof": 7000,
+   "insertos": false,
+   "texto": "But how? All that water pushes on every tiny air bubble in the foam.",
+   "inicio": 4.013,
+   "fin": 7.922,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "hundir",
+   "accion": "aplastar",
+   "prof": 7000,
+   "pantalla": "700x PRESSURE",
+   "insertos": false,
+   "texto": "Then it gets worse. Seven hundred times the surface pressure squeezes the air out.",
+   "inicio": 8.142,
+   "fin": 12.291,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "vaso",
+   "prof": 7000,
+   "insertos": false,
+   "texto": "Scientists really do this. The cups come back the size of a shot glass.",
+   "inicio": 12.511,
+   "fin": 16.191,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "crujir",
+   "prof": 7000,
+   "insertos": false,
+   "texto": "Dummy is full of air too. And shrinking is the last thing he needs, but",
+   "inicio": 16.411,
+   "fin": 20.352,
+   "voz": "propia"
+  }
+ ]
+}

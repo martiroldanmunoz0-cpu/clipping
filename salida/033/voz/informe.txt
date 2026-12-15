@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  92%  109 Hz  grave 7%  timbre 1.3 dB  92s  «Domi's coffee cup is shrinking in his hand, seven kilometers down.»
+02  100%  106 Hz  grave 9%  timbre 2.3 dB  1362s  «But how? All that water pushes on every tiny air bubble in the foam.»
+03  93%  TONO DISTINTO  116 Hz  grave 0%  timbre 2.9 dB  422s  «Then it gets worse, 700 times the surface pressure squeezes the air out.»
+04  100%  118 Hz  grave 11%  timbre 2.3 dB  671s  «Scientists really do this. The cups come back the size of a shot glass.»
+05  93%  123 Hz  grave 11%  timbre 1.8 dB  36s  «Dummy is full of air too and shrinking is the last thing he needs»
