@@ -1,2 +1,1 @@
-v13-viaje-03  100%  TONO DISTINTO  148 Hz  grave 0%  timbre 5.2 dB  810s  «y si no escribes, ¿qué sepa qué hacer?»
-v18-nochebuena-00  89%  TONO DISTINTO  121 Hz  grave 0%  timbre 3.8 dB  993s  «Si esta noche escena solo, esto es para ti.»
+v19-tres-personas-03  100%  TONO DISTINTO  126 Hz  grave 0%  timbre 3.2 dB  98s  «¿A quién elegirías tú?»
