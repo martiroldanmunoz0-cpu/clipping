@@ -1,1 +1,8 @@
-v6-tu-madre-05  100%  125 Hz  grave 1%  timbre 2.4 dB  136s  «¿Sigues vivo? Apúntate en el enlace del perfil. Hazlo por los dos.»
+v8-sin-nadie-01  100%  TONO DISTINTO  121 Hz  grave 0%  timbre 2.6 dB  364s  «Es la pregunta que más nos hacéis.»
+v9-si-no-tocas-03  100%  TONO DISTINTO  120 Hz  grave 1%  timbre 3.4 dB  470s  «Si sigue sin responder, avisamos a tu círculo.»
+v10-pov-05  100%  131 Hz  grave 2%  timbre 1.6 dB  57s  «Apúntate gratis en el enlace del perfil.»
+v12-nombre-01  100%  123 Hz  grave 4%  timbre 2.5 dB  59s  «porque es la pregunta que nadie hace en voz alta.»
+v13-viaje-04  100%  132 Hz  grave 0%  timbre 1.3 dB  80s  «Estamos creando una app que hará esto por ti, modo viaje.»
+v15-abuela-01  100%  TONO DISTINTO  113 Hz  grave 8%  timbre 5.5 dB  503s  «Ni contraseñas, ni menús, ni letras pequeñas.»
+v16-vivir-solo-04  100%  115 Hz  grave 4%  timbre 2.3 dB  246s  «Para eso estamos creando. ¿Sigues vivo?»
+v18-nochebuena-01  100%  TONO DISTINTO  115 Hz  grave 6%  timbre 3.0 dB  403s  «No eres el único, ni de lejos.»
