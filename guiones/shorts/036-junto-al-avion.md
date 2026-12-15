@@ -8,9 +8,9 @@ busquedas: why do planes fly so high | how cold is it at cruising altitude | cru
 
 | # | capítulo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | parámetros |
 |---|---|---|---|---|---|---|---|
-| 01 |  | [tension] Dummy is falling past a plane, eleven kilometers up. It's minus fifty. |  |  |  |  | avion; accion=congelar, pantalla=-50°C, insertos=False |
+| 01 |  | [tension] Dummy is falling past a plane, eleven kilometers up. It's minus fifty. |  |  |  |  | avion; accion=pasar, pantalla=-50°C, insertos=False, gancho_cerca=False, pantalla_y=440 |
 | 02 |  | [sorpresa] But why fly this high? The thin air means less drag, and less fuel. |  |  |  |  | avion; accion=pasar, insertos=False |
-| 03 |  | [miedo] But it's too thin to breathe. You'd have about thirty seconds before passing out. |  |  |  |  | avion; accion=congelar, pantalla=30 SECONDS, insertos=False |
+| 03 |  | [miedo] But it's too thin to breathe. You'd have about thirty seconds before passing out. |  |  |  |  | avion; accion=congelar, pantalla=30 SECONDS, insertos=False, pantalla_y=440 |
 | 04 |  | [revelacion] So the cabin gets pumped full of air. And if it leaks, the masks drop. |  |  |  |  | avion; accion=pasar, insertos=False |
 | 05 |  | [humor] Dummy doesn't breathe. So he's fine, eleven kilometers up, while |  |  |  |  | avion; accion=congelar, insertos=False |
 

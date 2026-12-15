@@ -241,7 +241,7 @@ function sceneTunel(lt, d, t, line, i) {
   const onFloor = capa === 'nucleoext' || ac === 'chocar';
   const cams = onFloor ? [[[2.4, 1.9, 2.2], [0, .9, 0], 55], [[-2.2, 1.4, 2.0], [0, .9, 0], 55]]
     : HORIZ ? [[[2.0, 3.3, 1.6], [0, .9, 0], 62], [[-2.2, 1.3, 1.7], [0, 1.0, 0], 58], [[1.4, -1.3, 1.8], [0, 1.2, 0], 62], [[.3, 5.2, .4], [0, .8, 0], 52]]
-    : [[[1.3, 3.0, 2.2], [0, .8, 0], 62], [[-2.0, 1.4, 2.0], [0, 1.0, 0], 55], [[1.6, -.6, 2.0], [0, 1.2, 0], 58], [[0, 4.2, .6], [0, .8, 0], 66]];
+    : [[[1.0, 2.0, 3.2], [0, 1.1, 0], 66], [[-1.6, 1.4, 3.0], [0, 1.1, 0], 62], [[1.4, .3, 3.4], [0, 1.5, 0], 66], [[0, 4.2, .6], [0, .8, 0], 66]];
   const [cp, cl, cf] = pick(i, cams), up = onFloor ? 0 : 1; camAt([cp[0] + Math.sin(t * .4) * .1, cp[1] + up, cp[2]], [cl[0], cl[1] + up, cl[2]], cf);
   if (ac === 'rapido' || capa === 'vacio') { ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,.25)'; ctx.lineWidth = 3; for (let j = 0; j < 40; j++) { const x = rnd(j) * W, y = ((rnd(j + 1) * H - t * 3000) % H + H) % H; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 120); ctx.stroke(); } ctx.restore(); }
 }

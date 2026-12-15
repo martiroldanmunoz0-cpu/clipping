@@ -352,15 +352,15 @@ function sceneAvion(lt, d, t, line, i) {
   const alt = 11 - lt * .3; skyBase(alt, t, { vel: 45 }); casco(false); extras({ mochila: true });
   sky.avion.visible = true;
   let o = paracaidista(t, { mood: 'happy', mouth: 'open', look: [-.6, .2], yaw: .3 });
-  if (ac === 'pasar') { sky.avion.position.set(lerp(70, -60, k), lerp(-12, -2, k), -16); sky.avion.rotation.set(0, Math.PI, 0); o.mood = 'scared'; o.mouth = 'o'; }
+  if (ac === 'pasar') { sky.avion.position.set(HORIZ ? lerp(70, -60, k) : lerp(26, -34, k), HORIZ ? lerp(-12, -2, k) : lerp(-13, -8, k), -16); sky.avion.rotation.set(0, Math.PI, 0); o.mood = 'scared'; o.mouth = 'o'; }
   if (ac === 'saludar') { sky.avion.position.set(lerp(8, -4, k), -1.5 + lt * .3, -15); sky.avion.rotation.set(0, Math.PI, 0); Object.assign(o, { armR: 2.7 + Math.sin(t * 12) * .35, fwdR: .5, elR: .6, mood: 'happy', mouth: 'smile', headYaw: -.6, look: [-.8, .3] });
     poseBolt(bolt, { t, pos: [-1.8, 1.4, -.6], yaw: .7, pitch: .3, scared: true }); }
   if (ac === 'congelar') { sky.avion.position.set(-40 + lt * 3, -14, -60); sky.avion.rotation.set(0, Math.PI * .85, 0); Object.assign(o, { mood: 'squint', mouth: 'wobbly', armL: 1.6, armR: 1.6, elL: 1.3, elR: 1.3, fwdL: .6, fwdR: .6, headRoll: Math.sin(t * 30) * .05 }); }
   poseDummy(dummy, o); if (ac === 'congelar') tinte('#d8f2ff', clamp(lt / 2) * .6); centrar([0, 0, 0]);
   if (ac === 'congelar') { sky.ice.visible = true; const P = sky.ice.geometry.attributes.position; for (let j = 0; j < P.count; j++) { const a = rnd(j) * 6.28, r = .5 + rnd(j + 1) * 2; P.setXYZ(j, Math.cos(a) * r, ((rnd(j + 2) * 6 + t * 3) % 6) - 3, Math.sin(a) * r); } P.needsUpdate = true; }
-  const cams = ac === 'pasar' ? [[[4.5, 3.2, 6], [0, -3, -12], 52], [[-2.6, 1.4, 4.2], [4, -4, -16], 56]]
+  const cams = ac === 'pasar' ? (HORIZ ? [[[4.5, 3.2, 6], [0, -3, -12], 52], [[-2.6, 1.4, 4.2], [4, -4, -16], 56]] : [[[1.2, 1.4, 4.4], [0, -.6, -1], 64], [[-1.3, 1.0, 4.2], [.2, -.7, -1.2], 64]])
     : ac === 'saludar' ? [[[2.2, .8, 4.4], [-.6, -.6, -6], 50], [[-3, 1.2, 3], [0, -.6, -8], 50]]
-    : [[[1.6, .4, 3], [-1, -.8, -10], 46], [[.6, -1.4, 2.2], [0, 0, .3], 40]];
+    : HORIZ ? [[[1.6, .4, 3], [-1, -.8, -10], 46], [[.6, -1.4, 2.2], [0, 0, .3], 40]] : [[[1.2, .6, 3.4], [-.2, -.3, -1], 48], [[.6, -1.2, 2.8], [0, 0, .3], 44]];
   const [cp, cl, cf] = pick(i, cams); camAt(cp, cl, FOV(cf));
   altimetro(alt, ac === 'congelar' ? ['−50 °C', '#9fdcff'] : null);
 }

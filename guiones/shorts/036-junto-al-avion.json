@@ -29,10 +29,12 @@
    "id": "01",
    "emo": "tension",
    "escena": "avion",
-   "accion": "congelar",
+   "accion": "pasar",
    "pantalla": "-50°C",
    "insertos": false,
-   "texto": "Dummy is falling past a plane, eleven kilometers up. It's minus fifty."
+   "texto": "Dummy is falling past a plane, eleven kilometers up. It's minus fifty.",
+   "gancho_cerca": false,
+   "pantalla_y": 440
   },
   {
    "id": "02",
@@ -49,7 +51,8 @@
    "accion": "congelar",
    "pantalla": "30 SECONDS",
    "insertos": false,
-   "texto": "But it's too thin to breathe. You'd have about thirty seconds before passing out."
+   "texto": "But it's too thin to breathe. You'd have about thirty seconds before passing out.",
+   "pantalla_y": 440
   },
   {
    "id": "04",

@@ -8,7 +8,7 @@ busquedas: what happens if you fall into a black hole | time dilation black hole
 
 | # | capítulo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | parámetros |
 |---|---|---|---|---|---|---|---|
-| 01 |  | [tension] Dummy is falling into a black hole. To us, he never gets there. | Dummy flota con casco | planeta enorme detrás | estrellas, planeta gira | plano medio flotante | espacio; accion=lento, pantalla=TIME SLOWS, insertos=False |
+| 01 |  | [tension] Dummy is falling into a black hole. To us, he never gets there. | Dummy flota con casco | planeta enorme detrás | estrellas, planeta gira | plano medio flotante | espacio; accion=lento, pantalla=TIME SLOWS, insertos=False, pantalla_y=440 |
 | 02 |  | [sorpresa] Near a black hole, time runs slower. Every second, he moves a little less. | Dummy flota con casco | planeta enorme detrás | estrellas, planeta gira | plano medio flotante | espacio; accion=lento, insertos=False |
 | 03 |  | [misterio] His suit goes red, then deep red, then he just fades out. | Dummy flota con casco | planeta enorme detrás | estrellas, planeta gira | plano medio flotante | espacio; accion=lento, insertos=False |
 | 04 |  | [revelacion] But for Dummy, nothing weird happens. He crosses the edge in an instant. | Dummy flota con casco | planeta enorme detrás | estrellas, planeta gira | plano medio flotante | espacio; accion=cruzar, insertos=False |

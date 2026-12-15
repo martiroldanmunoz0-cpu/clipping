@@ -1,11 +1,11 @@
 {
- "titulo": "Dig straight down and it gets hot fast",
+ "titulo": "Fall into the Earth and it gets hot fast",
  "tipo": "short",
  "motor": "tierra",
  "relacionado": "002-centro-de-la-tierra",
  "formato": "como-funciona",
  "idioma": "en",
- "descripcion": "How hot is it underground? For every kilometer you dig, the rock gets around 25 °C hotter. Gold mines in South Africa pump ice down just to keep working. A crash test dummy digs to find out. The full trip to the center of the Earth is on the channel.",
+ "descripcion": "How hot is it underground? For every kilometer you dig, the rock gets around 25 °C hotter. Gold mines in South Africa pump ice down just to keep working. A crash test dummy falls down a tunnel to find out. The full trip to the center of the Earth is on the channel.",
  "tags": [
   "how hot is underground",
   "geothermal gradient",
@@ -34,7 +34,8 @@
    "capa": "mina",
    "pantalla": "-4 KM",
    "insertos": false,
-   "texto": "Dummy is digging straight down. And the rock is getting hot."
+   "texto": "Dummy is falling down a tunnel into the Earth. And it's getting hot.",
+   "gancho_cerca": false
   },
   {
    "id": "02",
@@ -72,9 +73,9 @@
    "accion": "caer",
    "capa": "corteza",
    "insertos": false,
-   "texto": "That's not even two percent of the way. So he keeps digging straight down, and"
+   "texto": "That's not even two percent of the way. And he's still falling, while"
   }
  ],
- "gancho": "Dummy is digging straight down. And the rock is getting hot.",
+ "gancho": "Dummy is falling down a tunnel into the Earth. And it's getting hot.",
  "pantalla_gancho": "-4 KM"
 }
