@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  105 Hz  grave 1%  timbre 1.9 dB  1783s  «Dummy is falling into a black hole. To us, he never gets there.»
+02  100%  104 Hz  grave 10%  timbre 1.6 dB  40s  «Near a black hole time runs slower every second he moves a little less»
+03  100%  TONO DISTINTO  117 Hz  grave 0%  timbre 3.3 dB  1741s  «His suit goes red, then deep red, then he just fades out.»
+04  100%  118 Hz  grave 5%  timbre 1.0 dB  60s  «But for dummy nothing weird happens he crosses the edge in an instant»
+05  100%  118 Hz  grave 4%  timbre 1.7 dB  288s  «He's already gone, but to us, he never gets there because...»

@@ -1,0 +1,62 @@
+{
+ "titulo": "He never reaches the black hole",
+ "total": 22.3,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "lento",
+   "pantalla": "TIME SLOWS",
+   "insertos": false,
+   "texto": "Dummy is falling into a black hole. To us, he never gets there.",
+   "inicio": 0.05,
+   "fin": 3.627,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "lento",
+   "insertos": false,
+   "texto": "Near a black hole, time runs slower. Every second, he moves a little less.",
+   "inicio": 3.847,
+   "fin": 8.546,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "espacio",
+   "accion": "lento",
+   "insertos": false,
+   "texto": "His suit goes red, then deep red, then he just fades out.",
+   "inicio": 8.766,
+   "fin": 12.159,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "insertos": false,
+   "texto": "But for Dummy, nothing weird happens. He crosses the edge in an instant.",
+   "inicio": 12.379,
+   "fin": 17.409,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "lento",
+   "insertos": false,
+   "texto": "He's already gone. But to us, he never gets there, because",
+   "inicio": 17.629,
+   "fin": 21.48,
+   "voz": "propia"
+  }
+ ]
+}
