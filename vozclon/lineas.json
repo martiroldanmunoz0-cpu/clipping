@@ -116,6 +116,30 @@
   {
    "id": "v5-llama-a-tu-madre-05",
    "texto": "¿Sigues vivo? La app española para cuidarnos entre todos."
+  },
+  {
+   "id": "v6-tu-madre-00",
+   "texto": "Llamas a tu madre. No lo coge."
+  },
+  {
+   "id": "v6-tu-madre-01",
+   "texto": "Segunda vez. Y ya estás pensando lo peor."
+  },
+  {
+   "id": "v6-tu-madre-02",
+   "texto": "Ahora imagina ver esto cada mañana."
+  },
+  {
+   "id": "v6-tu-madre-03",
+   "texto": "Ella toca un botón. Tú respiras."
+  },
+  {
+   "id": "v6-tu-madre-04",
+   "texto": "Y si un día no lo toca, toda la familia lo sabe."
+  },
+  {
+   "id": "v6-tu-madre-05",
+   "texto": "¿Sigues vivo? Apúntate en el enlace del perfil. Hazlo por los dos."
   }
  ]
 }
