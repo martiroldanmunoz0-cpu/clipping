@@ -230,6 +230,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   para llegar a más gente; ve imposible monetizar antes de febrero. Mira el calendario: hoy solo hay 1 Short; qué falta
   (Shorts diarios y largos de la semana). Primero la jaula.» Hecho: docs/jaula-1000.md §8 (Shorts 15-25 s, pregunta en
   comentario), 028 y 029 para hoy 19:00 y 23:00.
+- 2026-12-15 — «Las visualizaciones han bajado en picado: arregla lo que convenga, genera los vídeos de mañana y pasado
+  mañana y súbelos.» Bloqueado: esta sesión perdió el permiso de escritura en GitHub (403 al subir y al lanzar workflows).
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
