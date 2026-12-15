@@ -1,8 +1,1 @@
-v7-asi-funciona-05  100%  131 Hz  grave 2%  timbre 1.6 dB  59s  «Apúntate gratis en el enlace del perfil.»
-v9-si-no-tocas-01  100%  124 Hz  grave 0%  timbre 1.7 dB  222s  «Pasa tu hora. Primero, un recordatorio suave.»
-v10-pov-03  100%  125 Hz  grave 0%  timbre 2.4 dB  130s  «Con un toque al día, ella sabe que estás bien.»
-v11-navidad-05  100%  131 Hz  grave 2%  timbre 1.6 dB  59s  «Apúntate gratis en el enlace del perfil.»
-v13-viaje-02  100%  121 Hz  grave 5%  timbre 2.1 dB  67s  «Pactado una hora para escribir, he llegado.»
-v14-dia-7-04  90%  TONO DISTINTO  120 Hz  grave 0%  timbre 5.4 dB  498s  «¿Qué función quieres que tenga así o sí? Te leo.»
-v16-vivir-solo-02  83%  TONO DISTINTO  120 Hz  grave 0%  timbre 4.3 dB  347s  «Senar de pie en la cocina.»
-v17-circulo-navidad-04  100%  125 Hz  grave 11%  timbre 1.5 dB  80s  «Apuntate gratis y apunta a tu familia, enlace en el perfil.»
+
