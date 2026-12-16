@@ -1,12 +1,6 @@
 {
   "idioma": "es",
   "lineas": [
-    {"id": "v20-cada-manana-00", "texto": "Tu madre vive sola. Y tú, a cuarenta minutos."},
-    {"id": "v20-cada-manana-01", "texto": "Cada mañana te preguntas si estará bien."},
-    {"id": "v20-cada-manana-02", "texto": "No quieres agobiarla llamando todos los días."},
-    {"id": "v20-cada-manana-03", "texto": "Con ¿Sigues vivo?, ella toca un botón, o contesta un WhatsApp."},
-    {"id": "v20-cada-manana-04", "texto": "Y tú lo ves en tu móvil: todo bien."},
-    {"id": "v20-cada-manana-05", "texto": "Si un día no responde, te avisamos."},
-    {"id": "v20-cada-manana-06", "texto": "Apúntate gratis a la lista de espera. Enlace en el perfil."}
+    {"id": "v20-completo", "texto": "Tu madre vive sola, y tú, a cuarenta minutos. Cada mañana te preguntas si estará bien, pero no quieres agobiarla llamando todos los días. Con ¿Sigues vivo?, ella toca un botón, o contesta un WhatsApp, y tú lo ves en tu móvil: todo bien. Si un día no responde, te avisamos. Apúntate gratis a la lista de espera. Enlace en el perfil."}
   ]
 }
