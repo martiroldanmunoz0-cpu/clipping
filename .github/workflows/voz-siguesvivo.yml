@@ -1,6 +1,8 @@
 name: Voz ¿Sigues vivo?
 # Genera en español las frases de vozclon/lineas.json con la voz de vozclon/ref.wav (VoxCPM2)
-# y las guarda en esta misma rama (salida/siguesvivo/voz). Solo corre en claude/voz-siguesvivo; no toca main.
+# y las guarda en esta misma rama (salida/siguesvivo2/voz: voz del amigo, con su consentimiento).
+# Si falta vozclon/ref.txt, Whisper transcribe la referencia y la parte 0 la guarda en vozclon/ref.txt.
+# La voz anterior (de la usuaria) queda en vozclon/ref_usuaria.* y salida/siguesvivo/voz. Solo corre en claude/voz-siguesvivo; no toca main.
 on:
   push:
     branches: [claude/voz-siguesvivo]
@@ -26,10 +28,12 @@ jobs:
         with: { path: ~/.cache/huggingface, key: modelos-voz-voxcpm2-whisper-small-v1 }
       - run: |
           mkdir -p salida/siguesvivo/voz
-          cp vozclon/ref.wav assets/voz/narrador.wav; cp vozclon/ref.txt assets/voz/narrador.txt; echo es > assets/voz/narrador.lang
-          python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo --parte ${{ matrix.parte }}/8
+          mkdir -p salida/siguesvivo2/voz
+          cp vozclon/ref.wav assets/voz/narrador.wav; rm -f assets/voz/narrador.txt; [ -f vozclon/ref.txt ] && cp vozclon/ref.txt assets/voz/narrador.txt; echo es > assets/voz/narrador.lang
+          python herramientas/clonar_voz.py vozclon/lineas.json salida/siguesvivo2 --parte ${{ matrix.parte }}/8
+          if [ ! -f vozclon/ref.txt ] && [ "${{ matrix.parte }}" = 0 ]; then cp assets/voz/narrador.txt vozclon/ref.txt; fi
       - run: |
           git checkout -- assets; git config user.name "voz-bot"; git config user.email "voz-bot@users.noreply.github.com"
-          git add -f salida/siguesvivo/voz
+          git add -f salida/siguesvivo2/voz; [ -f vozclon/ref.txt ] && git add vozclon/ref.txt
           git commit -m "Voz ¿Sigues vivo?: parte ${{ matrix.parte }}" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin claude/voz-siguesvivo && git push origin HEAD:claude/voz-siguesvivo && break; sleep $((RANDOM % 10 + 5)); done
