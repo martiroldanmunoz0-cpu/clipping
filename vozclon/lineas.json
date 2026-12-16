@@ -1,6 +1,17 @@
 {
-  "idioma": "es",
-  "lineas": [
-    {"id": "v20-completo", "texto": "Tu madre vive sola, y tú, a cuarenta minutos. Cada mañana te preguntas si estará bien, pero no quieres agobiarla llamando todos los días. Con ¿Sigues vivo?, ella toca un botón, o contesta un WhatsApp, y tú lo ves en tu móvil: todo bien. Si un día no responde, te avisamos. Apúntate gratis a la lista de espera. Enlace en el perfil."}
-  ]
+ "idioma": "es",
+ "lineas": [
+  {
+   "id": "pms-guion-1",
+   "texto": "Más de dos millones de mayores viven solos en España. Y una puede ser tu madre. Quédate, porque hay algo que puedes hacer desde hoy. Pero lo tercero es lo que de verdad lo cambia. Lo primero: llamarla no siempre es suficiente. Llamas, no contesta, y ya te imaginas lo peor. Lo segundo: no se trata de vigilarla. Se trata de que ella siga libre y tú, tranquilo. Y lo tercero, lo que lo cambia todo. Un gesto al día. Un toque o un WhatsApp, a su hora. Si un día no responde, te avisaremos. Lo estamos creando y se llama ¿Sigues vivo? Porque son más de dos millones."
+  },
+  {
+   "id": "pms-guion-2",
+   "texto": "Si tu madre no contesta, ¿cuánto esperas? ¿Diez minutos? ¿Una hora? ¿Hasta mañana? Quédate, que al final te doy una solución sencilla. Casi todos hacemos lo mismo: volver a llamar. Y si sigue sin cogerlo, empiezas a imaginar cosas. Pero el problema no es que no conteste. Es que no sabes cómo está. Ahora imagina saberlo cada mañana, sin llamar. Ella toca un botón o contesta un WhatsApp. Y tú lo ves en tu móvil: todo bien. Si un día no responde, te avisaremos. Eso es ¿Sigues vivo?, y lo estamos creando ahora. Así que la próxima vez que tu madre no conteste…"
+  },
+  {
+   "id": "pms-guion-3",
+   "texto": "Tres cosas si tu madre vive sola. La tercera casi nadie la hace. Una: pactad una hora para hablar cada día. Así no la agobias con llamadas a todas horas. Dos: ten a mano sus contactos. Una vecina, su médico, alguien que viva cerca. Y la tercera, la que lo cambia todo. Un aviso automático si un día no da señales. Ella hace un gesto al día y sigue a su aire. Si un día no lo hace, avisamos a la familia. Sin cámaras y sin vigilarla. Lo estamos creando y se llama ¿Sigues vivo? Guárdalo y repasa las tres cosas."
+  }
+ ]
 }
