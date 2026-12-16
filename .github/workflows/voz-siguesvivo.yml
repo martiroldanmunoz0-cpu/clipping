@@ -6,7 +6,7 @@ name: Voz ¿Sigues vivo?
 on:
   push:
     branches: [claude/voz-siguesvivo]
-    paths: ["vozclon/**", ".github/workflows/voz-siguesvivo.yml"]
+    paths: ["vozclon/**", ".github/workflows/voz-siguesvivo.yml", "herramientas/tiempos_palabras.py"]
 permissions:
   contents: write
 jobs:
