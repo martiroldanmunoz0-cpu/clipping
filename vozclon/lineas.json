@@ -2,16 +2,12 @@
  "idioma": "es",
  "lineas": [
   {
-   "id": "diario-yo-1",
-   "texto": "Hola a todos. Este soy yo, y con 15 años estoy creando una app. Quédate hasta el final y te digo cómo se llama. Mi abuela vive sola. Y mi madre se preocupa por ella. ¿Estará bien? ¿Por qué no coge el teléfono? Así que pensé: ¿y si bastara con un gesto al día? Ella toca un botón o contesta un WhatsApp, a su hora. Y si un día no responde, la familia recibirá un aviso. Sin cámaras y sin vigilarla. Todavía no existe: la estoy creando con mi madre. Y lo voy a contar aquí, paso a paso. Se llama ¿Sigues vivo? Sígueme para ver la parte 2."
+   "id": "diario-yo-1b",
+   "texto": "Tengo 15 años y estoy programando una app para mi abuela. Quédate hasta el final y te digo cómo se llama. Mi abuela vive sola. Y mi madre se preocupa por ella. ¿Estará bien? ¿Por qué no coge el teléfono? Así que pensé: ¿y si bastara con un gesto al día? Ella toca un botón o contesta un WhatsApp, a su hora. Y si un día no responde, la familia recibirá un aviso. Sin cámaras y sin vigilarla. Todavía no existe: la estoy haciendo yo. Y lo voy a contar aquí, paso a paso. Se llama ¿Sigues vivo? Sígueme para ver la parte 2."
   },
   {
-   "id": "diario-yo-2",
-   "texto": "Parte 2: mi app aún no existe, pero ya tiene web. Y no es por presumir. Quédate, que te cuento para qué sirve. Tengo 15 años y estoy creando una app para mi abuela, que vive sola. La web sirve para una cosa: saber si hay más familias así. Familias que llaman y, si nadie contesta, se preocupan. Por eso tiene una lista de espera. Ahí explico cómo funcionará: un gesto al día y un aviso si un día no hay respuesta. Sin cámaras. Apuntarse es gratis. Si te interesa, está en el enlace del perfil. En la parte 3: las tres reglas de mi app."
-  },
-  {
-   "id": "diario-yo-3",
-   "texto": "Parte 3: las tres reglas de mi app. La tercera es la más importante. Tengo 15 años y estoy creando una app para mi abuela. Regla uno: sin cámaras. Nadie vigila a nadie. Regla dos: un gesto al día. Un toque o un WhatsApp, y listo. Mi abuela sigue con su vida, como siempre. Y la tercera, la más importante. Si un día no responde, la familia recibirá un aviso. Ojo: no es un servicio de emergencias. Para eso, el 112. Es saber que está bien, cada día. Se llama ¿Sigues vivo? y la estoy creando con mi madre. Guarda estas tres reglas y sígueme para la parte 4."
+   "id": "diario-yo-3b",
+   "texto": "Parte 3: las tres reglas de mi app. La tercera es la más importante. Tengo 15 años y estoy creando una app para mi abuela. Regla uno: sin cámaras. Nadie vigila a nadie. Regla dos: un gesto al día. Un toque o un WhatsApp, y listo. Mi abuela sigue con su vida, como siempre. Y la tercera, la más importante. Si un día no responde, la familia recibirá un aviso. Ojo: no es un servicio de emergencias. Para eso, el 112. Es saber que está bien, cada día. Se llama ¿Sigues vivo?, y la estoy programando yo. Guarda estas tres reglas y sígueme para la parte 4."
   }
  ]
 }
