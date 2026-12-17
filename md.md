@@ -333,7 +333,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
       Mar 15 → 031 13:00 ✓, 032 19:00 ✓; el de las 23:00 no se hizo (se recuperó el acceso a GitHub a las 22:00).
       Mié 16 → 033 vaso 13:00 ✓, 038 paja 19:00 ✓, 035 Júpiter 23:00 ✓. Jue 17 → 037 agujero lento 13:00 ✓, 034 túnel 19:00 ✓,
       036 avión 23:00 ✓ (los 6 programados y comprobados en publicados.json). Vie 18 → 009 lava 13:00, 039 Marte 19:00, 040 camioneta tornado 23:00. Sáb 19 → 041 luces del abismo 13:00,
-      042 capa más fría 19:00, 043 viento de Neptuno 23:00 (guiones 17-dic, en producción). 1 largo/semana (sáb 19:00) desde ahora.
+      042 capa más fría 19:00, 043 viento de Neptuno 23:00 (los 6 programados ✓ y comprobados en publicados.json).
+      Dom 20 → faltan 3 Shorts. Próximo largo: sáb 26 19:00. 1 largo/semana (sáb 19:00) desde ahora.
       **Falta el largo del mié 16 (19:00)**: ninguno en marcha (propuesto al usuario centrarse en Shorts; sin respuesta).
 - [ ] Rape abisal (028): modelo nuevo y luego producirlo.
 - [ ] **Mié 16-dic: diagnóstico → `analitica.visto_vs_deslizado` del 024 nuevo** (y de cada Short nuevo con el plano gancho).
@@ -411,6 +412,13 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-17 — Shorts 009 (recortado a 20 s), 039–043 producidos, revisados fotograma a fotograma y programados (vie 18, sáb 19).
+  Incidencias: (1) torch 2.16 quitó torch.jit.script → VoxCPM fallaba en todas las voces; fijado torch==2.15.0 y
+  torchaudio==2.11.1 en producir.yml y voz.yml. (2) Arreglos de imagen: camioneta visible desde el fotograma 0 (tornado.js),
+  lámpara que se apaga en el segundo 1 (oceano.js), cámara vertical de «congelar» en caída (cielo.js), Dummy dentro del
+  cuadro con viento en Neptuno (planetas.js). (3) 039 se subió 2 veces (dos procesos lanzaron publicar): borrada la copia
+  sUbxyYL2Phg; eliminar.py/eliminar.yml aceptan ahora `video_id` para borrar solo una copia. Regla: un solo proceso
+  que publique, y comprobar publicados.json después.
 - 2026-12-15 (noche) — Diagnóstico de la «caída en picado»: NO es general. Solo 029 estrellas fugaces se hundió
   (242 vistas en 23 h, 1 like); 030 granizo 1.003 en 27 h, 031 Venus 680 en 9 h, 032 lava 697 en 3 h (más rápido que
   nunca). 029 abría con Dummy flotando y los meteoros lejos: sin amenaza visible en el segundo 0 → no repetir ese tipo de
