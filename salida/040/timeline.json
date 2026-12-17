@@ -11,6 +11,7 @@
    "pantalla": "EF3",
    "insertos": false,
    "texto": "A truck just flipped past Dummy's head. And the wind is still rising.",
+   "gancho_cerca": false,
    "inicio": 0.05,
    "fin": 4.488,
    "voz": "propia"
