@@ -1,0 +1,67 @@
+{
+ "titulo": "On Mars, you'd boil and freeze at once",
+ "total": 18.237,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "superficie",
+   "accion": "hervir",
+   "planeta": "marte",
+   "pantalla": "0.6% AIR",
+   "insertos": false,
+   "texto": "Dummy is standing on Mars. And he's starting to boil.",
+   "inicio": 0.05,
+   "fin": 3.341,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "accion": "hervir",
+   "planeta": "marte",
+   "insertos": false,
+   "texto": "But it's freezing here. So what's boiling?",
+   "inicio": 3.561,
+   "fin": 5.599,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "superficie",
+   "accion": "hervir",
+   "planeta": "marte",
+   "insertos": false,
+   "texto": "The air is so thin that water boils at body temperature.",
+   "inicio": 5.819,
+   "fin": 9.082,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "superficie",
+   "accion": "hervir",
+   "planeta": "marte",
+   "insertos": false,
+   "texto": "His spit, his tears, anything wet on him starts bubbling.",
+   "inicio": 9.302,
+   "fin": 13.55,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "superficie",
+   "accion": "hervir",
+   "planeta": "marte",
+   "insertos": false,
+   "texto": "So he's freezing and boiling at the same time. Welcome to Mars, where",
+   "inicio": 13.77,
+   "fin": 17.417,
+   "voz": "propia"
+  }
+ ]
+}

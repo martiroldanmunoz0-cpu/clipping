@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  118 Hz  grave 7%  timbre 1.3 dB  764s  «Dummy is standing on Mars and he's starting to boil»
+02  100%  111 Hz  grave 0%  timbre 2.4 dB  176s  «But it's freezing here, so what's boiling?»
+03  100%  103 Hz  grave 10%  timbre 1.3 dB  97s  «The air is so thin that water boils at body temperature.»
+04  100%  TONO DISTINTO  108 Hz  grave 16%  timbre 2.3 dB  242s  «His spit, his tears, anything wet on him starts bubbling.»
+05  100%  119 Hz  grave 0%  timbre 1.8 dB  287s  «So he's freezing and boiling at the same time. Welcome to Mars, where...»
