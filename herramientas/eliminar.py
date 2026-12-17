@@ -20,9 +20,10 @@ ELIM = REG.parent / "eliminados.json"
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--guion", required=True); ap.add_argument("--aunque_publico", action="store_true")
+    ap.add_argument("--video_id", default="")  # solo esa copia (p. ej. un duplicado)
     a = ap.parse_args()
     reg = json.loads(REG.read_text(encoding="utf-8")) if REG.exists() else []
-    item = next((x for x in reg if x["guion"] == a.guion), None)
+    item = next((x for x in reg if x["guion"] == a.guion and (not a.video_id or x["video_id"] == a.video_id)), None)
     if item:
         yt = youtube()
         st = yt.videos().list(part="status", id=item["video_id"]).execute().get("items", [])
@@ -31,7 +32,7 @@ def main() -> int:
         if st:
             yt.videos().delete(id=item["video_id"]).execute()
             print(f"borrado de YouTube: {item['video_id']}")
-        reg = [x for x in reg if x["guion"] != a.guion]
+        reg = [x for x in reg if not (x["guion"] == a.guion and (not a.video_id or x["video_id"] == a.video_id))]
         REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     el = json.loads(ELIM.read_text(encoding="utf-8")) if ELIM.exists() else []
     el.append({"guion": a.guion, "video_id": item and item["video_id"], "cuando": dt.datetime.now(dt.timezone.utc).isoformat()})
