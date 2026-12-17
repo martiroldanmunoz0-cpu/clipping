@@ -1,0 +1,67 @@
+{
+ "titulo": "Neptune's winds are faster than sound",
+ "total": 18.052,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "nubes",
+   "accion": "viento",
+   "planeta": "neptuno",
+   "pantalla": "2,000 KM/H",
+   "insertos": false,
+   "texto": "Dummy is on Neptune, and the wind is faster than sound.",
+   "inicio": 0.05,
+   "fin": 3.173,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "nubes",
+   "accion": "viento",
+   "planeta": "neptuno",
+   "insertos": false,
+   "texto": "But it's the farthest planet from the Sun. Where does that energy come from?",
+   "inicio": 3.393,
+   "fin": 7.004,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "nubes",
+   "accion": "viento",
+   "planeta": "neptuno",
+   "insertos": false,
+   "texto": "Scientists still aren't sure. It might be heat leaking from deep inside.",
+   "inicio": 7.224,
+   "fin": 11.058,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "nubes",
+   "accion": "caer",
+   "planeta": "neptuno",
+   "insertos": false,
+   "texto": "And there's no ground. Just clouds, all the way down.",
+   "inicio": 11.278,
+   "fin": 14.456,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "nubes",
+   "accion": "viento",
+   "planeta": "neptuno",
+   "insertos": false,
+   "texto": "So Dummy can't hold on to anything on Neptune, while",
+   "inicio": 14.676,
+   "fin": 17.232,
+   "voz": "propia"
+  }
+ ]
+}

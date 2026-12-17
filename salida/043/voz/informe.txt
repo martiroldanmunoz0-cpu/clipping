@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  124 Hz  grave 1%  timbre 1.7 dB  322s  «Dummy is on Neptune and the wind is faster than sound.»
+02  100%  111 Hz  grave 0%  timbre 1.4 dB  229s  «But it's the farthest planet from the sun. Where does that energy come from?»
+03  100%  104 Hz  grave 11%  timbre 1.9 dB  86s  «Scientists still aren't sure. It might be heat leaking from deep inside.»
+04  100%  110 Hz  grave 3%  timbre 1.7 dB  188s  «And there's no ground, just clouds all the way down.»
+05  91%  121 Hz  grave 0%  timbre 1.7 dB  272s  «So dummy can't hold on to anything on Neptune.»
