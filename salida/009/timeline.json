@@ -1,0 +1,63 @@
+{
+ "titulo": "You wouldn't sink in lava",
+ "total": 20.299,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "lava",
+   "accion": "flotar",
+   "pantalla": "HE FLOATS",
+   "insertos": false,
+   "texto": "Dummy just fell into lava. And he isn't sinking.",
+   "inicio": 0.05,
+   "fin": 2.989,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "lava",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "But how? Lava is molten rock, three times denser than water.",
+   "inicio": 3.209,
+   "fin": 8.926,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "lava",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "So he stays on top, like on a very hot mattress.",
+   "inicio": 9.146,
+   "fin": 12.023,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "lava",
+   "accion": "arder",
+   "pantalla": "1,100°C",
+   "insertos": false,
+   "texto": "Problem. Right under him, it's over a thousand degrees.",
+   "inicio": 12.243,
+   "fin": 16.05,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "lava",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "So he won't sink in lava. He'll cook. That's what happens when",
+   "inicio": 16.27,
+   "fin": 19.479,
+   "voz": "propia"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  117 Hz  grave 0%  timbre 2.3 dB  333s  «Dummy just fell into lava and he isn't sinking.»
+02  100%  116 Hz  grave 8%  timbre 1.3 dB  825s  «But how? Lava is molten rock, three times denser than water.»
+03  100%  115 Hz  grave 0%  timbre 1.4 dB  25s  «So he stays on top, like on a very hot mattress.»
+04  100%  117 Hz  grave 0%  timbre 2.1 dB  51s  «Problem right under him. It's over a thousand degrees.»
+05  100%  111 Hz  grave 0%  timbre 1.7 dB  1796s  «So he won't sink in lava, he'll cook. That's what happens when...»
