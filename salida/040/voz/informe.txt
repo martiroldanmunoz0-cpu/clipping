@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  120 Hz  grave 0%  timbre 1.5 dB  95s  «A truck just flipped past dummy's head and the wind is still rising.»
+02  100%  106 Hz  grave 0%  timbre 1.7 dB  308s  «But that truck is two tons. How does wind throw it?»
+03  93%  115 Hz  grave 10%  timbre 1.8 dB  510s  «At over 200 kilometers an hour air rushes under it like a wing»
+04  100%  116 Hz  grave 0%  timbre 2.2 dB  640s  «Then the wind gets even stronger, and everything around him snaps.»
+05  100%  123 Hz  grave 0%  timbre 1.9 dB  137s  «Dummy should have run right before a truck.»
