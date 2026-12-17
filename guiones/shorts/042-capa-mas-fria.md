@@ -8,7 +8,7 @@ busquedas: coldest layer of the atmosphere | mesosphere temperature | what if yo
 
 | # | capítulo | voz [emoción] | el personaje hace | interactúa con | el entorno reacciona | cámara | parámetros |
 |---|---|---|---|---|---|---|---|
-| 01 |  | [tension] Dummy is falling from space. And he's freezing. |  |  |  |  | caida; accion=congelar, alt=80, pantalla=-90°C, insertos=False |
+| 01 |  | [tension] Dummy is falling from space. And he's freezing. |  |  |  |  | caida; accion=congelar, alt=80, pantalla=-90°C, insertos=False, pantalla_y=440, gancho_cerca=False |
 | 02 |  | [sorpresa] But wait. Wasn't space supposed to be the cold part? |  |  |  |  | caida; accion=congelar, alt=80, insertos=False |
 | 03 |  | [revelacion] This layer is the coldest place in our whole atmosphere. |  |  |  |  | caida; accion=congelar, alt=80, insertos=False |
 | 04 |  | [misterio] There's almost no ozone up here to soak up sunlight. So nothing warms the air. |  |  |  |  | caida; accion=congelar, alt=78, insertos=False |

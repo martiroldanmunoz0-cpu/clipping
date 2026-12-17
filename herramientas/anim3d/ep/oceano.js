@@ -224,7 +224,7 @@ function medidor(m) { // HUD: profundidad y zonas
 
 function sceneHundir(lt, d, t, line, i) {
   const k = clamp(lt / d), m = profDe(line, k), ac = line.accion || 'mirar';
-  aguaBase(m, t, { lampOff: ac === 'oscuro' && lt < d * .55, nieve: ac === 'nieve' });
+  aguaBase(m, t, { lampOff: ac === 'oscuro' && (i === 0 && !HORIZ ? lt >= 1.1 : lt < d * .55), nieve: ac === 'nieve' });
   const sq = ac === 'aplastar' ? easeOut(clamp((lt - .6) / 2.5)) * .35 : ac === 'crujir' ? .08 + Math.sin(t * 30) * .02 * clamp(lt) : 0;
   const shake = ac === 'crujir' ? Math.sin(t * 47) * .015 : 0;
   let dpos = [0, .3 + Math.sin(t * 1.5) * .05, 0], dyaw = .3 + Math.sin(t * .4) * .2, dopt = { mood: m > 500 ? 'scared' : 'normal', mouth: 'o', look: [-.5, -.2], armL: .4, armR: 1.1, fwdR: 1.1, elR: .4 };

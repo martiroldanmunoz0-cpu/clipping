@@ -269,7 +269,7 @@ function sceneNubes(lt, d, t, line, i) {
   const o = { t, pos: [0, 1 + Math.sin(t * 2) * .1, 0], yaw: t * .3, roll: Math.sin(t * 1.3) * .3, mood: 'scared', mouth: 'o', armL: 2.6, armR: 2.6, legL: .3, legR: -.2 };
   if (ac === 'aplastar') Object.assign(o, { squash: easeOut(clamp((lt - .8) / 1.5)) * .8, glow: k * .6, mouth: 'wobbly' });
   if (ac === 'congelar') { Object.assign(o, { mood: 'squint', mouth: 'flat', armL: .7, armR: .7, fwdL: 1, fwdR: 1, elL: 2, elR: 2, roll: 0, yaw: .3 }); }
-  if (ac === 'viento') { const blow = clamp((lt - .4) / 1.4); Object.assign(o, { pos: [lerp(0, 9, blow * blow), 1 + Math.sin(t * 9) * .2, 0], roll: -1.2 * blow - .3, yaw: 0, armL: 2.9, armR: 2.9, legL: .9, legR: .6, mouth: 'open' }); }
+  if (ac === 'viento') { const blow = clamp((lt - .4) / 1.4); Object.assign(o, { pos: [HORIZ ? lerp(0, 9, blow * blow) : lerp(0, -.8, blow) + Math.sin(t * 2.3) * .2, 1 + Math.sin(t * 9) * .2, 0], roll: HORIZ ? -1.2 * blow - .3 : -.9 * blow - .2, yaw: 0, armL: 2.9, armR: 2.9, legL: .9, legR: .6, mouth: 'open' }); }
   if (ac === 'oler') Object.assign(o, { mood: 'squint', mouth: 'wobbly', armR: 1.2, fwdR: 1.6, elR: 2.2, yaw: .2, roll: 0, nod: .2 });
   if (ac === 'mirar') Object.assign(o, { mood: 'normal', look: [-.6, -.3], yaw: .4 });
   poseDummy(dummy, o);

@@ -225,7 +225,7 @@ function sceneCampo(lt, d, t, line, i) {
   if (ac === 'embudo') dopt = { mood: 'scared', mouth: 'wobbly', look: [-.3, .4], nod: -.15, armL: .9, armR: .9, fwdL: .5, fwdR: .5 };
   if (ac === 'paja') { f.straw.visible = true; f.straw.position.set(lerp(-3, .2, easeOut(clamp(lt * 3))), 1.95, .02); dopt = { ...dopt, look: [.8, .2], headYaw: .7, mood: 'scared', mouth: 'o' }; }
   if (ac === 'granizo') { granizo(t, 420); dopt = { ...dopt, nod: -.2, armL: 2.6 + flap * .2, armR: 2.6 - flap * .2, fwdL: .4, fwdR: .4, elL: 1.6, elR: 1.6 }; }
-  if (ac === 'coche') { f.truck.visible = true; const kc = clamp((lt - .3) / (d - .6)); f.truck.position.set(lerp(-14, 14, kc), 1.2 + Math.abs(Math.sin(kc * 9)) * 1.5, -3.2); f.truck.rotation.set(kc * 9, .3, Math.PI + kc * 3);
+  if (ac === 'coche') { f.truck.visible = true; const kc0 = i === 0 && !HORIZ ? .44 : 0, kc = clamp(kc0 + (1 - kc0) * (lt - (kc0 ? 0 : .3)) / (d - .6)); f.truck.position.set(lerp(-14, 14, kc), 1.2 + Math.abs(Math.sin(kc * 9)) * 1.5, -3.2); f.truck.rotation.set(kc * 9, .3, Math.PI + kc * 3);
     dopt = { ...dopt, look: [-.9 + kc * 1.8, 0], headYaw: lerp(-.8, .8, kc) }; }
   if (ac === 'romper') { const kb = clamp((lt - .3) / .5); f.post.rotation.set(0, 0, -kb * 1.2); dpos = [kb * 1.5, kb * 1.2, .25]; dyaw = -kb * 2; f.rope.visible = kb < .2;
     dopt = { mood: 'scared', mouth: 'open', look: [0, .8], armL: 2.8, armR: 2.8, legL: .8, legR: -.4, lean: -.5 * kb }; }

@@ -33,7 +33,9 @@
    "alt": 80,
    "pantalla": "-90°C",
    "insertos": false,
-   "texto": "Dummy is falling from space. And he's freezing."
+   "texto": "Dummy is falling from space. And he's freezing.",
+   "pantalla_y": 440,
+   "gancho_cerca": false
   },
   {
    "id": "02",
