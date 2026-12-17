@@ -1,0 +1,68 @@
+{
+ "titulo": "Turn off your light in the deep sea",
+ "total": 19.122,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "pantalla": "-1,000 M",
+   "insertos": false,
+   "texto": "Dummy just turned off his lamp, a kilometer under the sea.",
+   "inicio": 0.05,
+   "fin": 3.547,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Total darkness. But then, something blinks.",
+   "inicio": 3.767,
+   "fin": 6.431,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "brillo",
+   "prof": 1200,
+   "insertos": false,
+   "texto": "Then the dark fills up with tiny lights. Blue and green, all around him.",
+   "inicio": 6.651,
+   "fin": 11.164,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "brillo",
+   "prof": 1200,
+   "pantalla": "3 IN 4",
+   "insertos": false,
+   "texto": "About three out of four animals down here make their own light.",
+   "inicio": 11.384,
+   "fin": 13.851,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Dummy wants his lamp back on. He's not getting it. Not since",
+   "inicio": 14.071,
+   "fin": 18.302,
+   "voz": "propia"
+  }
+ ]
+}
