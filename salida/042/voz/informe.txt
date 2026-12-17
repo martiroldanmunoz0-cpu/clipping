@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  TONO DISTINTO  119 Hz  grave 0%  timbre 2.9 dB  773s  «Dummy is falling from space and he's freezing.»
+02  100%  TONO DISTINTO  162 Hz  grave 0%  timbre 1.7 dB  392s  «But wait, wasn't space supposed to be the cold part?»
+03  100%  TONO DISTINTO  96 Hz  grave 7%  timbre 3.3 dB  1607s  «This layer is the coldest place in our whole atmosphere.»
+04  100%  113 Hz  grave 0%  timbre 2.1 dB  555s  «There's almost no ozone up here to soak up sunlight, so nothing warms the air.»
+05  89%  TONO DISTINTO  125 Hz  grave 0%  timbre 1.4 dB  259s  «So dummy can't stop shivering. Not great.»

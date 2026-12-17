@@ -1,0 +1,67 @@
+{
+ "titulo": "The coldest place in the sky",
+ "total": 18.06,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "pantalla": "-90°C",
+   "insertos": false,
+   "texto": "Dummy is falling from space. And he's freezing.",
+   "inicio": 0.05,
+   "fin": 2.972,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "insertos": false,
+   "texto": "But wait. Wasn't space supposed to be the cold part?",
+   "inicio": 3.192,
+   "fin": 5.925,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "insertos": false,
+   "texto": "This layer is the coldest place in our whole atmosphere.",
+   "inicio": 6.145,
+   "fin": 8.985,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 78,
+   "insertos": false,
+   "texto": "There's almost no ozone up here to soak up sunlight. So nothing warms the air.",
+   "inicio": 9.205,
+   "fin": 13.778,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "insertos": false,
+   "texto": "So Dummy can't stop shivering. Not great, when",
+   "inicio": 13.998,
+   "fin": 17.24,
+   "voz": "propia"
+  }
+ ]
+}
