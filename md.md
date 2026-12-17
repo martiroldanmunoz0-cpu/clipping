@@ -233,6 +233,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-15 — «Las visualizaciones han bajado en picado: arregla lo que convenga, genera los vídeos de mañana y pasado
   mañana y súbelos.» Bloqueado: esta sesión perdió el permiso de escritura en GitHub (403 al subir y al lanzar workflows).
   El usuario reconectó GitHub (la misma cuenta) y se retomó la tarea.
+- 2026-12-17 — «Vale» a la propuesta: **pasar a 1 vídeo largo por semana** (sábado 19:00) y centrarse en Shorts.
+  «Prepara ya los vídeos de mañana y pasado mañana, y súbelos» (vie 18 y sáb 19).
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
