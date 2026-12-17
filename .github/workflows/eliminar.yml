@@ -6,6 +6,7 @@ on:
     inputs:
       guion: { description: "Vídeo (ej. 001-kola-superdeep)", required: true, type: string }
       aunque_publico: { description: "Borrarlo aunque ya sea público en YouTube", required: false, default: false, type: boolean }
+      video_id: { description: "Solo esta copia (id de YouTube), p. ej. un duplicado", required: false, default: "", type: string }
 
 permissions:
   contents: write
@@ -27,7 +28,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python herramientas/eliminar.py --guion "${{ inputs.guion }}" $([ "${{ inputs.aunque_publico }}" = "true" ] && echo --aunque_publico)
+        run: python herramientas/eliminar.py --guion "${{ inputs.guion }}" --video_id "${{ inputs.video_id }}" $([ "${{ inputs.aunque_publico }}" = "true" ] && echo --aunque_publico)
       - name: Guardar
         run: |
           git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
