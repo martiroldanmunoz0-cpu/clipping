@@ -1,0 +1,78 @@
+{
+ "titulo": "Turn off your light in the deep sea",
+ "tipo": "short",
+ "motor": "oceano",
+ "relacionado": "015-fondo-del-oceano",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "What would you see if you turned off your light a kilometer under the ocean? Total darkness, and then lights everywhere: about three out of four deep sea animals make their own light. A crash test dummy tests it. The full deep ocean experiment is on the channel.",
+ "tags": [
+  "deep sea",
+  "bioluminescence",
+  "deep ocean creatures",
+  "ocean",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what lives in the deep sea",
+  "bioluminescence deep sea",
+  "how dark is the deep ocean"
+ ],
+ "fuentes": [
+  "Martini & Haddock, Scientific Reports (2017): 76% of deep-sea animals are bioluminescent"
+ ],
+ "pregunta": "Would you turn your light off? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "pantalla": "-1,000 M",
+   "insertos": false,
+   "texto": "Dummy just turned off his lamp, a kilometer under the sea."
+  },
+  {
+   "id": "02",
+   "emo": "misterio",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Total darkness. But then, something blinks."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "brillo",
+   "prof": 1200,
+   "insertos": false,
+   "texto": "Then the dark fills up with tiny lights. Blue and green, all around him."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "brillo",
+   "prof": 1200,
+   "pantalla": "3 IN 4",
+   "insertos": false,
+   "texto": "About three out of four animals down here make their own light."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Dummy wants his lamp back on. He's not getting it. Not since"
+  }
+ ],
+ "gancho": "Dummy just turned off his lamp, a kilometer under the sea.",
+ "pantalla_gancho": "-1,000 M"
+}

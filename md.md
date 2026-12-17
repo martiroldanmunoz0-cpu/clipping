@@ -233,6 +233,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-15 — «Las visualizaciones han bajado en picado: arregla lo que convenga, genera los vídeos de mañana y pasado
   mañana y súbelos.» Bloqueado: esta sesión perdió el permiso de escritura en GitHub (403 al subir y al lanzar workflows).
   El usuario reconectó GitHub (la misma cuenta) y se retomó la tarea.
+- 2026-12-17 — «Vale» a la propuesta: **pasar a 1 vídeo largo por semana** (sábado 19:00) y centrarse en Shorts.
+  «Prepara ya los vídeos de mañana y pasado mañana, y súbelos» (vie 18 y sáb 19).
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
@@ -330,7 +332,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] **Calendario** (3 Shorts/día 13:00·19:00·23:00 + 2 largos/semana mié y sáb 19:00): lun 14 → 024 13:00 ✓, 030 19:00 ✓, 029 23:00 ✓.
       Mar 15 → 031 13:00 ✓, 032 19:00 ✓; el de las 23:00 no se hizo (se recuperó el acceso a GitHub a las 22:00).
       Mié 16 → 033 vaso 13:00 ✓, 038 paja 19:00 ✓, 035 Júpiter 23:00 ✓. Jue 17 → 037 agujero lento 13:00 ✓, 034 túnel 19:00 ✓,
-      036 avión 23:00 ✓ (los 6 programados y comprobados en publicados.json). Vie 18 → faltan 3 Shorts.
+      036 avión 23:00 ✓ (los 6 programados y comprobados en publicados.json). Vie 18 → 009 lava 13:00, 039 Marte 19:00, 040 camioneta tornado 23:00. Sáb 19 → 041 luces del abismo 13:00,
+      042 capa más fría 19:00, 043 viento de Neptuno 23:00 (guiones 17-dic, en producción). 1 largo/semana (sáb 19:00) desde ahora.
       **Falta el largo del mié 16 (19:00)**: ninguno en marcha (propuesto al usuario centrarse en Shorts; sin respuesta).
 - [ ] Rape abisal (028): modelo nuevo y luego producirlo.
 - [ ] **Mié 16-dic: diagnóstico → `analitica.visto_vs_deslizado` del 024 nuevo** (y de cada Short nuevo con el plano gancho).

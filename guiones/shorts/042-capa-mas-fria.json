@@ -1,0 +1,77 @@
+{
+ "titulo": "The coldest place in the sky",
+ "tipo": "short",
+ "motor": "cielo",
+ "relacionado": "007-caida-desde-el-espacio",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "Where is the coldest part of Earth's atmosphere? Not space: the mesosphere, around 80 km up, where it drops to about minus 90 °C. A crash test dummy falls through it to find out. The full fall from space is on the channel.",
+ "tags": [
+  "mesosphere",
+  "coldest place in the atmosphere",
+  "atmosphere layers",
+  "falling from space",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "coldest layer of the atmosphere",
+  "mesosphere temperature",
+  "what if you fell from space"
+ ],
+ "fuentes": [
+  "NOAA SciJinks / NASA, layers of the atmosphere (mesosphere about -90 °C)"
+ ],
+ "pregunta": "Hot or cold: which would you pick? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "pantalla": "-90°C",
+   "insertos": false,
+   "texto": "Dummy is falling from space. And he's freezing."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "insertos": false,
+   "texto": "But wait. Wasn't space supposed to be the cold part?"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "insertos": false,
+   "texto": "This layer is the coldest place in our whole atmosphere."
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 78,
+   "insertos": false,
+   "texto": "There's almost no ozone up here to soak up sunlight. So nothing warms the air."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "caida",
+   "accion": "congelar",
+   "alt": 80,
+   "insertos": false,
+   "texto": "So Dummy can't stop shivering. Not great, when"
+  }
+ ],
+ "gancho": "Dummy is falling from space. And he's freezing.",
+ "pantalla_gancho": "-90°C"
+}

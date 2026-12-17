@@ -1,0 +1,77 @@
+{
+ "titulo": "How a tornado lifts a two-ton truck",
+ "tipo": "short",
+ "motor": "tornado",
+ "relacionado": "016-tornado",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "How can a tornado lift a truck? At over 200 km/h the wind rushes under and over it like air around a wing, and a two-ton pickup leaves the ground. A crash test dummy finds out the hard way. The full tornado video is on the channel.",
+ "tags": [
+  "tornado",
+  "tornado lifts car",
+  "tornado wind speed",
+  "storm",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "can a tornado lift a car",
+  "how strong is a tornado",
+  "tornado wind speed"
+ ],
+ "fuentes": [
+  "NOAA Storm Prediction Center, Enhanced Fujita Scale — https://www.spc.noaa.gov/efscale/"
+ ],
+ "pregunta": "Would you run or hide? 👇",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 160,
+   "pantalla": "EF3",
+   "insertos": false,
+   "texto": "A truck just flipped past Dummy's head. And the wind is still rising."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 160,
+   "insertos": false,
+   "texto": "But that truck is two tons. How does wind throw it?"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 160,
+   "insertos": false,
+   "texto": "At over two hundred kilometers an hour, air rushes under it like a wing."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "campo",
+   "accion": "romper",
+   "viento": 200,
+   "insertos": false,
+   "texto": "Then the wind gets even stronger. And everything around him snaps."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 160,
+   "insertos": false,
+   "texto": "Dummy should have run. Right before a truck"
+  }
+ ],
+ "gancho": "A truck just flipped past Dummy's head. And the wind is still rising.",
+ "pantalla_gancho": "EF3"
+}
