@@ -1,1 +1,9 @@
-
+v4-primera-cita-05  80%  151 Hz  grave 3%  timbre 1.2 dB  564s  «Pues estoy creando una app que hará esto sola. Modocita.»
+v7-asi-funciona-00  100%  TONO DISTINTO  147 Hz  grave 5%  timbre 3.8 dB  699s  «Así funciona, sigues vivo en 15 segundos.»
+v8-sin-nadie-03  100%  152 Hz  grave 8%  timbre 2.1 dB  406s  «Puede ser una amiga, un vecino o un compañero de trabajo.»
+v10-pov-00  100%  TONO DISTINTO  117 Hz  grave 15%  timbre 4.0 dB  399s  «Te independizas.»
+v11-navidad-03  100%  164 Hz  grave 0%  timbre 2.2 dB  95s  «Y para el resto del año, estoy creando Sigues Vivo.»
+v13-viaje-01  100%  142 Hz  grave 1%  timbre 2.2 dB  166s  «Antes de salir, dile a alguien tu ruta.»
+v14-dia-7-04  90%  TONO DISTINTO  144 Hz  grave 1%  timbre 3.9 dB  618s  «¿Qué función quieres que tenga así o sí? Te leo.»
+v16-vivir-solo-02  100%  156 Hz  grave 0%  timbre 2.2 dB  61s  «Cenar de pie en la cocina»
+v18-nochebuena-00  100%  TONO DISTINTO  121 Hz  grave 4%  timbre 1.2 dB  609s  «Si esta noche cena solo, esto es para ti.»
