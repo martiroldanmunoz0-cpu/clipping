@@ -1,2 +1,1 @@
-v3-china-01  100%  156 Hz  grave 0%  timbre 1.9 dB  62s  «¿Estás muerto?»
-v6-tu-madre-03  100%  TONO DISTINTO  118 Hz  grave 6%  timbre 2.1 dB  338s  «¡Ella toca un botón! ¡Tú respiras!»
+cierre-apuntate  100%  156 Hz  grave 9%  timbre 1.6 dB  35s  «Apúntate gratis en el enlace del perfil.»
