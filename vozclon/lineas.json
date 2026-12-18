@@ -2,52 +2,300 @@
  "idioma": "es",
  "lineas": [
   {
-   "id": "v3-china-00",
-   "texto": "En enero de dos mil veintiséis, la app de pago número uno en China se llamaba..."
+   "id": "v4-primera-cita-00",
+   "texto": "Si tienes una primera cita, haz esto."
   },
   {
-   "id": "v3-china-01",
-   "texto": "¿Estás muerto?"
+   "id": "v4-primera-cita-01",
+   "texto": "Uno. Dile a una amiga dónde, y con quién."
   },
   {
-   "id": "v3-china-02",
-   "texto": "Solo hacía una cosa: si no dabas señales en dos días, avisaba a alguien."
+   "id": "v4-primera-cita-02",
+   "texto": "Dos. Compartid ubicación mientras dura."
   },
   {
-   "id": "v3-china-03",
-   "texto": "En España, más de uno de cada cuatro hogares, es de una sola persona."
+   "id": "v4-primera-cita-03",
+   "texto": "Tres. Pactad una hora para escribir: todo bien."
   },
   {
-   "id": "v3-china-04",
-   "texto": "Estoy creando la versión española. Pero mejor."
+   "id": "v4-primera-cita-04",
+   "texto": "Cuatro. Si no escribes, ella ya sabe qué hacer."
   },
   {
-   "id": "v3-china-05",
-   "texto": "¿Sigues vivo? Apúntate gratis en el enlace del perfil."
+   "id": "v4-primera-cita-05",
+   "texto": "Estoy creando una app que hará esto sola: modo cita."
   },
   {
-   "id": "v6-tu-madre-00",
-   "texto": "Llamas a tu madre. No lo coge."
+   "id": "v4-primera-cita-06",
+   "texto": "Etiqueta a tu amiga."
   },
   {
-   "id": "v6-tu-madre-01",
-   "texto": "Segunda vez. Y ya estás pensando lo peor."
+   "id": "v5-llama-a-tu-madre-00",
+   "texto": "¿Cuándo fue la última vez que llamaste a tu madre?"
   },
   {
-   "id": "v6-tu-madre-02",
-   "texto": "Ahora imagina ver esto cada mañana."
+   "id": "v5-llama-a-tu-madre-01",
+   "texto": "Llámala. Te espero."
   },
   {
-   "id": "v6-tu-madre-03",
-   "texto": "Ella toca un botón. Tú respiras."
+   "id": "v5-llama-a-tu-madre-02",
+   "texto": "Cinco. Cuatro. Tres. Dos. Uno."
   },
   {
-   "id": "v6-tu-madre-04",
-   "texto": "Y si un día no lo toca, toda la familia lo sabe."
+   "id": "v5-llama-a-tu-madre-03",
+   "texto": "¿Ya?"
   },
   {
-   "id": "v6-tu-madre-05",
-   "texto": "¿Sigues vivo? Apúntate en el enlace del perfil. Hazlo por los dos."
+   "id": "v5-llama-a-tu-madre-04",
+   "texto": "Y para los días en que no puedes llamar... que al menos sepas que está bien."
+  },
+  {
+   "id": "v5-llama-a-tu-madre-05",
+   "texto": "¿Sigues vivo? La app española para cuidarnos entre todos."
+  },
+  {
+   "id": "v7-asi-funciona-00",
+   "texto": "Así funciona ¿Sigues vivo? en quince segundos."
+  },
+  {
+   "id": "v7-asi-funciona-01",
+   "texto": "Creas tu círculo: tu madre, tu hermano, tu mejor amiga."
+  },
+  {
+   "id": "v7-asi-funciona-02",
+   "texto": "Eliges tu hora. Por ejemplo, antes de las diez."
+  },
+  {
+   "id": "v7-asi-funciona-03",
+   "texto": "Cada día, un toque. Y todos ven tu punto verde."
+  },
+  {
+   "id": "v7-asi-funciona-04",
+   "texto": "Si un día no lo tocas, tu círculo lo sabe."
+  },
+  {
+   "id": "v8-sin-nadie-00",
+   "texto": "¿Y si no tengo a nadie a quien avisar?"
+  },
+  {
+   "id": "v8-sin-nadie-01",
+   "texto": "Es una pregunta muy común."
+  },
+  {
+   "id": "v8-sin-nadie-02",
+   "texto": "Tu círculo no tiene que ser tu familia."
+  },
+  {
+   "id": "v8-sin-nadie-03",
+   "texto": "Puede ser una amiga, un vecino o un compañero de trabajo."
+  },
+  {
+   "id": "v8-sin-nadie-04",
+   "texto": "Alguien que, si un día no das señales, se preocupe por ti."
+  },
+  {
+   "id": "v9-si-no-tocas-00",
+   "texto": "Esto es lo que pasa si un día no tocas el botón."
+  },
+  {
+   "id": "v9-si-no-tocas-01",
+   "texto": "Pasa tu hora. Primero, un recordatorio suave."
+  },
+  {
+   "id": "v9-si-no-tocas-02",
+   "texto": "Por si se te ha olvidado."
+  },
+  {
+   "id": "v9-si-no-tocas-03",
+   "texto": "Si sigues sin responder, avisamos a tu círculo."
+  },
+  {
+   "id": "v9-si-no-tocas-04",
+   "texto": "Nada más. Ni sirenas, ni dramas."
+  },
+  {
+   "id": "v9-si-no-tocas-05",
+   "texto": "Estoy creando ¿Sigues vivo? Apúntate en el perfil."
+  },
+  {
+   "id": "v10-pov-00",
+   "texto": "Te independizas."
+  },
+  {
+   "id": "v10-pov-01",
+   "texto": "Y tu madre te escribe: ¿has llegado?"
+  },
+  {
+   "id": "v10-pov-02",
+   "texto": "¿Has comido? ¿Estás bien? ¿Por qué no contestas?"
+  },
+  {
+   "id": "v10-pov-03",
+   "texto": "Con un toque al día, ella sabe que estás bien."
+  },
+  {
+   "id": "v10-pov-04",
+   "texto": "Y tú, por fin, desayunas tranquilo."
+  },
+  {
+   "id": "v11-navidad-00",
+   "texto": "¿Quién de tu familia pasa estas fiestas solo?"
+  },
+  {
+   "id": "v11-navidad-01",
+   "texto": "Piénsalo un segundo."
+  },
+  {
+   "id": "v11-navidad-02",
+   "texto": "Escríbele hoy. Llámale si puedes."
+  },
+  {
+   "id": "v11-navidad-03",
+   "texto": "Y para el resto del año, estoy creando ¿Sigues vivo?"
+  },
+  {
+   "id": "v11-navidad-04",
+   "texto": "Para que cada día sepas que está bien."
+  },
+  {
+   "id": "v12-nombre-00",
+   "texto": "¿Por qué le he puesto este nombre a la app?"
+  },
+  {
+   "id": "v12-nombre-01",
+   "texto": "Porque es la pregunta que nadie hace en voz alta."
+  },
+  {
+   "id": "v12-nombre-02",
+   "texto": "Y la que más tranquilidad da cuando la respuesta es sí."
+  },
+  {
+   "id": "v12-nombre-03",
+   "texto": "Un toque al día para decir: sigo aquí."
+  },
+  {
+   "id": "v12-nombre-04",
+   "texto": "¿Sigues vivo? Apúntate en el enlace del perfil."
+  },
+  {
+   "id": "v13-viaje-00",
+   "texto": "Si viajas solo, haz esto."
+  },
+  {
+   "id": "v13-viaje-01",
+   "texto": "Antes de salir, dile a alguien tu ruta."
+  },
+  {
+   "id": "v13-viaje-02",
+   "texto": "Pactad una hora para escribir: he llegado."
+  },
+  {
+   "id": "v13-viaje-03",
+   "texto": "Y si no escribes, que sepa qué hacer."
+  },
+  {
+   "id": "v13-viaje-04",
+   "texto": "Estoy creando una app que hará esto por ti: modo viaje."
+  },
+  {
+   "id": "v14-dia-7-00",
+   "texto": "Día siete creando una app española."
+  },
+  {
+   "id": "v14-dia-7-01",
+   "texto": "Ya tengo la web y la lista de espera."
+  },
+  {
+   "id": "v14-dia-7-02",
+   "texto": "Y ya hay gente apuntándose."
+  },
+  {
+   "id": "v14-dia-7-03",
+   "texto": "Lo próximo: el primer prototipo de la app."
+  },
+  {
+   "id": "v14-dia-7-04",
+   "texto": "¿Qué función quieres que tenga sí o sí? Te leo."
+  },
+  {
+   "id": "v15-abuela-00",
+   "texto": "Mi abuela contra la tecnología."
+  },
+  {
+   "id": "v15-abuela-01",
+   "texto": "Ni contraseñas, ni menús, ni letras pequeñas."
+  },
+  {
+   "id": "v15-abuela-02",
+   "texto": "Un botón grande, a la hora que ella elija."
+  },
+  {
+   "id": "v15-abuela-03",
+   "texto": "Lo toca, y toda la familia sabe que está bien."
+  },
+  {
+   "id": "v15-abuela-04",
+   "texto": "Así la estoy diseñando. Apúntate en el perfil."
+  },
+  {
+   "id": "v16-vivir-solo-00",
+   "texto": "Cosas que hace quien vive solo y nadie sabe."
+  },
+  {
+   "id": "v16-vivir-solo-01",
+   "texto": "Hablar con la tele."
+  },
+  {
+   "id": "v16-vivir-solo-02",
+   "texto": "Cenar de pie en la cocina."
+  },
+  {
+   "id": "v16-vivir-solo-03",
+   "texto": "Y saber que, si un día te pasa algo, nadie se enteraría en días."
+  },
+  {
+   "id": "v16-vivir-solo-04",
+   "texto": "Para eso estoy creando ¿Sigues vivo?"
+  },
+  {
+   "id": "v17-circulo-navidad-00",
+   "texto": "Este año, en la cena de Nochebuena, haz una cosa."
+  },
+  {
+   "id": "v17-circulo-navidad-01",
+   "texto": "Cread vuestro círculo."
+  },
+  {
+   "id": "v17-circulo-navidad-02",
+   "texto": "Tus padres, tus hermanos, tus tíos."
+  },
+  {
+   "id": "v17-circulo-navidad-03",
+   "texto": "Un toque al día, y todos tranquilos el resto del año."
+  },
+  {
+   "id": "v17-circulo-navidad-04",
+   "texto": "Apúntate gratis y apunta a tu familia. Enlace en el perfil."
+  },
+  {
+   "id": "v18-nochebuena-00",
+   "texto": "Si esta noche cenas solo, esto es para ti."
+  },
+  {
+   "id": "v18-nochebuena-01",
+   "texto": "No eres el único. Ni de lejos."
+  },
+  {
+   "id": "v18-nochebuena-02",
+   "texto": "Escribe a alguien. Aunque sea un hola."
+  },
+  {
+   "id": "v18-nochebuena-03",
+   "texto": "Y si alguien te escribe a ti, contesta."
+  },
+  {
+   "id": "v18-nochebuena-04",
+   "texto": "Feliz Nochebuena. Estamos contigo."
   }
  ]
 }
