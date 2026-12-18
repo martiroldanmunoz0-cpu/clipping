@@ -2,12 +2,52 @@
  "idioma": "es",
  "lineas": [
   {
-   "id": "diario-yo-1b",
-   "texto": "Tengo 15 años y estoy programando una app para mi abuela. Quédate hasta el final y te digo cómo se llama. Mi abuela vive sola. Y mi madre se preocupa por ella. ¿Estará bien? ¿Por qué no coge el teléfono? Así que pensé: ¿y si bastara con un gesto al día? Ella toca un botón o contesta un WhatsApp, a su hora. Y si un día no responde, la familia recibirá un aviso. Sin cámaras y sin vigilarla. Todavía no existe: la estoy haciendo yo. Y lo voy a contar aquí, paso a paso. Se llama ¿Sigues vivo? Sígueme para ver la parte 2."
+   "id": "v3-china-00",
+   "texto": "En enero de dos mil veintiséis, la app de pago número uno en China se llamaba..."
   },
   {
-   "id": "diario-yo-3b",
-   "texto": "Parte 3: las tres reglas de mi app. La tercera es la más importante. Tengo 15 años y estoy creando una app para mi abuela. Regla uno: sin cámaras. Nadie vigila a nadie. Regla dos: un gesto al día. Un toque o un WhatsApp, y listo. Mi abuela sigue con su vida, como siempre. Y la tercera, la más importante. Si un día no responde, la familia recibirá un aviso. Ojo: no es un servicio de emergencias. Para eso, el 112. Es saber que está bien, cada día. Se llama ¿Sigues vivo?, y la estoy programando yo. Guarda estas tres reglas y sígueme para la parte 4."
+   "id": "v3-china-01",
+   "texto": "¿Estás muerto?"
+  },
+  {
+   "id": "v3-china-02",
+   "texto": "Solo hacía una cosa: si no dabas señales en dos días, avisaba a alguien."
+  },
+  {
+   "id": "v3-china-03",
+   "texto": "En España, más de uno de cada cuatro hogares, es de una sola persona."
+  },
+  {
+   "id": "v3-china-04",
+   "texto": "Estoy creando la versión española. Pero mejor."
+  },
+  {
+   "id": "v3-china-05",
+   "texto": "¿Sigues vivo? Apúntate gratis en el enlace del perfil."
+  },
+  {
+   "id": "v6-tu-madre-00",
+   "texto": "Llamas a tu madre. No lo coge."
+  },
+  {
+   "id": "v6-tu-madre-01",
+   "texto": "Segunda vez. Y ya estás pensando lo peor."
+  },
+  {
+   "id": "v6-tu-madre-02",
+   "texto": "Ahora imagina ver esto cada mañana."
+  },
+  {
+   "id": "v6-tu-madre-03",
+   "texto": "Ella toca un botón. Tú respiras."
+  },
+  {
+   "id": "v6-tu-madre-04",
+   "texto": "Y si un día no lo toca, toda la familia lo sabe."
+  },
+  {
+   "id": "v6-tu-madre-05",
+   "texto": "¿Sigues vivo? Apúntate en el enlace del perfil. Hazlo por los dos."
   }
  ]
 }
