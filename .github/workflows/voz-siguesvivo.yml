@@ -7,6 +7,7 @@ on:
   push:
     branches: [claude/voz-siguesvivo]
     paths: ["vozclon/**", ".github/workflows/voz-siguesvivo.yml", "herramientas/tiempos_palabras.py"]
+concurrency: { group: voz-siguesvivo, cancel-in-progress: false }
 permissions:
   contents: write
 jobs:
@@ -35,6 +36,6 @@ jobs:
           if [ ! -f vozclon/ref.txt ] && [ "${{ matrix.parte }}" = 0 ]; then cp assets/voz/narrador.txt vozclon/ref.txt; fi
       - run: |
           git checkout -- assets; git config user.name "voz-bot"; git config user.email "voz-bot@users.noreply.github.com"
-          git add -f salida/siguesvivo2/voz; [ -f vozclon/ref.txt ] && git add vozclon/ref.txt
+          git add -f salida/siguesvivo2/voz; git reset -q -- "salida/siguesvivo2/voz/informe-*"; [ -f vozclon/ref.txt ] && git add vozclon/ref.txt
           git commit -m "Voz ¿Sigues vivo?: parte ${{ matrix.parte }}" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin claude/voz-siguesvivo && git push origin HEAD:claude/voz-siguesvivo && break; sleep $((RANDOM % 10 + 5)); done
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs -q origin claude/voz-siguesvivo && git push origin HEAD:claude/voz-siguesvivo && break; sleep $((RANDOM % 10 + 5)); done
