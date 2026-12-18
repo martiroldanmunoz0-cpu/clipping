@@ -1,1 +1,9 @@
-
+v4-primera-cita-03  100%  156 Hz  grave 2%  timbre 0.7 dB  559s  «3. Pactad una hora para escribir. ¡Todo bien!»
+v5-llama-a-tu-madre-04  100%  159 Hz  grave 9%  timbre 0.7 dB  392s  «Y para los días en que no puedes llamar, que al menos sepas que está bien.»
+v8-sin-nadie-01  100%  130 Hz  grave 8%  timbre 2.1 dB  114s  «Es una pregunta muy común.»
+v9-si-no-tocas-04  100%  TONO DISTINTO  118 Hz  grave 7%  timbre 2.9 dB  509s  «Nada más, ni sirenas, ni dramas.»
+v11-navidad-01  100%  155 Hz  grave 11%  timbre 1.6 dB  50s  «Piénsalo un segundo.»
+v12-nombre-04  100%  157 Hz  grave 2%  timbre 1.7 dB  74s  «¡Sigues vivo! Apúntate en el enlace del perfil.»
+v14-dia-7-02  100%  156 Hz  grave 10%  timbre 2.5 dB  55s  «Y ya hay gente apuntándose.»
+v16-vivir-solo-00  100%  136 Hz  grave 0%  timbre 1.2 dB  128s  «Cosas que hace quien vive solo y nadie sabe.»
+v17-circulo-navidad-03  100%  142 Hz  grave 11%  timbre 1.8 dB  254s  «Un toque al día y todos tranquilos el resto del año.»
