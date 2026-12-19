@@ -3,3 +3,4 @@ salida/**/*.jpg
 salida/**/*.mp4
 __pycache__/
 node_modules/
+revisar_v2/
