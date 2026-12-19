@@ -235,6 +235,17 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   El usuario reconectó GitHub (la misma cuenta) y se retomó la tarea.
 - 2026-12-17 — «Vale» a la propuesta: **pasar a 1 vídeo largo por semana** (sábado 19:00) y centrarse en Shorts.
   «Prepara ya los vídeos de mañana y pasado mañana, y súbelos» (vie 18 y sáb 19).
+- 2026-12-19 — **Encargo «editor y estratega» (subir CTR y retención) con 4 REGLAS que mandan sobre todo lo anterior:**
+  1. **NO tocar las animaciones** (herramientas/anim3d: ep/*.js, nucleo.js, entornos.js, insertos.js, tiempos, easing,
+     estilos, assets). Si un cambio lo exige → parar y preguntar. (Incluye las cámaras: se acabó arreglar encuadres en ep/*.js.)
+  2. **No salirse del formato**: mismo estilo, paleta, tipografía, voz, estructura y duración aproximada.
+  3. **NO subir, publicar ni cambiar nada en YouTube sin su confirmación expresa** (sustituye al permiso de publicar
+     solo). Lo ya programado (041–043 del 19-dic) se deja como está.
+  4. Antes de modificar, copia o rama de git. Las versiones nuevas se renderizan con sufijo `_v2` sin pisar las originales.
+  Pasos: 1) entender el proyecto (hecho, OK dado) → 2) diagnóstico por vídeo (hook, ritmo, estructura, título/miniatura,
+  con datos de retención) → 3) cambios (hook directo, recortar relleno, re-hooks, textos/sonido) + tabla por vídeo →
+  4) 3 miniaturas 1280×720 por vídeo LARGO en `miniaturas_nuevas/<vídeo>/` con 2–3 títulos cada una y recomendación
+  para «Probar y comparar» → 5) prioridades y hábitos. Esperar su OK entre pasos antes de modificar archivos de vídeo.
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
