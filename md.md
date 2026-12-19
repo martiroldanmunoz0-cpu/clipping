@@ -246,6 +246,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   con datos de retención) → 3) cambios (hook directo, recortar relleno, re-hooks, textos/sonido) + tabla por vídeo →
   4) 3 miniaturas 1280×720 por vídeo LARGO en `miniaturas_nuevas/<vídeo>/` con 2–3 títulos cada una y recomendación
   para «Probar y comparar» → 5) prioridades y hábitos. Esperar su OK entre pasos antes de modificar archivos de vídeo.
+- 2026-12-19 — Paso 1 «OK, sigue al Paso 2». Paso 3: eligió **«Largos v2 y miniaturas»** (los 7 largos; los Shorts no).
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
@@ -340,6 +341,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Largos v2 (702-721)**: renders lanzados el 19-dic en la rama claude/zealous-einstein-bdj2iz (producir.yml, sin
+      YouTube). Revisar vídeos (release `video-7NN-…_v2`), y ESPERAR su aprobación para subir nada. Decidir con él: subir
+      como vídeo nuevo y qué hacer con el original (YouTube no deja cambiar el archivo). Tablas: docs/v2-largos.md.
+- [ ] Miniaturas nuevas (miniaturas_nuevas/README.md): A/B «Probar y comparar» solo con su OK.
 - [ ] **Calendario** (3 Shorts/día 13:00·19:00·23:00 + 2 largos/semana mié y sáb 19:00): lun 14 → 024 13:00 ✓, 030 19:00 ✓, 029 23:00 ✓.
       Mar 15 → 031 13:00 ✓, 032 19:00 ✓; el de las 23:00 no se hizo (se recuperó el acceso a GitHub a las 22:00).
       Mié 16 → 033 vaso 13:00 ✓, 038 paja 19:00 ✓, 035 Júpiter 23:00 ✓. Jue 17 → 037 agujero lento 13:00 ✓, 034 túnel 19:00 ✓,
@@ -423,6 +428,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-19 — Paso 3/4 del encargo: `herramientas/crear_v2.py` crea los guiones v2 (702, 703, 707, 708, 715, 716, 721):
+  fuera el plató/plan de los primeros 30 s, relleno recortado, re-ganchos; voz original reutilizada, solo frases nuevas
+  con voz nueva; sin tocar animaciones. 21 miniaturas (3 por largo) con títulos y recomendación de A/B.
 - 2026-12-17 — Shorts 009 (recortado a 20 s), 039–043 producidos, revisados fotograma a fotograma y programados (vie 18, sáb 19).
   Incidencias: (1) torch 2.16 quitó torch.jit.script → VoxCPM fallaba en todas las voces; fijado torch==2.15.0 y
   torchaudio==2.11.1 en producir.yml y voz.yml. (2) Arreglos de imagen: camioneta visible desde el fotograma 0 (tornado.js),
