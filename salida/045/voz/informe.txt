@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  124 Hz  grave 7%  timbre 2.0 dB  119s  «Dummy just got sucked into a tornado and he's looking straight up the middle»
+02  100%  109 Hz  grave 11%  timbre 1.2 dB  56s  «But it isn't chaos in there the middle is hollow and almost quiet»
+03  100%  115 Hz  grave 2%  timbre 1.1 dB  530s  «Then he sees it, a tube half a mile high, full of lightning.»
+04  100%  116 Hz  grave 1%  timbre 1.2 dB  34s  «A Kansas farmer saw exactly this from below, and he lived.»
+05  100%  118 Hz  grave 1%  timbre 1.7 dB  150s  «Dummy is still spinning in there, waving at the lightning, while...»

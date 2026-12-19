@@ -1,0 +1,68 @@
+{
+ "titulo": "The inside of a tornado is hollow",
+ "total": 21.867,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "pantalla": "LOOK UP",
+   "insertos": false,
+   "texto": "Dummy just got sucked into a tornado, and he's looking straight up the middle.",
+   "inicio": 0.05,
+   "fin": 4.08,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "insertos": false,
+   "texto": "But it isn't chaos in there. The middle is hollow, and almost quiet.",
+   "inicio": 4.3,
+   "fin": 8.604,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "pantalla": "800 M",
+   "insertos": false,
+   "texto": "Then he sees it. A tube half a mile high, full of lightning.",
+   "inicio": 8.824,
+   "fin": 12.681,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "insertos": false,
+   "texto": "A Kansas farmer saw exactly this from below. And he lived.",
+   "inicio": 12.901,
+   "fin": 17.133,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "insertos": false,
+   "texto": "Dummy is still spinning in there, waving at the lightning, while",
+   "inicio": 17.353,
+   "fin": 21.047,
+   "voz": "propia"
+  }
+ ]
+}
