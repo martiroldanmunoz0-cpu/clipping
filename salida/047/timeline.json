@@ -1,0 +1,62 @@
+{
+ "titulo": "Near a black hole, you see the back of your head",
+ "total": 19.98,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "pantalla": "NO MIRROR",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "Dummy looks straight ahead, and sees the back of his own head.",
+   "inicio": 0.05,
+   "fin": 2.841,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "But there's no mirror out here. Just a black hole.",
+   "inicio": 3.061,
+   "fin": 6.351,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "Its gravity bends light into a circle. Light from behind him comes back around.",
+   "inicio": 6.571,
+   "fin": 10.511,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "arriba",
+   "insertos": false,
+   "texto": "Then he falls in, looks up, and the whole universe shrinks into one bright circle.",
+   "inicio": 10.731,
+   "fin": 15.434,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "So now Dummy knows what his haircut looks like. He looks ahead again, and",
+   "inicio": 15.654,
+   "fin": 19.16,
+   "voz": "propia"
+  }
+ ]
+}
