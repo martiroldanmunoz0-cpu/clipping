@@ -1,0 +1,21 @@
+{
+ "duelo": [
+  {
+   "linea": "18",
+   "momento": 0.5,
+   "etiqueta": "EF1",
+   "color": "#29c46b",
+   "abajo": "FINE",
+   "cerca": 2.4
+  },
+  {
+   "linea": "46",
+   "momento": 0.5,
+   "etiqueta": "EF5",
+   "color": "#9b5cff",
+   "abajo": "UH-OH",
+   "cerca": 2.4
+  }
+ ],
+ "centro": "→"
+}

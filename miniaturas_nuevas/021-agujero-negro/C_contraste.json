@@ -1,0 +1,19 @@
+{
+ "duelo": [
+  {
+   "linea": "28",
+   "momento": 0.5,
+   "etiqueta": "BOLT SEES",
+   "color": "#1fb5ff",
+   "abajo": "FROZEN"
+  },
+  {
+   "linea": "36",
+   "momento": 0.5,
+   "etiqueta": "DUMMY SEES",
+   "color": "#ff3b3b",
+   "abajo": "FALLING"
+  }
+ ],
+ "centro": "?"
+}

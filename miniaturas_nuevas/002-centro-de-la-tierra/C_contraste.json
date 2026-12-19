@@ -1,0 +1,19 @@
+{
+ "duelo": [
+  {
+   "linea": "12",
+   "momento": 0.5,
+   "etiqueta": "-4 KM",
+   "color": "#1fb5ff",
+   "abajo": "SWEATY"
+  },
+  {
+   "linea": "52",
+   "momento": 0.5,
+   "etiqueta": "-5,150 KM",
+   "color": "#ff3b3b",
+   "abajo": "MELTING"
+  }
+ ],
+ "centro": "→"
+}

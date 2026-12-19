@@ -1,0 +1,19 @@
+{
+ "duelo": [
+  {
+   "linea": "19",
+   "momento": 0.5,
+   "etiqueta": "1,000 M",
+   "color": "#1fb5ff",
+   "abajo": "DARK"
+  },
+  {
+   "linea": "47",
+   "momento": 0.5,
+   "etiqueta": "10,935 M",
+   "color": "#ff3b3b",
+   "abajo": "CRUSHED?"
+  }
+ ],
+ "centro": "→"
+}

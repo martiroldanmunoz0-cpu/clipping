@@ -1,0 +1,19 @@
+{
+ "duelo": [
+  {
+   "linea": "20",
+   "momento": 0.5,
+   "etiqueta": "100 KM",
+   "color": "#ff3b3b",
+   "abajo": "ON FIRE"
+  },
+  {
+   "linea": "31",
+   "momento": 0.5,
+   "etiqueta": "80 KM",
+   "color": "#1fb5ff",
+   "abajo": "FROZEN"
+  }
+ ],
+ "centro": "→"
+}

@@ -1,0 +1,19 @@
+{
+ "duelo": [
+  {
+   "linea": "07",
+   "momento": 0.6,
+   "etiqueta": "MOVIES",
+   "color": "#ffb21f",
+   "abajo": "SINKS"
+  },
+  {
+   "linea": "08",
+   "momento": 0.5,
+   "etiqueta": "REAL",
+   "color": "#ff3b3b",
+   "abajo": "FLOATS"
+  }
+ ],
+ "centro": "VS"
+}

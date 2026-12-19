@@ -1,0 +1,21 @@
+{
+ "duelo": [
+  {
+   "linea": "07",
+   "momento": 0.5,
+   "etiqueta": "DAY",
+   "color": "#ff3b3b",
+   "abajo": "COOKED",
+   "cerca": 2.4
+  },
+  {
+   "linea": "08",
+   "momento": 0.5,
+   "etiqueta": "NIGHT",
+   "color": "#1fb5ff",
+   "abajo": "FROZEN",
+   "cerca": 2.4
+  }
+ ],
+ "centro": "VS"
+}
