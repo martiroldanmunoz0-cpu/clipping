@@ -343,9 +343,9 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Largos v2 (702-721)**: renders lanzados el 19-dic en la rama claude/zealous-einstein-bdj2iz (producir.yml, sin
-      YouTube). Revisar vídeos (release `video-7NN-…_v2`), y ESPERAR su aprobación para subir nada. Decidir con él: subir
-      como vídeo nuevo y qué hacer con el original (YouTube no deja cambiar el archivo). Tablas: docs/v2-largos.md.
+- [ ] **Largos v2 programados** (1 por sábado 19:00): 702 26-dic, 703 2-ene, 707 9-ene, 708 16-ene, 715 23-ene,
+      716 30-ene, 721 6-feb. ocultar.yml (sáb 19:37 y 22:37) pone el original en oculto cuando su v2 es público:
+      comprobar el 26-dic que ocultó 002 (_2fqxX6_ajk). El largo nuevo «del sáb 26» queda sustituido por el 702.
 - [ ] Miniaturas nuevas (miniaturas_nuevas/README.md): A/B «Probar y comparar» solo con su OK.
 - [ ] **Calendario** (3 Shorts/día 13:00·19:00·23:00 + 2 largos/semana mié y sáb 19:00): lun 14 → 024 13:00 ✓, 030 19:00 ✓, 029 23:00 ✓.
       Mar 15 → 031 13:00 ✓, 032 19:00 ✓; el de las 23:00 no se hizo (se recuperó el acceso a GitHub a las 22:00).
@@ -430,6 +430,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-19 — v2 aprobados y subidos en programado (publicados.json sin duplicados): 702 GxhjbvVyNSM, 703 e3qdGodjWNQ,
+  707 siQf4HDkluQ, 708 DzekGrxsb-8, 715 WNGESZ7A7n4, 716 U3WRNgMP_kY, 721 3qS9sbcjbwY. Nuevo: data/v2.json,
+  herramientas/ocultar_originales.py, .github/workflows/ocultar.yml. Ojo: publicar.yml intenta TikTok y responde 403
+  (app sin auditar): no se publica nada allí.
 - 2026-12-19 — Paso 3/4 del encargo: `herramientas/crear_v2.py` crea los guiones v2 (702, 703, 707, 708, 715, 716, 721):
   fuera el plató/plan de los primeros 30 s, relleno recortado, re-ganchos; voz original reutilizada, solo frases nuevas
   con voz nueva; sin tocar animaciones. 21 miniaturas (3 por largo) con títulos y recomendación de A/B.
