@@ -1,0 +1,68 @@
+{
+ "titulo": "Diamonds are made 150 km under your feet",
+ "total": 20.73,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "pantalla": "-150 KM",
+   "escena": "tunel",
+   "accion": "agarrar",
+   "capa": "diamantes",
+   "insertos": false,
+   "texto": "Dummy dug a hundred and fifty kilometers down. The walls are diamonds.",
+   "inicio": 0.05,
+   "fin": 3.763,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "accion": "brillo",
+   "capa": "manto",
+   "pantalla": "1,000°C+",
+   "insertos": false,
+   "texto": "But he can't take any. The rock around him is over a thousand degrees.",
+   "inicio": 3.983,
+   "fin": 7.944,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "tunel",
+   "accion": "agarrar",
+   "capa": "diamantes",
+   "insertos": false,
+   "texto": "Down here, carbon gets squeezed so hard that it turns into diamond.",
+   "inicio": 8.164,
+   "fin": 11.347,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "tunel",
+   "accion": "agarrar",
+   "capa": "diamantes",
+   "insertos": false,
+   "texto": "And almost every diamond you've ever seen was blasted up from here by an eruption.",
+   "inicio": 11.567,
+   "fin": 15.769,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "tunel",
+   "accion": "brillo",
+   "capa": "manto",
+   "insertos": false,
+   "texto": "So Dummy fills his pockets anyway, and his pockets start melting, while",
+   "inicio": 15.989,
+   "fin": 19.91,
+   "voz": "propia"
+  }
+ ]
+}
