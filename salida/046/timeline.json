@@ -1,0 +1,68 @@
+{
+ "titulo": "Volcanoes make their own lightning",
+ "total": 23.008,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "pantalla": "NO STORM?",
+   "insertos": false,
+   "texto": "Dummy is next to an erupting volcano, and it just made lightning.",
+   "inicio": 0.05,
+   "fin": 3.707,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "But there's no storm up there. No rain clouds. Just ash.",
+   "inicio": 3.927,
+   "fin": 7.724,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Billions of bits of rock and glass smash together, and charge builds up like static.",
+   "inicio": 7.944,
+   "fin": 13.68,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "pantalla": "1,000s / DAY",
+   "insertos": false,
+   "texto": "Some eruptions make thousands of lightning flashes in a single day.",
+   "inicio": 13.9,
+   "fin": 17.546,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Bolt says they should move. Dummy keeps standing right there, next to it, while",
+   "inicio": 17.766,
+   "fin": 22.188,
+   "voz": "propia"
+  }
+ ]
+}

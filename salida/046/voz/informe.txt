@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  111 Hz  grave 4%  timbre 1.9 dB  60s  «dummy is next to an erupting volcano and it just made lightning»
+02  100%  116 Hz  grave 4%  timbre 1.7 dB  259s  «But there's no storm up there, no rain clouds, just ash.»
+03  100%  106 Hz  grave 3%  timbre 1.6 dB  105s  «Billions of bits of rock and glass smash together, and charge builds up like static.»
+04  100%  123 Hz  grave 11%  timbre 1.6 dB  194s  «Some eruptions make thousands of lightning flashes in a single day.»
+05  93%  113 Hz  grave 0%  timbre 1.5 dB  259s  «Bolt says they should move dummy keeps standing right there next to it well»
