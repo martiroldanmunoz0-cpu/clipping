@@ -1,0 +1,74 @@
+{
+ "titulo": "Near a black hole, you see the back of your head",
+ "tipo": "short",
+ "motor": "agujero",
+ "relacionado": "021-agujero-negro",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "Near a black hole, gravity bends light so strongly that light can travel around it in a circle, so in theory you could look ahead and see the back of your own head. A crash test dummy tries it. The full fall into a black hole is on the channel.",
+ "tags": [
+  "black hole",
+  "gravitational lensing",
+  "photon sphere",
+  "what if you fell into a black hole",
+  "space",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what would you see near a black hole",
+  "photon sphere black hole",
+  "what if you fell into a black hole"
+ ],
+ "fuentes": [
+  "NASA, Black hole visualization — https://science.nasa.gov/universe/black-holes/",
+  "Photon sphere — https://en.wikipedia.org/wiki/Photon_sphere"
+ ],
+ "pregunta": "Would you look? 👇",
+ "pantalla_gancho": "NO MIRROR",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "pantalla": "NO MIRROR",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "Dummy looks straight ahead, and sees the back of his own head."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "But there's no mirror out here. Just a black hole."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "Its gravity bends light into a circle. Light from behind him comes back around."
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "arriba",
+   "insertos": false,
+   "texto": "Then he falls in, looks up, and the whole universe shrinks into one bright circle."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "espacio",
+   "accion": "nuca",
+   "insertos": false,
+   "texto": "So now Dummy knows what his haircut looks like. He looks ahead again, and"
+  }
+ ],
+ "gancho": "Dummy looks straight ahead, and sees the back of his own head."
+}

@@ -250,7 +250,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-19 — «Avísame cuando estén renderizados y los reviso, pásamelos aquí»: los vídeos para revisar se le envían en el chat (archivo), no solo el enlace.
 - 2026-12-19 — **«Aprobar los v2»**: aprueba el contenido de los 7 largos v2 (702-721) tal cual. Confirmado: **subir 1 v2 por sábado a las 19:00 desde el 26-dic** (702, 703, 707, 708, 715, 716, 721 → 26-dic … 6-feb) y **poner cada original en OCULTO** cuando salga su v2 (data/v2.json + ocultar.yml).
 ## Decisiones tomadas
-- 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 046 rayos del volcán (23:00), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
+- 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 047 nuca en el agujero negro (23:00; el 046 rayos del volcán se descartó: escena de noche demasiado oscura y arreglarla exige tocar la animación), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
 - **Originalidad:** 10 medidas en `docs/originalidad.md`. Antes de grabar un guion:
