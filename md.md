@@ -248,7 +248,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   para «Probar y comparar» → 5) prioridades y hábitos. Esperar su OK entre pasos antes de modificar archivos de vídeo.
 - 2026-12-19 — Paso 1 «OK, sigue al Paso 2». Paso 3: eligió **«Largos v2 y miniaturas»** (los 7 largos; los Shorts no).
 - 2026-12-19 — «Avísame cuando estén renderizados y los reviso, pásamelos aquí»: los vídeos para revisar se le envían en el chat (archivo), no solo el enlace.
-- 2026-12-19 — **«Aprobar los v2»**: aprueba el contenido de los 7 largos v2 (702-721) tal cual. Falta que confirme CUÁNDO se suben y qué se hace con cada original (regla 3: nada en YouTube sin su OK expreso).
+- 2026-12-19 — **«Aprobar los v2»**: aprueba el contenido de los 7 largos v2 (702-721) tal cual. Confirmado: **subir 1 v2 por sábado a las 19:00 desde el 26-dic** (702, 703, 707, 708, 715, 716, 721 → 26-dic … 6-feb) y **poner cada original en OCULTO** cuando salga su v2 (data/v2.json + ocultar.yml).
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.

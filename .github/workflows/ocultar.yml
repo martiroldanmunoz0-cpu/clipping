@@ -1,0 +1,32 @@
+name: Ocultar originales de los v2
+run-name: "Ocultar originales (v2 ya publicados)"
+
+# Decisión del usuario (19-dic-2026): cuando un largo v2 sale (sábados 19:00), su original pasa a OCULTO.
+# Solo actúa si el v2 ya es público. Parejas en data/v2.json.
+on:
+  schedule:
+    - cron: "37 18 * * 6"   # sábado 19:37 en España (invierno)
+    - cron: "37 21 * * 6"   # repaso por si YouTube tardó en publicar
+  workflow_dispatch: {}
+
+permissions: { contents: write }
+
+concurrency: { group: ocultar, cancel-in-progress: false }
+
+jobs:
+  ocultar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install google-api-python-client google-auth
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python herramientas/ocultar_originales.py
+      - run: |
+          git config user.name "lab-bot"; git config user.email "lab-bot@users.noreply.github.com"
+          git add data/v2.json && git commit -qm "Originales ocultados (v2)" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
