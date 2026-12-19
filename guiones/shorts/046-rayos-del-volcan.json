@@ -1,0 +1,79 @@
+{
+ "titulo": "Volcanoes make their own lightning",
+ "tipo": "short",
+ "motor": "volcan",
+ "relacionado": "008-volcan",
+ "formato": "mito-o-verdad",
+ "idioma": "en",
+ "descripcion": "Volcanoes can make their own lightning: inside the ash cloud, billions of pieces of rock and glass collide and build up electric charge until it discharges. A crash test dummy watches from far too close. Every volcano myth is tested on the channel.",
+ "tags": [
+  "volcanic lightning",
+  "volcano lightning",
+  "dirty thunderstorm",
+  "volcano",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "volcanic lightning",
+  "why do volcanoes have lightning",
+  "volcano lightning explained"
+ ],
+ "fuentes": [
+  "USGS, Volcanic lightning — https://www.usgs.gov/programs/VHP",
+  "Cimarelli & Genareau 2022, Volcanic lightning review — https://doi.org/10.1016/j.jvolgeores.2021.107449"
+ ],
+ "pregunta": "Myth or true? 👇",
+ "gancho": "Dummy is next to an erupting volcano, and it just made lightning.",
+ "pantalla_gancho": "NO STORM?",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "pantalla": "NO STORM?",
+   "insertos": false,
+   "texto": "Dummy is next to an erupting volcano, and it just made lightning."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "But there's no storm up there. No rain clouds. Just ash."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Billions of bits of rock and glass smash together, and charge builds up like static."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "pantalla": "1,000s / DAY",
+   "insertos": false,
+   "texto": "Some eruptions make thousands of lightning flashes in a single day."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "erupcion",
+   "momento": "noche",
+   "extra": "rayo",
+   "insertos": false,
+   "texto": "Bolt says they should move. Dummy keeps standing right there, next to it, while"
+  }
+ ]
+}
