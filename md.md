@@ -247,6 +247,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   4) 3 miniaturas 1280×720 por vídeo LARGO en `miniaturas_nuevas/<vídeo>/` con 2–3 títulos cada una y recomendación
   para «Probar y comparar» → 5) prioridades y hábitos. Esperar su OK entre pasos antes de modificar archivos de vídeo.
 - 2026-12-19 — Paso 1 «OK, sigue al Paso 2». Paso 3: eligió **«Largos v2 y miniaturas»** (los 7 largos; los Shorts no).
+- 2026-12-19 — «Avísame cuando estén renderizados y los reviso, pásamelos aquí»: los vídeos para revisar se le envían en el chat (archivo), no solo el enlace.
 ## Decisiones tomadas
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
   historia real = uno de los 5 formatos. Ver `docs/nicho.md`.
