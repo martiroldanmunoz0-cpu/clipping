@@ -256,6 +256,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   grande con solo una cifra. Reglas nuevas (ERROR) en gancho.py para Shorts ≥ 048 y _v2; _v2 de los Shorts de hoy
   (744, 745, 747) con el arranque nuevo, pendientes de su OK para sustituir a 044/045/047. Dicho con datos: 90 % visto
   no lo tiene casi ningún Short; el listón que rompe la jaula es ≥ 70-75 %.
+- 2026-12-20 — **«Cambiar los 3 Shorts»** (044/045/047 → 744/745/747). Respondió a las 20:06 España: 044 y 045 ya eran
+  públicos, así que solo se cambia el 047 por el 747 (23:00); 744 y 745 quedan sin publicar a la espera de lo que decida.
 ## Decisiones tomadas
 - 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 047 nuca en el agujero negro (23:00; el 046 rayos del volcán se descartó: escena de noche demasiado oscura y arreglarla exige tocar la animación), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
