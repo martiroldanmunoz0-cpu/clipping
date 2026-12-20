@@ -431,6 +431,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-20 — «Sí»: programar 044 (13:00), 045 (19:00) y 047 (23:00) del dom 20.
 - 2026-12-19 — Shorts del dom 20 producidos y revisados: 044 diamantes, 045 dentro del tornado, 047 nuca agujero negro (046 descartado por oscuro). Pendientes de su OK para programarlos (13:00, 19:00, 23:00).
 - 2026-12-19 — v2 aprobados y subidos en programado (publicados.json sin duplicados): 702 GxhjbvVyNSM, 703 e3qdGodjWNQ,
   707 siQf4HDkluQ, 708 DzekGrxsb-8, 715 WNGESZ7A7n4, 716 U3WRNgMP_kY, 721 3qS9sbcjbwY. Nuevo: data/v2.json,
