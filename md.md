@@ -258,6 +258,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   no lo tiene casi ningún Short; el listón que rompe la jaula es ≥ 70-75 %.
 - 2026-12-20 — **«Cambiar los 3 Shorts»** (044/045/047 → 744/745/747). Respondió a las 20:06 España: 044 y 045 ya eran
   públicos, así que solo se cambia el 047 por el 747 (23:00); 744 y 745 quedan sin publicar a la espera de lo que decida.
+- 2026-12-20 — **744 y 745: guardarlos SIN publicar** (no subirlos; son casi iguales a 044/045 ya públicos).
 ## Decisiones tomadas
 - 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 047 nuca en el agujero negro (23:00; el 046 rayos del volcán se descartó: escena de noche demasiado oscura y arreglarla exige tocar la animación), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -354,7 +355,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 
 ## Pendiente
 - [ ] **747 programado (sustituye al 047).** Lun 21-22: diagnóstico y comparar `visto_pct` de 747 y 044/045 con 041-043.
-      744/745: el usuario decide (044 y 045 ya eran públicos cuando dio el OK).
+      744/745: guardados sin publicar (decisión del usuario, 20-dic). No subirlos.
 - [ ] Preguntar al usuario (toca animación, regla 1): fotograma 0 del plano gancho sale un plano lejano/lavado (043), y en
       los arranques Dummy sale de espaldas o con casco sin cara que se lea (036, 042).
 - [ ] **Largos v2 programados** (1 por sábado 19:00): 702 26-dic, 703 2-ene, 707 9-ene, 708 16-ene, 715 23-ene,
