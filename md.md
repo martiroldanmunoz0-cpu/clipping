@@ -353,8 +353,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **744/745/747 (_v2 de los Shorts del 20-dic)**: revisar render, pasárselos al usuario y, solo con su OK, sustituir a
-      044 (12:00 UTC), 045 (18:00) y 047 (22:00) en YouTube. A las 24-48 h comparar `visto_pct` con 041-043.
+- [ ] **747 programado (sustituye al 047).** Lun 21-22: diagnóstico y comparar `visto_pct` de 747 y 044/045 con 041-043.
+      744/745: el usuario decide (044 y 045 ya eran públicos cuando dio el OK).
 - [ ] Preguntar al usuario (toca animación, regla 1): fotograma 0 del plano gancho sale un plano lejano/lavado (043), y en
       los arranques Dummy sale de espaldas o con casco sin cara que se lea (036, 042).
 - [ ] **Largos v2 programados** (1 por sábado 19:00): 702 26-dic, 703 2-ene, 707 9-ene, 708 16-ene, 715 23-ene,
@@ -444,6 +444,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-20 — 047 (B_2Hra1qGVM) borrado de YouTube y 747 programado hoy 23:00 España: https://youtube.com/shorts/XB6SsJNKBLc. Ojo: en main, data/publicados.json aún lista el 047 (eliminar.yml guardó solo en esta rama). 744/745 sin publicar.
 - 2026-12-20 — 744, 745 y 747 renderizados (Release video-<guion>) y enviados al usuario; 747 línea 03 rehecha (131 Hz → 100 Hz). Esperando su OK para cambiar 044/045/047 en YouTube.
 - 2026-12-20 — Diagnóstico nuevo, §9 en docs/jaula-1000.md, reglas §9 en gancho.py y PLANTILLA, guiones 744/745/747 (_v2 de 044/045/047, voz copiada de las frases que no cambian) lanzados a producir.
 - 2026-12-20 — «Sí»: programar 044 (13:00), 045 (19:00) y 047 (23:00) del dom 20.
