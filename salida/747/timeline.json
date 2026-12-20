@@ -1,6 +1,6 @@
 {
  "titulo": "Near a black hole, you see the back of your head",
- "total": 20.798,
+ "total": 20.89,
  "lineas": [
   {
    "id": "01",
@@ -31,9 +31,9 @@
    "escena": "espacio",
    "accion": "nuca",
    "insertos": false,
-   "texto": "Its gravity bends light into a circle. Light from behind you comes back around.",
+   "texto": "Its gravity bends light into a circle, so the light from behind you comes back around.",
    "inicio": 7.178,
-   "fin": 11.426,
+   "fin": 11.518,
    "voz": "propia"
   },
   {
@@ -43,8 +43,8 @@
    "accion": "arriba",
    "insertos": false,
    "texto": "Then Dummy falls in, looks up, and the whole universe shrinks into one bright circle.",
-   "inicio": 11.646,
-   "fin": 16.962,
+   "inicio": 11.738,
+   "fin": 17.055,
    "voz": "propia"
   },
   {
@@ -54,8 +54,8 @@
    "accion": "nuca",
    "insertos": false,
    "texto": "So now Dummy knows what his haircut looks like. Remember,",
-   "inicio": 17.182,
-   "fin": 19.978,
+   "inicio": 17.275,
+   "fin": 20.07,
    "voz": "propia"
   }
  ]
