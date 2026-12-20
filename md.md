@@ -442,6 +442,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-20 — 744, 745 y 747 renderizados (Release video-<guion>) y enviados al usuario; 747 línea 03 rehecha (131 Hz → 100 Hz). Esperando su OK para cambiar 044/045/047 en YouTube.
 - 2026-12-20 — Diagnóstico nuevo, §9 en docs/jaula-1000.md, reglas §9 en gancho.py y PLANTILLA, guiones 744/745/747 (_v2 de 044/045/047, voz copiada de las frases que no cambian) lanzados a producir.
 - 2026-12-20 — «Sí»: programar 044 (13:00), 045 (19:00) y 047 (23:00) del dom 20.
 - 2026-12-19 — Shorts del dom 20 producidos y revisados: 044 diamantes, 045 dentro del tornado, 047 nuca agujero negro (046 descartado por oscuro). Pendientes de su OK para programarlos (13:00, 19:00, 23:00).
