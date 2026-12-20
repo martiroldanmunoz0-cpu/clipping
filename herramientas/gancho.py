@@ -50,6 +50,13 @@ EXPLICA = re.compile(r"\b(because|which means|is called|are called|is made of|we
 FUGA_S = 15        # Shorts: de 3 a 15 s, solo la acción del gancho escalando
 FUGA_L = 30        # largos: los primeros 30 s, sin plató ni plan
 
+# §9 (20-dic): arranque que habla al espectador, no del personaje
+PERSONAJE_INICIO = re.compile(r"^(dummy|the professor|professor|prof\.?|otto|bolt)\b", re.I)
+TU = re.compile(r"\b(you|your|you're|you'd|you'll|yourself)\b", re.I)
+REGLA_MUNDO = re.compile(r"^(in this|at this|on this|everyone|nobody|every)\b", re.I)
+UNIDADES = {"KM", "M", "MPH", "H", "C", "F", "FT", "KG", "TONS", "MILES", "MILE", "MILLION", "BILLION", "GOAL",
+            "DEEP", "DOWN", "HIGH", "SPEED"}
+
 VACIAS = {"the", "a", "an", "of", "in", "on", "to", "you", "your", "if", "what", "would", "and", "it", "is", "into",
           "through", "every", "at", "for", "with", "from", "that", "this", "he", "she", "they", "be", "was", "do"}
 
@@ -111,6 +118,25 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
 
     if not largo:
         # ---------- SHORTS ----------
+        # 20-dic (datos de 25 Shorts con > 500 vistas, docs/jaula-1000.md §9): los que abren con «Dummy is / Dummy just…»
+        # se quedan en un 46 % visto de media (17 Shorts); los que hablan AL ESPECTADOR o dan una regla de su mundo
+        # («At this school, your…», «Saturn would float in your bathtub») llegan al 57-65 %. Y el texto de pantalla que es
+        # solo una cifra («-90°C», «100 MPH ICE») no para el dedo: los mejores dicen lo que está en juego con palabras.
+        num_s = int(ruta.name[:3]) if ruta.name[:3].isdigit() else 0
+        if num_s >= 48:
+            if PERSONAJE_INICIO.search(g):
+                err.append(f"el gancho empieza por el personaje («{' '.join(g.split()[:2])}…»): nadie sabe quién es Dummy y "
+                           "desliza (46 % visto). Empieza hablándole al espectador («If you… / Near a black hole, you…») "
+                           "o con la regla del mundo («At this school, your…»); Dummy entra en la frase 2")
+            elif not (TU.search(g) or REGLA_MUNDO.search(g)):
+                err.append("el gancho no habla al espectador: tiene que llevar «you / your» o una regla del mundo "
+                           "(«In this town… / At this school…»): los que lo hacen pasan del 46 % al 57-65 % visto")
+            pan = l1.get("pantalla") or ""
+            if len([w for w in re.findall(r"[A-Za-z']+", pan) if w.upper() not in UNIDADES]) < 2:
+                err.append(f"texto de pantalla «{pan}» = solo una cifra: no dice qué está en juego. Usa 2-4 palabras que "
+                           "abran la pregunta («ONE TABLE. FOREVER.», «FREE DIAMONDS?», «LIGHTER THAN WATER»)")
+            if len(L) > 1 and re.match(r"^(but |then |and )?(he|his|him)\b", L[1]["texto"], re.I):
+                err.append(f"línea {L[1]['id']}: «he/his» sin haber nombrado a Dummy; nómbralo en la frase 2")
         if n1 > 14:
             err.append(f"gancho de {n1} palabras (≈{n1 / PAL_S:.1f} s): en Shorts máx. 14 (≈ 2-3 s hablando)")
         esc, ac = l1.get("escena", ""), l1.get("accion", "")

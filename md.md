@@ -249,6 +249,13 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-19 — Paso 1 «OK, sigue al Paso 2». Paso 3: eligió **«Largos v2 y miniaturas»** (los 7 largos; los Shorts no).
 - 2026-12-19 — «Avísame cuando estén renderizados y los reviso, pásamelos aquí»: los vídeos para revisar se le envían en el chat (archivo), no solo el enlace.
 - 2026-12-19 — **«Aprobar los v2»**: aprueba el contenido de los 7 largos v2 (702-721) tal cual. Confirmado: **subir 1 v2 por sábado a las 19:00 desde el 26-dic** (702, 703, 707, 708, 715, 716, 721 → 26-dic … 6-feb) y **poner cada original en OCULTO** cuando salga su v2 (data/v2.json + ocultar.yml).
+- 2026-12-20 — **«Los últimos 3 vídeos publicados no han ido bien. El objetivo es que MÁS DEL 90 % de los que ven nuestros
+  vídeos se queden. Arregla, añade o haz lo que haga falta.»** (está harto de repetirlo). Hecho: diagnóstico 20-dic
+  (docs/jaula-1000.md §9): 041-043 en 742-868 vistas; desde los Shorts de 20 s el visto baja a 41-49 %. Causa con datos:
+  abrir con «Dummy is…» = 46 % de media; hablar al espectador / regla del mundo = 53 % y los 3 mejores (57-65 %); texto
+  grande con solo una cifra. Reglas nuevas (ERROR) en gancho.py para Shorts ≥ 048 y _v2; _v2 de los Shorts de hoy
+  (744, 745, 747) con el arranque nuevo, pendientes de su OK para sustituir a 044/045/047. Dicho con datos: 90 % visto
+  no lo tiene casi ningún Short; el listón que rompe la jaula es ≥ 70-75 %.
 ## Decisiones tomadas
 - 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 047 nuca en el agujero negro (23:00; el 046 rayos del volcán se descartó: escena de noche demasiado oscura y arreglarla exige tocar la animación), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
@@ -344,6 +351,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **744/745/747 (_v2 de los Shorts del 20-dic)**: revisar render, pasárselos al usuario y, solo con su OK, sustituir a
+      044 (12:00 UTC), 045 (18:00) y 047 (22:00) en YouTube. A las 24-48 h comparar `visto_pct` con 041-043.
+- [ ] Preguntar al usuario (toca animación, regla 1): fotograma 0 del plano gancho sale un plano lejano/lavado (043), y en
+      los arranques Dummy sale de espaldas o con casco sin cara que se lea (036, 042).
 - [ ] **Largos v2 programados** (1 por sábado 19:00): 702 26-dic, 703 2-ene, 707 9-ene, 708 16-ene, 715 23-ene,
       716 30-ene, 721 6-feb. ocultar.yml (sáb 19:37 y 22:37) pone el original en oculto cuando su v2 es público:
       comprobar el 26-dic que ocultó 002 (_2fqxX6_ajk). El largo nuevo «del sáb 26» queda sustituido por el 702.
@@ -431,6 +442,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-20 — Diagnóstico nuevo, §9 en docs/jaula-1000.md, reglas §9 en gancho.py y PLANTILLA, guiones 744/745/747 (_v2 de 044/045/047, voz copiada de las frases que no cambian) lanzados a producir.
 - 2026-12-20 — «Sí»: programar 044 (13:00), 045 (19:00) y 047 (23:00) del dom 20.
 - 2026-12-19 — Shorts del dom 20 producidos y revisados: 044 diamantes, 045 dentro del tornado, 047 nuca agujero negro (046 descartado por oscuro). Pendientes de su OK para programarlos (13:00, 19:00, 23:00).
 - 2026-12-19 — v2 aprobados y subidos en programado (publicados.json sin duplicados): 702 GxhjbvVyNSM, 703 e3qdGodjWNQ,

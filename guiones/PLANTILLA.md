@@ -43,6 +43,10 @@ cuando de verdad les toca decir algo, nunca se le quitan frases al narrador). Un
 - [ ] `python3 herramientas/gancho.py <guion>.json` en OK (sin ERROR): primer plano en plena acción, frase 1 ≤ 14 palabras sin «This is…»,
       texto en pantalla ≤ 4 palabras, sin contexto en los segundos 3–6, giro cada ≤ 14 s, 25–40 s, bucle. Largos: título ≤ 50,
       la frase 1 confirma el título, nada de «last time» en los primeros 30 s
+- [ ] **Shorts (20-dic, docs/jaula-1000.md §9):** la frase 1 NO empieza por «Dummy…»: habla al espectador («If you… /
+      Near a black hole, you…») o da la regla del mundo («At this school, your…»); Dummy entra en la frase 2. Texto grande
+      = 2-4 palabras con lo que está en juego («FREE DIAMONDS?»), nunca solo una cifra. Escena de la frase 1 con la CARA
+      de Dummy visible (no de espaldas ni de lejos).
 - [ ] Si el Short sale de un largo: `"relacionado": "<guion del largo>"` (y en Studio, «Vídeo relacionado»)
 - [ ] `python3 herramientas/repeticion.py` sin avisos
 - [ ] Acción física cada 2–3 s, reacción facial en cada giro

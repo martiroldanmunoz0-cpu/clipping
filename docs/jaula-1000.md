@@ -198,6 +198,38 @@ viejos no vuelven a crecer. Público: 25 % de 13-17 años y 37 % de las vistas e
 Con ~1.000 vistas por Short y 3 al día salen ~270.000 en 90 días. Sin un Short que se escape del grupo de prueba no se
 llega antes de febrero, por mucho que se suba: el número de Shorts no rompe la jaula, la rompe uno que destaque.
 
+## 9. Lo que de verdad separa un 46 % de un 65 % visto (datos del 20 dic. 2026)
+Diagnóstico del 20-dic, 25 Shorts con más de 500 vistas. Los Shorts cortos (19-25 s, desde el 14-dic) se ven casi
+enteros (70-92 % del vídeo), pero **se deslizan más**: 41-49 % visto frente a 50-65 % antes. El problema sigue siendo el
+segundo 0-1, y no es la duración ni el tema: es **cómo empieza la frase y qué dice el texto grande**.
+
+| Primera frase | Shorts | visto vs. deslizado (media) |
+|---|---|---|
+| Empieza por «Dummy is / Dummy just…» (3.ª persona, personaje que nadie conoce) | 17 | **46,5 %** |
+| Habla al espectador o da una regla de su mundo | 8 | 52,8 % — y los 3 mejores del canal |
+
+Los 3 mejores: 014 «At this school, **your** first lunch table is **your** table. Forever.» (65 %), 013 «In this town,
+everyone owns a brainrot…» (60 %), 006 «Saturn would float in **your** bathtub.» (57 %). Los peores: 025, 030, 032, 010
+(36-41 %), todos «Dummy is…». Texto grande: los mejores dicen **lo que está en juego con palabras** («ONE TABLE.
+FOREVER.», «LOCK YOUR BASE», «LIGHTER THAN WATER»); los peores, **una cifra suelta** («-50°C», «100 MPH ICE», «-4 KM»).
+En los fotogramas 0-1 de 036, 042 y 043 Dummy sale de espaldas o con el casco: no hay cara que se lea; en 014 la cara
+llorando ocupa medio cuadro.
+
+**Reglas nuevas en `gancho.py` (ERROR, Shorts del 048 en adelante y _v2):**
+1. La frase 1 **no empieza por el personaje** (Dummy / el profesor / Otto / Bolt).
+2. La frase 1 **habla al espectador** («you / your») o da **una regla del mundo** («In this town… / At this school…»).
+   Dummy entra en la frase 2 («But Dummy can't take any…»): el espectador ve en Dummy lo que le pasaría a él.
+3. El **texto de pantalla** de la frase 1 tiene **al menos 2 palabras** que no sean unidades: dice qué está en juego o
+   abre una pregunta («FREE DIAMONDS?», «LOOK UP», «NO MIRROR»), nunca solo una cifra.
+4. La frase 2 no usa «he/his» sin nombrar a Dummy antes.
+
+**Sobre el 90 %:** ningún Short del canal ha pasado del 66 % y los Shorts que se hacen virales suelen estar en el
+70-85 % visto. El 90 % es el objetivo, pero el listón que rompe la jaula es **≥ 70-75 %**. Lo que sí puede pasar del 90 %
+es el **% del vídeo que se ve** (ya 70-92 % con Shorts de 20 s; con bucle, > 100 %).
+
+**Prueba:** 744, 745 y 747 (_v2 de los Shorts del 20-dic, misma animación y voz, solo cambian el arranque y el texto
+grande). Medir `visto_pct` a las 24-48 h contra 041-043 (mismo formato con el arranque viejo).
+
 ## Fuentes
 - vidIQ — Shorts algorithm 2026: https://vidiq.com/es/blog/post/youtube-shorts-algorithm/
 - vidIQ Research (jul. 2026), primeros 10 vídeos: https://vidiq.com/research/youtube-first-10-videos-study/

@@ -1,0 +1,80 @@
+{
+  "titulo": "If you got sucked into a tornado, look up",
+  "tipo": "short",
+  "motor": "tornado",
+  "relacionado": "016-tornado",
+  "formato": "que-pasaria-si",
+  "idioma": "en",
+  "descripcion": "What's inside a tornado? People who saw one pass right over them described a hollow tube with lightning flashing inside. A crash test dummy gets pulled in to look. The full tornado test is on the channel.",
+  "tags": [
+    "inside a tornado",
+    "what's inside a tornado",
+    "tornado",
+    "will keller tornado",
+    "science",
+    "3d animation",
+    "dummy tries it"
+  ],
+  "busquedas": [
+    "what's inside a tornado",
+    "inside of a tornado",
+    "what if you got sucked into a tornado"
+  ],
+  "fuentes": [
+    "NOAA, Tornado basics — https://www.nssl.noaa.gov/education/svrwx101/tornadoes/",
+    "Will Keller's account (1928), Monthly Weather Review — https://en.wikipedia.org/wiki/Tornado#Appearance"
+  ],
+  "pregunta": "Would you look up? 👇",
+  "gancho": "If you got sucked into a tornado, this is what you'd see above you.",
+  "pantalla_gancho": "LOOK UP",
+  "lineas": [
+    {
+      "id": "01",
+      "emo": "tension",
+      "escena": "dentro",
+      "accion": "rayos",
+      "viento": 260,
+      "pantalla": "LOOK UP",
+      "insertos": false,
+      "texto": "If you got sucked into a tornado, this is what you'd see above you."
+    },
+    {
+      "id": "02",
+      "emo": "sorpresa",
+      "escena": "dentro",
+      "accion": "rayos",
+      "viento": 260,
+      "insertos": false,
+      "texto": "But it isn't chaos in there. The middle is hollow, and almost quiet."
+    },
+    {
+      "id": "03",
+      "emo": "misterio",
+      "escena": "dentro",
+      "accion": "rayos",
+      "viento": 260,
+      "pantalla": "800 M",
+      "insertos": false,
+      "texto": "Then Dummy sees it. A tube half a mile high, full of lightning."
+    },
+    {
+      "id": "04",
+      "emo": "revelacion",
+      "escena": "dentro",
+      "accion": "rayos",
+      "viento": 260,
+      "insertos": false,
+      "texto": "A Kansas farmer saw exactly this from below. And he lived."
+    },
+    {
+      "id": "05",
+      "emo": "humor",
+      "escena": "dentro",
+      "accion": "rayos",
+      "viento": 260,
+      "insertos": false,
+      "texto": "Dummy is still in there, waving at the lightning. So remember,"
+    }
+  ],
+  "v2_de": "045-dentro-del-tornado"
+}
