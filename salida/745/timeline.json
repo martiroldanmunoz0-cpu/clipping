@@ -1,0 +1,68 @@
+{
+ "titulo": "If you got sucked into a tornado, look up",
+ "total": 21.295,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "pantalla": "LOOK UP",
+   "insertos": false,
+   "texto": "If you got sucked into a tornado, this is what you'd see above you.",
+   "inicio": 0.05,
+   "fin": 3.602,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "insertos": false,
+   "texto": "But it isn't chaos in there. The middle is hollow, and almost quiet.",
+   "inicio": 3.822,
+   "fin": 8.126,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "misterio",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "pantalla": "800 M",
+   "insertos": false,
+   "texto": "Then Dummy sees it. A tube half a mile high, full of lightning.",
+   "inicio": 8.346,
+   "fin": 12.569,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "insertos": false,
+   "texto": "A Kansas farmer saw exactly this from below. And he lived.",
+   "inicio": 12.789,
+   "fin": 17.021,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "dentro",
+   "accion": "rayos",
+   "viento": 260,
+   "insertos": false,
+   "texto": "Dummy is still in there, waving at the lightning. So remember,",
+   "inicio": 17.241,
+   "fin": 20.475,
+   "voz": "propia"
+  }
+ ]
+}
