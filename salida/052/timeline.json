@@ -5,10 +5,12 @@
   {
    "id": "01",
    "emo": "tension",
-   "escena": "centro",
+   "escena": "tunel",
    "pantalla": "NO BOTTOM?",
    "insertos": false,
    "texto": "If you fell to the center of the Earth, you'd float.",
+   "accion": "caer",
+   "capa": "corteza",
    "inicio": 0.05,
    "fin": 2.897,
    "voz": "propia"
@@ -50,9 +52,11 @@
   {
    "id": "05",
    "emo": "humor",
-   "escena": "centro",
+   "escena": "tunel",
    "insertos": false,
    "texto": "Dummy is floating and melting at the same time. Because",
+   "accion": "caer",
+   "capa": "corteza",
    "inicio": 15.296,
    "fin": 18.709,
    "voz": "propia"
