@@ -1,0 +1,72 @@
+{
+ "titulo": "At the center of the Earth, you'd float",
+ "tipo": "short",
+ "motor": "tierra",
+ "relacionado": "002-centro-de-la-tierra",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "At the exact center of the Earth, the planet's mass pulls on you equally from every direction, so the pulls cancel out and you'd be weightless. The bad news: the inner core is about 5,200 °C, roughly as hot as the surface of the Sun (USGS). A crash test dummy makes it down there. The full trip through the Earth is on the channel.",
+ "tags": [
+  "center of the earth",
+  "gravity at the center of the earth",
+  "earth's core",
+  "what if you fell to the center of the earth",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what is gravity at the center of the earth",
+  "would you float at the center of the earth",
+  "how hot is the earth's core"
+ ],
+ "fuentes": [
+  "USGS, The Interior of the Earth — https://pubs.usgs.gov/gip/interior/",
+  "NASA, Earth's inner core — https://science.nasa.gov/earth/"
+ ],
+ "pregunta": "Would you go down there? 👇",
+ "gancho": "If you fell to the center of the Earth, you'd float.",
+ "pantalla_gancho": "NO BOTTOM?",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "centro",
+   "pantalla": "NO BOTTOM?",
+   "insertos": false,
+   "texto": "If you fell to the center of the Earth, you'd float."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "centro",
+   "insertos": false,
+   "texto": "Dummy made it. But the whole planet is pulling on him from every side."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "tunel",
+   "accion": "flotar",
+   "capa": "nucleoext",
+   "insertos": false,
+   "texto": "Then all those pulls cancel out, and he weighs nothing."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "tunel",
+   "accion": "derretir",
+   "capa": "nucleoext",
+   "insertos": false,
+   "texto": "The bad news: it's about as hot down here as the surface of the Sun."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "centro",
+   "insertos": false,
+   "texto": "Dummy is floating and melting at the same time. Because"
+  }
+ ]
+}

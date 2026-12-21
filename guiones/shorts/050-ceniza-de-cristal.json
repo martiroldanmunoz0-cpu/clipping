@@ -1,0 +1,72 @@
+{
+ "titulo": "Don't breathe volcanic ash. It's glass.",
+ "tipo": "short",
+ "motor": "volcan",
+ "relacionado": "008-volcan",
+ "formato": "mito-o-verdad",
+ "idioma": "en",
+ "descripcion": "Volcanic ash isn't soft like campfire ash: it's tiny pieces of rock and volcanic glass, hard and sharp, and it doesn't dissolve in water. It irritates eyes and lungs, and a few centimeters of wet ash can be heavy enough to collapse a roof (USGS). A crash test dummy walks through an ashfall. The full volcano test is on the channel.",
+ "tags": [
+  "volcanic ash",
+  "what is volcanic ash made of",
+  "volcano",
+  "ashfall",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what is volcanic ash made of",
+  "is volcanic ash glass",
+  "is volcanic ash dangerous to breathe"
+ ],
+ "fuentes": [
+  "USGS Volcano Hazards Program, Volcanic ash — https://www.usgs.gov/programs/VHP/volcanic-ash-impacts-mitigation"
+ ],
+ "pregunta": "Did you know it was glass? 👇",
+ "gancho": "If a volcano erupts near you, don't breathe the grey snow. It's glass.",
+ "pantalla_gancho": "NOT SNOW",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "ceniza",
+   "accion": "caer",
+   "pantalla": "NOT SNOW",
+   "insertos": false,
+   "texto": "If a volcano erupts near you, don't breathe the grey snow. It's glass."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "ceniza",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Dummy thinks it's ash, like from a campfire. But nothing here burned."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "ceniza",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "But it's rock blasted into tiny shards of glass, sharp enough to hurt your lungs."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "ceniza",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Then it piles up. A few centimeters of it can crush a roof."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "ceniza",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "Dummy tried to build a snowman with it. It cut his gloves. So remember,"
+  }
+ ]
+}

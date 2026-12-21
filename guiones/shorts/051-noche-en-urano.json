@@ -1,0 +1,77 @@
+{
+ "titulo": "On Uranus, your night lasts 42 years",
+ "tipo": "short",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "Uranus is tipped about 98 degrees on its side, so each pole gets around 42 years of sunlight followed by 42 years of darkness (NASA). Its atmosphere is also the coldest of any planet, about −224 °C. A crash test dummy waits for sunrise. Every planet is in the full video on the channel.",
+ "tags": [
+  "uranus",
+  "uranus 42 years night",
+  "uranus tilt",
+  "coldest planet",
+  "space",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "how long is a night on uranus",
+  "why is uranus tilted",
+  "coldest planet in the solar system"
+ ],
+ "fuentes": [
+  "NASA Science, Uranus facts — https://science.nasa.gov/uranus/facts/"
+ ],
+ "pregunta": "Which planet next? 👇",
+ "gancho": "At the pole of Uranus, your night would last forty-two years.",
+ "pantalla_gancho": "WAIT 42 YEARS",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "pantalla": "WAIT 42 YEARS",
+   "insertos": false,
+   "texto": "At the pole of Uranus, your night would last forty-two years."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "Dummy lands there at sunset. But the Sun won't rise again until he's ancient."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "Uranus is tipped on its side, so each pole gets forty-two years of dark."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "But it's also the coldest air of any planet. Minus two hundred and twenty degrees."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "Dummy is frozen solid, still waiting for morning. And"
+  }
+ ]
+}

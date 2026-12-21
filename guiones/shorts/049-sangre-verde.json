@@ -1,0 +1,78 @@
+{
+ "titulo": "Underwater, your blood looks green",
+ "tipo": "short",
+ "motor": "oceano",
+ "relacionado": "015-fondo-del-oceano",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "Water absorbs red light first. A few meters down most of it is gone, so red things look grey, brown or even green, including blood. That's also why many deep-sea animals are red: down there, red is invisible. A crash test dummy takes a red flag underwater to see. The full trip to the bottom of the ocean is on the channel.",
+ "tags": [
+  "blood underwater",
+  "why blood looks green underwater",
+  "light in the ocean",
+  "deep sea",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "why does blood look green underwater",
+  "what color is blood underwater",
+  "why are deep sea animals red"
+ ],
+ "fuentes": [
+  "NOAA Ocean Exploration, Light in the ocean — https://oceanexplorer.noaa.gov/",
+  "NOAA, Why are so many deep-sea animals red? — https://oceanservice.noaa.gov/"
+ ],
+ "pregunta": "Would you still dive? 👇",
+ "gancho": "If you cut your finger ten meters underwater, your blood would look green.",
+ "pantalla_gancho": "WRONG COLOR?",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "rojo",
+   "prof": 12,
+   "pantalla": "WRONG COLOR?",
+   "insertos": false,
+   "texto": "If you cut your finger ten meters underwater, your blood would look green."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "rojo",
+   "prof": 12,
+   "insertos": false,
+   "texto": "Dummy takes a red flag down to check. But at ten meters, it's already grey."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "buzo",
+   "prof": 40,
+   "insertos": false,
+   "texto": "Water eats red light first. A few meters down, almost all of it is gone."
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Then he sees why deep sea animals are red. Down here, red means invisible."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "rojo",
+   "prof": 12,
+   "insertos": false,
+   "texto": "Dummy just wants his colors back. Because"
+  }
+ ]
+}
