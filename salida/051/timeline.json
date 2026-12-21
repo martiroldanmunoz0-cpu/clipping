@@ -1,0 +1,67 @@
+{
+ "titulo": "On Uranus, your night lasts 42 years",
+ "total": 22.964,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "pantalla": "WAIT 42 YEARS",
+   "insertos": false,
+   "texto": "At the pole of Uranus, your night would last forty-two years.",
+   "inicio": 0.05,
+   "fin": 4.488,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "Dummy lands there at sunset. But the Sun won't rise again until he's ancient.",
+   "inicio": 4.708,
+   "fin": 8.542,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "Uranus is tipped on its side, so each pole gets forty-two years of dark.",
+   "inicio": 8.762,
+   "fin": 13.17,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "But it's also the coldest air of any planet. Minus two hundred and twenty degrees.",
+   "inicio": 13.39,
+   "fin": 17.858,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "nubes",
+   "accion": "congelar",
+   "planeta": "urano",
+   "insertos": false,
+   "texto": "Dummy is frozen solid, still waiting for morning. And",
+   "inicio": 18.078,
+   "fin": 22.144,
+   "voz": "propia"
+  }
+ ]
+}

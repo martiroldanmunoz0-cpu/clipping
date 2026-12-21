@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  92%  118 Hz  grave 4%  timbre 2.0 dB  238s  «And at the pole of Uranus, your night would last 42 years.»
+02  100%  110 Hz  grave 2%  timbre 1.7 dB  130s  «Dummy lands there at sunset, but the sun won't rise again until he's ancient.»
+03  93%  108 Hz  grave 7%  timbre 2.2 dB  366s  «Uranus is tipped on its side, so each pole gets 42 years of dark.»
+04  81%  120 Hz  grave 0%  timbre 1.0 dB  261s  «But it's also the coldest air of any planet minus 220 degrees»
+05  100%  105 Hz  grave 8%  timbre 2.2 dB  493s  «Dummy is frozen solid, still waiting for morning. And...»
