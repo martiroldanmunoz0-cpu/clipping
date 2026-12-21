@@ -1,0 +1,67 @@
+{
+ "titulo": "Underwater, your blood looks green",
+ "total": 20.811,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "rojo",
+   "prof": 12,
+   "pantalla": "WRONG COLOR?",
+   "insertos": false,
+   "texto": "If you cut your finger ten meters underwater, your blood would look green.",
+   "inicio": 0.05,
+   "fin": 3.433,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "rojo",
+   "prof": 12,
+   "insertos": false,
+   "texto": "Dummy takes a red flag down to check. But at ten meters, it's already grey.",
+   "inicio": 3.653,
+   "fin": 8.087,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "buzo",
+   "prof": 40,
+   "insertos": false,
+   "texto": "Water eats red light first. A few meters down, almost all of it is gone.",
+   "inicio": 8.307,
+   "fin": 12.53,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "misterio",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Then he sees why deep sea animals are red. Down here, red means invisible.",
+   "inicio": 12.75,
+   "fin": 17.326,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "rojo",
+   "prof": 12,
+   "insertos": false,
+   "texto": "Dummy just wants his colors back. Because",
+   "inicio": 17.546,
+   "fin": 19.991,
+   "voz": "propia"
+  }
+ ]
+}
