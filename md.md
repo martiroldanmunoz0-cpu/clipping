@@ -259,6 +259,8 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-20 — **«Cambiar los 3 Shorts»** (044/045/047 → 744/745/747). Respondió a las 20:06 España: 044 y 045 ya eran
   públicos, así que solo se cambia el 047 por el 747 (23:00); 744 y 745 quedan sin publicar a la espera de lo que decida.
 - 2026-12-20 — **744 y 745: guardarlos SIN publicar** (no subirlos; son casi iguales a 044/045 ya públicos).
+- 2026-12-21 — «Revisa si los vídeos están yendo bien o no; si hay que cambiar algo más, cámbialo. **Haz los vídeos
+  nuevos y sube vídeos para hoy y mañana**» (permiso expreso para publicar los Shorts del 21 y 22-dic).
 ## Decisiones tomadas
 - 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 047 nuca en el agujero negro (23:00; el 046 rayos del volcán se descartó: escena de noche demasiado oscura y arreglarla exige tocar la animación), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
