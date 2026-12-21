@@ -447,6 +447,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-21 — Diagnóstico (Analytics llega con 2-3 días de retraso: último día con datos = 18-dic): 036-040 siguen en
+  45-55 % visto (arranque viejo). Vistas: 045 = 1.462 en 20 h (el mejor de la semana), 044 = 1.035, 043 = 546. 747 aún sin
+  datos. Shorts nuevos con las reglas §9: 048 tornado te lanza, 049 sangre verde, 050 ceniza de cristal, 051 noche en Urano,
+  052 flotar en el centro → hoy 19:00/23:00 y mañana 13:00/19:00/23:00 España. Branch: fusionado main (calendario con 747).
 - 2026-12-20 — 047 (B_2Hra1qGVM) borrado de YouTube y 747 programado hoy 23:00 España: https://youtube.com/shorts/XB6SsJNKBLc. Ojo: en main, data/publicados.json aún lista el 047 (eliminar.yml guardó solo en esta rama). 744/745 sin publicar.
 - 2026-12-20 — 744, 745 y 747 renderizados (Release video-<guion>) y enviados al usuario; 747 línea 03 rehecha (131 Hz → 100 Hz). Esperando su OK para cambiar 044/045/047 en YouTube.
 - 2026-12-20 — Diagnóstico nuevo, §9 en docs/jaula-1000.md, reglas §9 en gancho.py y PLANTILLA, guiones 744/745/747 (_v2 de 044/045/047, voz copiada de las frases que no cambian) lanzados a producir.
