@@ -1,0 +1,62 @@
+{
+ "titulo": "Don't breathe volcanic ash. It's glass.",
+ "total": 22.373,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "ceniza",
+   "accion": "caer",
+   "pantalla": "NOT SNOW",
+   "insertos": false,
+   "texto": "If a volcano erupts near you, don't breathe the grey snow. It's glass.",
+   "inicio": 0.05,
+   "fin": 4.56,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "ceniza",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Dummy thinks it's ash, like from a campfire. But nothing here burned.",
+   "inicio": 4.78,
+   "fin": 8.63,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "ceniza",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "But it's rock blasted into tiny shards of glass, sharp enough to hurt your lungs.",
+   "inicio": 8.85,
+   "fin": 12.995,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "ceniza",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Then it piles up. A few centimeters of it can crush a roof.",
+   "inicio": 13.215,
+   "fin": 16.306,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "ceniza",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "Dummy tried to build a snowman with it. It cut his gloves. So remember,",
+   "inicio": 16.526,
+   "fin": 21.553,
+   "voz": "propia"
+  }
+ ]
+}
