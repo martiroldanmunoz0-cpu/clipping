@@ -1,0 +1,61 @@
+{
+ "titulo": "At the center of the Earth, you'd float",
+ "total": 19.529,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "centro",
+   "pantalla": "NO BOTTOM?",
+   "insertos": false,
+   "texto": "If you fell to the center of the Earth, you'd float.",
+   "inicio": 0.05,
+   "fin": 2.897,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "centro",
+   "insertos": false,
+   "texto": "Dummy made it. But the whole planet is pulling on him from every side.",
+   "inicio": 3.117,
+   "fin": 7.219,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "tunel",
+   "accion": "flotar",
+   "capa": "nucleoext",
+   "insertos": false,
+   "texto": "Then all those pulls cancel out, and he weighs nothing.",
+   "inicio": 7.439,
+   "fin": 10.636,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "tunel",
+   "accion": "derretir",
+   "capa": "nucleoext",
+   "insertos": false,
+   "texto": "The bad news: it's about as hot down here as the surface of the Sun.",
+   "inicio": 10.856,
+   "fin": 15.076,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "centro",
+   "insertos": false,
+   "texto": "Dummy is floating and melting at the same time. Because",
+   "inicio": 15.296,
+   "fin": 18.709,
+   "voz": "propia"
+  }
+ ]
+}

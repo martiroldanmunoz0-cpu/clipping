@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  109 Hz  grave 4%  timbre 1.5 dB  383s  «If you fell to the center of the earth, you'd float.»
+02  100%  118 Hz  grave 0%  timbre 2.1 dB  52s  «Dummy made it, but the whole planet is pulling on him from every side»
+03  90%  115 Hz  grave 1%  timbre 1.4 dB  357s  «Then, all those poles cancel out and he weighs nothing.»
+04  100%  111 Hz  grave 0%  timbre 1.4 dB  349s  «The bad news? It's about as hot down here as the surface of the sun.»
+05  100%  120 Hz  grave 10%  timbre 2.0 dB  50s  «Dummy is floating and melting at the same time because»
