@@ -25,14 +25,14 @@
  ],
  "pregunta": "Did you know it was glass? 👇",
  "gancho": "If a volcano erupts near you, don't breathe the grey cloud. It's glass.",
- "pantalla_gancho": "NOT SNOW",
+ "pantalla_gancho": "GLASS CLOUD",
  "lineas": [
   {
    "id": "01",
    "emo": "tension",
    "escena": "piroclastico",
    "accion": "huir",
-   "pantalla": "NOT SNOW",
+   "pantalla": "GLASS CLOUD",
    "insertos": false,
    "texto": "If a volcano erupts near you, don't breathe the grey cloud. It's glass."
   },
@@ -42,7 +42,7 @@
    "escena": "ceniza",
    "accion": "mirar",
    "insertos": false,
-   "texto": "Dummy thinks it's just ash, like from a campfire. But nothing here burned."
+   "texto": "Dummy thinks it's just ash, like from a campfire. But nothing here is burning."
   },
   {
    "id": "03",
