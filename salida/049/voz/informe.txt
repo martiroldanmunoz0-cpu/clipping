@@ -13,8 +13,8 @@
 
 
 
-01  100%  124 Hz  grave 0%  timbre 2.4 dB  286s  «If you cut your finger 10 meters underwater, your blood would look green.»
-02  94%  96 Hz  grave 9%  timbre 1.7 dB  80s  «Dummy takes a red flag down to check, but at 10 meters, it's already gray.»
-03  100%  117 Hz  grave 2%  timbre 1.5 dB  104s  «Water eats red light first. A few meters down, almost all of it is gone.»
-04  100%  113 Hz  grave 1%  timbre 2.4 dB  182s  «Then he sees why deep sea animals are red. Down here, red means invisible.»
-05  86%  TONO DISTINTO  112 Hz  grave 14%  timbre 1.7 dB  221s  «dummy just wants his colors back»
+
+
+
+02  100%  119 Hz  grave 0%  timbre 1.2 dB  175s  «Dummy takes a red flag down to check, but at 10 meters, the red is gone.»
+05  100%  TONO DISTINTO  129 Hz  grave 0%  timbre 2.0 dB  1489s  «So, Dummy just wants his colors back because...»

@@ -1,6 +1,6 @@
 {
  "titulo": "Underwater, your blood looks green",
- "total": 20.811,
+ "total": 20.421,
  "lineas": [
   {
    "id": "01",
@@ -22,9 +22,9 @@
    "accion": "rojo",
    "prof": 12,
    "insertos": false,
-   "texto": "Dummy takes a red flag down to check. But at ten meters, it's already grey.",
+   "texto": "Dummy takes a red flag down to check. But at ten meters, the red is gone.",
    "inicio": 3.653,
-   "fin": 8.087,
+   "fin": 7.674,
    "voz": "propia"
   },
   {
@@ -35,8 +35,8 @@
    "prof": 40,
    "insertos": false,
    "texto": "Water eats red light first. A few meters down, almost all of it is gone.",
-   "inicio": 8.307,
-   "fin": 12.53,
+   "inicio": 7.894,
+   "fin": 12.117,
    "voz": "propia"
   },
   {
@@ -47,8 +47,8 @@
    "prof": 1000,
    "insertos": false,
    "texto": "Then he sees why deep sea animals are red. Down here, red means invisible.",
-   "inicio": 12.75,
-   "fin": 17.326,
+   "inicio": 12.337,
+   "fin": 16.914,
    "voz": "propia"
   },
   {
@@ -58,9 +58,9 @@
    "accion": "rojo",
    "prof": 12,
    "insertos": false,
-   "texto": "Dummy just wants his colors back. Because",
-   "inicio": 17.546,
-   "fin": 19.991,
+   "texto": "So Dummy just wants his colors back. Because",
+   "inicio": 17.134,
+   "fin": 19.601,
    "voz": "propia"
   }
  ]
