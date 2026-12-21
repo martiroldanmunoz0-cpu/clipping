@@ -1,13 +1,13 @@
 {
- "fecha": "2026-12-20T07:43:20.282325+00:00",
+ "fecha": "2026-12-21T14:21:27.368840+00:00",
  "canal": {
   "id": "UC9YC184PXBWApDlt3JnGYTA",
   "titulo": "Dummy Tries It.",
   "estadisticas": {
-   "viewCount": "33615",
-   "subscriberCount": "38",
+   "viewCount": "36540",
+   "subscriberCount": "41",
    "hiddenSubscriberCount": false,
-   "videoCount": "41"
+   "videoCount": "44"
   },
   "status": {
    "privacyStatus": "public",
@@ -29,7 +29,7 @@
    "duracion": "PT44S",
    "publicado": "2026-12-02T19:15:25Z",
    "estadisticas": {
-    "viewCount": "1364",
+    "viewCount": "1365",
     "likeCount": "22",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -254,7 +254,7 @@
    "duracion": "PT1M12S",
    "publicado": "2026-12-07T18:00:03Z",
    "estadisticas": {
-    "viewCount": "91",
+    "viewCount": "92",
     "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -274,7 +274,7 @@
    "duracion": "PT1M4S",
    "publicado": "2026-12-06T20:00:11Z",
    "estadisticas": {
-    "viewCount": "1427",
+    "viewCount": "1434",
     "likeCount": "16",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -323,7 +323,7 @@
    "duracion": "PT1M1S",
    "publicado": "2026-12-08T12:00:23Z",
    "estadisticas": {
-    "viewCount": "1244",
+    "viewCount": "1251",
     "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -392,7 +392,7 @@
    "duracion": "PT37S",
    "publicado": "2026-12-10T22:00:18Z",
    "estadisticas": {
-    "viewCount": "1226",
+    "viewCount": "1227",
     "likeCount": "16",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -412,7 +412,7 @@
    "duracion": "PT35S",
    "publicado": "2026-12-11T12:00:37Z",
    "estadisticas": {
-    "viewCount": "1268",
+    "viewCount": "1270",
     "likeCount": "11",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -539,7 +539,7 @@
    "duracion": "PT45S",
    "publicado": "2026-12-12T15:00:26Z",
    "estadisticas": {
-    "viewCount": "1024",
+    "viewCount": "1025",
     "likeCount": "15",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -721,7 +721,7 @@
    "duracion": "PT21S",
    "publicado": "2026-12-16T22:00:24Z",
    "estadisticas": {
-    "viewCount": "1209",
+    "viewCount": "1214",
     "likeCount": "9",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -748,7 +748,7 @@
    "duracion": "PT21S",
    "publicado": "2026-12-16T18:00:02Z",
    "estadisticas": {
-    "viewCount": "1044",
+    "viewCount": "1048",
     "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -775,14 +775,13 @@
    "duracion": "PT23S",
    "publicado": "2026-12-17T12:00:00Z",
    "estadisticas": {
-    "viewCount": "988",
+    "viewCount": "989",
     "likeCount": "16",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "Would you look inside? 👇",
    "comentarios": [
     "Would you look inside? 👇"
    ],
@@ -803,14 +802,13 @@
    "duracion": "PT22S",
    "publicado": "2026-12-17T18:00:36Z",
    "estadisticas": {
-    "viewCount": "793",
+    "viewCount": "796",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "How deep would you dig? 👇",
    "comentarios": [
     "How deep would you dig? 👇"
    ],
@@ -831,14 +829,13 @@
    "duracion": "PT25S",
    "publicado": "2026-12-17T22:00:18Z",
    "estadisticas": {
-    "viewCount": "1050",
+    "viewCount": "1056",
     "likeCount": "10",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "Window or aisle? 👇",
    "comentarios": [
     "Window or aisle? 👇"
    ],
@@ -859,14 +856,13 @@
    "duracion": "PT21S",
    "publicado": "2026-12-18T12:00:02Z",
    "estadisticas": {
-    "viewCount": "1020",
+    "viewCount": "1024",
     "likeCount": "10",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "Myth or true? 👇",
    "comentarios": [
     "Myth or true? 👇"
    ],
@@ -887,14 +883,13 @@
    "duracion": "PT19S",
    "publicado": "2026-12-18T18:00:24Z",
    "estadisticas": {
-    "viewCount": "958",
+    "viewCount": "1072",
     "likeCount": "6",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "Would you go to Mars? 👇",
    "comentarios": [
     "Would you go to Mars? 👇"
    ],
@@ -915,14 +910,13 @@
    "duracion": "PT20S",
    "publicado": "2026-12-18T22:00:19Z",
    "estadisticas": {
-    "viewCount": "820",
-    "likeCount": "4",
+    "viewCount": "996",
+    "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "Would you run or hide? 👇",
    "comentarios": [
     "Would you run or hide? 👇"
    ],
@@ -943,14 +937,13 @@
    "duracion": "PT20S",
    "publicado": "2026-12-19T12:00:06Z",
    "estadisticas": {
-    "viewCount": "742",
-    "likeCount": "5",
+    "viewCount": "764",
+    "likeCount": "6",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "Would you turn your light off? 👇",
    "comentarios": [
     "Would you turn your light off? 👇"
    ],
@@ -971,14 +964,13 @@
    "duracion": "PT19S",
    "publicado": "2026-12-19T18:00:09Z",
    "estadisticas": {
-    "viewCount": "868",
+    "viewCount": "987",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "2"
    },
    "problemas": [],
-   "pregunta_publicada": "Hot or cold: which would you pick? 👇",
    "comentarios": [
     "Hot or cold: which would you pick? 👇",
     "You"
@@ -1000,15 +992,16 @@
    "duracion": "PT19S",
    "publicado": "2026-12-19T22:00:23Z",
    "estadisticas": {
-    "viewCount": "320",
-    "likeCount": "2",
+    "viewCount": "546",
+    "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "1"
    },
    "problemas": [],
-   "pregunta_publicada": "Which planet next? 👇",
-   "comentarios": [],
+   "comentarios": [
+    "Which planet next? 👇"
+   ],
    "votos": {
     "A": 0,
     "B": 0
@@ -1068,61 +1061,57 @@
    "guion": "044-diamantes-bajo-tierra",
    "video_id": "mNcrwQGFoKU",
    "titulo": "Diamonds are made 150 km under your feet",
-   "privacidad": "private",
-   "publishAt": "2026-12-20T12:00:00Z",
+   "privacidad": "public",
+   "publishAt": null,
    "uploadStatus": "processed",
    "madeForKids": false,
    "embeddable": true,
    "duracion": "PT21S",
-   "publicado": "2026-12-20T06:37:38Z",
+   "publicado": "2026-12-20T12:00:24Z",
    "estadisticas": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "1035",
+    "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "1"
    },
-   "problemas": []
+   "problemas": [],
+   "pregunta_publicada": "What should Dummy dig for next? 👇",
+   "comentarios": [
+    "What should Dummy dig for next? 👇"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "guion": "045-dentro-del-tornado",
    "video_id": "XO1PZtX5YxY",
    "titulo": "The inside of a tornado is hollow",
-   "privacidad": "private",
-   "publishAt": "2026-12-20T18:00:00Z",
+   "privacidad": "public",
+   "publishAt": null,
    "uploadStatus": "processed",
    "madeForKids": false,
    "embeddable": true,
    "duracion": "PT22S",
-   "publicado": "2026-12-20T06:40:15Z",
+   "publicado": "2026-12-20T18:00:28Z",
    "estadisticas": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "1462",
+    "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "1"
    },
-   "problemas": []
-  },
-  {
-   "guion": "047-nuca-agujero-negro",
-   "video_id": "B_2Hra1qGVM",
-   "titulo": "Near a black hole, you see the back of your head",
-   "privacidad": "private",
-   "publishAt": "2026-12-20T22:00:00Z",
-   "uploadStatus": "processed",
-   "madeForKids": false,
-   "embeddable": true,
-   "duracion": "PT21S",
-   "publicado": "2026-12-20T06:43:03Z",
-   "estadisticas": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
-    "favoriteCount": "0",
-    "commentCount": "0"
-   },
-   "problemas": []
+   "problemas": [],
+   "pregunta_publicada": "Would you look up? 👇",
+   "comentarios": [
+    "Would you look up? 👇"
+   ],
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   }
  ],
  "listas": [
@@ -1170,7 +1159,6 @@
   "721-agujero-negro_v2 → What If… Science (Dummy Tries It)",
   "044-diamantes-bajo-tierra → What If… Science (Dummy Tries It)",
   "045-dentro-del-tornado → What If… Science (Dummy Tries It)",
-  "047-nuca-agujero-negro → What If… Science (Dummy Tries It)",
   "013-in-this-town-brainrot → In This Town… (Brainrot Series)",
   "012-primer-dia-parte-1 → Dummy's First Day At Work",
   "014-chico-nuevo-parte-1 → Dummy Is The New Kid (Vote What Happens Next)",
@@ -1181,6 +1169,17 @@
  "analitica": {
   "por_video": [
    {
+    "video": "UiFEKCW9ebc",
+    "views": 1424,
+    "engagedViews": 930,
+    "estimatedMinutesWatched": 474,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 42.98,
+    "likes": 16,
+    "shares": 0,
+    "subscribersGained": 3
+   },
+   {
     "video": "nBbQJ8WQ-gc",
     "views": 1423,
     "engagedViews": 849,
@@ -1190,17 +1189,6 @@
     "likes": 21,
     "shares": 0,
     "subscribersGained": 4
-   },
-   {
-    "video": "UiFEKCW9ebc",
-    "views": 1418,
-    "engagedViews": 926,
-    "estimatedMinutesWatched": 472,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 43.03,
-    "likes": 16,
-    "shares": 0,
-    "subscribersGained": 3
    },
    {
     "video": "qu0-EyDrp8U",
@@ -1259,22 +1247,22 @@
    },
    {
     "video": "sZBBflHp9KA",
-    "views": 1242,
-    "engagedViews": 443,
+    "views": 1243,
+    "engagedViews": 444,
     "estimatedMinutesWatched": 190,
     "averageViewDuration": 22,
-    "averageViewPercentage": 58.89,
+    "averageViewPercentage": 58.81000000000001,
     "likes": 11,
     "shares": 0,
     "subscribersGained": 0
    },
    {
     "video": "Et3_heYEdCo",
-    "views": 1238,
-    "engagedViews": 659,
+    "views": 1242,
+    "engagedViews": 661,
     "estimatedMinutesWatched": 367,
     "averageViewDuration": 30,
-    "averageViewPercentage": 50.27,
+    "averageViewPercentage": 50.22,
     "likes": 12,
     "shares": 0,
     "subscribersGained": 2
@@ -1292,7 +1280,7 @@
    },
    {
     "video": "6Iq8QHcVbao",
-    "views": 1185,
+    "views": 1187,
     "engagedViews": 575,
     "estimatedMinutesWatched": 166,
     "averageViewDuration": 14,
@@ -1307,36 +1295,36 @@
     "engagedViews": 658,
     "estimatedMinutesWatched": 282,
     "averageViewDuration": 24,
-    "averageViewPercentage": 66.84,
+    "averageViewPercentage": 66.97,
     "likes": 23,
     "shares": 0,
     "subscribersGained": 1
    },
    {
-    "video": "tbbHGxV7ftM",
-    "views": 1137,
-    "engagedViews": 466,
-    "estimatedMinutesWatched": 133,
-    "averageViewDuration": 14,
-    "averageViewPercentage": 76.31,
-    "likes": 15,
-    "shares": 0,
-    "subscribersGained": 2
-   },
-   {
     "video": "hC4BfqyGWD8",
-    "views": 1136,
-    "engagedViews": 470,
+    "views": 1138,
+    "engagedViews": 471,
     "estimatedMinutesWatched": 198,
     "averageViewDuration": 21,
-    "averageViewPercentage": 59.260000000000005,
+    "averageViewPercentage": 59.150000000000006,
     "likes": 33,
     "shares": 0,
     "subscribersGained": 6
    },
    {
+    "video": "tbbHGxV7ftM",
+    "views": 1131,
+    "engagedViews": 465,
+    "estimatedMinutesWatched": 133,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 76.26,
+    "likes": 15,
+    "shares": 0,
+    "subscribersGained": 2
+   },
+   {
     "video": "i_ahDXBvzGY",
-    "views": 1107,
+    "views": 1108,
     "engagedViews": 550,
     "estimatedMinutesWatched": 232,
     "averageViewDuration": 22,
@@ -1347,47 +1335,58 @@
    },
    {
     "video": "85wXCwbIn14",
-    "views": 1068,
-    "engagedViews": 456,
+    "views": 1070,
+    "engagedViews": 457,
     "estimatedMinutesWatched": 136,
     "averageViewDuration": 15,
-    "averageViewPercentage": 76.39,
+    "averageViewPercentage": 76.38,
     "likes": 12,
     "shares": 1,
     "subscribersGained": 2
    },
    {
-    "video": "asLcep3P63o",
-    "views": 1033,
-    "engagedViews": 484,
-    "estimatedMinutesWatched": 135,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 63.99,
-    "likes": 11,
+    "video": "oi_q0ahOeAw",
+    "views": 1046,
+    "engagedViews": 551,
+    "estimatedMinutesWatched": 246,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 94.44,
+    "likes": 10,
     "shares": 0,
-    "subscribersGained": 1
+    "subscribersGained": 0
    },
    {
-    "video": "nfzq5lw7c7E",
-    "views": 1023,
-    "engagedViews": 440,
-    "estimatedMinutesWatched": 137,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 72.68,
-    "likes": 14,
+    "video": "asLcep3P63o",
+    "views": 1045,
+    "engagedViews": 485,
+    "estimatedMinutesWatched": 140,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 65.31,
+    "likes": 12,
     "shares": 0,
     "subscribersGained": 1
    },
    {
     "video": "0qjMCDF7Xhk",
-    "views": 1021,
-    "engagedViews": 468,
+    "views": 1024,
+    "engagedViews": 469,
     "estimatedMinutesWatched": 173,
     "averageViewDuration": 18,
-    "averageViewPercentage": 41.96,
+    "averageViewPercentage": 41.89,
     "likes": 15,
     "shares": 0,
     "subscribersGained": 3
+   },
+   {
+    "video": "nfzq5lw7c7E",
+    "views": 1024,
+    "engagedViews": 440,
+    "estimatedMinutesWatched": 138,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 72.68,
+    "likes": 14,
+    "shares": 0,
+    "subscribersGained": 1
    },
    {
     "video": "52TP16h1WHM",
@@ -1402,47 +1401,69 @@
    },
    {
     "video": "PVLxeEJJw0k",
-    "views": 1009,
+    "views": 1010,
     "engagedViews": 414,
     "estimatedMinutesWatched": 129,
     "averageViewDuration": 15,
-    "averageViewPercentage": 75.8,
+    "averageViewPercentage": 75.87,
     "likes": 12,
     "shares": 0,
     "subscribersGained": 2
    },
    {
-    "video": "oi_q0ahOeAw",
-    "views": 890,
-    "engagedViews": 468,
-    "estimatedMinutesWatched": 206,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 91.99,
-    "likes": 9,
+    "video": "yJtpS01h9no",
+    "views": 1005,
+    "engagedViews": 532,
+    "estimatedMinutesWatched": 145,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 71.08,
+    "likes": 10,
     "shares": 0,
     "subscribersGained": 0
    },
    {
     "video": "AGX4ZIlR2w8",
-    "views": 857,
-    "engagedViews": 402,
-    "estimatedMinutesWatched": 127,
+    "views": 990,
+    "engagedViews": 461,
+    "estimatedMinutesWatched": 146,
     "averageViewDuration": 16,
-    "averageViewPercentage": 71.89,
-    "likes": 15,
+    "averageViewPercentage": 71.61,
+    "likes": 16,
     "shares": 0,
     "subscribersGained": 2
    },
    {
+    "video": "b5hH09HhnZo",
+    "views": 954,
+    "engagedViews": 525,
+    "estimatedMinutesWatched": 154,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 80.58,
+    "likes": 6,
+    "shares": 0,
+    "subscribersGained": 0
+   },
+   {
     "video": "1xsam_F4AQc",
-    "views": 782,
-    "engagedViews": 353,
+    "views": 787,
+    "engagedViews": 356,
     "estimatedMinutesWatched": 116,
     "averageViewDuration": 17,
-    "averageViewPercentage": 79.76,
+    "averageViewPercentage": 79.51,
     "likes": 5,
     "shares": 0,
     "subscribersGained": 0
+   },
+   {
+    "video": "oVNuT9gBDb4",
+    "views": 774,
+    "engagedViews": 362,
+    "estimatedMinutesWatched": 96,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 64.89,
+    "likes": 4,
+    "shares": 0,
+    "subscribersGained": 1
    },
    {
     "video": "uooDmz9laNA",
@@ -1468,11 +1489,11 @@
    },
    {
     "video": "zZkvWH8bJh4",
-    "views": 266,
-    "engagedViews": 73,
+    "views": 269,
+    "engagedViews": 74,
     "estimatedMinutesWatched": 34,
     "averageViewDuration": 23,
-    "averageViewPercentage": 36.49,
+    "averageViewPercentage": 36.37,
     "likes": 2,
     "shares": 0,
     "subscribersGained": 2
@@ -1490,22 +1511,22 @@
    },
    {
     "video": "XW1KZ9DAIiM",
-    "views": 56,
-    "engagedViews": 45,
-    "estimatedMinutesWatched": 63,
+    "views": 58,
+    "engagedViews": 46,
+    "estimatedMinutesWatched": 64,
     "averageViewDuration": 78,
-    "averageViewPercentage": 16.15,
+    "averageViewPercentage": 16.05,
     "likes": 0,
     "shares": 0,
     "subscribersGained": 0
    },
    {
     "video": "vo4sYBogJto",
-    "views": 25,
-    "engagedViews": 20,
-    "estimatedMinutesWatched": 28,
-    "averageViewDuration": 75,
-    "averageViewPercentage": 14.78,
+    "views": 27,
+    "engagedViews": 21,
+    "estimatedMinutesWatched": 29,
+    "averageViewDuration": 72,
+    "averageViewPercentage": 14.12,
     "likes": 0,
     "shares": 0,
     "subscribersGained": 0
@@ -1567,15 +1588,15 @@
    }
   ],
   "visto_vs_deslizado": {
-   "013-in-this-town-brainrot": {
-    "vistas": 1423,
-    "visto_pct": 60,
+   "014-chico-nuevo-parte-1": {
+    "vistas": 1424,
+    "visto_pct": 65,
     "objetivo": 70,
     "ok": false
    },
-   "014-chico-nuevo-parte-1": {
-    "vistas": 1418,
-    "visto_pct": 65,
+   "013-in-this-town-brainrot": {
+    "vistas": 1423,
+    "visto_pct": 60,
     "objetivo": 70,
     "ok": false
    },
@@ -1610,13 +1631,13 @@
     "ok": false
    },
    "025-centro-tierra-trailer": {
-    "vistas": 1242,
+    "vistas": 1243,
     "visto_pct": 36,
     "objetivo": 70,
     "ok": false
    },
    "017-chico-nuevo-parte-2": {
-    "vistas": 1238,
+    "vistas": 1242,
     "visto_pct": 53,
     "objetivo": 70,
     "ok": false
@@ -1628,8 +1649,8 @@
     "ok": false
    },
    "035-caer-en-jupiter": {
-    "vistas": 1185,
-    "visto_pct": 49,
+    "vistas": 1187,
+    "visto_pct": 48,
     "objetivo": 70,
     "ok": false
    },
@@ -1639,45 +1660,51 @@
     "objetivo": 70,
     "ok": false
    },
-   "032-lava-lenta": {
-    "vistas": 1137,
+   "010-salto-desde-el-espacio": {
+    "vistas": 1138,
     "visto_pct": 41,
     "objetivo": 70,
     "ok": false
    },
-   "010-salto-desde-el-espacio": {
-    "vistas": 1136,
+   "032-lava-lenta": {
+    "vistas": 1131,
     "visto_pct": 41,
     "objetivo": 70,
     "ok": false
    },
    "026-planetas-trailer": {
-    "vistas": 1107,
+    "vistas": 1108,
     "visto_pct": 50,
     "objetivo": 70,
     "ok": false
    },
    "031-dia-en-venus": {
-    "vistas": 1068,
+    "vistas": 1070,
     "visto_pct": 43,
+    "objetivo": 70,
+    "ok": false
+   },
+   "036-junto-al-avion": {
+    "vistas": 1046,
+    "visto_pct": 53,
     "objetivo": 70,
     "ok": false
    },
    "038-paja-tornado": {
-    "vistas": 1033,
-    "visto_pct": 47,
-    "objetivo": 70,
-    "ok": false
-   },
-   "033-vaso-que-encoge": {
-    "vistas": 1023,
-    "visto_pct": 43,
+    "vistas": 1045,
+    "visto_pct": 46,
     "objetivo": 70,
     "ok": false
    },
    "019-chico-nuevo-parte-3": {
-    "vistas": 1021,
+    "vistas": 1024,
     "visto_pct": 46,
+    "objetivo": 70,
+    "ok": false
+   },
+   "033-vaso-que-encoge": {
+    "vistas": 1024,
+    "visto_pct": 43,
     "objetivo": 70,
     "ok": false
    },
@@ -1688,26 +1715,38 @@
     "ok": false
    },
    "030-granizo": {
-    "vistas": 1009,
+    "vistas": 1010,
     "visto_pct": 41,
     "objetivo": 70,
     "ok": false
    },
-   "036-junto-al-avion": {
-    "vistas": 890,
+   "009-flotar-en-lava": {
+    "vistas": 1005,
     "visto_pct": 53,
     "objetivo": 70,
     "ok": false
    },
    "037-agujero-negro-lento": {
-    "vistas": 857,
+    "vistas": 990,
     "visto_pct": 47,
     "objetivo": 70,
     "ok": false
    },
+   "039-hervir-en-marte": {
+    "vistas": 954,
+    "visto_pct": 55,
+    "objetivo": 70,
+    "ok": false
+   },
    "034-tunel-caliente": {
-    "vistas": 782,
+    "vistas": 787,
     "visto_pct": 45,
+    "objetivo": 70,
+    "ok": false
+   },
+   "040-camioneta-tornado": {
+    "vistas": 774,
+    "visto_pct": 47,
     "objetivo": 70,
     "ok": false
    },
@@ -1724,8 +1763,8 @@
     "ok": false
    },
    "018-in-this-town-brainrot-parte-2": {
-    "vistas": 266,
-    "visto_pct": 27,
+    "vistas": 269,
+    "visto_pct": 28,
     "objetivo": 70,
     "ok": false
    },
@@ -1736,14 +1775,14 @@
     "ok": false
    },
    "007-caida-desde-el-espacio": {
-    "vistas": 56,
-    "visto_pct": 80,
+    "vistas": 58,
+    "visto_pct": 79,
     "objetivo": 70,
     "ok": true
    },
    "003-todos-los-planetas": {
-    "vistas": 25,
-    "visto_pct": 80,
+    "vistas": 27,
+    "visto_pct": 78,
     "objetivo": 70,
     "ok": true
    },
@@ -1793,27 +1832,27 @@
    },
    {
     "insightTrafficSourceType": "YT_CHANNEL",
-    "views": 137,
+    "views": 139,
     "engagedViews": 65,
     "averageViewDuration": 29
    },
    {
     "insightTrafficSourceType": "YT_SEARCH",
-    "views": 1074,
-    "engagedViews": 520,
-    "averageViewDuration": 24
+    "views": 1244,
+    "engagedViews": 595,
+    "averageViewDuration": 23
    },
    {
     "insightTrafficSourceType": "RELATED_VIDEO",
-    "views": 71,
-    "engagedViews": 63,
-    "averageViewDuration": 69
+    "views": 75,
+    "engagedViews": 65,
+    "averageViewDuration": 68
    },
    {
     "insightTrafficSourceType": "YT_OTHER_PAGE",
-    "views": 77,
-    "engagedViews": 45,
-    "averageViewDuration": 14
+    "views": 87,
+    "engagedViews": 52,
+    "averageViewDuration": 15
    },
    {
     "insightTrafficSourceType": "EXT_URL",
@@ -1823,9 +1862,9 @@
    },
    {
     "insightTrafficSourceType": "SHORTS",
-    "views": 27518,
-    "engagedViews": 13352,
-    "averageViewDuration": 23
+    "views": 30386,
+    "engagedViews": 14843,
+    "averageViewDuration": 22
    },
    {
     "insightTrafficSourceType": "SOUND_PAGE",
@@ -1837,17 +1876,17 @@
   "pais": [
    {
     "country": "US",
-    "views": 18799,
-    "averageViewDuration": 22
+    "views": 21332,
+    "averageViewDuration": 21
    },
    {
     "country": "PH",
-    "views": 1818,
-    "averageViewDuration": 25
+    "views": 1940,
+    "averageViewDuration": 24
    },
    {
     "country": "GB",
-    "views": 1116,
+    "views": 1156,
     "averageViewDuration": 32
    },
    {
@@ -1862,8 +1901,8 @@
    },
    {
     "country": "CA",
-    "views": 342,
-    "averageViewDuration": 46
+    "views": 367,
+    "averageViewDuration": 44
    },
    {
     "country": "ZA",
@@ -1872,13 +1911,13 @@
    },
    {
     "country": "AU",
-    "views": 266,
-    "averageViewDuration": 25
+    "views": 291,
+    "averageViewDuration": 24
    },
    {
     "country": "DE",
-    "views": 203,
-    "averageViewDuration": 53
+    "views": 220,
+    "averageViewDuration": 48
    },
    {
     "country": "MY",
@@ -1889,25 +1928,25 @@
   "dispositivo": [
    {
     "deviceType": "DESKTOP",
-    "views": 814
+    "views": 912
    },
    {
     "deviceType": "TV",
-    "views": 3986
+    "views": 4735
    },
    {
     "deviceType": "MOBILE",
-    "views": 18479
+    "views": 20113
    },
    {
     "deviceType": "TABLET",
-    "views": 5558
+    "views": 6124
    }
   ],
   "edad": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 27.1
+    "viewerPercentage": 27.4
    },
    {
     "ageGroup": "age18-24",
@@ -1915,15 +1954,15 @@
    },
    {
     "ageGroup": "age25-34",
-    "viewerPercentage": 26.7
+    "viewerPercentage": 26.6
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 26.9
+    "viewerPercentage": 26.8
    },
    {
     "ageGroup": "age45-54",
-    "viewerPercentage": 9.6
+    "viewerPercentage": 9.5
    },
    {
     "ageGroup": "age55-64",
@@ -1937,28 +1976,28 @@
   "sexo": [
    {
     "gender": "female",
-    "viewerPercentage": 35.5
+    "viewerPercentage": 35.1
    },
    {
     "gender": "male",
-    "viewerPercentage": 64.5
+    "viewerPercentage": 64.9
    }
   ],
   "suscrito": [
    {
     "subscribedStatus": "UNSUBSCRIBED",
-    "views": 28849,
-    "engagedViews": 14041,
-    "averageViewDuration": 23
+    "views": 31901,
+    "engagedViews": 15616,
+    "averageViewDuration": 22
    },
    {
     "subscribedStatus": "SUBSCRIBED",
-    "views": 43,
+    "views": 45,
     "engagedViews": 15,
     "averageViewDuration": 25
    }
   ],
-  "dispositivo_por_video": "error: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-20&metrics=views&dimensions=video%2CdeviceType&sort=-views&",
+  "dispositivo_por_video": "error: <HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-21&metrics=views&dimensions=video%2CdeviceType&sort=-views&",
   "por_dia": [
    {
     "day": "2026-12-02",
@@ -2074,7 +2113,7 @@
    },
    {
     "day": "2026-12-16",
-    "views": 3276,
+    "views": 3274,
     "engagedViews": 1493,
     "shares": 1,
     "likes": 32,
@@ -2087,6 +2126,14 @@
     "shares": 0,
     "likes": 35,
     "subscribersGained": 2
+   },
+   {
+    "day": "2026-12-18",
+    "views": 3075,
+    "engagedViews": 1580,
+    "shares": 0,
+    "likes": 23,
+    "subscribersGained": 1
    }
   ],
   "retencion": {
@@ -2196,102 +2243,102 @@
    "003-todos-los-planetas": [
     {
      "t": 0.01,
-     "quedan": 1.05,
-     "vs_similares": 0.378
+     "quedan": 1.048,
+     "vs_similares": 0.369
     },
     {
      "t": 0.06,
-     "quedan": 0.6,
-     "vs_similares": 0.219
+     "quedan": 0.571,
+     "vs_similares": 0.208
     },
     {
      "t": 0.11,
-     "quedan": 0.5,
-     "vs_similares": 0.125
+     "quedan": 0.476,
+     "vs_similares": 0.121
     },
     {
      "t": 0.16,
-     "quedan": 0.3,
+     "quedan": 0.286,
      "vs_similares": 0.061
     },
     {
      "t": 0.21,
-     "quedan": 0.2,
+     "quedan": 0.191,
      "vs_similares": 0.049
     },
     {
      "t": 0.26,
-     "quedan": 0.15,
-     "vs_similares": 0.049
+     "quedan": 0.143,
+     "vs_similares": 0.05
     },
     {
      "t": 0.31,
-     "quedan": 0.1,
+     "quedan": 0.143,
      "vs_similares": 0.05
     },
     {
      "t": 0.36,
-     "quedan": 0.1,
+     "quedan": 0.095,
      "vs_similares": 0.05
     },
     {
      "t": 0.41,
-     "quedan": 0.1,
+     "quedan": 0.095,
      "vs_similares": 0.049
     },
     {
      "t": 0.46,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.049
     },
     {
      "t": 0.51,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.05
     },
     {
      "t": 0.56,
-     "quedan": 0.05,
-     "vs_similares": 0.106
+     "quedan": 0.048,
+     "vs_similares": 0.105
     },
     {
      "t": 0.61,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.304
     },
     {
      "t": 0.66,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.425
     },
     {
      "t": 0.71,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.448
     },
     {
      "t": 0.76,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.45
     },
     {
      "t": 0.81,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.43
     },
     {
      "t": 0.86,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.328
     },
     {
      "t": 0.91,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.157
     },
     {
      "t": 0.96,
-     "quedan": 0.05,
+     "quedan": 0.048,
      "vs_similares": 0.473
     }
    ],
@@ -2503,102 +2550,102 @@
     {
      "t": 0.01,
      "quedan": 1,
-     "vs_similares": 0.23
+     "vs_similares": 0.229
     },
     {
      "t": 0.06,
-     "quedan": 0.444,
-     "vs_similares": 0.112
+     "quedan": 0.435,
+     "vs_similares": 0.109
     },
     {
      "t": 0.11,
-     "quedan": 0.333,
-     "vs_similares": 0.123
+     "quedan": 0.326,
+     "vs_similares": 0.122
     },
     {
      "t": 0.16,
-     "quedan": 0.311,
-     "vs_similares": 0.134
+     "quedan": 0.304,
+     "vs_similares": 0.14
     },
     {
      "t": 0.21,
-     "quedan": 0.289,
-     "vs_similares": 0.119
+     "quedan": 0.283,
+     "vs_similares": 0.134
     },
     {
      "t": 0.26,
-     "quedan": 0.2,
-     "vs_similares": 0.078
+     "quedan": 0.217,
+     "vs_similares": 0.094
     },
     {
      "t": 0.31,
-     "quedan": 0.178,
-     "vs_similares": 0.053
+     "quedan": 0.196,
+     "vs_similares": 0.062
     },
     {
      "t": 0.36,
-     "quedan": 0.178,
+     "quedan": 0.196,
      "vs_similares": 0.049
     },
     {
      "t": 0.41,
-     "quedan": 0.089,
+     "quedan": 0.087,
      "vs_similares": 0.049
     },
     {
      "t": 0.46,
-     "quedan": 0.089,
-     "vs_similares": 0.076
+     "quedan": 0.087,
+     "vs_similares": 0.071
     },
     {
      "t": 0.51,
-     "quedan": 0.089,
-     "vs_similares": 0.193
+     "quedan": 0.087,
+     "vs_similares": 0.157
     },
     {
      "t": 0.56,
-     "quedan": 0.089,
-     "vs_similares": 0.179
+     "quedan": 0.109,
+     "vs_similares": 0.136
     },
     {
      "t": 0.61,
-     "quedan": 0.089,
-     "vs_similares": 0.094
+     "quedan": 0.087,
+     "vs_similares": 0.076
     },
     {
      "t": 0.66,
-     "quedan": 0.067,
-     "vs_similares": 0.092
+     "quedan": 0.065,
+     "vs_similares": 0.088
     },
     {
      "t": 0.71,
-     "quedan": 0.067,
-     "vs_similares": 0.24
+     "quedan": 0.065,
+     "vs_similares": 0.313
     },
     {
      "t": 0.76,
-     "quedan": 0.067,
-     "vs_similares": 0.494
+     "quedan": 0.065,
+     "vs_similares": 0.501
     },
     {
      "t": 0.81,
-     "quedan": 0.067,
-     "vs_similares": 0.549
+     "quedan": 0.087,
+     "vs_similares": 0.55
     },
     {
      "t": 0.86,
-     "quedan": 0.089,
-     "vs_similares": 0.488
+     "quedan": 0.087,
+     "vs_similares": 0.514
     },
     {
      "t": 0.91,
-     "quedan": 0.111,
-     "vs_similares": 0.481
+     "quedan": 0.13,
+     "vs_similares": 0.477
     },
     {
      "t": 0.96,
-     "quedan": 0.044,
-     "vs_similares": 0.219
+     "quedan": 0.043,
+     "vs_similares": 0.214
     }
    ],
    "008-volcan": [],
@@ -2707,7 +2754,7 @@
    "010-salto-desde-el-espacio": [
     {
      "t": 0.01,
-     "quedan": 1.37,
+     "quedan": 1.369,
      "vs_similares": 0.589
     },
     {
@@ -2722,87 +2769,87 @@
     },
     {
      "t": 0.16,
-     "quedan": 0.94,
-     "vs_similares": 0.348
+     "quedan": 0.938,
+     "vs_similares": 0.347
     },
     {
      "t": 0.21,
-     "quedan": 0.775,
+     "quedan": 0.773,
      "vs_similares": 0.343
     },
     {
      "t": 0.26,
-     "quedan": 0.674,
+     "quedan": 0.673,
      "vs_similares": 0.353
     },
     {
      "t": 0.31,
-     "quedan": 0.613,
+     "quedan": 0.611,
      "vs_similares": 0.369
     },
     {
      "t": 0.36,
-     "quedan": 0.587,
-     "vs_similares": 0.385
+     "quedan": 0.586,
+     "vs_similares": 0.384
     },
     {
      "t": 0.41,
-     "quedan": 0.534,
-     "vs_similares": 0.402
+     "quedan": 0.533,
+     "vs_similares": 0.401
     },
     {
      "t": 0.46,
-     "quedan": 0.498,
+     "quedan": 0.497,
      "vs_similares": 0.421
     },
     {
      "t": 0.51,
-     "quedan": 0.468,
+     "quedan": 0.467,
      "vs_similares": 0.448
     },
     {
      "t": 0.56,
-     "quedan": 0.464,
-     "vs_similares": 0.499
+     "quedan": 0.463,
+     "vs_similares": 0.498
     },
     {
      "t": 0.61,
-     "quedan": 0.453,
+     "quedan": 0.452,
      "vs_similares": 0.589
     },
     {
      "t": 0.66,
-     "quedan": 0.436,
+     "quedan": 0.435,
      "vs_similares": 0.706
     },
     {
      "t": 0.71,
-     "quedan": 0.419,
+     "quedan": 0.418,
      "vs_similares": 0.795
     },
     {
      "t": 0.76,
-     "quedan": 0.413,
+     "quedan": 0.412,
      "vs_similares": 0.844
     },
     {
      "t": 0.81,
-     "quedan": 0.404,
+     "quedan": 0.403,
      "vs_similares": 0.87
     },
     {
      "t": 0.86,
-     "quedan": 0.4,
+     "quedan": 0.399,
      "vs_similares": 0.884
     },
     {
      "t": 0.91,
-     "quedan": 0.394,
+     "quedan": 0.393,
      "vs_similares": 0.898
     },
     {
      "t": 0.96,
-     "quedan": 0.381,
+     "quedan": 0.38,
      "vs_similares": 0.922
     }
    ],
@@ -3014,47 +3061,47 @@
     {
      "t": 0.01,
      "quedan": 1.132,
-     "vs_similares": 0.492
+     "vs_similares": 0.493
     },
     {
      "t": 0.06,
-     "quedan": 1.093,
-     "vs_similares": 0.318
+     "quedan": 1.091,
+     "vs_similares": 0.319
     },
     {
      "t": 0.11,
-     "quedan": 0.929,
+     "quedan": 0.927,
      "vs_similares": 0.289
     },
     {
      "t": 0.16,
-     "quedan": 0.773,
+     "quedan": 0.771,
      "vs_similares": 0.296
     },
     {
      "t": 0.21,
-     "quedan": 0.625,
+     "quedan": 0.624,
      "vs_similares": 0.316
     },
     {
      "t": 0.26,
-     "quedan": 0.539,
-     "vs_similares": 0.337
+     "quedan": 0.538,
+     "vs_similares": 0.336
     },
     {
      "t": 0.31,
-     "quedan": 0.471,
+     "quedan": 0.47,
      "vs_similares": 0.354
     },
     {
      "t": 0.36,
-     "quedan": 0.434,
-     "vs_similares": 0.374
+     "quedan": 0.433,
+     "vs_similares": 0.373
     },
     {
      "t": 0.41,
-     "quedan": 0.378,
-     "vs_similares": 0.396
+     "quedan": 0.377,
+     "vs_similares": 0.395
     },
     {
      "t": 0.46,
@@ -3064,17 +3111,17 @@
     {
      "t": 0.51,
      "quedan": 0.323,
-     "vs_similares": 0.436
+     "vs_similares": 0.435
     },
     {
      "t": 0.56,
-     "quedan": 0.307,
-     "vs_similares": 0.456
+     "quedan": 0.306,
+     "vs_similares": 0.455
     },
     {
      "t": 0.61,
      "quedan": 0.279,
-     "vs_similares": 0.491
+     "vs_similares": 0.492
     },
     {
      "t": 0.66,
@@ -3084,44 +3131,44 @@
     {
      "t": 0.71,
      "quedan": 0.241,
-     "vs_similares": 0.624
+     "vs_similares": 0.625
     },
     {
      "t": 0.76,
      "quedan": 0.232,
-     "vs_similares": 0.683
+     "vs_similares": 0.684
     },
     {
      "t": 0.81,
      "quedan": 0.223,
-     "vs_similares": 0.734
+     "vs_similares": 0.735
     },
     {
      "t": 0.86,
      "quedan": 0.215,
-     "vs_similares": 0.749
+     "vs_similares": 0.75
     },
     {
      "t": 0.91,
      "quedan": 0.207,
-     "vs_similares": 0.735
+     "vs_similares": 0.736
     },
     {
      "t": 0.96,
      "quedan": 0.187,
-     "vs_similares": 0.727
+     "vs_similares": 0.728
     }
    ],
    "015-fondo-del-oceano": [],
    "017-chico-nuevo-parte-2": [
     {
      "t": 0.01,
-     "quedan": 1.24,
+     "quedan": 1.239,
      "vs_similares": 0.592
     },
     {
      "t": 0.06,
-     "quedan": 1.161,
+     "quedan": 1.16,
      "vs_similares": 0.428
     },
     {
@@ -3131,87 +3178,87 @@
     },
     {
      "t": 0.16,
-     "quedan": 0.742,
-     "vs_similares": 0.44
+     "quedan": 0.743,
+     "vs_similares": 0.439
     },
     {
      "t": 0.21,
-     "quedan": 0.63,
+     "quedan": 0.631,
      "vs_similares": 0.453
     },
     {
      "t": 0.26,
-     "quedan": 0.558,
-     "vs_similares": 0.468
+     "quedan": 0.56,
+     "vs_similares": 0.467
     },
     {
      "t": 0.31,
      "quedan": 0.507,
-     "vs_similares": 0.487
+     "vs_similares": 0.486
     },
     {
      "t": 0.36,
      "quedan": 0.463,
-     "vs_similares": 0.503
+     "vs_similares": 0.502
     },
     {
      "t": 0.41,
      "quedan": 0.445,
-     "vs_similares": 0.528
+     "vs_similares": 0.526
     },
     {
      "t": 0.46,
-     "quedan": 0.431,
-     "vs_similares": 0.559
+     "quedan": 0.43,
+     "vs_similares": 0.556
     },
     {
      "t": 0.51,
-     "quedan": 0.416,
-     "vs_similares": 0.593
+     "quedan": 0.415,
+     "vs_similares": 0.59
     },
     {
      "t": 0.56,
-     "quedan": 0.402,
-     "vs_similares": 0.64
+     "quedan": 0.401,
+     "vs_similares": 0.637
     },
     {
      "t": 0.61,
-     "quedan": 0.381,
-     "vs_similares": 0.699
+     "quedan": 0.38,
+     "vs_similares": 0.697
     },
     {
      "t": 0.66,
-     "quedan": 0.369,
-     "vs_similares": 0.756
+     "quedan": 0.368,
+     "vs_similares": 0.755
     },
     {
      "t": 0.71,
-     "quedan": 0.36,
+     "quedan": 0.359,
      "vs_similares": 0.794
     },
     {
      "t": 0.76,
-     "quedan": 0.347,
+     "quedan": 0.346,
      "vs_similares": 0.818
     },
     {
      "t": 0.81,
-     "quedan": 0.335,
+     "quedan": 0.334,
      "vs_similares": 0.83
     },
     {
      "t": 0.86,
-     "quedan": 0.329,
+     "quedan": 0.328,
      "vs_similares": 0.811
     },
     {
      "t": 0.91,
-     "quedan": 0.317,
+     "quedan": 0.316,
      "vs_similares": 0.78
     },
     {
      "t": 0.96,
-     "quedan": 0.279,
+     "quedan": 0.278,
      "vs_similares": 0.755
     }
    ],
@@ -3219,102 +3266,102 @@
    "018-in-this-town-brainrot-parte-2": [
     {
      "t": 0.01,
-     "quedan": 1.097,
-     "vs_similares": 0.454
+     "quedan": 1.096,
+     "vs_similares": 0.451
     },
     {
      "t": 0.06,
-     "quedan": 1.056,
-     "vs_similares": 0.295
+     "quedan": 1.055,
+     "vs_similares": 0.292
     },
     {
      "t": 0.11,
-     "quedan": 0.944,
-     "vs_similares": 0.328
+     "quedan": 0.945,
+     "vs_similares": 0.324
     },
     {
      "t": 0.16,
-     "quedan": 0.597,
-     "vs_similares": 0.36
+     "quedan": 0.603,
+     "vs_similares": 0.356
     },
     {
      "t": 0.21,
-     "quedan": 0.5,
-     "vs_similares": 0.403
+     "quedan": 0.507,
+     "vs_similares": 0.399
     },
     {
      "t": 0.26,
-     "quedan": 0.417,
-     "vs_similares": 0.438
+     "quedan": 0.425,
+     "vs_similares": 0.435
     },
     {
      "t": 0.31,
-     "quedan": 0.347,
-     "vs_similares": 0.457
+     "quedan": 0.343,
+     "vs_similares": 0.455
     },
     {
      "t": 0.36,
-     "quedan": 0.333,
-     "vs_similares": 0.438
+     "quedan": 0.329,
+     "vs_similares": 0.435
     },
     {
      "t": 0.41,
-     "quedan": 0.278,
-     "vs_similares": 0.391
+     "quedan": 0.274,
+     "vs_similares": 0.386
     },
     {
      "t": 0.46,
-     "quedan": 0.264,
-     "vs_similares": 0.411
+     "quedan": 0.26,
+     "vs_similares": 0.404
     },
     {
      "t": 0.51,
-     "quedan": 0.264,
-     "vs_similares": 0.476
+     "quedan": 0.26,
+     "vs_similares": 0.469
     },
     {
      "t": 0.56,
-     "quedan": 0.236,
-     "vs_similares": 0.51
+     "quedan": 0.233,
+     "vs_similares": 0.506
     },
     {
      "t": 0.61,
-     "quedan": 0.222,
-     "vs_similares": 0.545
+     "quedan": 0.219,
+     "vs_similares": 0.544
     },
     {
      "t": 0.66,
-     "quedan": 0.222,
-     "vs_similares": 0.591
+     "quedan": 0.219,
+     "vs_similares": 0.59
     },
     {
      "t": 0.71,
-     "quedan": 0.222,
+     "quedan": 0.219,
      "vs_similares": 0.594
     },
     {
      "t": 0.76,
-     "quedan": 0.208,
+     "quedan": 0.206,
      "vs_similares": 0.56
     },
     {
      "t": 0.81,
-     "quedan": 0.208,
+     "quedan": 0.206,
      "vs_similares": 0.506
     },
     {
      "t": 0.86,
-     "quedan": 0.208,
+     "quedan": 0.206,
      "vs_similares": 0.479
     },
     {
      "t": 0.91,
-     "quedan": 0.167,
+     "quedan": 0.164,
      "vs_similares": 0.484
     },
     {
      "t": 0.96,
-     "quedan": 0.125,
+     "quedan": 0.123,
      "vs_similares": 0.521
     }
    ],
@@ -3525,102 +3572,102 @@
    "025-centro-tierra-trailer": [
     {
      "t": 0.01,
-     "quedan": 1.35,
+     "quedan": 1.349,
      "vs_similares": 0.588
     },
     {
      "t": 0.06,
-     "quedan": 1.201,
+     "quedan": 1.2,
      "vs_similares": 0.452
     },
     {
      "t": 0.11,
-     "quedan": 1.145,
-     "vs_similares": 0.382
+     "quedan": 1.144,
+     "vs_similares": 0.381
     },
     {
      "t": 0.16,
-     "quedan": 0.889,
-     "vs_similares": 0.336
+     "quedan": 0.89,
+     "vs_similares": 0.335
     },
     {
      "t": 0.21,
      "quedan": 0.743,
-     "vs_similares": 0.312
+     "vs_similares": 0.311
     },
     {
      "t": 0.26,
-     "quedan": 0.634,
-     "vs_similares": 0.308
+     "quedan": 0.633,
+     "vs_similares": 0.307
     },
     {
      "t": 0.31,
-     "quedan": 0.589,
-     "vs_similares": 0.314
+     "quedan": 0.588,
+     "vs_similares": 0.313
     },
     {
      "t": 0.36,
-     "quedan": 0.569,
-     "vs_similares": 0.322
+     "quedan": 0.568,
+     "vs_similares": 0.321
     },
     {
      "t": 0.41,
-     "quedan": 0.548,
+     "quedan": 0.547,
      "vs_similares": 0.332
     },
     {
      "t": 0.46,
-     "quedan": 0.51,
+     "quedan": 0.509,
      "vs_similares": 0.348
     },
     {
      "t": 0.51,
-     "quedan": 0.492,
-     "vs_similares": 0.375
+     "quedan": 0.491,
+     "vs_similares": 0.374
     },
     {
      "t": 0.56,
-     "quedan": 0.476,
-     "vs_similares": 0.427
+     "quedan": 0.475,
+     "vs_similares": 0.426
     },
     {
      "t": 0.61,
-     "quedan": 0.467,
-     "vs_similares": 0.516
+     "quedan": 0.466,
+     "vs_similares": 0.515
     },
     {
      "t": 0.66,
-     "quedan": 0.454,
-     "vs_similares": 0.617
+     "quedan": 0.453,
+     "vs_similares": 0.616
     },
     {
      "t": 0.71,
-     "quedan": 0.44,
+     "quedan": 0.439,
      "vs_similares": 0.684
     },
     {
      "t": 0.76,
-     "quedan": 0.427,
+     "quedan": 0.426,
      "vs_similares": 0.721
     },
     {
      "t": 0.81,
-     "quedan": 0.404,
+     "quedan": 0.403,
      "vs_similares": 0.743
     },
     {
      "t": 0.86,
-     "quedan": 0.386,
+     "quedan": 0.385,
      "vs_similares": 0.763
     },
     {
      "t": 0.91,
-     "quedan": 0.379,
+     "quedan": 0.378,
      "vs_similares": 0.793
     },
     {
      "t": 0.96,
-     "quedan": 0.377,
+     "quedan": 0.376,
      "vs_similares": 0.84
     }
    ],
@@ -3934,8 +3981,8 @@
    "019-chico-nuevo-parte-3": [
     {
      "t": 0.01,
-     "quedan": 1.15,
-     "vs_similares": 0.507
+     "quedan": 1.149,
+     "vs_similares": 0.506
     },
     {
      "t": 0.06,
@@ -3944,42 +3991,42 @@
     },
     {
      "t": 0.11,
-     "quedan": 0.949,
+     "quedan": 0.947,
      "vs_similares": 0.331
     },
     {
      "t": 0.16,
-     "quedan": 0.69,
+     "quedan": 0.689,
      "vs_similares": 0.329
     },
     {
      "t": 0.21,
-     "quedan": 0.571,
+     "quedan": 0.569,
      "vs_similares": 0.34
     },
     {
      "t": 0.26,
-     "quedan": 0.511,
+     "quedan": 0.51,
      "vs_similares": 0.358
     },
     {
      "t": 0.31,
-     "quedan": 0.457,
+     "quedan": 0.456,
      "vs_similares": 0.37
     },
     {
      "t": 0.36,
-     "quedan": 0.421,
+     "quedan": 0.42,
      "vs_similares": 0.376
     },
     {
      "t": 0.41,
-     "quedan": 0.385,
+     "quedan": 0.384,
      "vs_similares": 0.385
     },
     {
      "t": 0.46,
-     "quedan": 0.346,
+     "quedan": 0.345,
      "vs_similares": 0.397
     },
     {
@@ -3989,17 +4036,17 @@
     },
     {
      "t": 0.56,
-     "quedan": 0.293,
+     "quedan": 0.292,
      "vs_similares": 0.414
     },
     {
      "t": 0.61,
-     "quedan": 0.274,
+     "quedan": 0.273,
      "vs_similares": 0.427
     },
     {
      "t": 0.66,
-     "quedan": 0.265,
+     "quedan": 0.264,
      "vs_similares": 0.457
     },
     {
@@ -4019,7 +4066,7 @@
     },
     {
      "t": 0.86,
-     "quedan": 0.197,
+     "quedan": 0.196,
      "vs_similares": 0.666
     },
     {
@@ -4342,103 +4389,103 @@
    "031-dia-en-venus": [
     {
      "t": 0.01,
-     "quedan": 1.447,
+     "quedan": 1.446,
      "vs_similares": 0.613
     },
     {
      "t": 0.06,
-     "quedan": 1.322,
+     "quedan": 1.319,
      "vs_similares": 0.529
     },
     {
      "t": 0.11,
-     "quedan": 1.198,
-     "vs_similares": 0.472
+     "quedan": 1.197,
+     "vs_similares": 0.471
     },
     {
      "t": 0.16,
-     "quedan": 1.17,
-     "vs_similares": 0.433
+     "quedan": 1.168,
+     "vs_similares": 0.432
     },
     {
      "t": 0.21,
-     "quedan": 1.15,
-     "vs_similares": 0.402
+     "quedan": 1.149,
+     "vs_similares": 0.401
     },
     {
      "t": 0.26,
-     "quedan": 1.013,
-     "vs_similares": 0.379
+     "quedan": 1.011,
+     "vs_similares": 0.378
     },
     {
      "t": 0.31,
-     "quedan": 0.918,
-     "vs_similares": 0.363
+     "quedan": 0.917,
+     "vs_similares": 0.362
     },
     {
      "t": 0.36,
-     "quedan": 0.839,
-     "vs_similares": 0.354
+     "quedan": 0.838,
+     "vs_similares": 0.353
     },
     {
      "t": 0.41,
      "quedan": 0.786,
-     "vs_similares": 0.351
+     "vs_similares": 0.35
     },
     {
      "t": 0.46,
-     "quedan": 0.749,
-     "vs_similares": 0.352
+     "quedan": 0.748,
+     "vs_similares": 0.351
     },
     {
      "t": 0.51,
      "quedan": 0.72,
-     "vs_similares": 0.359
+     "vs_similares": 0.358
     },
     {
      "t": 0.56,
-     "quedan": 0.681,
-     "vs_similares": 0.372
+     "quedan": 0.68,
+     "vs_similares": 0.371
     },
     {
      "t": 0.61,
      "quedan": 0.65,
-     "vs_similares": 0.396
+     "vs_similares": 0.395
     },
     {
      "t": 0.66,
      "quedan": 0.628,
-     "vs_similares": 0.428
+     "vs_similares": 0.427
     },
     {
      "t": 0.71,
-     "quedan": 0.588,
-     "vs_similares": 0.462
+     "quedan": 0.589,
+     "vs_similares": 0.461
     },
     {
      "t": 0.76,
-     "quedan": 0.564,
-     "vs_similares": 0.492
+     "quedan": 0.565,
+     "vs_similares": 0.491
     },
     {
      "t": 0.81,
-     "quedan": 0.513,
+     "quedan": 0.512,
      "vs_similares": 0.515
     },
     {
      "t": 0.86,
-     "quedan": 0.491,
-     "vs_similares": 0.534
+     "quedan": 0.49,
+     "vs_similares": 0.533
     },
     {
      "t": 0.91,
-     "quedan": 0.478,
-     "vs_similares": 0.55
+     "quedan": 0.477,
+     "vs_similares": 0.549
     },
     {
      "t": 0.96,
-     "quedan": 0.22,
-     "vs_similares": 0.564
+     "quedan": 0.221,
+     "vs_similares": 0.563
     }
    ],
    "032-lava-lenta": [
@@ -4648,18 +4695,18 @@
    "035-caer-en-jupiter": [
     {
      "t": 0.01,
-     "quedan": 1.377,
+     "quedan": 1.378,
      "vs_similares": 0.591
     },
     {
      "t": 0.06,
-     "quedan": 1.304,
+     "quedan": 1.305,
      "vs_similares": 0.498
     },
     {
      "t": 0.11,
      "quedan": 1.181,
-     "vs_similares": 0.431
+     "vs_similares": 0.432
     },
     {
      "t": 0.16,
@@ -4683,13 +4730,13 @@
     },
     {
      "t": 0.36,
-     "quedan": 0.797,
+     "quedan": 0.796,
      "vs_similares": 0.296
     },
     {
      "t": 0.41,
      "quedan": 0.732,
-     "vs_similares": 0.299
+     "vs_similares": 0.3
     },
     {
      "t": 0.46,
@@ -4698,466 +4745,769 @@
     },
     {
      "t": 0.51,
-     "quedan": 0.59,
+     "quedan": 0.589,
      "vs_similares": 0.334
     },
     {
      "t": 0.56,
-     "quedan": 0.546,
-     "vs_similares": 0.371
+     "quedan": 0.545,
+     "vs_similares": 0.372
     },
     {
      "t": 0.61,
      "quedan": 0.523,
-     "vs_similares": 0.42
+     "vs_similares": 0.421
     },
     {
      "t": 0.66,
-     "quedan": 0.513,
-     "vs_similares": 0.47
+     "quedan": 0.512,
+     "vs_similares": 0.471
     },
     {
      "t": 0.71,
-     "quedan": 0.494,
-     "vs_similares": 0.513
+     "quedan": 0.493,
+     "vs_similares": 0.515
     },
     {
      "t": 0.76,
-     "quedan": 0.468,
-     "vs_similares": 0.551
+     "quedan": 0.469,
+     "vs_similares": 0.552
     },
     {
      "t": 0.81,
      "quedan": 0.444,
-     "vs_similares": 0.586
+     "vs_similares": 0.587
     },
     {
      "t": 0.86,
      "quedan": 0.423,
-     "vs_similares": 0.626
+     "vs_similares": 0.627
     },
     {
      "t": 0.91,
      "quedan": 0.404,
-     "vs_similares": 0.675
+     "vs_similares": 0.676
     },
     {
      "t": 0.96,
      "quedan": 0.383,
-     "vs_similares": 0.728
+     "vs_similares": 0.729
     }
    ],
    "038-paja-tornado": [
     {
      "t": 0.01,
-     "quedan": 1.264,
-     "vs_similares": 0.539
+     "quedan": 1.278,
+     "vs_similares": 0.548
     },
     {
      "t": 0.06,
-     "quedan": 1.198,
-     "vs_similares": 0.441
+     "quedan": 1.212,
+     "vs_similares": 0.452
     },
     {
      "t": 0.11,
-     "quedan": 1.147,
-     "vs_similares": 0.381
+     "quedan": 1.161,
+     "vs_similares": 0.395
     },
     {
      "t": 0.16,
-     "quedan": 1.128,
-     "vs_similares": 0.352
+     "quedan": 1.142,
+     "vs_similares": 0.369
     },
     {
      "t": 0.21,
-     "quedan": 1.093,
-     "vs_similares": 0.337
+     "quedan": 1.107,
+     "vs_similares": 0.357
     },
     {
      "t": 0.26,
-     "quedan": 0.957,
-     "vs_similares": 0.333
+     "quedan": 0.971,
+     "vs_similares": 0.354
     },
     {
      "t": 0.31,
-     "quedan": 0.837,
-     "vs_similares": 0.335
+     "quedan": 0.85,
+     "vs_similares": 0.357
     },
     {
      "t": 0.36,
-     "quedan": 0.74,
-     "vs_similares": 0.341
+     "quedan": 0.753,
+     "vs_similares": 0.362
     },
     {
      "t": 0.41,
-     "quedan": 0.672,
-     "vs_similares": 0.347
+     "quedan": 0.684,
+     "vs_similares": 0.37
     },
     {
      "t": 0.46,
-     "quedan": 0.607,
-     "vs_similares": 0.355
+     "quedan": 0.621,
+     "vs_similares": 0.378
     },
     {
      "t": 0.51,
-     "quedan": 0.531,
-     "vs_similares": 0.364
+     "quedan": 0.544,
+     "vs_similares": 0.387
     },
     {
      "t": 0.56,
-     "quedan": 0.485,
-     "vs_similares": 0.379
+     "quedan": 0.499,
+     "vs_similares": 0.402
     },
     {
      "t": 0.61,
-     "quedan": 0.434,
-     "vs_similares": 0.404
+     "quedan": 0.447,
+     "vs_similares": 0.427
     },
     {
      "t": 0.66,
-     "quedan": 0.407,
-     "vs_similares": 0.443
+     "quedan": 0.421,
+     "vs_similares": 0.466
     },
     {
      "t": 0.71,
-     "quedan": 0.372,
-     "vs_similares": 0.496
+     "quedan": 0.386,
+     "vs_similares": 0.518
     },
     {
      "t": 0.76,
-     "quedan": 0.353,
-     "vs_similares": 0.551
+     "quedan": 0.367,
+     "vs_similares": 0.572
     },
     {
      "t": 0.81,
-     "quedan": 0.331,
-     "vs_similares": 0.599
+     "quedan": 0.344,
+     "vs_similares": 0.619
     },
     {
      "t": 0.86,
-     "quedan": 0.312,
-     "vs_similares": 0.642
+     "quedan": 0.326,
+     "vs_similares": 0.659
     },
     {
      "t": 0.91,
-     "quedan": 0.297,
-     "vs_similares": 0.682
+     "quedan": 0.311,
+     "vs_similares": 0.696
     },
     {
      "t": 0.96,
-     "quedan": 0.279,
-     "vs_similares": 0.716
+     "quedan": 0.293,
+     "vs_similares": 0.724
     }
    ],
    "037-agujero-negro-lento": [
     {
      "t": 0.01,
-     "quedan": 1.408,
-     "vs_similares": 0.599
+     "quedan": 1.393,
+     "vs_similares": 0.593
     },
     {
      "t": 0.06,
-     "quedan": 1.264,
-     "vs_similares": 0.509
+     "quedan": 1.256,
+     "vs_similares": 0.501
     },
     {
      "t": 0.11,
-     "quedan": 1.192,
-     "vs_similares": 0.449
+     "quedan": 1.175,
+     "vs_similares": 0.436
     },
     {
      "t": 0.16,
-     "quedan": 1.159,
-     "vs_similares": 0.412
+     "quedan": 1.14,
+     "vs_similares": 0.391
     },
     {
      "t": 0.21,
-     "quedan": 1.072,
-     "vs_similares": 0.385
+     "quedan": 1.052,
+     "vs_similares": 0.357
     },
     {
      "t": 0.26,
-     "quedan": 0.935,
-     "vs_similares": 0.37
+     "quedan": 0.919,
+     "vs_similares": 0.337
     },
     {
      "t": 0.31,
-     "quedan": 0.833,
-     "vs_similares": 0.366
+     "quedan": 0.81,
+     "vs_similares": 0.328
     },
     {
      "t": 0.36,
-     "quedan": 0.746,
-     "vs_similares": 0.371
+     "quedan": 0.727,
+     "vs_similares": 0.331
     },
     {
      "t": 0.41,
-     "quedan": 0.697,
-     "vs_similares": 0.385
+     "quedan": 0.679,
+     "vs_similares": 0.342
     },
     {
      "t": 0.46,
-     "quedan": 0.659,
-     "vs_similares": 0.409
+     "quedan": 0.64,
+     "vs_similares": 0.365
     },
     {
      "t": 0.51,
-     "quedan": 0.624,
-     "vs_similares": 0.447
+     "quedan": 0.603,
+     "vs_similares": 0.4
     },
     {
      "t": 0.56,
-     "quedan": 0.607,
-     "vs_similares": 0.495
+     "quedan": 0.585,
+     "vs_similares": 0.447
     },
     {
      "t": 0.61,
-     "quedan": 0.587,
-     "vs_similares": 0.546
+     "quedan": 0.568,
+     "vs_similares": 0.496
     },
     {
      "t": 0.66,
-     "quedan": 0.577,
-     "vs_similares": 0.592
+     "quedan": 0.559,
+     "vs_similares": 0.542
     },
     {
      "t": 0.71,
-     "quedan": 0.567,
-     "vs_similares": 0.63
+     "quedan": 0.55,
+     "vs_similares": 0.581
     },
     {
      "t": 0.76,
-     "quedan": 0.547,
-     "vs_similares": 0.664
+     "quedan": 0.533,
+     "vs_similares": 0.614
     },
     {
      "t": 0.81,
-     "quedan": 0.52,
-     "vs_similares": 0.694
+     "quedan": 0.507,
+     "vs_similares": 0.644
     },
     {
      "t": 0.86,
-     "quedan": 0.497,
-     "vs_similares": 0.727
+     "quedan": 0.485,
+     "vs_similares": 0.675
     },
     {
      "t": 0.91,
-     "quedan": 0.458,
-     "vs_similares": 0.764
+     "quedan": 0.445,
+     "vs_similares": 0.713
     },
     {
      "t": 0.96,
-     "quedan": 0.435,
-     "vs_similares": 0.802
+     "quedan": 0.421,
+     "vs_similares": 0.754
     }
    ],
    "034-tunel-caliente": [
     {
      "t": 0.01,
-     "quedan": 1.552,
-     "vs_similares": 0.625
+     "quedan": 1.548,
+     "vs_similares": 0.623
     },
     {
      "t": 0.06,
-     "quedan": 1.385,
-     "vs_similares": 0.542
+     "quedan": 1.379,
+     "vs_similares": 0.541
     },
     {
      "t": 0.11,
-     "quedan": 1.306,
-     "vs_similares": 0.498
+     "quedan": 1.303,
+     "vs_similares": 0.496
     },
     {
      "t": 0.16,
-     "quedan": 1.272,
-     "vs_similares": 0.48
-    },
-    {
-     "t": 0.21,
-     "quedan": 1.198,
-     "vs_similares": 0.472
-    },
-    {
-     "t": 0.26,
-     "quedan": 1.085,
-     "vs_similares": 0.47
-    },
-    {
-     "t": 0.31,
-     "quedan": 0.992,
-     "vs_similares": 0.472
-    },
-    {
-     "t": 0.36,
-     "quedan": 0.918,
+     "quedan": 1.267,
      "vs_similares": 0.478
     },
     {
+     "t": 0.21,
+     "quedan": 1.194,
+     "vs_similares": 0.47
+    },
+    {
+     "t": 0.26,
+     "quedan": 1.082,
+     "vs_similares": 0.468
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.989,
+     "vs_similares": 0.471
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.913,
+     "vs_similares": 0.477
+    },
+    {
      "t": 0.41,
-     "quedan": 0.83,
-     "vs_similares": 0.488
+     "quedan": 0.823,
+     "vs_similares": 0.486
     },
     {
      "t": 0.46,
-     "quedan": 0.79,
-     "vs_similares": 0.504
+     "quedan": 0.784,
+     "vs_similares": 0.502
     },
     {
      "t": 0.51,
-     "quedan": 0.748,
-     "vs_similares": 0.53
+     "quedan": 0.742,
+     "vs_similares": 0.527
     },
     {
      "t": 0.56,
-     "quedan": 0.708,
-     "vs_similares": 0.567
+     "quedan": 0.702,
+     "vs_similares": 0.564
     },
     {
      "t": 0.61,
-     "quedan": 0.688,
-     "vs_similares": 0.612
+     "quedan": 0.683,
+     "vs_similares": 0.609
     },
     {
      "t": 0.66,
-     "quedan": 0.66,
-     "vs_similares": 0.657
+     "quedan": 0.655,
+     "vs_similares": 0.655
     },
     {
      "t": 0.71,
-     "quedan": 0.635,
-     "vs_similares": 0.695
+     "quedan": 0.629,
+     "vs_similares": 0.692
     },
     {
      "t": 0.76,
-     "quedan": 0.618,
-     "vs_similares": 0.725
+     "quedan": 0.612,
+     "vs_similares": 0.723
     },
     {
      "t": 0.81,
-     "quedan": 0.606,
-     "vs_similares": 0.75
+     "quedan": 0.601,
+     "vs_similares": 0.749
     },
     {
      "t": 0.86,
-     "quedan": 0.603,
-     "vs_similares": 0.772
+     "quedan": 0.598,
+     "vs_similares": 0.77
     },
     {
      "t": 0.91,
-     "quedan": 0.581,
-     "vs_similares": 0.787
+     "quedan": 0.576,
+     "vs_similares": 0.786
     },
     {
      "t": 0.96,
-     "quedan": 0.484,
-     "vs_similares": 0.797
+     "quedan": 0.48,
+     "vs_similares": 0.796
     }
    ],
    "036-junto-al-avion": [
     {
      "t": 0.01,
-     "quedan": 1.637,
+     "quedan": 1.656,
      "vs_similares": 0.621
     },
     {
      "t": 0.06,
-     "quedan": 1.577,
+     "quedan": 1.6,
      "vs_similares": 0.54
     },
     {
      "t": 0.11,
-     "quedan": 1.521,
+     "quedan": 1.546,
      "vs_similares": 0.505
     },
     {
      "t": 0.16,
-     "quedan": 1.502,
+     "quedan": 1.527,
      "vs_similares": 0.499
     },
     {
      "t": 0.21,
-     "quedan": 1.301,
+     "quedan": 1.326,
      "vs_similares": 0.498
     },
     {
      "t": 0.26,
-     "quedan": 1.179,
+     "quedan": 1.207,
      "vs_similares": 0.498
     },
     {
      "t": 0.31,
-     "quedan": 1.038,
+     "quedan": 1.067,
      "vs_similares": 0.498
     },
     {
      "t": 0.36,
-     "quedan": 0.942,
+     "quedan": 0.973,
      "vs_similares": 0.499
     },
     {
      "t": 0.41,
-     "quedan": 0.855,
+     "quedan": 0.88,
      "vs_similares": 0.499
     },
     {
      "t": 0.46,
-     "quedan": 0.81,
+     "quedan": 0.838,
      "vs_similares": 0.499
     },
     {
      "t": 0.51,
-     "quedan": 0.776,
+     "quedan": 0.805,
      "vs_similares": 0.5
     },
     {
      "t": 0.56,
-     "quedan": 0.756,
+     "quedan": 0.787,
      "vs_similares": 0.504
     },
     {
      "t": 0.61,
-     "quedan": 0.737,
+     "quedan": 0.765,
      "vs_similares": 0.518
     },
     {
      "t": 0.66,
-     "quedan": 0.737,
-     "vs_similares": 0.55
+     "quedan": 0.764,
+     "vs_similares": 0.549
     },
     {
      "t": 0.71,
-     "quedan": 0.707,
-     "vs_similares": 0.596
+     "quedan": 0.733,
+     "vs_similares": 0.595
     },
     {
      "t": 0.76,
-     "quedan": 0.688,
-     "vs_similares": 0.645
+     "quedan": 0.716,
+     "vs_similares": 0.643
     },
     {
      "t": 0.81,
-     "quedan": 0.669,
-     "vs_similares": 0.685
+     "quedan": 0.698,
+     "vs_similares": 0.682
     },
     {
      "t": 0.86,
-     "quedan": 0.654,
-     "vs_similares": 0.716
+     "quedan": 0.68,
+     "vs_similares": 0.713
     },
     {
      "t": 0.91,
-     "quedan": 0.641,
-     "vs_similares": 0.741
+     "quedan": 0.667,
+     "vs_similares": 0.737
     },
     {
      "t": 0.96,
-     "quedan": 0.635,
-     "vs_similares": 0.76
+     "quedan": 0.658,
+     "vs_similares": 0.756
     }
    ],
-   "009-flotar-en-lava": [],
-   "039-hervir-en-marte": [],
-   "040-camioneta-tornado": [],
+   "009-flotar-en-lava": [
+    {
+     "t": 0.01,
+     "quedan": 1.407,
+     "vs_similares": 0.596
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.29,
+     "vs_similares": 0.504
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.209,
+     "vs_similares": 0.446
+    },
+    {
+     "t": 0.16,
+     "quedan": 1.156,
+     "vs_similares": 0.413
+    },
+    {
+     "t": 0.21,
+     "quedan": 1.1,
+     "vs_similares": 0.392
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.959,
+     "vs_similares": 0.381
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.838,
+     "vs_similares": 0.381
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.757,
+     "vs_similares": 0.389
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.689,
+     "vs_similares": 0.403
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.657,
+     "vs_similares": 0.425
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.621,
+     "vs_similares": 0.458
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.584,
+     "vs_similares": 0.504
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.544,
+     "vs_similares": 0.56
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.522,
+     "vs_similares": 0.614
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.503,
+     "vs_similares": 0.66
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.484,
+     "vs_similares": 0.699
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.469,
+     "vs_similares": 0.735
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.458,
+     "vs_similares": 0.771
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.448,
+     "vs_similares": 0.808
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.426,
+     "vs_similares": 0.842
+    }
+   ],
+   "039-hervir-en-marte": [
+    {
+     "t": 0.01,
+     "quedan": 1.429,
+     "vs_similares": 0.61
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.329,
+     "vs_similares": 0.578
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.274,
+     "vs_similares": 0.55
+    },
+    {
+     "t": 0.16,
+     "quedan": 1.251,
+     "vs_similares": 0.527
+    },
+    {
+     "t": 0.21,
+     "quedan": 1.227,
+     "vs_similares": 0.511
+    },
+    {
+     "t": 0.26,
+     "quedan": 1.133,
+     "vs_similares": 0.499
+    },
+    {
+     "t": 0.31,
+     "quedan": 1.059,
+     "vs_similares": 0.491
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.994,
+     "vs_similares": 0.487
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.909,
+     "vs_similares": 0.485
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.825,
+     "vs_similares": 0.486
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.716,
+     "vs_similares": 0.49
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.665,
+     "vs_similares": 0.496
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.627,
+     "vs_similares": 0.505
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.583,
+     "vs_similares": 0.516
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.57,
+     "vs_similares": 0.528
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.543,
+     "vs_similares": 0.542
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.531,
+     "vs_similares": 0.557
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.493,
+     "vs_similares": 0.572
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.478,
+     "vs_similares": 0.584
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.371,
+     "vs_similares": 0.594
+    }
+   ],
+   "040-camioneta-tornado": [
+    {
+     "t": 0.01,
+     "quedan": 1.273,
+     "vs_similares": 0.549
+    },
+    {
+     "t": 0.06,
+     "quedan": 1.207,
+     "vs_similares": 0.453
+    },
+    {
+     "t": 0.11,
+     "quedan": 1.16,
+     "vs_similares": 0.394
+    },
+    {
+     "t": 0.16,
+     "quedan": 1.138,
+     "vs_similares": 0.362
+    },
+    {
+     "t": 0.21,
+     "quedan": 1.127,
+     "vs_similares": 0.341
+    },
+    {
+     "t": 0.26,
+     "quedan": 0.914,
+     "vs_similares": 0.328
+    },
+    {
+     "t": 0.31,
+     "quedan": 0.807,
+     "vs_similares": 0.323
+    },
+    {
+     "t": 0.36,
+     "quedan": 0.754,
+     "vs_similares": 0.324
+    },
+    {
+     "t": 0.41,
+     "quedan": 0.671,
+     "vs_similares": 0.328
+    },
+    {
+     "t": 0.46,
+     "quedan": 0.605,
+     "vs_similares": 0.337
+    },
+    {
+     "t": 0.51,
+     "quedan": 0.558,
+     "vs_similares": 0.352
+    },
+    {
+     "t": 0.56,
+     "quedan": 0.497,
+     "vs_similares": 0.375
+    },
+    {
+     "t": 0.61,
+     "quedan": 0.45,
+     "vs_similares": 0.411
+    },
+    {
+     "t": 0.66,
+     "quedan": 0.423,
+     "vs_similares": 0.461
+    },
+    {
+     "t": 0.71,
+     "quedan": 0.414,
+     "vs_similares": 0.516
+    },
+    {
+     "t": 0.76,
+     "quedan": 0.39,
+     "vs_similares": 0.565
+    },
+    {
+     "t": 0.81,
+     "quedan": 0.367,
+     "vs_similares": 0.608
+    },
+    {
+     "t": 0.86,
+     "quedan": 0.331,
+     "vs_similares": 0.65
+    },
+    {
+     "t": 0.91,
+     "quedan": 0.309,
+     "vs_similares": 0.694
+    },
+    {
+     "t": 0.96,
+     "quedan": 0.301,
+     "vs_similares": 0.733
+    }
+   ],
    "041-luces-del-abismo": [],
    "042-capa-mas-fria": [],
    "043-viento-neptuno": [],
@@ -5169,8 +5519,7 @@
    "716-tornado_v2": [],
    "721-agujero-negro_v2": [],
    "044-diamantes-bajo-tierra": [],
-   "045-dentro-del-tornado": [],
-   "047-nuca-agujero-negro": []
+   "045-dentro-del-tornado": []
   },
   "trafico_por_video": {
    "001-kola-superdeep": [
@@ -5220,8 +5569,8 @@
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 23,
-     "engagedViews": 20
+     "views": 25,
+     "engagedViews": 21
     }
    ],
    "004-fosa-de-las-marianas": [
@@ -5301,8 +5650,8 @@
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 45,
-     "engagedViews": 40
+     "views": 47,
+     "engagedViews": 41
     }
    ],
    "008-volcan": [
@@ -5357,8 +5706,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 22,
-     "engagedViews": 9
+     "views": 24,
+     "engagedViews": 10
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5428,8 +5777,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 96,
-     "engagedViews": 48
+     "views": 102,
+     "engagedViews": 52
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5487,8 +5836,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 70,
-     "engagedViews": 28
+     "views": 74,
+     "engagedViews": 30
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5531,8 +5880,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 25,
-     "engagedViews": 5
+     "views": 28,
+     "engagedViews": 6
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5612,8 +5961,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 27,
-     "engagedViews": 13
+     "views": 29,
+     "engagedViews": 14
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5639,7 +5988,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 41,
+     "views": 42,
      "engagedViews": 20
     },
     {
@@ -5737,8 +6086,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 19,
-     "engagedViews": 9
+     "views": 22,
+     "engagedViews": 10
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5833,7 +6182,7 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 962,
+     "views": 963,
      "engagedViews": 393
     }
    ],
@@ -5860,8 +6209,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1042,
-     "engagedViews": 441
+     "views": 1047,
+     "engagedViews": 444
     }
    ],
    "032-lava-lenta": [
@@ -5904,7 +6253,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 29,
+     "views": 30,
      "engagedViews": 11
     },
     {
@@ -5914,7 +6263,7 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 982,
+     "views": 983,
      "engagedViews": 422
     }
    ],
@@ -5926,8 +6275,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 49,
-     "engagedViews": 24
+     "views": 52,
+     "engagedViews": 25
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5936,8 +6285,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1132,
-     "engagedViews": 549
+     "views": 1129,
+     "engagedViews": 547
     }
    ],
    "038-paja-tornado": [
@@ -5958,8 +6307,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 998,
-     "engagedViews": 468
+     "views": 1008,
+     "engagedViews": 469
     }
    ],
    "037-agujero-negro-lento": [
@@ -5975,8 +6324,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 11,
-     "engagedViews": 7
+     "views": 16,
+     "engagedViews": 9
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -5985,8 +6334,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 839,
-     "engagedViews": 391
+     "views": 958,
+     "engagedViews": 445
     }
    ],
    "034-tunel-caliente": [
@@ -6012,8 +6361,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 757,
-     "engagedViews": 339
+     "views": 760,
+     "engagedViews": 342
     }
    ],
    "036-junto-al-avion": [
@@ -6029,23 +6378,101 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 10,
-     "engagedViews": 6
+     "views": 17,
+     "engagedViews": 10
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 2,
-     "engagedViews": 1
+     "views": 6,
+     "engagedViews": 3
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 876,
-     "engagedViews": 460
+     "views": 1016,
+     "engagedViews": 536
     }
    ],
-   "009-flotar-en-lava": [],
-   "039-hervir-en-marte": [],
-   "040-camioneta-tornado": [],
+   "009-flotar-en-lava": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 61,
+     "engagedViews": 29
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 943,
+     "engagedViews": 503
+    }
+   ],
+   "039-hervir-en-marte": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 20,
+     "engagedViews": 10
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 3,
+     "engagedViews": 2
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 930,
+     "engagedViews": 513
+    }
+   ],
+   "040-camioneta-tornado": [
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 0,
+     "engagedViews": 0
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 52,
+     "engagedViews": 19
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 3,
+     "engagedViews": 3
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 719,
+     "engagedViews": 340
+    }
+   ],
    "041-luces-del-abismo": [],
    "042-capa-mas-fria": [],
    "043-viento-neptuno": [],
@@ -6057,8 +6484,7 @@
    "716-tornado_v2": [],
    "721-agujero-negro_v2": [],
    "044-diamantes-bajo-tierra": [],
-   "045-dentro-del-tornado": [],
-   "047-nuca-agujero-negro": []
+   "045-dentro-del-tornado": []
   }
  }
 }
