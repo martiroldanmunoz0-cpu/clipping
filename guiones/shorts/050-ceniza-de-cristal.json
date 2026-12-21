@@ -24,17 +24,17 @@
   "USGS Volcano Hazards Program, Volcanic ash — https://www.usgs.gov/programs/VHP/volcanic-ash-impacts-mitigation"
  ],
  "pregunta": "Did you know it was glass? 👇",
- "gancho": "If a volcano erupts near you, don't breathe the grey snow. It's glass.",
+ "gancho": "If a volcano erupts near you, don't breathe the grey cloud. It's glass.",
  "pantalla_gancho": "NOT SNOW",
  "lineas": [
   {
    "id": "01",
    "emo": "tension",
-   "escena": "ceniza",
-   "accion": "caer",
+   "escena": "piroclastico",
+   "accion": "huir",
    "pantalla": "NOT SNOW",
    "insertos": false,
-   "texto": "If a volcano erupts near you, don't breathe the grey snow. It's glass."
+   "texto": "If a volcano erupts near you, don't breathe the grey cloud. It's glass."
   },
   {
    "id": "02",
@@ -42,7 +42,7 @@
    "escena": "ceniza",
    "accion": "mirar",
    "insertos": false,
-   "texto": "Dummy thinks it's ash, like from a campfire. But nothing here burned."
+   "texto": "Dummy thinks it's just ash, like from a campfire. But nothing here burned."
   },
   {
    "id": "03",

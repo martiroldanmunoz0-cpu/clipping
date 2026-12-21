@@ -45,7 +45,7 @@
    "accion": "rojo",
    "prof": 12,
    "insertos": false,
-   "texto": "Dummy takes a red flag down to check. But at ten meters, it's already grey."
+   "texto": "Dummy takes a red flag down to check. But at ten meters, the red is gone."
   },
   {
    "id": "03",
@@ -72,7 +72,7 @@
    "accion": "rojo",
    "prof": 12,
    "insertos": false,
-   "texto": "Dummy just wants his colors back. Because"
+   "texto": "So Dummy just wants his colors back. Because"
   }
  ]
 }
