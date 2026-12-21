@@ -356,6 +356,8 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
+- [ ] **Mié 23-dic: Shorts del 23 (3) + diagnóstico** → `visto_pct` de 747 y 048-052 (arranque §9) frente a 036-045 (45-55 %).
+      Si ≥ 60 %: seguir; si no, probar el arranque en historia (014 = 65 %). 051 (Urano) es el más flojo a la vista.
 - [ ] **747 programado (sustituye al 047).** Lun 21-22: diagnóstico y comparar `visto_pct` de 747 y 044/045 con 041-043.
       744/745: guardados sin publicar (decisión del usuario, 20-dic). No subirlos.
 - [ ] Preguntar al usuario (toca animación, regla 1): fotograma 0 del plano gancho sale un plano lejano/lavado (043), y en
@@ -447,6 +449,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-21 — Programados (publicados.json en main): 048 JMz2ZpfV0jI lun 21 19:00 · 049 6RnaC8cjjIc lun 21 23:00 ·
+  052 E38CUU5A74g mar 22 13:00 · 050 SrDOPFPn6uE mar 22 19:00 · 051 feGvMlhCH6I mar 22 23:00 (España). Revisados uno a uno:
+  052 rehecho (en la escena 'centro' la cabeza sale cortada en vertical → arranque en el túnel); 050 arranque cambiado a la
+  nube piroclástica (Dummy quieto en ceniza = flojo) y texto GLASS CLOUD; voces de 048/02, 049/02-05, 050/01-02 rehechas.
+  Ojo: el clonador saca frases sueltas a 95-133 Hz (normal 105-124); se rehace la frase cuando sale de ese rango.
 - 2026-12-21 — Diagnóstico (Analytics llega con 2-3 días de retraso: último día con datos = 18-dic): 036-040 siguen en
   45-55 % visto (arranque viejo). Vistas: 045 = 1.462 en 20 h (el mejor de la semana), 044 = 1.035, 043 = 546. 747 aún sin
   datos. Shorts nuevos con las reglas §9: 048 tornado te lanza, 049 sangre verde, 050 ceniza de cristal, 051 noche en Urano,
