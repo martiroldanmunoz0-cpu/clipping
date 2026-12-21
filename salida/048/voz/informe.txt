@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  93%  112 Hz  grave 0%  timbre 1.6 dB  127s  «A tornado could throw you 400 meters, and one teenager actually survived it.»
+02  100%  TONO DISTINTO  126 Hz  grave 3%  timbre 1.1 dB  1834s  «So, dummy lets one pick him up, but he's already higher than the trees.»
+03  92%  124 Hz  grave 1%  timbre 1.7 dB  181s  «Then the paper starts flying past him. Tornadoes carry pages 200 miles»
+04  100%  106 Hz  grave 0%  timbre 1.8 dB  235s  «The teenager was Matt Souter. He woke up in a field.»
+05  100%  119 Hz  grave 1%  timbre 2.1 dB  705s  «Dummy lands in a field too. Face first, because...»

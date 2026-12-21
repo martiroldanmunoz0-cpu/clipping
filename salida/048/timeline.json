@@ -1,0 +1,62 @@
+{
+ "titulo": "A tornado could throw you 400 meters",
+ "total": 21.939,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "vuelo",
+   "accion": "volar",
+   "pantalla": "ONE SURVIVOR",
+   "insertos": false,
+   "texto": "A tornado could throw you four hundred meters, and one teenager actually survived it.",
+   "inicio": 0.05,
+   "fin": 4.561,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "vuelo",
+   "accion": "volar",
+   "insertos": false,
+   "texto": "So Dummy lets one pick him up. But he's already higher than the trees.",
+   "inicio": 4.781,
+   "fin": 8.526,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "vuelo",
+   "accion": "papeles",
+   "insertos": false,
+   "texto": "Then the paper starts flying past him. Tornadoes carry pages two hundred miles.",
+   "inicio": 8.746,
+   "fin": 13.56,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "The teenager was Matt Suter. He woke up in a field.",
+   "inicio": 13.78,
+   "fin": 17.197,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "caer",
+   "insertos": false,
+   "texto": "Dummy lands in a field too. Face first. Because",
+   "inicio": 17.417,
+   "fin": 21.119,
+   "voz": "propia"
+  }
+ ]
+}
