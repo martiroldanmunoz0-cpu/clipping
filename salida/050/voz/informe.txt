@@ -16,5 +16,5 @@
 
 
 
-01  100%  112 Hz  grave 3%  timbre 1.6 dB  35s  «If a volcano erupts near you, don't breathe the grey cloud. It's glass.»
-02  100%  95 Hz  grave 8%  timbre 1.7 dB  439s  «Dummy thinks it's just ash like from a campfire, but nothing here burned»
+
+02  100%  TONO DISTINTO  106 Hz  grave 0%  timbre 1.9 dB  930s  «Dummy thinks it's just ash like from a campfire, but nothing here is burning»
