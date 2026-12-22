@@ -1,0 +1,78 @@
+{
+ "titulo": "If you hear a train with no tracks, run",
+ "tipo": "short",
+ "motor": "tornado",
+ "relacionado": "016-tornado",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "People who survive tornadoes often describe the same sound: a roar like a freight train, even miles from any railway (NOAA / National Weather Service). The strongest tornadoes have winds over 300 km/h (EF5). A crash test dummy hears it and goes looking for the train. The full tornado test is on the channel.",
+ "tags": [
+  "tornado sound",
+  "what does a tornado sound like",
+  "freight train tornado",
+  "tornado",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what does a tornado sound like",
+  "why do tornadoes sound like a train",
+  "tornado warning signs"
+ ],
+ "fuentes": [
+  "NOAA NSSL, Severe weather 101: tornado detection — https://www.nssl.noaa.gov/education/svrwx101/tornadoes/detection/",
+  "NWS, Enhanced Fujita scale — https://www.weather.gov/oun/efscale"
+ ],
+ "pregunta": "Have you ever heard one? 👇",
+ "gancho": "If you ever hear a train where there are no tracks, run.",
+ "pantalla_gancho": "NOT A TRAIN",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 90,
+   "pantalla": "NOT A TRAIN",
+   "insertos": false,
+   "texto": "If you ever hear a train where there are no tracks, run."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 120,
+   "insertos": false,
+   "texto": "Dummy hears it too. But the only thing coming is a tornado."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "romper",
+   "viento": 200,
+   "insertos": false,
+   "texto": "That roar is wind that can pass three hundred kilometers an hour, tearing up everything."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 200,
+   "insertos": false,
+   "texto": "Then it gets close, and the roar is so loud Dummy can't hear himself scream."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 120,
+   "insertos": false,
+   "texto": "Dummy is still looking for the train. So remember,"
+  }
+ ]
+}

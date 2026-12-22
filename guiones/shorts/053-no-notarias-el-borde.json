@@ -1,0 +1,73 @@
+{
+ "titulo": "You wouldn't notice falling into a black hole",
+ "tipo": "short",
+ "motor": "agujero",
+ "relacionado": "021-agujero-negro",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "Small black holes would stretch you apart long before you reached them. But the giant ones, millions of times the mass of the Sun, are so big that their pull is almost the same across your body at the event horizon, so you could cross the point of no return without feeling anything (NASA). A crash test dummy finds out. The full fall into a black hole is on the channel.",
+ "tags": [
+  "black hole",
+  "event horizon",
+  "supermassive black hole",
+  "what if you fell into a black hole",
+  "space",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what would you feel falling into a black hole",
+  "what happens at the event horizon",
+  "what if you fell into a black hole"
+ ],
+ "fuentes": [
+  "NASA Science, Black holes — https://science.nasa.gov/universe/black-holes/",
+  "NASA Goddard, Black hole plunge visualization (2024) — https://svs.gsfc.nasa.gov/"
+ ],
+ "pregunta": "Would you jump in? 👇",
+ "gancho": "If you fell into the biggest black holes, you wouldn't even notice the edge.",
+ "pantalla_gancho": "NO WARNING",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "pantalla": "NO WARNING",
+   "insertos": false,
+   "texto": "If you fell into the biggest black holes, you wouldn't even notice the edge."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "grande",
+   "insertos": false,
+   "texto": "Dummy is falling into one now. But he feels nothing. No stretching, no pain."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "accion": "grande",
+   "insertos": false,
+   "texto": "The giant ones are so big that their pull is almost even across his body."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "insertos": false,
+   "texto": "Then he crosses the edge without noticing. And there's no way back out."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "dentro",
+   "accion": "arriba",
+   "insertos": false,
+   "texto": "Dummy still thinks he's fine. He even waves. Because"
+  }
+ ]
+}

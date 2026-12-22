@@ -1,0 +1,78 @@
+{
+ "titulo": "Diving to the Titanic would take you 2.5 hours",
+ "tipo": "short",
+ "motor": "oceano",
+ "relacionado": "015-fondo-del-oceano",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "The Titanic lies about 3,800 meters down in the North Atlantic. Submersibles take around two and a half hours to sink that far, and the pressure down there is roughly 380 times what it is at the surface (NOAA). A crash test dummy makes the trip without a sub. The full trip to the bottom of the ocean is on the channel.",
+ "tags": [
+  "titanic",
+  "how deep is the titanic",
+  "titanic wreck",
+  "deep sea",
+  "ocean",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "how deep is the titanic",
+  "how long does it take to dive to the titanic",
+  "titanic wreck depth"
+ ],
+ "fuentes": [
+  "NOAA, RMS Titanic — https://www.noaa.gov/office-of-general-counsel/gc-international-section/rms-titanic-history-and-significance",
+  "NOAA Ocean Service, ocean pressure — https://oceanservice.noaa.gov/facts/pressure.html"
+ ],
+ "pregunta": "Would you go down there? 👇",
+ "gancho": "Diving to the Titanic would take you two and a half hours.",
+ "pantalla_gancho": "STILL SINKING",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "barco",
+   "prof": 3800,
+   "pantalla": "STILL SINKING",
+   "insertos": false,
+   "texto": "Diving to the Titanic would take you two and a half hours."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Dummy has been sinking for an hour. But the ship is still kilometers below."
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "hundir",
+   "accion": "crujir",
+   "prof": 3800,
+   "insertos": false,
+   "texto": "Then the pressure hits. It's almost four hundred times stronger than up top."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "barco",
+   "prof": 3800,
+   "insertos": false,
+   "texto": "And finally, there it is. Still sitting there, almost four kilometers down."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "barco",
+   "prof": 3800,
+   "insertos": false,
+   "texto": "Dummy wants to go back up, but that's another two and a half hours. Because"
+  }
+ ]
+}
