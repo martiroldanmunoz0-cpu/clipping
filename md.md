@@ -261,6 +261,7 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
 - 2026-12-20 — **744 y 745: guardarlos SIN publicar** (no subirlos; son casi iguales a 044/045 ya públicos).
 - 2026-12-21 — «Revisa si los vídeos están yendo bien o no; si hay que cambiar algo más, cámbialo. **Haz los vídeos
   nuevos y sube vídeos para hoy y mañana**» (permiso expreso para publicar los Shorts del 21 y 22-dic).
+- 2026-12-22 — «Haz los Shorts del miércoles y súbelos» (permiso expreso para publicar los 3 del mié 23-dic).
 ## Decisiones tomadas
 - 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 047 nuca en el agujero negro (23:00; el 046 rayos del volcán se descartó: escena de noche demasiado oscura y arreglarla exige tocar la animación), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
