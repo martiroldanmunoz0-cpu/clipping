@@ -358,7 +358,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Jue 24-dic: Shorts del 24 (3) + diagnóstico** (los del 23 ya están programados) → `visto_pct` de 747 y 048-052 (arranque §9) frente a 036-045 (45-55 %).
+- [ ] **Vie 25-dic: Shorts del 25 (3) + diagnóstico** (los del 23 y 24 ya están programados) → `visto_pct` de 747 y 048-052 (arranque §9) frente a 036-045 (45-55 %).
       Si ≥ 60 %: seguir; si no, probar el arranque en historia (014 = 65 %). 051 (Urano) es el más flojo a la vista.
 - [ ] **747 programado (sustituye al 047).** Lun 21-22: diagnóstico y comparar `visto_pct` de 747 y 044/045 con 041-043.
       744/745: guardados sin publicar (decisión del usuario, 20-dic). No subirlos.
@@ -451,6 +451,12 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-22 — Shorts del jue 24 programados: 057 -T_mzWqriZg 13:00 (piedra pómez que flota) · 056 SXU8l0lManE 19:00
+  (velocidad máxima al caer) · 058 mI0Ktfi81E0 23:00 (anillos de Saturno). Al revisar: 056 arranque en 'caida' (de cara) con
+  pantalla_y 440 (en 'avion' el texto tapaba el altímetro); 058 en 'anillos' + accion surf (la escena sin surf pinta
+  «280,000 KM WIDE / ~10 M THICK» y tapa el texto grande; solo se deja en la frase 3) y gancho_cerca false. Voces rehechas:
+  056/02 (88 → 131 Hz, se dejó), 058/02 y 04. Diagnóstico 22-dic (datos hasta 19-dic): 041 48 %, 042 52 %, 043 38 %;
+  vistas 045 = 1.652, 747 = 995. Fusionado main en la rama (calendario 048-055).
 - 2026-12-22 — Shorts del mié 23 programados: 053 O1AT7dWYXvc 13:00 (agujero negro gigante, «no notarías el borde») ·
   054 P940Zj_bJ8U 19:00 (tornado = tren sin vías) · 055 AmygCYE-mW4 23:00 (Titanic, 2,5 h de bajada). Al revisar: 053 y 054
   arrancan ahora con el peligro visible detrás de Dummy; 055 arranca con el casco crujiendo (el pecio sale oscuro y lejos en
