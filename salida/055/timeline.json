@@ -1,0 +1,67 @@
+{
+ "titulo": "Diving to the Titanic would take you 2.5 hours",
+ "total": 22.264,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "barco",
+   "prof": 3800,
+   "pantalla": "STILL SINKING",
+   "insertos": false,
+   "texto": "Diving to the Titanic would take you two and a half hours.",
+   "inicio": 0.05,
+   "fin": 3.258,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 1000,
+   "insertos": false,
+   "texto": "Dummy has been sinking for an hour. But the ship is still kilometers below.",
+   "inicio": 3.478,
+   "fin": 7.515,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "miedo",
+   "escena": "hundir",
+   "accion": "crujir",
+   "prof": 3800,
+   "insertos": false,
+   "texto": "Then the pressure hits. It's almost four hundred times stronger than up top.",
+   "inicio": 7.735,
+   "fin": 11.893,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "barco",
+   "prof": 3800,
+   "insertos": false,
+   "texto": "And finally, there it is. Still sitting there, almost four kilometers down.",
+   "inicio": 12.113,
+   "fin": 16.933,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "barco",
+   "prof": 3800,
+   "insertos": false,
+   "texto": "Dummy wants to go back up, but that's another two and a half hours. Because",
+   "inicio": 17.153,
+   "fin": 21.444,
+   "voz": "propia"
+  }
+ ]
+}
