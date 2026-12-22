@@ -25,7 +25,7 @@
   "NOAA Ocean Service, ocean pressure — https://oceanservice.noaa.gov/facts/pressure.html"
  ],
  "pregunta": "Would you go down there? 👇",
- "gancho": "Diving down to the Titanic would take you two and a half hours.",
+ "gancho": "A trip down to the Titanic would take you two and a half hours.",
  "pantalla_gancho": "STILL SINKING",
  "lineas": [
   {
@@ -36,7 +36,7 @@
    "prof": 3800,
    "pantalla": "STILL SINKING",
    "insertos": false,
-   "texto": "Diving down to the Titanic would take you two and a half hours."
+   "texto": "A trip down to the Titanic would take you two and a half hours."
   },
   {
    "id": "02",
