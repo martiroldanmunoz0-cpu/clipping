@@ -1,6 +1,6 @@
 {
  "titulo": "Diving to the Titanic would take you 2.5 hours",
- "total": 22.54,
+ "total": 23.23,
  "lineas": [
   {
    "id": "01",
@@ -10,9 +10,9 @@
    "prof": 3800,
    "pantalla": "STILL SINKING",
    "insertos": false,
-   "texto": "A trip down to the Titanic would take you two and a half hours.",
+   "texto": "If you sank to the Titanic, the trip down would take two hours.",
    "inicio": 0.05,
-   "fin": 3.389,
+   "fin": 4.08,
    "voz": "propia"
   },
   {
@@ -23,8 +23,8 @@
    "prof": 1500,
    "insertos": false,
    "texto": "Dummy has been sinking for an hour. But the ship is still kilometers below.",
-   "inicio": 3.609,
-   "fin": 7.647,
+   "inicio": 4.3,
+   "fin": 8.337,
    "voz": "propia"
   },
   {
@@ -35,8 +35,8 @@
    "prof": 3800,
    "insertos": false,
    "texto": "Then the pressure hits. It's almost four hundred times stronger than up top.",
-   "inicio": 7.867,
-   "fin": 12.024,
+   "inicio": 8.557,
+   "fin": 12.714,
    "voz": "propia"
   },
   {
@@ -47,8 +47,8 @@
    "prof": 3800,
    "insertos": false,
    "texto": "And finally, there it is. Still sitting there, almost four kilometers down.",
-   "inicio": 12.244,
-   "fin": 17.064,
+   "inicio": 12.934,
+   "fin": 17.755,
    "voz": "propia"
   },
   {
@@ -59,8 +59,8 @@
    "prof": 3800,
    "insertos": false,
    "texto": "Dummy wants to go back up, but that's another two and a half hours. So remember,",
-   "inicio": 17.284,
-   "fin": 21.72,
+   "inicio": 17.975,
+   "fin": 22.41,
    "voz": "propia"
   }
  ]

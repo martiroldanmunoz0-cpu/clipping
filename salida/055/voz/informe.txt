@@ -17,4 +17,4 @@
 
 
 
-01  100%  TONO DISTINTO  137 Hz  grave 13%  timbre 1.4 dB  375s  «A trip down to the Titanic would take you two and a half hours.»
+01  100%  TONO DISTINTO  89 Hz  grave 14%  timbre 2.7 dB  1766s  «If you sank to the Titanic, the trip down would take two hours.»
