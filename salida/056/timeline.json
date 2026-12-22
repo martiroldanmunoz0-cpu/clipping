@@ -1,0 +1,62 @@
+{
+ "titulo": "Fall from a plane and you stop speeding up",
+ "total": 20.654,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "avion",
+   "accion": "pasar",
+   "pantalla": "NO FASTER?",
+   "insertos": false,
+   "texto": "If you jumped out of a plane, after twelve seconds you'd stop speeding up.",
+   "inicio": 0.05,
+   "fin": 3.409,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "caida",
+   "alt": 4,
+   "insertos": false,
+   "texto": "Dummy jumps to test it. But the faster he falls, the harder air pushes.",
+   "inicio": 3.629,
+   "fin": 7.572,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "caida",
+   "alt": 3,
+   "insertos": false,
+   "texto": "Then the push matches his weight. He's stuck at about two hundred kilometers an hour.",
+   "inicio": 7.792,
+   "fin": 12.236,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "caida",
+   "alt": 2,
+   "insertos": false,
+   "texto": "That's fast enough to cross a football field in under two seconds.",
+   "inicio": 12.456,
+   "fin": 15.396,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "caida",
+   "alt": 1,
+   "insertos": false,
+   "texto": "Dummy tries flapping his arms to go faster. It doesn't help. Because",
+   "inicio": 15.616,
+   "fin": 19.834,
+   "voz": "propia"
+  }
+ ]
+}
