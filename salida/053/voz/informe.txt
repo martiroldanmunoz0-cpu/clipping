@@ -13,8 +13,8 @@
 
 
 
-01  100%  116 Hz  grave 5%  timbre 1.7 dB  31s  «If you fell into the biggest black holes, you wouldn't even notice the edge.»
-02  100%  113 Hz  grave 8%  timbre 1.9 dB  125s  «Dummy is falling into one now, but he feels nothing. No stretching, no pain.»
-03  100%  121 Hz  grave 12%  timbre 1.4 dB  203s  «The giant ones are so big that their pull is almost even across his body.»
-04  100%  115 Hz  grave 0%  timbre 1.3 dB  55s  «Then he crosses the edge without noticing and there's no way back out»
-05  100%  95 Hz  grave 5%  timbre 2.4 dB  1475s  «Dummy still thinks he's fine, he even waves, because»
+
+
+
+
+05  100%  110 Hz  grave 7%  timbre 2.5 dB  507s  «Dummy still thinks he's fine. He even waves at us. Because...»
