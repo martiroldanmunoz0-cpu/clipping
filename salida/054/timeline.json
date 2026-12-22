@@ -1,0 +1,67 @@
+{
+ "titulo": "If you hear a train with no tracks, run",
+ "total": 20.564,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 90,
+   "pantalla": "NOT A TRAIN",
+   "insertos": false,
+   "texto": "If you ever hear a train where there are no tracks, run.",
+   "inicio": 0.05,
+   "fin": 3.464,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 120,
+   "insertos": false,
+   "texto": "Dummy hears it too. But the only thing coming is a tornado.",
+   "inicio": 3.684,
+   "fin": 7.212,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "campo",
+   "accion": "romper",
+   "viento": 200,
+   "insertos": false,
+   "texto": "That roar is wind that can pass three hundred kilometers an hour, tearing up everything.",
+   "inicio": 7.432,
+   "fin": 12.174,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 200,
+   "insertos": false,
+   "texto": "Then it gets close, and the roar is so loud Dummy can't hear himself scream.",
+   "inicio": 12.394,
+   "fin": 16.615,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "viento",
+   "viento": 120,
+   "insertos": false,
+   "texto": "Dummy is still looking for the train. So remember,",
+   "inicio": 16.835,
+   "fin": 19.744,
+   "voz": "propia"
+  }
+ ]
+}

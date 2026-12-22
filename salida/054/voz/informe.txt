@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  115 Hz  grave 8%  timbre 2.3 dB  227s  «If you ever hear a train where there are no tracks, run.»
+02  100%  111 Hz  grave 4%  timbre 2.0 dB  92s  «Dummy hears it too, but the only thing coming is a tornado.»
+03  93%  124 Hz  grave 0%  timbre 2.1 dB  61s  «That roar is wind that can pass 300 kilometers an hour tearing up everything.»
+04  100%  117 Hz  grave 0%  timbre 2.0 dB  184s  «Then it gets close and the roar is so loud dummy can't hear himself scream»
+05  100%  99 Hz  grave 0%  timbre 2.0 dB  224s  «Dummy is still looking for the train. So remember»
