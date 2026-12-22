@@ -33,14 +33,17 @@
    "escena": "anillos",
    "pantalla": "NOT SOLID",
    "insertos": false,
-   "texto": "Saturn's rings look solid, but up close you'd be floating between icebergs."
+   "texto": "Saturn's rings look solid, but up close you'd be floating between icebergs.",
+   "accion": "surf",
+   "gancho_cerca": false
   },
   {
    "id": "02",
    "emo": "sorpresa",
    "escena": "anillos",
    "insertos": false,
-   "texto": "Dummy is in there now. But some chunks are as big as a house."
+   "texto": "Dummy is surfing through them. But some chunks are as big as a house.",
+   "accion": "surf"
   },
   {
    "id": "03",
@@ -55,7 +58,7 @@
    "escena": "anillos",
    "accion": "surf",
    "insertos": false,
-   "texto": "Then Dummy finds a flat piece and tries to surf it."
+   "texto": "Then a huge chunk drifts right into his path."
   },
   {
    "id": "05",
