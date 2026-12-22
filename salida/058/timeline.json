@@ -1,6 +1,6 @@
 {
  "titulo": "Saturn's rings aren't solid",
- "total": 21.305,
+ "total": 21.226,
  "lineas": [
   {
    "id": "01",
@@ -9,6 +9,8 @@
    "pantalla": "NOT SOLID",
    "insertos": false,
    "texto": "Saturn's rings look solid, but up close you'd be floating between icebergs.",
+   "accion": "surf",
+   "gancho_cerca": false,
    "inicio": 0.05,
    "fin": 5.081,
    "voz": "propia"
@@ -18,9 +20,10 @@
    "emo": "sorpresa",
    "escena": "anillos",
    "insertos": false,
-   "texto": "Dummy is in there now. But some chunks are as big as a house.",
+   "texto": "Dummy is surfing through them. But some chunks are as big as a house.",
+   "accion": "surf",
    "inicio": 5.301,
-   "fin": 9.723,
+   "fin": 9.33,
    "voz": "propia"
   },
   {
@@ -29,8 +32,8 @@
    "escena": "anillos",
    "insertos": false,
    "texto": "The rings are wider than twenty Earths, but mostly only about ten meters thick.",
-   "inicio": 9.943,
-   "fin": 15.001,
+   "inicio": 9.55,
+   "fin": 14.608,
    "voz": "propia"
   },
   {
@@ -39,9 +42,9 @@
    "escena": "anillos",
    "accion": "surf",
    "insertos": false,
-   "texto": "Then Dummy finds a flat piece and tries to surf it.",
-   "inicio": 15.221,
-   "fin": 17.835,
+   "texto": "Then a huge chunk drifts right into his path.",
+   "inicio": 14.828,
+   "fin": 17.756,
    "voz": "propia"
   },
   {
@@ -51,8 +54,8 @@
    "accion": "surf",
    "insertos": false,
    "texto": "He wipes out on the very first chunk. Because",
-   "inicio": 18.055,
-   "fin": 20.485,
+   "inicio": 17.976,
+   "fin": 20.406,
    "voz": "propia"
   }
  ]

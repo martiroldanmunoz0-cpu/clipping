@@ -13,8 +13,8 @@
 
 
 
-01  100%  123 Hz  grave 0%  timbre 2.0 dB  43s  «Saturn's rings look solid, but up close, you'd be floating between icebergs.»
-02  100%  117 Hz  grave 4%  timbre 1.9 dB  128s  «Dummy is in there now, but some chunks are as big as a house»
-03  100%  110 Hz  grave 6%  timbre 1.4 dB  1004s  «The rings are wider than 20 Earths, but mostly only about 10 meters thick.»
-04  100%  95 Hz  grave 6%  timbre 1.5 dB  174s  «Then Dummy finds a flat piece and tries to surf it.»
-05  100%  117 Hz  grave 6%  timbre 1.7 dB  173s  «he wipes out on the very first chunk because»
+
+
+
+02  100%  122 Hz  grave 0%  timbre 2.1 dB  766s  «Dummy is surfing through them, but some chunks are as big as a house.»
+04  100%  117 Hz  grave 11%  timbre 1.5 dB  88s  «Then a huge chunk drifts right into his path.»
