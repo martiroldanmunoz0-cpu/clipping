@@ -1,0 +1,72 @@
+{
+ "titulo": "Fall from a plane and you stop speeding up",
+ "tipo": "short",
+ "motor": "cielo",
+ "relacionado": "007-caida-desde-el-espacio",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "A falling person stops accelerating after roughly 12 seconds: air resistance grows with speed until it matches your weight. Belly-down, that terminal velocity is about 200 km/h (120 mph), fast enough to cross a football field in under two seconds. A crash test dummy jumps to test it. The full fall from space is on the channel.",
+ "tags": [
+  "terminal velocity",
+  "how fast do you fall",
+  "skydiving speed",
+  "falling from a plane",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "how fast do you fall from a plane",
+  "what is terminal velocity",
+  "how long until terminal velocity"
+ ],
+ "fuentes": [
+  "NASA Glenn Research Center, Terminal velocity — https://www.grc.nasa.gov/www/k-12/airplane/termv.html"
+ ],
+ "pregunta": "Would you jump? 👇",
+ "gancho": "If you jumped out of a plane, after twelve seconds you'd stop speeding up.",
+ "pantalla_gancho": "NO FASTER?",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "avion",
+   "accion": "pasar",
+   "pantalla": "NO FASTER?",
+   "insertos": false,
+   "texto": "If you jumped out of a plane, after twelve seconds you'd stop speeding up."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "caida",
+   "alt": 4,
+   "insertos": false,
+   "texto": "Dummy jumps to test it. But the faster he falls, the harder air pushes."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "caida",
+   "alt": 3,
+   "insertos": false,
+   "texto": "Then the push matches his weight. He's stuck at about two hundred kilometers an hour."
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "caida",
+   "alt": 2,
+   "insertos": false,
+   "texto": "That's fast enough to cross a football field in under two seconds."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "caida",
+   "alt": 1,
+   "insertos": false,
+   "texto": "Dummy tries flapping his arms to go faster. It doesn't help. Because"
+  }
+ ]
+}

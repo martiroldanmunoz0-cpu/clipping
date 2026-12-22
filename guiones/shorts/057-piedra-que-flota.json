@@ -1,0 +1,73 @@
+{
+ "titulo": "This rock would float for years",
+ "tipo": "short",
+ "motor": "volcan",
+ "relacionado": "008-volcan",
+ "formato": "como-funciona",
+ "idioma": "en",
+ "descripcion": "Pumice is volcanic rock full of tiny gas bubbles, so it can be lighter than water and float for months or even years. In 2019 an underwater volcano near Tonga made a pumice raft of about 150 km², bigger than Paris, that drifted across the Pacific (NASA Earth Observatory). A crash test dummy rides one. The full volcano test is on the channel.",
+ "tags": [
+  "pumice",
+  "floating rock",
+  "pumice raft",
+  "volcano",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "rock that floats on water",
+  "why does pumice float",
+  "pumice raft tonga"
+ ],
+ "fuentes": [
+  "NASA Earth Observatory, A raft of pumice (2019) — https://earthobservatory.nasa.gov/",
+  "USGS, Pumice — https://www.usgs.gov/"
+ ],
+ "pregunta": "Would you ride it? 👇",
+ "gancho": "If you threw this rock into the ocean, it would float for years.",
+ "pantalla_gancho": "ROCK BOAT?",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "pomez",
+   "accion": "flotar",
+   "pantalla": "ROCK BOAT?",
+   "insertos": false,
+   "texto": "If you threw this rock into the ocean, it would float for years."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "pomez",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "Dummy is riding one. But it's not a raft. It's real stone, from a volcano."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "pomez",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "It's packed with tiny gas bubbles, so it ends up lighter than water."
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "pomez",
+   "accion": "balsa",
+   "insertos": false,
+   "texto": "Then he finds more. One floating field of it was bigger than Paris."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "pomez",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "Dummy has been drifting for three weeks now. Because"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "titulo": "Saturn's rings aren't solid",
+ "tipo": "short",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "Saturn's rings are made of countless pieces of water ice, from dust grains to chunks as big as a house. The main rings stretch about 280,000 km, more than twenty Earths side by side, but are typically only about 10 meters thick (NASA). A crash test dummy floats into them. Every planet is in the full video on the channel.",
+ "tags": [
+  "saturn's rings",
+  "what are saturn's rings made of",
+  "saturn",
+  "how thick are saturn's rings",
+  "space",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what are saturn's rings made of",
+  "how thick are saturn's rings",
+  "can you stand on saturn's rings"
+ ],
+ "fuentes": [
+  "NASA Science, Saturn's rings — https://science.nasa.gov/saturn/rings/"
+ ],
+ "pregunta": "Which planet next? 👇",
+ "gancho": "Saturn's rings look solid, but up close you'd be floating between icebergs.",
+ "pantalla_gancho": "NOT SOLID",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "anillos",
+   "pantalla": "NOT SOLID",
+   "insertos": false,
+   "texto": "Saturn's rings look solid, but up close you'd be floating between icebergs."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "anillos",
+   "insertos": false,
+   "texto": "Dummy is in there now. But some chunks are as big as a house."
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "anillos",
+   "insertos": false,
+   "texto": "The rings are wider than twenty Earths, but mostly only about ten meters thick."
+  },
+  {
+   "id": "04",
+   "emo": "humor",
+   "escena": "anillos",
+   "accion": "surf",
+   "insertos": false,
+   "texto": "Then Dummy finds a flat piece and tries to surf it."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "anillos",
+   "accion": "surf",
+   "insertos": false,
+   "texto": "He wipes out on the very first chunk. Because"
+  }
+ ]
+}
