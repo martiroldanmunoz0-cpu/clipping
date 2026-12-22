@@ -1,0 +1,62 @@
+{
+ "titulo": "This rock would float for years",
+ "total": 20.965,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "pomez",
+   "accion": "flotar",
+   "pantalla": "ROCK BOAT?",
+   "insertos": false,
+   "texto": "If you threw this rock into the ocean, it would float for years.",
+   "inicio": 0.05,
+   "fin": 3.181,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "pomez",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "Dummy is riding one. But it's not a raft. It's real stone, from a volcano.",
+   "inicio": 3.401,
+   "fin": 8.367,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "pomez",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "It's packed with tiny gas bubbles, so it ends up lighter than water.",
+   "inicio": 8.587,
+   "fin": 13.334,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "sorpresa",
+   "escena": "pomez",
+   "accion": "balsa",
+   "insertos": false,
+   "texto": "Then he finds more. One floating field of it was bigger than Paris.",
+   "inicio": 13.554,
+   "fin": 17.15,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "pomez",
+   "accion": "flotar",
+   "insertos": false,
+   "texto": "Dummy has been drifting for three weeks now. Because",
+   "inicio": 17.37,
+   "fin": 20.145,
+   "voz": "propia"
+  }
+ ]
+}

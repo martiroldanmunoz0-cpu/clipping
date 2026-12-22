@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  116 Hz  grave 9%  timbre 2.5 dB  194s  «If you threw this rock into the ocean, it would float for years.»
+02  100%  101 Hz  grave 0%  timbre 0.9 dB  2030s  «Dummy is riding one, but it's not a raft. It's real stone from a volcano»
+03  100%  115 Hz  grave 8%  timbre 1.2 dB  767s  «It's packed with tiny gas bubbles, so it ends up lighter than water.»
+04  100%  116 Hz  grave 0%  timbre 2.3 dB  1280s  «Then he finds more. One floating field of it was bigger than Paris.»
+05  100%  TONO DISTINTO  117 Hz  grave 0%  timbre 2.9 dB  1573s  «Dummy has been drifting for three weeks now, because»
