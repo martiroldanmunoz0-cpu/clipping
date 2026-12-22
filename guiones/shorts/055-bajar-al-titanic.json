@@ -25,25 +25,25 @@
   "NOAA Ocean Service, ocean pressure — https://oceanservice.noaa.gov/facts/pressure.html"
  ],
  "pregunta": "Would you go down there? 👇",
- "gancho": "Diving to the Titanic would take you two and a half hours.",
+ "gancho": "Diving down to the Titanic would take you two and a half hours.",
  "pantalla_gancho": "STILL SINKING",
  "lineas": [
   {
    "id": "01",
    "emo": "tension",
    "escena": "hundir",
-   "accion": "barco",
+   "accion": "crujir",
    "prof": 3800,
    "pantalla": "STILL SINKING",
    "insertos": false,
-   "texto": "Diving to the Titanic would take you two and a half hours."
+   "texto": "Diving down to the Titanic would take you two and a half hours."
   },
   {
    "id": "02",
    "emo": "sorpresa",
    "escena": "hundir",
-   "accion": "oscuro",
-   "prof": 1000,
+   "accion": "brillo",
+   "prof": 1500,
    "insertos": false,
    "texto": "Dummy has been sinking for an hour. But the ship is still kilometers below."
   },
@@ -72,7 +72,7 @@
    "accion": "barco",
    "prof": 3800,
    "insertos": false,
-   "texto": "Dummy wants to go back up, but that's another two and a half hours. Because"
+   "texto": "Dummy wants to go back up, but that's another two and a half hours. So remember,"
   }
  ]
 }
