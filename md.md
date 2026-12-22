@@ -357,7 +357,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Mié 23-dic: Shorts del 23 (3) + diagnóstico** → `visto_pct` de 747 y 048-052 (arranque §9) frente a 036-045 (45-55 %).
+- [ ] **Jue 24-dic: Shorts del 24 (3) + diagnóstico** (los del 23 ya están programados) → `visto_pct` de 747 y 048-052 (arranque §9) frente a 036-045 (45-55 %).
       Si ≥ 60 %: seguir; si no, probar el arranque en historia (014 = 65 %). 051 (Urano) es el más flojo a la vista.
 - [ ] **747 programado (sustituye al 047).** Lun 21-22: diagnóstico y comparar `visto_pct` de 747 y 044/045 con 041-043.
       744/745: guardados sin publicar (decisión del usuario, 20-dic). No subirlos.
@@ -450,6 +450,10 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-22 — Shorts del mié 23 programados: 053 O1AT7dWYXvc 13:00 (agujero negro gigante, «no notarías el borde») ·
+  054 P940Zj_bJ8U 19:00 (tornado = tren sin vías) · 055 AmygCYE-mW4 23:00 (Titanic, 2,5 h de bajada). Al revisar: 053 y 054
+  arrancan ahora con el peligro visible detrás de Dummy; 055 arranca con el casco crujiendo (el pecio sale oscuro y lejos en
+  vertical). Voz: la frase 1 del 055 no salía bien (100 → 94 → 137 → 89 Hz); se dejó la 1.ª toma (100 Hz).
 - 2026-12-21 — Programados (publicados.json en main): 048 JMz2ZpfV0jI lun 21 19:00 · 049 6RnaC8cjjIc lun 21 23:00 ·
   052 E38CUU5A74g mar 22 13:00 · 050 SrDOPFPn6uE mar 22 19:00 · 051 feGvMlhCH6I mar 22 23:00 (España). Revisados uno a uno:
   052 rehecho (en la escena 'centro' la cabeza sale cortada en vertical → arranque en el túnel); 050 arranque cambiado a la
