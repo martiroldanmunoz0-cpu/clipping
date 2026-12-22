@@ -30,19 +30,20 @@
   {
    "id": "01",
    "emo": "tension",
-   "escena": "avion",
-   "accion": "pasar",
+   "escena": "caida",
    "pantalla": "NO FASTER?",
    "insertos": false,
-   "texto": "If you jumped out of a plane, after twelve seconds you'd stop speeding up."
+   "texto": "If you jumped out of a plane, after twelve seconds you'd stop speeding up.",
+   "alt": 4.5,
+   "pantalla_y": 440
   },
   {
    "id": "02",
    "emo": "sorpresa",
    "escena": "caida",
-   "alt": 4,
+   "alt": 3.8,
    "insertos": false,
-   "texto": "Dummy jumps to test it. But the faster he falls, the harder air pushes."
+   "texto": "Dummy jumps to test it. But the faster he falls, the harder the air pushes."
   },
   {
    "id": "03",
