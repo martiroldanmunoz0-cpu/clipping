@@ -1,0 +1,62 @@
+{
+ "titulo": "You wouldn't notice falling into a black hole",
+ "total": 21.274,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "pantalla": "NO WARNING",
+   "insertos": false,
+   "texto": "If you fell into the biggest black holes, you wouldn't even notice the edge.",
+   "inicio": 0.05,
+   "fin": 3.874,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "espacio",
+   "accion": "grande",
+   "insertos": false,
+   "texto": "Dummy is falling into one now. But he feels nothing. No stretching, no pain.",
+   "inicio": 4.094,
+   "fin": 9.208,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "revelacion",
+   "escena": "espacio",
+   "accion": "grande",
+   "insertos": false,
+   "texto": "The giant ones are so big that their pull is almost even across his body.",
+   "inicio": 9.428,
+   "fin": 13.394,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "miedo",
+   "escena": "espacio",
+   "accion": "cruzar",
+   "insertos": false,
+   "texto": "Then he crosses the edge without noticing. And there's no way back out.",
+   "inicio": 13.614,
+   "fin": 17.322,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "dentro",
+   "accion": "arriba",
+   "insertos": false,
+   "texto": "Dummy still thinks he's fine. He even waves. Because",
+   "inicio": 17.542,
+   "fin": 20.454,
+   "voz": "propia"
+  }
+ ]
+}
