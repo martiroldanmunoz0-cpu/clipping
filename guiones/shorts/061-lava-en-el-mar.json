@@ -24,7 +24,7 @@
   "USGS Hawaiian Volcano Observatory, laze and lava deltas — https://www.usgs.gov/observatories/hvo"
  ],
  "pregunta": "Would you stand there? 👇",
- "gancho": "If lava hits the ocean, the steam you'd breathe is acid and glass.",
+ "gancho": "When lava hits the ocean, the steam you'd breathe is acid and glass.",
  "pantalla_gancho": "TOXIC STEAM",
  "lineas": [
   {
@@ -34,7 +34,7 @@
    "accion": "toser",
    "pantalla": "TOXIC STEAM",
    "insertos": false,
-   "texto": "If lava hits the ocean, the steam you'd breathe is acid and glass."
+   "texto": "When lava hits the ocean, the steam you'd breathe is acid and glass."
   },
   {
    "id": "02",
