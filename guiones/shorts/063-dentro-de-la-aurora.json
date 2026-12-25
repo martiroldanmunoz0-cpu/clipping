@@ -30,43 +30,44 @@
   {
    "id": "01",
    "emo": "tension",
-   "escena": "aurora",
-   "accion": "caer",
    "pantalla": "JUST LIGHT",
    "insertos": false,
+   "escena": "caida",
+   "alt": 110,
    "texto": "If you fell through the northern lights, you wouldn't feel a thing."
   },
   {
    "id": "02",
    "emo": "sorpresa",
+   "insertos": false,
    "escena": "aurora",
    "accion": "mirar",
-   "insertos": false,
    "texto": "Dummy is right inside them now. But they're over a hundred kilometers up."
   },
   {
    "id": "03",
    "emo": "normal",
+   "insertos": false,
    "escena": "caida",
    "alt": 100,
-   "insertos": false,
    "texto": "The air here is so thin, there's almost nothing to touch."
   },
   {
    "id": "04",
    "emo": "revelacion",
-   "escena": "aurora",
-   "accion": "mirar",
    "insertos": false,
-   "texto": "The green glow is oxygen, getting hit by tiny particles from the Sun."
+   "escena": "caida",
+   "accion": "girar",
+   "alt": 95,
+   "texto": "And the glow isn't fire. It's oxygen, hit by particles from the Sun."
   },
   {
    "id": "05",
    "emo": "humor",
-   "escena": "caida",
-   "alt": 40,
    "insertos": false,
-   "texto": "So Dummy falls out the bottom, still trying to grab it, because"
+   "escena": "aurora",
+   "accion": "mirar",
+   "texto": "So Dummy just floats there, trying to grab it, because"
   }
  ]
 }
