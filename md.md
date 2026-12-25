@@ -263,6 +263,9 @@ Cada vez que el usuario dé una instrucción, característica o preferencia, se 
   nuevos y sube vídeos para hoy y mañana**» (permiso expreso para publicar los Shorts del 21 y 22-dic).
 - 2026-12-22 — «Haz los Shorts del miércoles y súbelos» (permiso expreso para publicar los 3 del mié 23-dic).
 - 2026-12-22 — «Haz los Shorts del jueves y súbelos» (permiso expreso para publicar los 3 del jue 24-dic).
+- 2026-12-25 — «Analiza cómo han ido los vídeos, qué ha podido fallar y cómo arreglarlo; con eso genera los vídeos nuevos
+  con todos los arreglos y **súbelos automáticamente**. Mira qué días faltan (si falta un día antes, hazlo también).»
+  (permiso expreso para publicar los Shorts que falten).
 ## Decisiones tomadas
 - 2026-12-19 — «Prepara los Shorts del domingo 20» → 044 diamantes (13:00), 045 dentro del tornado (19:00), 047 nuca en el agujero negro (23:00; el 046 rayos del volcán se descartó: escena de noche demasiado oscura y arreglarla exige tocar la animación), con escenas ya existentes; se le pasan para revisar y NO se suben sin su OK.
 - **Nicho:** animación 3D "¿qué pasaría si…?" con **protagonista propio fijo**. Misterios e
