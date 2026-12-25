@@ -34,7 +34,8 @@
    "insertos": false,
    "escena": "caida",
    "alt": 110,
-   "texto": "If you fell through the northern lights, you wouldn't feel a thing."
+   "texto": "If you fell through the northern lights, you wouldn't feel a thing.",
+   "pantalla_y": 440
   },
   {
    "id": "02",
@@ -65,8 +66,9 @@
    "id": "05",
    "emo": "humor",
    "insertos": false,
-   "escena": "aurora",
-   "accion": "mirar",
+   "escena": "caida",
+   "accion": "buscar",
+   "alt": 40,
    "texto": "So Dummy just floats in there, trying to grab it, because"
   }
  ]
