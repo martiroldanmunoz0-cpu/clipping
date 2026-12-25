@@ -1,0 +1,67 @@
+{
+ "titulo": "The deepest fish ever filmed looks like a ghost",
+ "total": 24.885,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "caracol",
+   "prof": 8300,
+   "pantalla": "PINK GHOST",
+   "insertos": false,
+   "texto": "Dive eight kilometers down, and the last fish you'd see looks like a ghost.",
+   "inicio": 0.05,
+   "fin": 4.276,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "hundir",
+   "accion": "aplastar",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "Dummy goes down to find it. But the water here pushes eight hundred times harder.",
+   "inicio": 4.496,
+   "fin": 9.065,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "caracol",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "This is the snailfish. No scales, no armor. Its body is mostly jelly.",
+   "inicio": 9.285,
+   "fin": 14.859,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "It survives because its body is full of water, and water barely squeezes.",
+   "inicio": 15.079,
+   "fin": 20.099,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "crujir",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "Dummy is made of plastic, so his helmet keeps cracking, because",
+   "inicio": 20.319,
+   "fin": 24.065,
+   "voz": "propia"
+  }
+ ]
+}

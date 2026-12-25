@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  119 Hz  grave 4%  timbre 0.9 dB  131s  «Dive eight kilometers down and the last fish you'd see looks like a ghost»
+02  87%  114 Hz  grave 2%  timbre 1.8 dB  945s  «Dummy goes down to find it the water here pushes 800 times harder»
+03  100%  106 Hz  grave 5%  timbre 2.3 dB  111s  «This is the snailfish. No scales, no armor. Its body is mostly jelly.»
+04  100%  122 Hz  grave 8%  timbre 1.3 dB  34s  «It survives because its body is full of water and water barely squeezes.»
+05  92%  97 Hz  grave 8%  timbre 1.8 dB  1746s  «Dummy is made of plastic, so his helmet keeps cracking, because we»
