@@ -16,5 +16,5 @@
 
 
 
-04  100%  104 Hz  grave 2%  timbre 1.3 dB  38s  «The glow isn't fire, it's oxygen, getting hit by particles from the sun.»
-05  100%  TONO DISTINTO  175 Hz  grave 0%  timbre 1.9 dB  376s  «So, dummy just floats there, still trying to grab it because...»
+
+05  100%  121 Hz  grave 9%  timbre 1.9 dB  52s  «So dummy just floats in there trying to grab it because»

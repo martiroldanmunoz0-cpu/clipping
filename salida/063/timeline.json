@@ -1,6 +1,6 @@
 {
  "titulo": "You couldn't touch the northern lights",
- "total": 18.93,
+ "total": 18.998,
  "lineas": [
   {
    "id": "01",
@@ -54,9 +54,9 @@
    "insertos": false,
    "escena": "aurora",
    "accion": "mirar",
-   "texto": "So Dummy just floats there, still trying to grab it, because",
+   "texto": "So Dummy just floats in there, trying to grab it, because",
    "inicio": 14.282,
-   "fin": 18.11,
+   "fin": 18.178,
    "voz": "propia"
   }
  ]
