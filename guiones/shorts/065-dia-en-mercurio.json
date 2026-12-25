@@ -1,0 +1,78 @@
+{
+ "titulo": "On Mercury, your day melts lead and your night freezes you",
+ "tipo": "short",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "Mercury has almost no atmosphere, so its surface swings from about 430°C in the day, hot enough to melt lead, to about -180°C at night. The Sun looks about three times bigger than from Earth, and one solar day on Mercury lasts 176 Earth days: two Mercury years. A crash test dummy tries to survive one day. The full trip to every planet is on the channel.",
+ "tags": [
+  "mercury",
+  "mercury temperature",
+  "day on mercury",
+  "planets",
+  "space",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what if you stood on mercury",
+  "how hot is mercury",
+  "how long is a day on mercury"
+ ],
+ "fuentes": [
+  "NASA Science, Mercury facts — https://science.nasa.gov/mercury/facts/"
+ ],
+ "pregunta": "Day or night? 👇",
+ "gancho": "On Mercury, your day would melt lead, and your night would freeze you.",
+ "pantalla_gancho": "FIRE AND ICE",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "sudar",
+   "pantalla": "FIRE AND ICE",
+   "insertos": false,
+   "texto": "On Mercury, your day would melt lead, and your night would freeze you."
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "Dummy lands at noon. The ground here hits four hundred thirty degrees."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "The Sun looks three times bigger, and there's no air to block the heat."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "congelar",
+   "momento": "noche",
+   "insertos": false,
+   "texto": "Then night comes, and with no air to hold heat, it drops to minus one eighty."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "esperar",
+   "insertos": false,
+   "texto": "And one day here lasts two of its years, so Dummy is still waiting, because"
+  }
+ ]
+}
