@@ -460,6 +460,11 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
   se repartieron (sin feed de Shorts), sin fallo en el archivo. Guiones 059-064 para vie 25 y sáb 26 (todos con 4 cambios
   de plano): 062 no saldrías en China, 061 lava en el mar, 063 aurora, 059 pez fantasma, 060 ventanas y tornado, 064
   atardecer azul en Marte. Sáb 26: Shorts a 13:00, 16:00 y 23:00 (el largo 702 va a las 19:00).
+  Programados: vie 25 → 062 3P6uvss5JKY 13:00 · 061 zZaBs9DJn4M 19:00 · 063 23:00; sáb 26 → 065 BdUcflVG8A4 13:00
+  (Mercurio, sustituye al 059: el pez fantasma salía casi negro y sin cara) · 060 Jt9NF239zHY 16:00 · 064 Lm8apXSwSnY 23:00.
+  Arreglos al revisar: 063 arranque en 'caida' + pantalla_y 440 (el texto tapaba el altímetro) y final en caida/buscar
+  (el plano 'aurora mirar' en las frases 1 y 4 deja a Dummy fuera); voces rehechas 061/01 (134 Hz), 062/02 (91), 063/04-05
+  (90/98, luego 175 → 121). 059 queda sin publicar.
 - 2026-12-22 — Shorts del jue 24 programados: 057 -T_mzWqriZg 13:00 (piedra pómez que flota) · 056 SXU8l0lManE 19:00
   (velocidad máxima al caer) · 058 mI0Ktfi81E0 23:00 (anillos de Saturno). Al revisar: 056 arranque en 'caida' (de cara) con
   pantalla_y 440 (en 'avion' el texto tapaba el altímetro); 058 en 'anillos' + accion surf (la escena sin surf pinta
