@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  TONO DISTINTO  118 Hz  grave 0%  timbre 2.6 dB  259s  «If a tornado hits your house, opening the windows won't save it.»
+02  100%  106 Hz  grave 1%  timbre 0.9 dB  905s  «Dummy tries it anyway. People thought houses explode from the pressure.»
+03  100%  111 Hz  grave 8%  timbre 2.5 dB  66s  «But the wind just comes in through the window and lifts the roof off.»
+04  100%  118 Hz  grave 0%  timbre 2.3 dB  32s  «And hiding under a bridge is even worse, the wind speeds up under there.»
+05  100%  121 Hz  grave 0%  timbre 1.4 dB  1745s  «So dummy should be in a basement right now, not out here, because»
