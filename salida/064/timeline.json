@@ -1,0 +1,72 @@
+{
+ "titulo": "On Mars, sunsets are blue",
+ "total": 22.714,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "atardecer",
+   "accion": "mirar",
+   "pantalla": "BLUE SUNSET",
+   "insertos": false,
+   "texto": "On Mars, your sunsets would be blue, not red.",
+   "inicio": 0.05,
+   "fin": 3.128,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "dia",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "Dummy waits all day to see one. In daylight, the sky looks orange.",
+   "inicio": 3.348,
+   "fin": 7.203,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "tormenta",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Then a dust storm hits. Mars dust is finer than flour, and it gets everywhere.",
+   "inicio": 7.423,
+   "fin": 12.578,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "atardecer",
+   "accion": "saltar",
+   "insertos": false,
+   "texto": "At sunset, that same dust sends blue light right into his eyes.",
+   "inicio": 12.798,
+   "fin": 17.028,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "noche",
+   "accion": "congelar",
+   "insertos": false,
+   "texto": "Then night hits minus eighty, and Dummy freezes, waiting for another one, because",
+   "inicio": 17.248,
+   "fin": 21.894,
+   "voz": "propia"
+  }
+ ]
+}
