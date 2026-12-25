@@ -361,7 +361,7 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] 7. Primera publicación de prueba (Short 001) + formulario de auditoría
 
 ## Pendiente
-- [ ] **Vie 25-dic: Shorts del 25 (3) + diagnóstico** (los del 23 y 24 ya están programados) → `visto_pct` de 747 y 048-052 (arranque §9) frente a 036-045 (45-55 %).
+- [ ] **Dom 27-dic: Shorts del 27 (3) + diagnóstico** (programados hasta el sáb 26). Mirar si los ≥ 059 (cambio de plano por frase) mejoran el tramo de los segundos 5-9. → `visto_pct` de 747 y 048-052 (arranque §9) frente a 036-045 (45-55 %).
       Si ≥ 60 %: seguir; si no, probar el arranque en historia (014 = 65 %). 051 (Urano) es el más flojo a la vista.
 - [ ] **747 programado (sustituye al 047).** Lun 21-22: diagnóstico y comparar `visto_pct` de 747 y 044/045 con 041-043.
       744/745: guardados sin publicar (decisión del usuario, 20-dic). No subirlos.
@@ -454,6 +454,12 @@ mkdir -p ~/.claude/youtube && cp canal/voice.md ~/.claude/youtube/voice.md
 - [ ] Validar con datos (`/yt-viral`) — vidIQ sin créditos el 2026-12-01.
 
 ## Registro
+- 2026-12-25 — Análisis (datos hasta 22-dic, docs/jaula-1000.md §10): el arranque §9 sube el visto de ~47 % a 52,5 %
+  (747 53, 048 50, 049 55, 052 52), insuficiente; la retención relativa se hunde en los segundos 5-9 y es peor cuanto
+  menos cambia el plano → regla nueva en gancho.py (≥ 059): cada frase cambia de plano. 050 (5 vistas) y 051 (67) casi no
+  se repartieron (sin feed de Shorts), sin fallo en el archivo. Guiones 059-064 para vie 25 y sáb 26 (todos con 4 cambios
+  de plano): 062 no saldrías en China, 061 lava en el mar, 063 aurora, 059 pez fantasma, 060 ventanas y tornado, 064
+  atardecer azul en Marte. Sáb 26: Shorts a 13:00, 16:00 y 23:00 (el largo 702 va a las 19:00).
 - 2026-12-22 — Shorts del jue 24 programados: 057 -T_mzWqriZg 13:00 (piedra pómez que flota) · 056 SXU8l0lManE 19:00
   (velocidad máxima al caer) · 058 mI0Ktfi81E0 23:00 (anillos de Saturno). Al revisar: 056 arranque en 'caida' (de cara) con
   pantalla_y 440 (en 'avion' el texto tapaba el altímetro); 058 en 'anillos' + accion surf (la escena sin surf pinta
