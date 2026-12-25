@@ -1,0 +1,71 @@
+{
+ "titulo": "Opening your windows won't save you from a tornado",
+ "tipo": "short",
+ "motor": "tornado",
+ "relacionado": "016-tornado",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "An old myth says you should open your windows when a tornado comes so the pressure doesn't make your house explode. The National Weather Service says it's wrong: it wastes time and lets the wind in. Hiding under a highway bridge is dangerous too. A crash test dummy tries both. The full tornado test is on the channel.",
+ "tags": [
+  "tornado myths",
+  "open windows tornado",
+  "tornado safety",
+  "tornado",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "should you open windows during a tornado",
+  "tornado myths",
+  "is it safe under a bridge in a tornado"
+ ],
+ "fuentes": [
+  "NOAA/NWS, tornado myths — https://www.weather.gov/safety/tornado"
+ ],
+ "pregunta": "Did you believe this one? 👇",
+ "gancho": "If a tornado hits your house, opening the windows won't save it.",
+ "pantalla_gancho": "WINDOWS MYTH",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "casa",
+   "pantalla": "WINDOWS MYTH",
+   "insertos": false,
+   "texto": "If a tornado hits your house, opening the windows won't save it."
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "campo",
+   "accion": "embudo",
+   "viento": 150,
+   "insertos": false,
+   "texto": "Dummy tries it anyway. People thought houses explode from the pressure."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "casa",
+   "insertos": false,
+   "texto": "But the wind just comes in through the window and lifts the roof off."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "puente",
+   "insertos": false,
+   "texto": "And hiding under a bridge is even worse. The wind speeds up under there."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "campo",
+   "accion": "coche",
+   "viento": 200,
+   "insertos": false,
+   "texto": "So Dummy should be in a basement right now, not out here, because"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "titulo": "You couldn't touch the northern lights",
+ "tipo": "short",
+ "motor": "cielo",
+ "relacionado": "007-caida-desde-el-espacio",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "The northern lights glow about 100 to 300 kilometers up, where the air is so thin there's almost nothing there. The green comes from oxygen atoms hit by particles from the Sun. A crash test dummy falls right through them. The full fall from space is on the channel.",
+ "tags": [
+  "northern lights",
+  "aurora",
+  "aurora borealis",
+  "space",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "can you touch the northern lights",
+  "how high are the northern lights",
+  "what if you flew through an aurora"
+ ],
+ "fuentes": [
+  "NASA, What is an aurora? — https://spaceplace.nasa.gov/aurora/"
+ ],
+ "pregunta": "Would you fly through it? 👇",
+ "gancho": "If you fell through the northern lights, you wouldn't feel a thing.",
+ "pantalla_gancho": "JUST LIGHT",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "aurora",
+   "accion": "caer",
+   "pantalla": "JUST LIGHT",
+   "insertos": false,
+   "texto": "If you fell through the northern lights, you wouldn't feel a thing."
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "aurora",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Dummy is right inside them now. But they're over a hundred kilometers up."
+  },
+  {
+   "id": "03",
+   "emo": "normal",
+   "escena": "caida",
+   "alt": 100,
+   "insertos": false,
+   "texto": "The air here is so thin, there's almost nothing to touch."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "aurora",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "The green glow is oxygen, getting hit by tiny particles from the Sun."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "caida",
+   "alt": 40,
+   "insertos": false,
+   "texto": "So Dummy falls out the bottom, still trying to grab it, because"
+  }
+ ]
+}

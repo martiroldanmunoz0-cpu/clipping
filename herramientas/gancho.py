@@ -137,6 +137,16 @@ def revisar(ruta: Path) -> tuple[list[str], list[str], dict]:
                            "abran la pregunta («ONE TABLE. FOREVER.», «FREE DIAMONDS?», «LIGHTER THAN WATER»)")
             if len(L) > 1 and re.match(r"^(but |then |and )?(he|his|him)\b", L[1]["texto"], re.I):
                 err.append(f"línea {L[1]['id']}: «he/his» sin haber nombrado a Dummy; nómbralo en la frase 2")
+        if num_s >= 59:
+            # 25-dic (docs/jaula-1000.md §10): la retención relativa cae a 0,35-0,45 de los similares entre el 25 % y el
+            # 40 % del vídeo (segundos 5-9). Los Shorts con el MISMO plano en todas las frases (031, 042, 051) se quedan en
+            # 0,38 de media en ese tramo; con 3-4 cambios de plano, 0,44-0,47 (044: 0,58). Cada frase cambia de plano.
+            for a_, b_ in zip(L, L[1:]):
+                ka = (a_.get("escena"), a_.get("accion"), a_.get("momento"), a_.get("extra"))
+                kb = (b_.get("escena"), b_.get("accion"), b_.get("momento"), b_.get("extra"))
+                if ka == kb:
+                    err.append(f"líneas {a_['id']}-{b_['id']}: mismo plano ({ka[0]}/{ka[1]}) dos frases seguidas: la gente se va "
+                               "en los segundos 5-9; cambia escena, accion o momento en cada frase")
         if n1 > 14:
             err.append(f"gancho de {n1} palabras (≈{n1 / PAL_S:.1f} s): en Shorts máx. 14 (≈ 2-3 s hablando)")
         esc, ac = l1.get("escena", ""), l1.get("accion", "")

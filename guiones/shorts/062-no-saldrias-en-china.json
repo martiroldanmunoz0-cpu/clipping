@@ -1,0 +1,70 @@
+{
+ "titulo": "Dig straight down from the US and you won't reach China",
+ "tipo": "short",
+ "motor": "tierra",
+ "relacionado": "002-centro-de-la-tierra",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "The spot on the exact opposite side of the Earth is called the antipode. For almost all of the United States it's the Indian Ocean, southwest of Australia. China's opposite side is in Argentina and Chile. A crash test dummy digs through the Earth to check. The full trip through the Earth is on the channel.",
+ "tags": [
+  "antipodes",
+  "dig through the earth",
+  "dig to china",
+  "earth",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "what if you dug through the earth",
+  "can you dig to china",
+  "antipode of the usa"
+ ],
+ "fuentes": [
+  "NOAA Ocean Service / antipodes maps — https://oceanservice.noaa.gov/"
+ ],
+ "pregunta": "Where would you come out? 👇",
+ "gancho": "If you dug straight down from the US, you wouldn't come out in China.",
+ "pantalla_gancho": "NOT CHINA",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "tunel",
+   "accion": "caer",
+   "pantalla": "NOT CHINA",
+   "insertos": false,
+   "texto": "If you dug straight down from the US, you wouldn't come out in China."
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "tunel",
+   "accion": "sudar",
+   "insertos": false,
+   "texto": "Dummy digs to check. Everyone says China, but China's opposite side is Argentina."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "centro",
+   "insertos": false,
+   "texto": "Then he passes the center, six thousand four hundred kilometers down."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "globo",
+   "insertos": false,
+   "texto": "Keep going, and he comes out in the Indian Ocean. Nowhere near China."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "tunel",
+   "accion": "brillo",
+   "insertos": false,
+   "texto": "So Dummy dug thirteen thousand kilometers just to land in the sea, because"
+  }
+ ]
+}

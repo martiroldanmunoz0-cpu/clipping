@@ -1,0 +1,82 @@
+{
+ "titulo": "On Mars, sunsets are blue",
+ "tipo": "short",
+ "motor": "planetas",
+ "relacionado": "003-todos-los-planetas",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "NASA rovers have photographed blue sunsets on Mars. Martian daytime skies look butterscotch, but at sunset the fine dust scatters blue light toward you, so the sky around the Sun turns blue. At night it drops to around minus 80 degrees Celsius. A crash test dummy waits for one. The full trip to every planet is on the channel.",
+ "tags": [
+  "mars sunset",
+  "blue sunset",
+  "mars",
+  "space",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "why are sunsets on mars blue",
+  "mars sunset",
+  "what color is the sky on mars"
+ ],
+ "fuentes": [
+  "NASA JPL, Curiosity blue sunset — https://www.jpl.nasa.gov/"
+ ],
+ "pregunta": "Would you watch it? 👇",
+ "gancho": "On Mars, your sunsets would be blue, not red.",
+ "pantalla_gancho": "BLUE SUNSET",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "atardecer",
+   "accion": "mirar",
+   "pantalla": "BLUE SUNSET",
+   "insertos": false,
+   "texto": "On Mars, your sunsets would be blue, not red."
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "dia",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "Dummy waits all day to see one. In daylight, the sky looks orange."
+  },
+  {
+   "id": "03",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "tormenta",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Then a dust storm hits. Mars dust is finer than flour, and it gets everywhere."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "atardecer",
+   "accion": "saltar",
+   "insertos": false,
+   "texto": "At sunset, that same dust sends blue light right into his eyes."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "superficie",
+   "planeta": "marte",
+   "momento": "noche",
+   "accion": "congelar",
+   "insertos": false,
+   "texto": "Then night hits minus eighty, and Dummy freezes, waiting for another one, because"
+  }
+ ]
+}

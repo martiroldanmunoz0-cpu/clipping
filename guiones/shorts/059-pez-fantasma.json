@@ -1,0 +1,77 @@
+{
+ "titulo": "The deepest fish ever filmed looks like a ghost",
+ "tipo": "short",
+ "motor": "oceano",
+ "relacionado": "015-oceano",
+ "formato": "que-pasaria-si",
+ "idioma": "en",
+ "descripcion": "In 2023 scientists filmed a snailfish 8,336 meters down in the Izu-Ogasawara Trench, the deepest fish ever recorded. A crash test dummy goes down to meet it. The full ocean test is on the channel.",
+ "tags": [
+  "snailfish",
+  "deepest fish",
+  "mariana trench",
+  "deep sea",
+  "science",
+  "3d animation",
+  "dummy tries it"
+ ],
+ "busquedas": [
+  "deepest fish ever filmed",
+  "snailfish deep sea",
+  "what lives at the bottom of the ocean"
+ ],
+ "fuentes": [
+  "University of Western Australia / Minderoo, deepest fish filmed (2023) — https://www.uwa.edu.au/"
+ ],
+ "pregunta": "Would you go that deep? 👇",
+ "gancho": "Dive eight kilometers down, and the last fish you'd see looks like a ghost.",
+ "pantalla_gancho": "PINK GHOST",
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "hundir",
+   "accion": "caracol",
+   "prof": 8300,
+   "pantalla": "PINK GHOST",
+   "insertos": false,
+   "texto": "Dive eight kilometers down, and the last fish you'd see looks like a ghost."
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "hundir",
+   "accion": "aplastar",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "Dummy goes down to find it. But the water here pushes eight hundred times harder."
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "hundir",
+   "accion": "caracol",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "This is the snailfish. No scales, no armor. Its body is mostly jelly."
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "hundir",
+   "accion": "oscuro",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "It survives because its body is full of water, and water barely squeezes."
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "hundir",
+   "accion": "crujir",
+   "prof": 8300,
+   "insertos": false,
+   "texto": "Dummy is made of plastic, so his helmet keeps cracking, because"
+  }
+ ]
+}

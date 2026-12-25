@@ -236,3 +236,16 @@ grande). Medir `visto_pct` a las 24-48 h contra 041-043 (mismo formato con el ar
 - Por qué los Shorts se estancan tras 1.000 vistas: https://onlinemarketing.de/social-media-marketing/warum-so-viele-shorts-nach-1-000-views-stagnieren
 - Shorts con menos de 1.000 vistas: https://www.ytstudiodesktop.com/blog/shorts-getting-less-than-1000-views
 - Ayuda de YouTube, «Visto vs. deslizado» (Studio → Alcance) y miniaturas personalizadas (requieren verificación).
+
+## §10 — Revisión del 25-dic (datos hasta el 22-dic)
+
+- **Arranque nuevo §9** (747, 048, 049, 052): 53 · 50 · 55 · 52 % visto → media 52,5 % frente a ~47 % de los
+  arranques «Dummy is…». Mejora de ~5 puntos, pero sigue lejos del 70 %. Todos se quedan en ~1.000 vistas.
+- **Dónde se va la gente**: la retención *relativa* (frente a Shorts parecidos) empieza en ~0,60 y cae a 0,35-0,45 entre el
+  25 % y el 40 % del vídeo (segundos 5-9: frases 2-3), y luego se recupera. El hueco está en el tramo de la explicación.
+- **Mismo plano = peor tramo medio**: Shorts con el mismo plano en las 5 frases (031, 042, 051…) → 0,38 de media en ese
+  tramo; con 2 cambios → 0,42; con 3 → 0,44; con 4 → 0,47. Los mejores (044: 0,58; 048: 0,52; 036: 0,50) cambian de plano
+  y meten una cifra o un suceso nuevo en cada frase. Regla nueva en `gancho.py` (Shorts ≥ 059): **cada frase cambia de
+  plano** (escena, acción o momento).
+- **050 (5 vistas) y 051 (67)**: YouTube casi no los enseñó (sin tráfico del feed de Shorts). No hay fallo técnico en el
+  archivo (mismo formato que el resto). Pasa a veces (7-dic, 9-dic); no se resube para no arriesgar «contenido repetido».
