@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  118 Hz  grave 0%  timbre 1.9 dB  1437s  «If you dug straight down from the US, you wouldn't come out in China.»
+02  100%  TONO DISTINTO  91 Hz  grave 7%  timbre 2.5 dB  465s  «Dummy digs to check, everyone says China, but China's opposite side is Argentina.»
+03  82%  117 Hz  grave 0%  timbre 1.9 dB  1193s  «Then he passes the center, 6,400 kilometers down.»
+04  100%  TONO DISTINTO  121 Hz  grave 14%  timbre 1.9 dB  1881s  «Keep going, and he comes out in the Indian Ocean, nowhere near China.»
+05  100%  119 Hz  grave 12%  timbre 2.2 dB  66s  «So dummy dug 13,000 kilometers just to land in the sea because»

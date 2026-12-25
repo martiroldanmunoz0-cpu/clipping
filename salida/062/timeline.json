@@ -1,0 +1,60 @@
+{
+ "titulo": "Dig straight down from the US and you won't reach China",
+ "total": 22.904,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "tunel",
+   "accion": "caer",
+   "pantalla": "NOT CHINA",
+   "insertos": false,
+   "texto": "If you dug straight down from the US, you wouldn't come out in China.",
+   "inicio": 0.05,
+   "fin": 2.784,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "normal",
+   "escena": "tunel",
+   "accion": "sudar",
+   "insertos": false,
+   "texto": "Dummy digs to check. Everyone says China, but China's opposite side is Argentina.",
+   "inicio": 3.004,
+   "fin": 7.974,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "centro",
+   "insertos": false,
+   "texto": "Then he passes the center, six thousand four hundred kilometers down.",
+   "inicio": 8.194,
+   "fin": 11.286,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "globo",
+   "insertos": false,
+   "texto": "Keep going, and he comes out in the Indian Ocean. Nowhere near China.",
+   "inicio": 11.506,
+   "fin": 16.286,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "tunel",
+   "accion": "brillo",
+   "insertos": false,
+   "texto": "So Dummy dug thirteen thousand kilometers just to land in the sea, because",
+   "inicio": 16.506,
+   "fin": 22.084,
+   "voz": "propia"
+  }
+ ]
+}
