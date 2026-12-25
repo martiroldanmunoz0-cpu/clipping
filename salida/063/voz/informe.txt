@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  119 Hz  grave 2%  timbre 2.4 dB  54s  «If you fell through the northern lights, you wouldn't feel a thing.»
+02  100%  107 Hz  grave 5%  timbre 1.4 dB  719s  «Dummy is right inside them now, but they're over a hundred kilometers up.»
+03  100%  114 Hz  grave 3%  timbre 2.3 dB  329s  «The air here is so thin, there's almost nothing to touch.»
+04  100%  102 Hz  grave 10%  timbre 1.6 dB  257s  «The green glow is oxygen, getting hit by tiny particles from the sun.»
+05  100%  121 Hz  grave 5%  timbre 1.3 dB  1465s  «So, dummy falls out the bottom, still trying to grab it, because...»

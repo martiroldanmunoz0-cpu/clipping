@@ -1,0 +1,62 @@
+{
+ "titulo": "You couldn't touch the northern lights",
+ "total": 18.204,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "aurora",
+   "accion": "caer",
+   "pantalla": "JUST LIGHT",
+   "insertos": false,
+   "texto": "If you fell through the northern lights, you wouldn't feel a thing.",
+   "inicio": 0.05,
+   "fin": 2.815,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "sorpresa",
+   "escena": "aurora",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "Dummy is right inside them now. But they're over a hundred kilometers up.",
+   "inicio": 3.035,
+   "fin": 6.54,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "normal",
+   "escena": "caida",
+   "alt": 100,
+   "insertos": false,
+   "texto": "The air here is so thin, there's almost nothing to touch.",
+   "inicio": 6.76,
+   "fin": 9.74,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "aurora",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "The green glow is oxygen, getting hit by tiny particles from the Sun.",
+   "inicio": 9.96,
+   "fin": 13.914,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "caida",
+   "alt": 40,
+   "insertos": false,
+   "texto": "So Dummy falls out the bottom, still trying to grab it, because",
+   "inicio": 14.134,
+   "fin": 17.384,
+   "voz": "propia"
+  }
+ ]
+}
