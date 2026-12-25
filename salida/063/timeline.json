@@ -1,6 +1,6 @@
 {
  "titulo": "You couldn't touch the northern lights",
- "total": 18.389,
+ "total": 18.93,
  "lineas": [
   {
    "id": "01",
@@ -43,9 +43,9 @@
    "escena": "caida",
    "accion": "girar",
    "alt": 95,
-   "texto": "And the glow isn't fire. It's oxygen, hit by particles from the Sun.",
+   "texto": "The glow isn't fire. It's oxygen, getting hit by particles from the Sun.",
    "inicio": 9.96,
-   "fin": 14.834,
+   "fin": 14.062,
    "voz": "propia"
   },
   {
@@ -54,9 +54,9 @@
    "insertos": false,
    "escena": "aurora",
    "accion": "mirar",
-   "texto": "So Dummy just floats there, trying to grab it, because",
-   "inicio": 15.054,
-   "fin": 17.569,
+   "texto": "So Dummy just floats there, still trying to grab it, because",
+   "inicio": 14.282,
+   "fin": 18.11,
    "voz": "propia"
   }
  ]
