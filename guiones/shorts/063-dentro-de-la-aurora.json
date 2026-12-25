@@ -59,7 +59,7 @@
    "escena": "caida",
    "accion": "girar",
    "alt": 95,
-   "texto": "And the glow isn't fire. It's oxygen, hit by particles from the Sun."
+   "texto": "The glow isn't fire. It's oxygen, getting hit by particles from the Sun."
   },
   {
    "id": "05",
@@ -67,7 +67,7 @@
    "insertos": false,
    "escena": "aurora",
    "accion": "mirar",
-   "texto": "So Dummy just floats there, trying to grab it, because"
+   "texto": "So Dummy just floats there, still trying to grab it, because"
   }
  ]
 }
