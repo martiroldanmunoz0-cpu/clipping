@@ -13,8 +13,8 @@
 
 
 
-01  100%  TONO DISTINTO  134 Hz  grave 3%  timbre 2.4 dB  910s  «If lava hits the ocean, the steam you'd breathe is acid and glass.»
-02  100%  103 Hz  grave 1%  timbre 2.1 dB  430s  «Dummy follows the lava down to the sea. It moves slower than he walks.»
-03  100%  119 Hz  grave 2%  timbre 1.2 dB  55s  «Then it hits the water and explodes into a white cloud. It's called Laze»
-04  86%  116 Hz  grave 0%  timbre 1.6 dB  995s  «And the new black-landed builds can fall into the sea without warning.»
-05  100%  119 Hz  grave 0%  timbre 1.5 dB  1207s  «dummy is standing on that new land right now coughing because»
+
+
+
+
+01  100%  119 Hz  grave 4%  timbre 2.1 dB  271s  «When lava hits the ocean the steam you'd breathe is acid and glass»

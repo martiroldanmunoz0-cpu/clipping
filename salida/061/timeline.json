@@ -1,6 +1,6 @@
 {
  "titulo": "When lava hits the ocean, the steam is acid and glass",
- "total": 22.11,
+ "total": 22.248,
  "lineas": [
   {
    "id": "01",
@@ -9,9 +9,9 @@
    "accion": "toser",
    "pantalla": "TOXIC STEAM",
    "insertos": false,
-   "texto": "If lava hits the ocean, the steam you'd breathe is acid and glass.",
+   "texto": "When lava hits the ocean, the steam you'd breathe is acid and glass.",
    "inicio": 0.05,
-   "fin": 4.521,
+   "fin": 4.659,
    "voz": "propia"
   },
   {
@@ -21,8 +21,8 @@
    "accion": "caminar",
    "insertos": false,
    "texto": "Dummy follows the lava down to the sea. It moves slower than he walks.",
-   "inicio": 4.741,
-   "fin": 9.15,
+   "inicio": 4.879,
+   "fin": 9.288,
    "voz": "propia"
   },
   {
@@ -32,8 +32,8 @@
    "accion": "mirar",
    "insertos": false,
    "texto": "Then it hits the water and explodes into a white cloud. It's called laze.",
-   "inicio": 9.37,
-   "fin": 13.641,
+   "inicio": 9.508,
+   "fin": 13.779,
    "voz": "propia"
   },
   {
@@ -43,8 +43,8 @@
    "accion": "pisar",
    "insertos": false,
    "texto": "And the new black land it builds can fall into the sea without warning.",
-   "inicio": 13.861,
-   "fin": 17.767,
+   "inicio": 13.999,
+   "fin": 17.904,
    "voz": "propia"
   },
   {
@@ -54,8 +54,8 @@
    "accion": "toser",
    "insertos": false,
    "texto": "Dummy is standing on that new land right now, coughing, because",
-   "inicio": 17.987,
-   "fin": 21.29,
+   "inicio": 18.124,
+   "fin": 21.428,
    "voz": "propia"
   }
  ]
