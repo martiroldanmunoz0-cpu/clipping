@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+01  100%  TONO DISTINTO  107 Hz  grave 3%  timbre 3.3 dB  263s  «On Mercury, your day would melt lead and your night would freeze you.»
+02  83%  103 Hz  grave 3%  timbre 1.9 dB  240s  «Dummy lands at noon. The ground here hits 430 degrees.»
+03  100%  TONO DISTINTO  130 Hz  grave 1%  timbre 1.7 dB  1745s  «The sun looks three times bigger and there's no air to block the heat.»
+04  94%  115 Hz  grave 7%  timbre 1.4 dB  79s  «Then night comes, and with no air to hold heat, it drops to minus 180.»
+05  100%  TONO DISTINTO  125 Hz  grave 0%  timbre 2.0 dB  433s  «And one day here last two of its years, so dummy is still waiting because»

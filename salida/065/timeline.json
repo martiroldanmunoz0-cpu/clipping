@@ -1,0 +1,68 @@
+{
+ "titulo": "On Mercury, your day melts lead and your night freezes you",
+ "total": 22.815,
+ "lineas": [
+  {
+   "id": "01",
+   "emo": "tension",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "sudar",
+   "pantalla": "FIRE AND ICE",
+   "insertos": false,
+   "texto": "On Mercury, your day would melt lead, and your night would freeze you.",
+   "inicio": 0.05,
+   "fin": 4.512,
+   "voz": "propia"
+  },
+  {
+   "id": "02",
+   "emo": "miedo",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "caminar",
+   "insertos": false,
+   "texto": "Dummy lands at noon. The ground here hits four hundred thirty degrees.",
+   "inicio": 4.732,
+   "fin": 8.561,
+   "voz": "propia"
+  },
+  {
+   "id": "03",
+   "emo": "sorpresa",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "mirar",
+   "insertos": false,
+   "texto": "The Sun looks three times bigger, and there's no air to block the heat.",
+   "inicio": 8.781,
+   "fin": 12.356,
+   "voz": "propia"
+  },
+  {
+   "id": "04",
+   "emo": "revelacion",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "congelar",
+   "momento": "noche",
+   "insertos": false,
+   "texto": "Then night comes, and with no air to hold heat, it drops to minus one eighty.",
+   "inicio": 12.576,
+   "fin": 17.5,
+   "voz": "propia"
+  },
+  {
+   "id": "05",
+   "emo": "humor",
+   "escena": "superficie",
+   "planeta": "mercurio",
+   "accion": "esperar",
+   "insertos": false,
+   "texto": "And one day here lasts two of its years, so Dummy is still waiting, because",
+   "inicio": 17.72,
+   "fin": 21.995,
+   "voz": "propia"
+  }
+ ]
+}
